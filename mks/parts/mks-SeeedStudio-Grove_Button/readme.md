@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/Grove-Button/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Button.git"
 repo_prefix: "mks"
 repo_part: "Grove_Button"
-embedded_example_file: "examples/Grove_Button_minimal/Grove_Button_minimal.ino"
+embedded_example_file: "examples/Taster_Standardcode-interne-LED/Taster_Standardcode-interne-LED.ino"
 status: 'active'
 difficulty: 'recommend'
 ---
@@ -32,15 +32,16 @@ Im Gegensatz zu dem anderen [Taster](/mks-welcome/part/mks-generic-Taster/), ist
 
 ## Video
 
+Hier ist ein Video, welches erklärt wie man einen Taster anschließt und was man dafür wissen muss. In dem Video geht es um diesen Taster, als auch um den anderen [Taster](/mks-welcome/part/mks-generic-Taster/), welcher gelötet werden muss.
+
 @[youtube](https://www.youtube.com/watch?v=ITsk6dPSsqA)
 
 ### Anleitung
-1. Schließe den Taster mit einem Grove Kabel an Pin `D2` an dem Grove Shield an
-1. Nehme den Beispielcode von unten und lade ihn auf den Arduino hoch.
-1. Öffne den Serial-Monitor, indem du in der Arduino IDE oben auf Werkzeuge gehst und Serieller Monitor auswählst.
-1. Stelle die Geschwindigkeit des Serial-Monitors auf 9600 (falls nicht schon passiert). Das geht ganz rechts in einem kleinem Dropdown.
-1. Drücke den Taster 🔘
-1. Der serielle Monitor zeigt den aktuellen Status des Tasters durch 0 / 1 an.
+1. Hole dir auch noch einen [LED-Sockel](/mks-welcome/part/mks-SeeedStudio-Grove_LED_Socket/) mit einer LED und leg es bereit.
+1. Schließe den Taster mit einem Grove Kabel an Pin `D2` an dem Grove Shield an. Schließe den LED-Sockel an `D3` des Grove-Shields an.
+1. Nehme den Beispielcode `Taster_Standardcode-externe-LED` von unten und lade ihn auf den Arduino hoch.
+1. Drücke den Taster und schaue ob die LED angeht. Falls nicht, schau nochmal bei dem [LED-Sockel](/mks-welcome/part/mks-SeeedStudio-Grove_LED_Socket/) nach, ob alles stimmt und die LED richtig herum steckt.
+1. Wenn alles stimmt, sollte die LED leuchten, wenn man auf den Taster drückt.
 
 
 
