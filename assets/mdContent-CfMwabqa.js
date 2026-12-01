@@ -8450,11 +8450,11 @@ var _sfc_main$1 = {
 					abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
 				})])]),
-				_cache[37] || (_cache[37] = createBaseVNode("p", null, [createBaseVNode("img", {
+				_cache[69] || (_cache[69] = createBaseVNode("p", null, [createBaseVNode("img", {
 					src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/40_schrittmotor.png",
 					alt: "Schrittmotor"
 				})], -1)),
-				_cache[38] || (_cache[38] = createBaseVNode("h2", {
+				_cache[70] || (_cache[70] = createBaseVNode("h2", {
 					id: "beschreibung",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -8487,56 +8487,65 @@ var _sfc_main$1 = {
 					}),
 					_cache[14] || (_cache[14] = createTextVNode(" kommt durch seine genaue und einfache Positionierbarkeit oft in der Bewegung von Maschinen oder Robotern zum Einsatz."))
 				]),
-				_cache[39] || (_cache[39] = createBaseVNode("p", null, [
-					createTextVNode("Weitere Informationen bezüglich der Ansteuerung sind beim "),
+				_cache[71] || (_cache[71] = createBaseVNode("p", null, [
+					createTextVNode("Du findest zwei Anleitungen, wie man Schrittmotoren benutzt auf dieser Seite weiter unten. Weitere Informationen sind beim "),
 					createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/" }, "Motortreiber"),
 					createTextVNode(" Beispiel "),
 					createBaseVNode("code", null, "Stepper-Motor"),
 					createTextVNode(" zusammengefasst.")
 				], -1)),
-				_cache[40] || (_cache[40] = createBaseVNode("h2", {
+				_cache[72] || (_cache[72] = createBaseVNode("h2", {
 					id: "video",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#video"
 				}, "Video")], -1)),
-				createBaseVNode("p", null, [createVNode(_component_YTEmbed, {
+				createBaseVNode("p", null, [_cache[15] || (_cache[15] = createTextVNode("Hier ist eine Übersicht, welche Motoren es gibt und was sie machen: ")), createVNode(_component_YTEmbed, {
 					service: "youtube",
 					videoid: "wVxcmO2YuxA",
 					src: "https://www.youtube-nocookie.com/embed/wVxcmO2YuxA"
 				})]),
-				_cache[41] || (_cache[41] = createBaseVNode("h2", {
-					id: "schritt-f%C3%BCr-schritt-anleitung",
+				_cache[73] || (_cache[73] = createBaseVNode("h2", {
+					id: "anleitung-f%C3%BCr-den-gro%C3%9Fen-motortreiber",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
-					href: "#schritt-f%C3%BCr-schritt-anleitung"
-				}, "Schritt für Schritt Anleitung")], -1)),
+					href: "#anleitung-f%C3%BCr-den-gro%C3%9Fen-motortreiber"
+				}, "Anleitung für den großen Motortreiber")], -1)),
 				createBaseVNode("ol", null, [
-					_cache[22] || (_cache[22] = createBaseVNode("li", null, [
-						createTextVNode("Nimm einen "),
+					_cache[24] || (_cache[24] = createBaseVNode("li", null, [
+						createTextVNode("Wie oben erwähnt, braucht dieser Motor einen Motortreiber. Überprüfe, ob dein Motortreiber so aussieht wie in diesem Bild. Falls ja, ist das die richtige Anleitung und gehe zu Schritt 2. Falls nein, dann gucke weiter unten weiter."),
+						createBaseVNode("br"),
+						createBaseVNode("img", {
+							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/70_motortreiber.png",
+							alt: "Das Bild des großen Motortreibers"
+						})
+					], -1)),
+					_cache[25] || (_cache[25] = createBaseVNode("li", null, [
+						createTextVNode("Nimm den "),
 						createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/" }, "Motortreiber"),
 						createTextVNode(" und schließe ihn mit einem Grove-Kabel an eine "),
 						createBaseVNode("code", null, "I2C"),
 						createTextVNode("-Schnittstelle des Arduinos an.")
 					], -1)),
 					createBaseVNode("li", null, [
-						_cache[17] || (_cache[17] = createTextVNode("Verbinde den ")),
+						_cache[18] || (_cache[18] = createTextVNode("Verbinde den ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[15] || (_cache[15] = [createTextVNode("Schrittmotor")])),
-							abbrDescription: withCtx(() => _cache[16] || (_cache[16] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("Schrittmotor")])),
+							abbrDescription: withCtx(() => _cache[17] || (_cache[17] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 							_: 1
 						}),
-						_cache[18] || (_cache[18] = createTextVNode(" mit dem Motortreiber wie auf dem Bild dargestellt. Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (")),
-						_cache[19] || (_cache[19] = createBaseVNode("em", null, "steckt neben", -1)),
-						_cache[20] || (_cache[20] = createTextVNode(" dem Stecker) ")),
-						_cache[21] || (_cache[21] = createBaseVNode("img", {
+						_cache[19] || (_cache[19] = createTextVNode(" mit dem Motortreiber wie auf dem Bild dargestellt. Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (")),
+						_cache[20] || (_cache[20] = createBaseVNode("em", null, "steckt neben", -1)),
+						_cache[21] || (_cache[21] = createTextVNode(" dem Stecker)")),
+						_cache[22] || (_cache[22] = createBaseVNode("br", null, null, -1)),
+						_cache[23] || (_cache[23] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/verbindung.jpeg",
 							alt: "Verbindung"
 						}, null, -1))
 					]),
-					_cache[23] || (_cache[23] = createBaseVNode("li", null, [
+					_cache[26] || (_cache[26] = createBaseVNode("li", null, [
 						createTextVNode("prüfe das der Motortreiber vom Arduino mit Strom mit versorgt wird. dafür muss die Steckbrücke "),
 						createBaseVNode("strong", null, "neben"),
 						createTextVNode(" der Power-EingangsKlemme "),
@@ -8546,51 +8555,113 @@ var _sfc_main$1 = {
 						createTextVNode(" Jumper-Kabel)")
 					], -1))
 				]),
-				_cache[42] || (_cache[42] = createStaticVNode("<ol><li>Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). <ul><li>Suche nach <code>Grove I2C Motor Driver</code></li><li>klicke anschließend auf Installieren</li><li>Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.</li></ul></li><li>Nimm den untenstehenden Code und lade ihn auf den Arduino hoch.</li><li>Der Motor sollte sich nun abwechselnd hin- und herdrehen. <ul><li>spiele mit den Werten in <code>Motor.StepperRun(512);</code></li><li>finde heraus wie viele <em>Schritte</em> es braucht damit die Welle sich genau einmal herum dreht.</li></ul></li></ol><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 2)),
+				_cache[74] || (_cache[74] = createStaticVNode("<ol><li>Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). <ul><li>Suche nach <code>Grove I2C Motor Driver</code></li><li>klicke anschließend auf Installieren</li><li>Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.</li></ul></li><li>Nimm den untenstehenden Code mit dem Namen <code>Steppermotor-mit-großem-Motortreiber</code> und lade ihn auf den Arduino hoch.</li><li>Der Motor sollte sich nun abwechselnd hin- und herdrehen. <ul><li>spiele mit den Werten in <code>Motor.StepperRun(512);</code></li><li>finde heraus wie viele <em>Schritte</em> es braucht damit die Welle sich genau einmal herum dreht.</li></ul></li></ol><h2 id=\"anleitung-f%C3%BCr-den-kleinen-motortreiber\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#anleitung-f%C3%BCr-den-kleinen-motortreiber\">Anleitung für den kleinen Motortreiber</a></h2>", 2)),
+				createBaseVNode("p", null, [
+					_cache[29] || (_cache[29] = createTextVNode("Es gibt für den ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[27] || (_cache[27] = [createTextVNode("Schrittmotor")])),
+						abbrDescription: withCtx(() => _cache[28] || (_cache[28] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+						_: 1
+					}),
+					_cache[30] || (_cache[30] = createTextVNode(" auch noch einen kleinen Motortreiber, der sieht so aus:")),
+					_cache[31] || (_cache[31] = createBaseVNode("br", null, null, -1)),
+					_cache[32] || (_cache[32] = createBaseVNode("img", {
+						src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/Motortreiber-ULN2003.png",
+						alt: "Der Kleine Motortreiber"
+					}, null, -1))
+				]),
+				_cache[75] || (_cache[75] = createBaseVNode("p", null, "Hier ist eine Anleitung, wie man ihn benutzt:", -1)),
+				createBaseVNode("ol", null, [
+					createBaseVNode("li", null, [
+						_cache[35] || (_cache[35] = createTextVNode("Hier ist ein Bild von dem Motortreiber von nah. Stecke den Motortreiber rechts mit dem weißen Klip an. Den Motortreiber selbst müssen wir an sechs Stellen mit dem Arduino verbinden: ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[33] || (_cache[33] = [createTextVNode("Pin")])),
+							abbrDescription: withCtx(() => _cache[34] || (_cache[34] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+							_: 1
+						}),
+						_cache[36] || (_cache[36] = createTextVNode()),
+						_cache[37] || (_cache[37] = createBaseVNode("code", null, "IN1", -1)),
+						_cache[38] || (_cache[38] = createTextVNode(" - ")),
+						_cache[39] || (_cache[39] = createBaseVNode("code", null, "IN4", -1)),
+						_cache[40] || (_cache[40] = createTextVNode(", sowie ")),
+						_cache[41] || (_cache[41] = createBaseVNode("code", null, "GND", -1)),
+						_cache[42] || (_cache[42] = createTextVNode(" und ")),
+						_cache[43] || (_cache[43] = createBaseVNode("code", null, "VCC", -1)),
+						_cache[44] || (_cache[44] = createTextVNode(".")),
+						_cache[45] || (_cache[45] = createBaseVNode("br", null, null, -1)),
+						_cache[46] || (_cache[46] = createBaseVNode("img", {
+							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/nah.png",
+							alt: ""
+						}, null, -1))
+					]),
+					_cache[53] || (_cache[53] = createStaticVNode("<li>Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:<br><img src=\"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/uebersicht.png\" alt=\"\"><br> So stecken die Pins <code>IN1</code> - <code>IN4</code> vom Motortreiber bei dem Arduino in den Pins <code>3</code> - <code>6</code>. Jetzt müssen wir noch <code>GND</code> und <code>VCC</code> verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.</li>", 1)),
+					createBaseVNode("li", null, [
+						_cache[49] || (_cache[49] = createTextVNode("Um den ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[47] || (_cache[47] = [createTextVNode("Schrittmotor")])),
+							abbrDescription: withCtx(() => _cache[48] || (_cache[48] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							_: 1
+						}),
+						_cache[50] || (_cache[50] = createTextVNode(" zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld ")),
+						_cache[51] || (_cache[51] = createBaseVNode("code", null, "Stepper", -1)),
+						_cache[52] || (_cache[52] = createTextVNode(" ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen)."))
+					]),
+					_cache[54] || (_cache[54] = createBaseVNode("li", null, [
+						createTextVNode("Öffne unten das Codebeispiel mit dem Namen "),
+						createBaseVNode("code", null, "NAMEN"),
+						createTextVNode(" und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins "),
+						createBaseVNode("code", null, "3"),
+						createTextVNode(" - "),
+						createBaseVNode("code", null, "6"),
+						createTextVNode(" verbunden hast, dann ändere die Pins im Code entsprechend.")
+					], -1)),
+					_cache[55] || (_cache[55] = createBaseVNode("li", null, "Lade den Code auf den Arduino hoch und teste ob es funktioniert.", -1))
+				]),
+				_cache[76] || (_cache[76] = createStaticVNode("<p>Dieser Motortreiber hat den Namen “28BYJ-48”. Hier sind ein paar Anleitungen dazu: <a href=\"https://funduino.com/en/blogs/instructions/no-15-stepper-motor\">Funduino</a>, <a href=\"https://joy-it.net/files/files/Produkte/SBC-Moto1/SBC-Moto1_Anleitung_2024-05-08.pdf\">joy.it</a> <a href=\"https://wiki.hshl.de/wiki/index.php/Schrittmotor_28BYJ-48_mit_ULN2003_Treiberplatine\">Hochschule Hamm-Lippstadt</a></p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 2)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[24] || (_cache[24] = [createTextVNode("{ \"steppermotor_5VDC_32-Step_1-16_Gearing_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/\", \"files\": { \"steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/\", \"file_name\": \"steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\", \"name\": \"steppermotor_5VDC_32-Step_1-16_Gearing_minimal.\", \"file_ext\": \"ino\", \"content\": \"// verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.\\n// schließe einen 5V Stepper-Motor am Pin-Header an.\\n// wenn der StepperMotor 5 Kabel hat, bleibt wahrscheinlich das Rote-Kabel\\n// übrig. dieses hat dann keine Verbindung zum Motortreiber. installiere die\\n// Grove_I2C_Motor_Driver library mithilfe des Library-Managers. lade den Sketch\\n// auf den Arduino drücke den Reset Knopf auf dem Motortreiber und dem Arduino\\n// nun sollten sich der Stepper-Motor wie unten beschrieben Drehen\\n\\n// einbinden der Motortreiber-Bibliothek\\n#include <Grove_I2C_Motor_Driver.h>\\n\\n// Das ist die I2C Standardadresse\\n#define I2C_ADDRESS 0x0f\\n\\nvoid setup() {\\n    // Verbinde mit Motortreiber\\n    Motor.begin(I2C_ADDRESS);\\n}\\n\\nvoid loop() {\\n    // Drehe 512 Schritte im Uhrzeigersinn\\n    Motor.StepperRun(512);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n    // Drehe 1024 Schritte gegen den Uhrzeigersinn\\n    Motor.StepperRun(-1024);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[56] || (_cache[56] = [createTextVNode("{ \"Steppermotor-28BYJ-48\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"files\": { \"Steppermotor-28BYJ-48.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"file_name\": \"Steppermotor-28BYJ-48.ino\", \"name\": \"Steppermotor-28BYJ-48.\", \"file_ext\": \"ino\", \"content\": \"// Die Bibliothek, die wir brauchen, damit es funktioniert\\n#include <Stepper.h>\\n\\n// Wie viele Schritte eine Umdrehung hat\\nconst int SPU = 2048;\\n\\n// Wir sagen dem Arduino, wo er angeschlossen ist\\nStepper Motor(SPU, 3,5,4,6);\\n\\nvoid setup() {\\n  // Wir setzen die Geschwindigkeit auf 4 Umdrehungen pro Minute. \\n  // Es geht 1 - 10 \\n  Motor.setSpeed(4);\\n}\\n\\nvoid loop() {\\n  // Eine halbe Umdrehung vorwärts\\n  Motor.step(1024);\\n  delay(1000);\\n  // Eine halbe Umdrehung Rückwärts\\n  Motor.step(-1024);\\n  delay(1000); \\n} \" } } }, \"Steppermotor-mit-großem-Motortreiber\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"files\": { \"Steppermotor-mit-großem-Motortreiber.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"file_name\": \"Steppermotor-mit-großem-Motortreiber.ino\", \"name\": \"Steppermotor-mit-großem-Motortreiber.\", \"file_ext\": \"ino\", \"content\": \"// steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\\n\\n// verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.\\n// schließe einen 5V Stepper-Motor am Pin-Header an.\\n// wenn der StepperMotor 5 Kabel hat, bleibt wahrscheinlich das Rote-Kabel\\n// übrig. dieses hat dann keine Verbindung zum Motortreiber. installiere die\\n// Grove_I2C_Motor_Driver library mithilfe des Library-Managers. lade den Sketch\\n// auf den Arduino drücke den Reset Knopf auf dem Motortreiber und dem Arduino\\n// nun sollten sich der Stepper-Motor wie unten beschrieben Drehen\\n\\n// einbinden der Motortreiber-Bibliothek\\n#include <Grove_I2C_Motor_Driver.h>\\n\\n// Das ist die I2C Standardadresse\\n#define I2C_ADDRESS 0x0f\\n\\nvoid setup() {\\n    // Verbinde mit Motortreiber\\n    Motor.begin(I2C_ADDRESS);\\n}\\n\\nvoid loop() {\\n    // Drehe 512 Schritte im Uhrzeigersinn\\n    Motor.StepperRun(512);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n    // Drehe 1024 Schritte gegen den Uhrzeigersinn\\n    Motor.StepperRun(-1024);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[43] || (_cache[43] = createBaseVNode("h2", {
+				_cache[77] || (_cache[77] = createBaseVNode("h2", {
 					id: "wichtige-links-f%C3%BCr-die-ersten-schritte%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#wichtige-links-f%C3%BCr-die-ersten-schritte%3A"
 				}, "Wichtige Links für die ersten Schritte:")], -1)),
-				_cache[44] || (_cache[44] = createBaseVNode("p", null, "Weitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.", -1)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_4, [_cache[27] || (_cache[27] = createTextVNode("Adafruit ")), createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[25] || (_cache[25] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[26] || (_cache[26] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				_cache[78] || (_cache[78] = createBaseVNode("p", null, "Weitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.", -1)),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_4, [_cache[59] || (_cache[59] = createTextVNode("Adafruit ")), createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[57] || (_cache[57] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[58] || (_cache[58] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
-				})]), _cache[28] || (_cache[28] = createBaseVNode("ul", null, [createBaseVNode("li", null, "hier findest du Bilder wie der Steppermotor innen aussieht.")], -1))]), _cache[29] || (_cache[29] = createBaseVNode("li", null, [createBaseVNode("a", { href: "http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/" }, "Seeed Studio Wiki – Motortreiber")], -1))]),
-				_cache[45] || (_cache[45] = createBaseVNode("h2", {
+				})]), _cache[60] || (_cache[60] = createBaseVNode("ul", null, [createBaseVNode("li", null, "hier findest du Bilder wie der Steppermotor innen aussieht.")], -1))]), _cache[61] || (_cache[61] = createBaseVNode("li", null, [createBaseVNode("a", { href: "http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/" }, "Seeed Studio Wiki – Motortreiber")], -1))]),
+				_cache[79] || (_cache[79] = createBaseVNode("h2", {
 					id: "projektbeispiele%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#projektbeispiele%3A"
 				}, "Projektbeispiele:")], -1)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_5, [_cache[32] || (_cache[32] = createTextVNode("Funduino - ")), createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[30] || (_cache[30] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[31] || (_cache[31] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_5, [_cache[64] || (_cache[64] = createTextVNode("Funduino - ")), createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[62] || (_cache[62] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[63] || (_cache[63] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
 				})])])]),
-				_cache[46] || (_cache[46] = createBaseVNode("h2", {
+				_cache[80] || (_cache[80] = createBaseVNode("h2", {
 					id: "weiterf%C3%BChrende-hintergrundinformationen%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#weiterf%C3%BChrende-hintergrundinformationen%3A"
 				}, "Weiterführende Hintergrundinformationen:")], -1)),
-				createBaseVNode("ul", null, [_cache[36] || (_cache[36] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)), createBaseVNode("li", null, [createBaseVNode("a", _hoisted_6, [createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[33] || (_cache[33] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[34] || (_cache[34] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				createBaseVNode("ul", null, [_cache[68] || (_cache[68] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)), createBaseVNode("li", null, [createBaseVNode("a", _hoisted_6, [createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[65] || (_cache[65] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[66] || (_cache[66] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
-				}), _cache[35] || (_cache[35] = createTextVNode(" - Wikipedia Artikel"))])])])
+				}), _cache[67] || (_cache[67] = createTextVNode(" - Wikipedia Artikel"))])])])
 			]);
 		};
 	}
@@ -8902,7 +8973,7 @@ var readme_default$1 = "---\ntitle: 'Lautsprecher'\ndate: \"2018-10-02T07:03:42.
 //#endregion
 //#region public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/readme.md?raw
 var readme_exports$1 = /* @__PURE__ */ __exportAll({ default: () => readme_default });
-var readme_default = "---\ntitle: 'Schrittmotor'\ndate: \"2018-10-02T07:00:52.000Z\"\ntags: \n  - \"output\"\ncoverImage: \"40_schrittmotor.png\"\nmaterial_number: \"40\"\nmaterial_type: \"output\"\nmaterial_short_descr: \"Small reduction stepper Motor\"\nmanufacture: \"Generic\"\nrepo_name: \"mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing\"\nrepo_prefix: \"mks\"\nrepo_manufacture: \"generic\"\nrepo_part: \"steppermotor_5VDC_32-Step_1-16_Gearing\"\nproduct_url: \"https://www.adafruit.com/product/858\"\nclone_url: \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing.git\"\nembedded_example_file: \"examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\"\nstatus: 'active'\ndifficulty: 'advanced'\n---\n\n\n# Schrittmotor\n\n![Schrittmotor](./40_schrittmotor.png)\n\n## Beschreibung\n\nEin Schrittmotor (englisch: *stepper motor*) wird immer mithilfe eines Motortreibers angesteuert. \nEr kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen, unabhängig von äußeren Belastungen, immer gleichbleibenden Schritten weiterdreht (innerhalb der angegeben Belastungsgrenze). \nPraktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. \nSolange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. \nDer Schrittmotor ist dadurch sehr präzise, dafür relative langsam.\n\nEin Schrittmotor kommt durch seine genaue und einfache Positionierbarkeit oft in der Bewegung von Maschinen oder Robotern zum Einsatz.\n\nWeitere Informationen bezüglich der Ansteuerung sind beim [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) Beispiel `Stepper-Motor` zusammengefasst.\n\n## Video\n\n@[youtube](https://www.youtube.com/watch?v=wVxcmO2YuxA)\n\n## Schritt für Schritt Anleitung\n\n1. Nimm einen [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) und schließe ihn mit einem Grove-Kabel an eine `I2C`-Schnittstelle des Arduinos an. \n1. Verbinde den Schrittmotor mit dem Motortreiber wie auf dem Bild dargestellt. \n    Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (*steckt neben* dem Stecker)\n    ![Verbindung](./verbindung.jpeg)\n1. prüfe das der Motortreiber vom Arduino mit Strom mit versorgt wird.\n    dafür muss die Steckbrücke **neben** der Power-EingangsKlemme *gebrückt* sein.\n    (z.B. mit einem *weiblich-weiblich* Jumper-Kabel)\n<!-- 1. Schließe eine Batterie an den Motortreiber. Nimm dazu eine 9V-Blockbatterie und einen Batterieclip. Es sollte in etwa so aussehen:  \n    ![Aufbau](./aufbau.jpeg) -->\n1. Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). \n    - Suche nach `Grove I2C Motor Driver`\n    - klicke anschließend auf Installieren\n    - Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.\n1. Nimm den untenstehenden Code und lade ihn auf den Arduino hoch. \n1. Der Motor sollte sich nun abwechselnd hin- und herdrehen.\n    - spiele mit den Werten in `Motor.StepperRun(512);` \n    - finde heraus wie viele *Schritte* es braucht damit die Welle sich genau einmal herum dreht.\n\n\n## Beispiele\n\n!!!show-examples:./examples/\n\n\n\n<!-- infolist -->\n\n\n\n## Wichtige Links für die ersten Schritte:\n\nWeitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.\n\n- [Adafruit Schrittmotor](https://www.adafruit.com/product/858)\n    - hier findest du Bilder wie der Steppermotor innen aussieht.\n- [Seeed Studio Wiki – Motortreiber](http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/)\n\n## Projektbeispiele:\n\n- [Funduino - Schrittmotor](https://funduino.de/nr-15-schrittmotor)\n\n## Weiterführende Hintergrundinformationen:\n\n- [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)\n- [Schrittmotor - Wikipedia Artikel](https://de.wikipedia.org/wiki/Schrittmotor)\n\n\n\n";
+var readme_default = "---\ntitle: 'Schrittmotor'\ndate: \"2018-10-02T07:00:52.000Z\"\ntags: \n  - \"output\"\ncoverImage: \"40_schrittmotor.png\"\nmaterial_number: \"40\"\nmaterial_type: \"output\"\nmaterial_short_descr: \"Small reduction stepper Motor\"\nmanufacture: \"Generic\"\nrepo_name: \"mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing\"\nrepo_prefix: \"mks\"\nrepo_manufacture: \"generic\"\nrepo_part: \"steppermotor_5VDC_32-Step_1-16_Gearing\"\nproduct_url: \"https://www.adafruit.com/product/858\"\nclone_url: \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing.git\"\nembedded_example_file: \"examples/steppermotor_5VDC_32-Step_1-16_Gearing_minimal/steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\"\nstatus: 'active'\ndifficulty: 'advanced'\n---\n\n\n# Schrittmotor\n\n![Schrittmotor](./40_schrittmotor.png)\n\n## Beschreibung\n\nEin Schrittmotor (englisch: *stepper motor*) wird immer mithilfe eines Motortreibers angesteuert. \nEr kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen, unabhängig von äußeren Belastungen, immer gleichbleibenden Schritten weiterdreht (innerhalb der angegeben Belastungsgrenze). \nPraktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. \nSolange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. \nDer Schrittmotor ist dadurch sehr präzise, dafür relative langsam.\n\nEin Schrittmotor kommt durch seine genaue und einfache Positionierbarkeit oft in der Bewegung von Maschinen oder Robotern zum Einsatz.\n\nDu findest zwei Anleitungen, wie man Schrittmotoren benutzt auf dieser Seite weiter unten. Weitere Informationen sind beim [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) Beispiel `Stepper-Motor` zusammengefasst.\n\n## Video\n\nHier ist eine Übersicht, welche Motoren es gibt und was sie machen:\n@[youtube](https://www.youtube.com/watch?v=wVxcmO2YuxA)\n\n\n\n\n## Anleitung für den großen Motortreiber\n1. Wie oben erwähnt, braucht dieser Motor einen Motortreiber. Überprüfe, ob dein Motortreiber so aussieht wie in diesem Bild. Falls ja, ist das die richtige Anleitung und gehe zu Schritt 2. Falls nein, dann gucke weiter unten weiter.  \n![Das Bild des großen Motortreibers](./70_motortreiber.png)\n1. Nimm den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) und schließe ihn mit einem Grove-Kabel an eine `I2C`-Schnittstelle des Arduinos an. \n1. Verbinde den Schrittmotor mit dem Motortreiber wie auf dem Bild dargestellt. \n    Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (*steckt neben* dem Stecker)  \n    ![Verbindung](./verbindung.jpeg)\n1. prüfe das der Motortreiber vom Arduino mit Strom mit versorgt wird.\n    dafür muss die Steckbrücke **neben** der Power-EingangsKlemme *gebrückt* sein.\n    (z.B. mit einem *weiblich-weiblich* Jumper-Kabel)\n<!-- 1. Schließe eine Batterie an den Motortreiber. Nimm dazu eine 9V-Blockbatterie und einen Batterieclip. Es sollte in etwa so aussehen:  \n    ![Aufbau](./aufbau.jpeg) -->\n1. Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). \n    - Suche nach `Grove I2C Motor Driver`\n    - klicke anschließend auf Installieren\n    - Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.\n1. Nimm den untenstehenden Code mit dem Namen `Steppermotor-mit-großem-Motortreiber` und lade ihn auf den Arduino hoch. \n1. Der Motor sollte sich nun abwechselnd hin- und herdrehen.\n    - spiele mit den Werten in `Motor.StepperRun(512);` \n    - finde heraus wie viele *Schritte* es braucht damit die Welle sich genau einmal herum dreht.\n\n## Anleitung für den kleinen Motortreiber\n\nEs gibt für den Schrittmotor auch noch einen kleinen Motortreiber, der sieht so aus:  \n![Der Kleine Motortreiber](./Motortreiber-ULN2003.png)\n\nHier ist eine Anleitung, wie man ihn benutzt:\n1. Hier ist ein Bild von dem Motortreiber von nah. Stecke den Motortreiber rechts mit dem weißen Klip an. Den Motortreiber selbst müssen wir an sechs Stellen mit dem Arduino verbinden: Pin `IN1` - `IN4`, sowie `GND` und `VCC`.  \n![](./nah.png)\n1. Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:  \n![](./uebersicht.png)  \nSo stecken die Pins `IN1` - `IN4` vom Motortreiber bei dem Arduino in den Pins `3` - `6`. Jetzt müssen wir noch `GND` und `VCC` verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.\n1. Um den Schrittmotor zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld `Stepper` ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen).\n1. Öffne unten das Codebeispiel mit dem Namen `NAMEN` und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins `3` - `6` verbunden hast, dann ändere die Pins im Code entsprechend. \n1. Lade den Code auf den Arduino hoch und teste ob es funktioniert. \n\nDieser Motortreiber hat den Namen \"28BYJ-48\". Hier sind ein paar Anleitungen dazu: [Funduino](https://funduino.com/en/blogs/instructions/no-15-stepper-motor), [joy.it](https://joy-it.net/files/files/Produkte/SBC-Moto1/SBC-Moto1_Anleitung_2024-05-08.pdf) [Hochschule Hamm-Lippstadt](https://wiki.hshl.de/wiki/index.php/Schrittmotor_28BYJ-48_mit_ULN2003_Treiberplatine)\n\n\n## Beispiele\n\n!!!show-examples:./examples/\n\n\n\n<!-- infolist -->\n\n\n\n## Wichtige Links für die ersten Schritte:\n\nWeitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.\n\n- [Adafruit Schrittmotor](https://www.adafruit.com/product/858)\n    - hier findest du Bilder wie der Steppermotor innen aussieht.\n- [Seeed Studio Wiki – Motortreiber](http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/)\n\n## Projektbeispiele:\n\n- [Funduino - Schrittmotor](https://funduino.de/nr-15-schrittmotor)\n\n## Weiterführende Hintergrundinformationen:\n\n- [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)\n- [Schrittmotor - Wikipedia Artikel](https://de.wikipedia.org/wiki/Schrittmotor)\n\n\n\n";
 //#endregion
 //#region public/mks/readme.md
 var readme_exports = /* @__PURE__ */ __exportAll({

@@ -1,3 +1,5 @@
+// steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino
+
 // verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.
 // schließe einen 5V Stepper-Motor am Pin-Header an.
 // wenn der StepperMotor 5 Kabel hat, bleibt wahrscheinlich das Rote-Kabel
