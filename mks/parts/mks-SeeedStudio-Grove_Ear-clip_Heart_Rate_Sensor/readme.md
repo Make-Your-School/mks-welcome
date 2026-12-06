@@ -3,7 +3,7 @@ title: 'Pulssensor'
 date: "2018-10-01T13:55:21.000Z"
 tags: 
   - "sensor"
-coverImage: "mys_mk_32.png"
+coverImage: "mys_mk_32.avif"
 material_number: "32"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Earclip Heart Rate Sensor"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Pulssensor
 
-![Pulssensor](./mys_mk_32.png)
+![Pulssensor](./mys_mk_32.avif)
 
 ## Beschreibung
 Der Pulssensor ermöglicht es, den menschlichen Puls am Finger oder Ohr mithilfe der beiliegenden Klammer zu messen. Die Messung erfolgt dabei optisch. Unterschiedliche Blutbewegungen reflektieren das vom Sensor ausgestrahlte grüne Licht unterschiedlich auf den Sensor zurück. Durch die integrierte Messverstärkung und Aufbereitung, wird der Puls direkt ermittelt und ein digitales Signal ausgegeben.

@@ -4,7 +4,7 @@ date: '2018-10-01T14:21:00.000Z'
 tags:
     - 'output'
     - 'motor'
-coverImage: '41_gleichstrommotor.png'
+coverImage: '41_gleichstrommotor.avif'
 material_number: '41'
 material_type: 'output'
 material_short_descr: 'DC Toy/Hobby Motor – 130 Size'
@@ -21,7 +21,7 @@ difficulty: 'recommend'
 
 # Gleichstrommotor
 
-![Gleichstrommotor](./41_gleichstrommotor.png)
+![Gleichstrommotor](./41_gleichstrommotor.avif)
 
 ## Beschreibung
 

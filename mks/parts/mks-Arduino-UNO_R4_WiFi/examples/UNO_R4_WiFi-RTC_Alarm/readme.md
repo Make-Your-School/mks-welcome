@@ -1,6 +1,6 @@
 # RTC Wecker
 
-![start-bild der animation](<mys animation m.jpg>)
+![start-bild der animation](<mys animation m.avif>)
 
 Du benötigst keine externen Bauteile.
 

@@ -3,7 +3,7 @@ title: 'Hautleitwertsensor'
 date: "2018-10-01T14:14:11.000Z"
 tags: 
   - "sensor"
-coverImage: "33_hautleitwertsensor.png"
+coverImage: "33_hautleitwertsensor.avif"
 material_number: "33"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – GSR Sensor"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Hautleitwertsensor
 
-![Hautleitwertsensor](./33_hautleitwertsensor.png)
+![Hautleitwertsensor](./33_hautleitwertsensor.avif)
 
 ## Beschreibung
 Der Hautleitwertsensor misst über zwei Elektroden den Leitwert der menschlichen Haut. Er stellt also fest, wie gut diese elektrisch leitet. Die Hautleitfähigkeit wird unter anderem durch die Feuchtigkeit der Haut beeinflusst, welche je nach (emotionaler) Verfasstheit des Menschen variiert und sich beispielsweise durch Stress erhöht. Die Messung des Hautleitwertes kann somit unter anderem herangezogen werden, um mit einem Lügendetektoren das Stresslevel zu messen. Der Sensor lässt sich direkt oder mithilfe des Grove Shields an einen Arduino anschließen. Die Kommunikation läuft über einen analogen Anschluss.

@@ -9,7 +9,7 @@ tags:
     - 'gear'
     - 'Dagu'
     - '90 degree schaft'
-coverImage: '42_gleichstrommotor_mit_getriebe.png'
+coverImage: '42_gleichstrommotor_mit_getriebe.avif'
 material_number: '42'
 material_type: 'output'
 material_short_descr: '380:1 Micro Metal Gearmotor HPCB 6V'
@@ -25,7 +25,7 @@ difficulty: 'recommend'
 
 # Gleichstrommotor mit Getriebe
 
-![Gleichstrommotor mit Getriebe](./42_gleichstrommotor_mit_getriebe.png)
+![Gleichstrommotor mit Getriebe](./42_gleichstrommotor_mit_getriebe.avif)
 
 ## Beschreibung
 

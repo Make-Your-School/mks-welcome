@@ -3,7 +3,7 @@ title: 'LED-Sockel'
 date: "2018-10-01T15:01:56.000Z"
 tags: 
   - "output"
-coverImage: "64_led-sockel.png"
+coverImage: "64_led-sockel.avif"
 material_number: "64"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – White LED"
@@ -22,12 +22,12 @@ difficulty: 'recommend'
 
 # LED-Sockel
 
-![LED-Sockel](./64_led-sockel.png)
+![LED-Sockel](./64_led-sockel.avif)
 
 ## Beschreibung
 LEDs (Leuchtdioden) dienen zur Beleuchtung aber auch zur Darstellung eines Zustandes (z.B. eine rot-leuchtende LED symbolisiert schlechte Luftqualität). Viele Geräte sind mit LEDs ausgestattet. Diese zeigen dabei ausschließlich an, ob das Gerät eingeschaltet ist oder beispielsweise ein Fehler vorliegt. Bei Elektronik-Projekten kommen LEDs meistens zum Einsatz, um die Funktion von Sensoren zu testen.
 
-![LED-Sockel](./led-socket.jpg)
+![LED-Sockel](./led-socket.avif)
 
 @[youtube](https://www.youtube.com/watch?v=ITsk6dPSsqA)
 
@@ -36,15 +36,15 @@ Normalerweise brauchen LEDs einen Widerstand, damit sie nicht durchbrennen. Prak
 ## Aufbau 
 
 1. Nehme eine LED und stecke sie in den LED-Sockel hinein. Du kannst verschiedenfarbige LEDs hierfür nehmen! ⚠️ Hierbei muss man beachten, wie herum man sie reinsteckt, da der Strom durch LEDs nur in einer Richtung durchfließen kann. Nehme folgendes Bild zur Hilfe:  
-![Diagramm](./plus-minus.png)
+![Diagramm](./plus-minus.avif)
 1. Verbinde den LED-Sockel mit Grove-Kabel mit dem Grove-Shield auf dem Arduino. Für unser Beispiel nehmen wir den digitalen Pin `D2`. Siehe es hier im Bild:  
-![Diagramm](./diagram.jpg)
+![Diagramm](./diagram.avif)
 1. Füge den Beispielcode von unten ein und lade ihn auf den Arduino. Du solltest die LED blinken sehen.
 
 **Helligkeit der LED ändern**  
 Mit einem Kreuz-Schraubenzieher kann man kann die Helligkeit der LED ändern und heller oder dunkler stellen. Dahinter steckt ein Widerstand, der regelt, wieviel Strom durch die LED fließt. Mehr Strom = hellere LED, weniger Strom = dunklere LED.
 
-![Helligkeit ändern mit Schraubenzieher](./change-brightness.jpeg)
+![Helligkeit ändern mit Schraubenzieher](./change-brightness.avif)
 
 ## Weitere Informationen
 

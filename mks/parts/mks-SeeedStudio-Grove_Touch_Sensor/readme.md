@@ -3,7 +3,7 @@ title: 'Berührungssensor'
 date: "2018-10-02T07:03:08.000Z"
 tags: 
   - "sensor"
-coverImage: "56_beruehrungssensor.png"
+coverImage: "56_beruehrungssensor.avif"
 material_number: "56"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Touch Sensor"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Berührungssensor
 
-![Berührungssensor](./56_beruehrungssensor.png)
+![Berührungssensor](./56_beruehrungssensor.avif)
 
 ## Beschreibung
 Der Berührungssensor erkennt, sobald sich ein Finger dem Sensor nähert. 
@@ -38,7 +38,7 @@ Die erkannte Berührung (oder Annäherung) wird über ein digitales Signal ausge
 1. Schließe eine LED and den `D3` Pin an. Am leichtesten geht es mit einem [LED-Sockel](/mks-welcome/part/mks-SeeedStudio-Grove_LED_Socket/).
 1. Kopiere den Code von unten in die Arduino IDE und lade ihn auf den Arduino. Wenn du jetzt den Sensor berührst, geht das Licht an!
 
-![Beispielaufbau](./aufbau.jpg)
+![Beispielaufbau](./aufbau.avif)
 
 
 

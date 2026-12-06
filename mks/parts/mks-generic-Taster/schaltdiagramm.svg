@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210" role="img" aria-labelledby="t d">
+  <title id="t">Schaltdiagramm des Tasters</title>
+  <desc id="d">Zwei Leitungen A-D und B-C, die durch den Taster verbunden werden, wenn er gedrückt wird.</desc>
+  <style>
+    :root { color: #000; }
+    @media (prefers-color-scheme: dark) { :root { color: #fff; } }
+    .l { stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; }
+    .c { stroke: currentColor; stroke-width: 2; fill: none; }
+    .a { stroke: currentColor; stroke-width: 4; stroke-linecap: butt; }
+    text { fill: currentColor; font: 26px sans-serif; }
+  </style>
+  <!-- obere Leitung A - D -->
+  <line class="l" x1="55" y1="38" x2="240" y2="38"/>
+  <!-- untere Leitung B - C -->
+  <line class="l" x1="55" y1="183" x2="240" y2="183"/>
+  <!-- Kontaktzuleitungen -->
+  <line class="l" x1="148" y1="38" x2="148" y2="85"/>
+  <line class="l" x1="148" y1="183" x2="148" y2="131"/>
+  <!-- Kontakte -->
+  <circle class="c" cx="148" cy="89" r="4"/>
+  <circle class="c" cx="148" cy="127" r="4"/>
+  <!-- Betätigungsstrich -->
+  <line class="a" x1="172" y1="90" x2="172" y2="125"/>
+  <!-- Beschriftung -->
+  <text x="14" y="48">A</text>
+  <text x="248" y="48">D</text>
+  <text x="14" y="193">B</text>
+  <text x="248" y="193">C</text>
+</svg>

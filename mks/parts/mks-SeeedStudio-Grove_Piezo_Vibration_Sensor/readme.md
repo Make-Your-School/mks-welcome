@@ -3,7 +3,7 @@ title: 'Vibrationssensor'
 date: "2018-10-01T13:28:09.000Z"
 tags: 
   - "sensor"
-coverImage: "13_vibrationssensor.png"
+coverImage: "13_vibrationssensor.avif"
 material_number: "13"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Piezo Vibration Sensor"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Vibrationssensor
 
-![Vibrationssensor](./13_vibrationssensor.png)
+![Vibrationssensor](./13_vibrationssensor.avif)
 
 ## Beschreibung
 Der Vibrationssensor erfasst jegliche Art von Erschütterungen. Jedes Mal, wenn der Sensor vorwärts und rückwärts bewegt wird, gibt er einen Spannungsimpuls aus und erfasst damit eine Erschütterung. Die Sensitivität kann mit einem integrierten Potentiometer (Drehwiderstand) eingestellt werden und definiert die Erschütterungsfrequenz.

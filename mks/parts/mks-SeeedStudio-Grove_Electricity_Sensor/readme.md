@@ -3,7 +3,7 @@ title: 'Stromsensor'
 date: "2018-10-01T13:44:08.000Z"
 tags: 
   - "sensor"
-coverImage: "26_stromsensor.png"
+coverImage: "26_stromsensor.avif"
 material_number: "26"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Electricity Sensor"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Stromsensor
 
-![Stromsensor](./26_stromsensor.png)
+![Stromsensor](./26_stromsensor.avif)
 
 ## Beschreibung
 Der Stromsensor misst die Wechselstromstärke eines Kabels. Ein Stromwandler wandelt eine hohe Wechselstromstärke in eine minimale um. Durch die interne Verschaltung wird schließlich über einen analogen Anschluss eine analoge Spannung ausgegeben, die proportional zur gemessenen Stromstärke ist. Die maximal messbare Stromstärke liegt bei 5 Ampere. Der Sensor kann direkt oder mithilfe des Grove Shields an einen analogen Pindes Arduinos angeschlossen werden.

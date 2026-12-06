@@ -3,7 +3,7 @@ title: 'Taster/Knopf (Platine)'
 date: "2018-10-01T14:49:00.000Z"
 tags: 
   - "sensor"
-coverImage: "60_taster_knopf_platine.png"
+coverImage: "60_taster_knopf_platine.avif"
 material_number: "60"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Button"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Taster/Knopf (Platine)
 
-![Taster/Knopf (Platine)](./60_taster_knopf_platine.png)
+![Taster/Knopf (Platine)](./60_taster_knopf_platine.avif)
 
 ## Beschreibung
 

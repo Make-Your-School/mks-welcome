@@ -3,7 +3,7 @@ title: 'Temperatur- und Luft­feuchtigkeitssensor'
 date: "2018-08-28T23:39:41.000Z"
 tags: 
   - "sensor"
-coverImage: "5_temperatur-und-luftfeuchtigkeitssensor.png"
+coverImage: "5_temperatur-und-luftfeuchtigkeitssensor.avif"
 material_number: "5"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove - DHT11 Feuchte- und Temperatursensor"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Temperatur- und Luft­feuchtigkeitssensor
 
-![Temperatur- und Luft­feuchtigkeits&amp;shy;sensor](./5_temperatur-und-luftfeuchtigkeitssensor.png)
+![Temperatur- und Luft­feuchtigkeits&amp;shy;sensor](./5_temperatur-und-luftfeuchtigkeitssensor.avif)
 
 ## Beschreibung
 Der Temperatur- und Luftfeuchtigkeitssensor kann zum Messen der Temperatur und der relativen Luftfeuchtigkeit in seiner direkten Umgebung eingesetzt werden. Der Sensor ist vom Hersteller so voreingestellt, dass die Messdaten als sauberes, digitales Signal ausgegeben werden. Das heißt, dass es dabei keine Messschwankungen oder Messfehler gibt, ein unverfälschtes Messsignal also. Dadurch besitzt der Sensor eine hohe Präzision, Zuverlässigkeit und Langzeitstabilität. Zusätzlich sind auch lange Kabel (>20 m) als Datenübertragung zwischen Sensor und Mikrocontroller kein Problem. Der Sensor arbeitet allerdings nur bei Umgebungstemperaturen über 0 °C.

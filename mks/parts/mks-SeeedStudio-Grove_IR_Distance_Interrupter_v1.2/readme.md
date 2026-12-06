@@ -3,7 +3,7 @@ title: 'Infrarot-Entfernungsschalter'
 date: "2018-10-12T14:53:06.000Z"
 tags: 
   - "sensor"
-coverImage: "18_infrarot_entfernungsschalter.png"
+coverImage: "18_infrarot_entfernungsschalter.avif"
 material_number: "18"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – IR Distance Interrupter v1.2."
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Infrarot-Entfernungsschalter
 
-![Infrarot-Entfernungsschalter](./18_infrarot_entfernungsschalter.png)
+![Infrarot-Entfernungsschalter](./18_infrarot_entfernungsschalter.avif)
 
 ## Beschreibung
 Der Infrarot-Entfernungsschalter ist ein Sensor, der - ähnlich einer Lichtschranke - Objekte erkennt, sobald sie den vom Sensor ausgestrahlten Infrarot-Strahl durchqueren. Der Sensor strahlt permanent einen Infrarot-Lichtstrahl aus und erkennt das durch ein Objekt leicht reflektierte Licht. Hierbei werden helle Objekte besser erkannt als dunkle. Der Messbereich erstreckt sich von 7,5cm bis 40cm. Die Sensitivität kann auf dem Modul eingestellt werden.

@@ -6,7 +6,7 @@ tags:
     - 'sensor'
     - 'button'
     - 'momentary'
-coverImage: '59_taster_knopf.png'
+coverImage: '59_taster_knopf.avif'
 material_number: '59'
 material_type: 'input'
 manufacture: 'Generic'
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Taster/Knopf
 
-![Taster/Knopf](./59_taster_knopf.png)
+![Taster/Knopf](./59_taster_knopf.avif)
 
 ## Beschreibung
 
@@ -30,7 +30,7 @@ Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektr
 
 Diese Taster brauchen ein paar Kabel und einen Widerstand, damit sie benutzt werden können. Schneller geht es mit dem [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button), den man direkt per Grove-Kabel anschließen kann.
 
-![Taster/Knopf](./taster2jpg.jpg)
+![Taster/Knopf](./taster2jpg.avif)
 
 @[youtube](https://www.youtube.com/watch?v=ITsk6dPSsqA)
 
@@ -43,16 +43,18 @@ Um diesen Taster zu nutzen, braucht es noch:
 So bekommt man ihn zum Laufen: 
 
 1. Stecke den Taster so auf das Breadboard:  
-![Taster auf Breadboard Nah](./taster-nah2.jpg)
+![Taster auf Breadboard Nah](./taster-nah2.avif)
 1. Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins `GND` und `4` zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. 
-![Diagramm](./diagram.png)
+![Diagramm](./diagram.avif)
 1. Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt. 
 1. Öffne den **Serial Monitor** auf dem Laptop. Gehe dazu unter `Werkzeuge` oben im Menü und klicke auf `Serieller Monitor`. Dann wird unten sich ein Bereich öffnen, in dem mal sehen kann ob der Schalter erkannt wird.
 
 
 ### Schaltdiagramm des Tasters
 
-![Diagramm](./button-diagram.png)
+![Anschlüsse des Tasters](./button-pins.avif)
+
+![Schaltdiagramm](./schaltdiagramm.svg)
 
 Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom einfach durch den Taster hindurch ohne geschalten zu werden. Um etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).
 

@@ -3,7 +3,7 @@ title: 'Drucksensor'
 date: "2018-10-01T13:54:33.000Z"
 tags: 
   - "sensor"
-coverImage: "31_drucksensor.png"
+coverImage: "31_drucksensor.avif"
 material_number: "31"
 material_type: "input"
 manufacture: "Generic"
@@ -21,7 +21,7 @@ difficulty: 'advanced'
 
 # Drucksensor
 
-![Drucksensor](./31_drucksensor.png)
+![Drucksensor](./31_drucksensor.avif)
 
 ## Beschreibung
 Der Drucksensor ermöglicht es, Kräfte, die auf den Sensor wirken, zu bestimmen. Wird die Sensorfläche belastet, ändert sich der elektrische Widerstand zwischen den Anschlusspins. Durch eine Widerstandsmessung, kann folglich auf den einwirkenden Druck (also Kraft pro Flächeneinheit) geschlossen werden.

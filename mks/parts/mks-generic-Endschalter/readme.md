@@ -8,7 +8,7 @@ tags:
     - 'taster'
     - 'motor'
     - 'input'
-coverImage: './mys_mk_25.png'
+coverImage: './mys_mk_25.avif'
 material_number: '25'
 material_type: 'sensor'
 manufacture: 'generic'
@@ -24,7 +24,7 @@ difficulty: 'advanced'
 
 # Endschalter/Anschlag
 
-![Endschalter/Anschlag](./mys_mk_25.png)
+![Endschalter/Anschlag](./mys_mk_25.avif)
 
 ## Beschreibung
 

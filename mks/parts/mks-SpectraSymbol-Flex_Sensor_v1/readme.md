@@ -3,7 +3,7 @@ title: 'Biegesensor'
 date: "2018-10-01T13:36:00.000Z"
 tags: 
   - "sensor"
-coverImage: "20_biegesensor.png"
+coverImage: "20_biegesensor.avif"
 material_number: "20"
 material_type: "input"
 material_short_descr: "Flex Sensor 2.2\""
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Biegesensor
 
-![Biegesensor](./20_biegesensor.png)
+![Biegesensor](./20_biegesensor.avif)
 
 ## Beschreibung
 Der Biegesensor ermöglicht es, Verbiegungen zu erkennen und deren Ausmaß zu bestimmen. Wird der Fühler des Sensors gebogen (Aufrollbewegung mit den Metallplättchen nach außen), ändert sich der elektrische Widerstand zwischen den Anschlusspins. Durch eine Widerstandsmessung kann folglich auf die Biegung des Fühlers geschlossen werden.

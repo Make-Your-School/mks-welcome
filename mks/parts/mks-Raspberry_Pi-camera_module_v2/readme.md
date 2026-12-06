@@ -3,7 +3,7 @@ title: 'Kamera'
 date: "2018-10-01T13:58:23.000Z"
 tags: 
   - "sensor"
-coverImage: "37_kamera.png"
+coverImage: "37_kamera.avif"
 material_number: "37"
 material_type: "input"
 material_short_descr: "Rasberry Kameramodul v2"
@@ -22,7 +22,7 @@ difficulty: 'expert'
 
 # Kamera
 
-![Kamera](./37_kamera.png)
+![Kamera](./37_kamera.avif)
 
 ## Beschreibung
 Das Kameramodul kann wie eine handelsübliche Webcam eingesetzt werden. Die Kamera ist speziell für den Raspberry Pi entwickelt und kann einfach über den CSI-Steckplatz (Camera Serial Interface) angeschlossen werden. Das Modul ist mit einem hochwertigen Bildsensor von Sony ausgestattet, der eine Bildauflösung bis 8 Megapixel liefert. Daneben können Videoaufnahmen erstellt werden bei 1080p mit 30fps, bei 720p mit 60fps und bei 640x480 Pixeln mit bis zu 90fps. Eine optimale Handhabung wird durch automatische Steuerfunktionen für Belichtung, Lichtstärkeerkennung und Weißabgleich sichergestellt.

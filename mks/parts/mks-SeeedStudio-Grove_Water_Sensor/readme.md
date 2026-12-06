@@ -3,7 +3,7 @@ title: 'Wasserspiegelsensor'
 date: "2018-10-01T13:50:50.000Z"
 tags: 
   - "sensor"
-coverImage: "29_wasserspiegelsensor.png"
+coverImage: "29_wasserspiegelsensor.avif"
 material_number: "29"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Water Sensor"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Wasserspiegelsensor
 
-![Wasserspiegelsensor](./29_wasserspiegelsensor.png)
+![Wasserspiegelsensor](./29_wasserspiegelsensor.avif)
 
 ## Beschreibung
 Der Wassersensor erkennt, ob er sich in Wasser befindet. Durch mehrere integrierte Fühler, die sich abhängig vom Wasserstand im oder außerhalb des Wassers befinden, kann der Sensor den aktuellen Wasserspiegel ermitteln. Feuchtigkeit verändert seine interne Leitfähigkeit, die schließlich als Indikator für Nässe genutzt werden kann. Der Sensor kann digital als Wassererkennung oder auch analog zur Ermittlung des Wasserstands genutzt werden. Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino (digital und analog) oder Raspberry Pi (digital) angeschlossen werden.

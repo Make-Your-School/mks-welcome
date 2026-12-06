@@ -3,7 +3,7 @@ title: 'Schrittmotor'
 date: "2018-10-02T07:00:52.000Z"
 tags: 
   - "output"
-coverImage: "40_schrittmotor.png"
+coverImage: "40_schrittmotor.avif"
 material_number: "40"
 material_type: "output"
 material_short_descr: "Small reduction stepper Motor"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Schrittmotor
 
-![Schrittmotor](./40_schrittmotor.png)
+![Schrittmotor](./40_schrittmotor.avif)
 
 ## Beschreibung
 
@@ -46,16 +46,16 @@ Hier ist eine Übersicht, welche Motoren es gibt und was sie machen:
 
 ## Anleitung für den großen Motortreiber
 1. Wie oben erwähnt, braucht dieser Motor einen Motortreiber. Überprüfe, ob dein Motortreiber so aussieht wie in diesem Bild. Falls ja, ist das die richtige Anleitung und gehe zu Schritt 2. Falls nein, dann gucke weiter unten weiter.  
-![Das Bild des großen Motortreibers](./70_motortreiber.png)
+![Das Bild des großen Motortreibers](./70_motortreiber.avif)
 1. Nimm den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) und schließe ihn mit einem Grove-Kabel an eine `I2C`-Schnittstelle des Arduinos an. 
 1. Verbinde den Schrittmotor mit dem Motortreiber wie auf dem Bild dargestellt. 
     Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (*steckt neben* dem Stecker)  
-    ![Verbindung](./verbindung.jpeg)
+    ![Verbindung](./verbindung.avif)
 1. prüfe das der Motortreiber vom Arduino mit Strom mit versorgt wird.
     dafür muss die Steckbrücke **neben** der Power-EingangsKlemme *gebrückt* sein.
     (z.B. mit einem *weiblich-weiblich* Jumper-Kabel)
 <!-- 1. Schließe eine Batterie an den Motortreiber. Nimm dazu eine 9V-Blockbatterie und einen Batterieclip. Es sollte in etwa so aussehen:  
-    ![Aufbau](./aufbau.jpeg) -->
+    ![Aufbau](./aufbau.avif) -->
 1. Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). 
     - Suche nach `Grove I2C Motor Driver`
     - klicke anschließend auf Installieren
@@ -68,13 +68,13 @@ Hier ist eine Übersicht, welche Motoren es gibt und was sie machen:
 ## Anleitung für den kleinen Motortreiber
 
 Es gibt für den Schrittmotor auch noch einen kleinen Motortreiber, der sieht so aus:  
-![Der Kleine Motortreiber](./Motortreiber-ULN2003.png)
+![Der Kleine Motortreiber](./Motortreiber-ULN2003.avif)
 
 Hier ist eine Anleitung, wie man ihn benutzt:
 1. Hier ist ein Bild von dem Motortreiber von nah. Stecke den Motortreiber rechts mit dem weißen Klip an. Den Motortreiber selbst müssen wir an sechs Stellen mit dem Arduino verbinden: Pin `IN1` - `IN4`, sowie `GND` und `VCC`.  
-![](./nah.png)
+![](./nah.avif)
 1. Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:  
-![](./uebersicht.png)  
+![](./uebersicht.avif)  
 So stecken die Pins `IN1` - `IN4` vom Motortreiber bei dem Arduino in den Pins `3` - `6`. Jetzt müssen wir noch `GND` und `VCC` verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.
 1. Um den Schrittmotor zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld `Stepper` ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen).
 1. Öffne unten das Codebeispiel mit dem Namen `NAMEN` und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins `3` - `6` verbunden hast, dann ändere die Pins im Code entsprechend. 

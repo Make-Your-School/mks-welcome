@@ -4,7 +4,7 @@ date: '2018-10-01T15:20:08.000Z'
 tags:
     - 'output'
     - 'audio'
-coverImage: '68_mp3-modul_rz.png'
+coverImage: '68_mp3-modul_rz.avif'
 material_number: '68'
 material_type: 'output'
 material_short_descr: 'DFR0534'
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # MP3-Modul
 
-![MP3-Modul](./68_mp3-modul_rz.png)
+![MP3-Modul](./68_mp3-modul_rz.avif)
 
 ## Beschreibung
 
@@ -54,7 +54,7 @@ Als Eingang ist UART und ein Mikro-USB-Anschluss vorhanden und als Ausgang kann 
 Hier eine Übersicht wie man es zusammenschaltet:
 
 <!-- Here is a HTML image tag, as otherwise the picture was way too huge -->
-<img src="./adapter/20240503_123257.jpg" width="100%" />
+<img src="./adapter/20240503_123257.avif" width="100%" />
 
 Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, findet hier eine 
 [Anleitung](./AdapterLoeten.md).
@@ -106,7 +106,7 @@ Zum Beispiel:
 
 Das sieht dann etwa so aus:
 
-![Datei Manager](./datei-manager.png)
+![Datei Manager](./datei-manager.avif)
 
 Du findest [hier im Ordner DFR0534](https://github.com/Make-Your-School/mks-DFRobot-DFR0534/tree/main/sounds) ein paar Beispiel-Sounds, die auch im Beispiel-Code verwendet wurden.
 

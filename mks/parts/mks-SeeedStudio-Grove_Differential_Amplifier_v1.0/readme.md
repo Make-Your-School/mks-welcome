@@ -3,7 +3,7 @@ title: 'Verstärker'
 date: "2018-10-01T15:15:46.000Z"
 tags: 
   - "sensor"
-coverImage: "71_verstaerker.png"
+coverImage: "71_verstaerker.avif"
 material_number: "71"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Differential Amplifier v1.0"
@@ -22,7 +22,7 @@ difficulty: 'expert'
 
 # Verstärker
 
-![Verstärker](./71_verstaerker.png)
+![Verstärker](./71_verstaerker.avif)
 
 ## Beschreibung
 Das Verstärker-Modul ermöglicht es, kleine Spannungen zu verstärken, um sie beispielweise für einen Mikrocontroller messbar zu machen. So können Spannungen erfasst werden, die in ihrer ursprünglichen Form zu klein für die direkte Erfassung mit einem Mikrocontroller sind.

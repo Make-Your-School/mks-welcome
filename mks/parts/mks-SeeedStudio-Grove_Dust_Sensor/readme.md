@@ -3,7 +3,7 @@ title: 'Feinstaubsensor'
 date: "2018-10-01T12:55:53.000Z"
 tags: 
   - "sensor"
-coverImage: "8_feinstaubsensor.png"
+coverImage: "8_feinstaubsensor.avif"
 material_number: "8"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Dust sensor"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Feinstaubsensor
 
-![Feinstaubsensor](./8_feinstaubsensor.png)
+![Feinstaubsensor](./8_feinstaubsensor.avif)
 
 ## Beschreibung
 Der Feinstaubsensor wertet die umgebende Luftqualität über die Feinstaubkonzentration aus. Die Feinstaubkonzentration wird dabei durch die Anzahl an erfassten Partikeln pro Zeiteinheit bestimmt. Der Sensor erfasst Feinstaubpartikel ab einer Größe von 1 µm und gibt einen Impuls bei jeder Erfassung eines Partikels aus. Er kann direkt oder mithilfe des Grove Shields an einen digitalen Pin eines Arduinos angeschlossen werden. Die Anzahl der Impulse kann schließlich mithilfe des Arduinos in die Feinstaubkonzentration umgerechnet werden.

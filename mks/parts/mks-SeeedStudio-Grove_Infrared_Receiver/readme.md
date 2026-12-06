@@ -3,7 +3,7 @@ title: 'Infrarot-Empfänger'
 date: "2018-10-01T13:45:07.000Z"
 tags: 
   - "sensor"
-coverImage: "16_infrarot_empfaenger.png"
+coverImage: "16_infrarot_empfaenger.avif"
 material_number: "16"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Infrared Receiver"
@@ -22,7 +22,7 @@ difficulty: 'expert'
 
 # Infrarot-Empfänger
 
-![Infrarot-Empfänger](./16_infrarot_empfaenger.png)
+![Infrarot-Empfänger](./16_infrarot_empfaenger.avif)
 
 ## Beschreibung
 Der Infrarot-Empfänger wird zu Empfangen von Signalen über infrarotes Licht eingesetzt. Als Partner kommt meist der Infrarot-Sender von Grove zum Einsatz, der die Signale generiert. Die maximale Reichweite beträgt ca. 10m. Der Empfänger kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Er wird hierbei über einen digitalen Pin angesteuert.

@@ -3,7 +3,7 @@ title: 'Spannungsteiler'
 date: "2018-10-01T15:18:11.000Z"
 tags: 
   - "sensor"
-coverImage: "72_spannungsteiler.png"
+coverImage: "72_spannungsteiler.avif"
 material_number: "72"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Voltage Divider"
@@ -23,7 +23,7 @@ difficulty: 'expert'
 
 # Spannungsteiler
 
-![Spannungsteiler](./72_spannungsteiler.png)
+![Spannungsteiler](./72_spannungsteiler.avif)
 
 ## Beschreibung
 Der Spannungsteiler ermöglicht es, große Spannungen zu verkleinern, um sie beispielsweise für einen Mikrocontroller messbar zu machen. So können Spannungen erfasst werden, die in ihrer ursprünglichen Form zu groß für die direkte Erfassung mit einem Mikrocontroller sind.

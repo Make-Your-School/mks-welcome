@@ -3,7 +3,7 @@ title: 'Infrarot-Emitter'
 date: "2018-10-01T13:29:36.000Z"
 tags: 
   - "output"
-coverImage: "15_infrarot_emitter.png"
+coverImage: "15_infrarot_emitter.avif"
 material_number: "15"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – Infrared Emitter"
@@ -23,7 +23,7 @@ difficulty: 'expert'
 
 # Infrarot-Emitter
 
-![Infrarot-Emitter](./15_infrarot_emitter.png)
+![Infrarot-Emitter](./15_infrarot_emitter.avif)
 
 ## Beschreibung
 Der Infrarot Emitter wird zur Übertragung von Signalen über infrarotes Licht eingesetzt. Als Partner kommt der Infrarot-Empfänger zum Einsatz, der die Signale empfängt. Die Leuchtdiode strahlt in einer Wellenlänge von 940nm und kann nicht nur zum Bestrahlen des entsprechenden Empfängers genutzt werden, sondern ebenfalls als Infrarot-Fernbedienung von anderen Geräten eingesetzt werden. Die maximale Reichweite beträgt ca. 10m. Der Emitter kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Er wird hierbei über einen digitalen Pin angesteuert.

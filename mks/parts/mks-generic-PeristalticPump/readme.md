@@ -4,7 +4,7 @@ date: "2018-10-01T14:24:30.000Z"
 tags: 
   - "output"
   - "motor"
-coverImage: "43_peristaltikpumpe.png"
+coverImage: "43_peristaltikpumpe.avif"
 material_number: "43"
 material_type: "output"
 material_short_descr: "Peristaltic Liquid Pump with Silicone Tubing"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Peristaltikpumpe
 
-![Peristaltikpumpe](./43_peristaltikpumpe.png)
+![Peristaltikpumpe](./43_peristaltikpumpe.avif)
 
 ## Beschreibung
 Die Peristaltikpumpe bringt durch Kneten eines Silikonschlauchs die darin befindliche Flüssigkeit in Bewegung und drückt diese so durch den Schlauch hindurch. 

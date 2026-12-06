@@ -3,7 +3,7 @@ title: 'Gassensor'
 date: "2018-10-01T13:25:00.000Z"
 tags: 
   - "sensor"
-coverImage: "11_gassensor.png"
+coverImage: "11_gassensor.avif"
 material_number: "11"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Gas Sensor (MQ2)"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Gassensor
 
-![Gassensor](./11_gassensor.png)
+![Gassensor](./11_gassensor.avif)
 
 ## Beschreibung
 Der Grove Gas Sensor MQ2 erfasst Leckströme von Verbrennungsgasen (beispielsweise Rauch). Er besitzt eine hohe Sensitivität und eine schnelle Reaktionszeit. Er benötigt allerdings in vielen Fällen eine längere Kalibrierungsphase vor der ersten Benutzung. Die Sensitivität kann direkt auf dem Sensor mithilfe des Potentiometers eingestellt werden.

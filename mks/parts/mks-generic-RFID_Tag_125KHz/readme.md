@@ -3,7 +3,7 @@ title: 'RFID-Transponder'
 date: "2018-10-01T14:41:57.000Z"
 tags: 
   - "sensor"
-coverImage: "51_rfid_chip.png"
+coverImage: "51_rfid_chip.avif"
 material_number: "51"
 material_type: "input"
 material_short_descr: "Seeed Studio RFID tag combo (125khz)"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # RFID-Transponder
 
-![RFID-Transponder](./51_rfid_chip.png)
+![RFID-Transponder](./51_rfid_chip.avif)
 
 ## Beschreibung
 RFID bezeichnet ein Sender-Empfänger-System, das vor allem zur eindeutigen Identifizierung von Objekten, Einkaufswaren oder auch Lebewesen eingesetzt wird. Der abgebildete RFID-Transponder hat die Form eines Schlüsselanhängers und einer Kreditkarte und besitzt eine eindeutige Identifikationsnummer. Die Identifikationsnummer wird vom Lesegerät ausgelesen, sobald der Transponder in seine unmittelbare Nähe gehalten wird. Der Transponder benötigt dabei keine Stromversorgung, da das Auslesegerät ihn kontaktlos mit Energie versorgt.

@@ -7,7 +7,7 @@ tags:
     - "motortreiber"
     - "motor"
     - "i2c"
-coverImage: "70_motortreiber.png"
+coverImage: "70_motortreiber.avif"
 material_number: "70"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – I2C Motor Driver V1.3"
@@ -27,7 +27,7 @@ difficulty: 'recommend'
 
 # Motortreiber
 
-![Motortreiber](./70_motortreiber.png)
+![Motortreiber](./70_motortreiber.avif)
 
 ## Beschreibung
 Im Allgemeinen reichen die Stromstärken, die ein Mikrocontroller liefern kann, nicht aus, um einen Motor direkt anzusteuern.  

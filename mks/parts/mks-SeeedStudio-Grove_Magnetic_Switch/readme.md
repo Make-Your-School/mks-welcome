@@ -3,7 +3,7 @@ title: 'Magnetschalter'
 date: "2018-10-01T13:49:51.000Z"
 tags: 
   - "sensor"
-coverImage: "28_magnetschalter.png"
+coverImage: "28_magnetschalter.avif"
 material_number: "28"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Magnet Switch"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Magnetschalter
 
-![Magnetschalter](./28_magnetschalter.png)
+![Magnetschalter](./28_magnetschalter.avif)
 
 ## Beschreibung
 Der Magnetschalter funktioniert wie ein normaler Schalter und kann als Eingabe für einen Mikrocontroller verwendet werden. Der Sensor ermittelt, ob sich ein Magnet in seiner unmittelbaren Nähe befindet und gibt ein digitales Signal aus, sobald er sich in einem Magnetfeld befindet. Er kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Schalter benötigt nur einen digitalen Pin.

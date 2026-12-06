@@ -3,7 +3,7 @@ title: 'Kippschalter'
 date: "2018-10-01T13:42:53.000Z"
 tags: 
   - "sensor"
-coverImage: "24_kippschalter.png"
+coverImage: "24_kippschalter.avif"
 material_number: "24"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Tilt Switch"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Kippschalter
 
-![Kippschalter](./24_kippschalter.png)
+![Kippschalter](./24_kippschalter.avif)
 
 ## Beschreibung
 Der Kippschalter funktioniert wie ein normaler Schalter. Er kann als Eingabe für einen Mikrocontroller verwendet werden. Der Sensor besteht aus mehreren Metallkugeln, die nur dann einen elektrischen Kontakt herstellen, wenn der Sensor hochkant steht. Der Sensor gibt ein digitales Signal aus, sobald er eine gewisse Neigung erreicht. Er kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Schalter benötigt nur einen digitalen Pin.

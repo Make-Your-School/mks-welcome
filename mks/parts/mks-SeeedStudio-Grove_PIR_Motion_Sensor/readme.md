@@ -3,7 +3,7 @@ title: 'Bewegungsmelder'
 date: "2018-10-01T13:35:14.000Z"
 tags: 
   - "sensor"
-coverImage: "19_bewegungsmelder.png"
+coverImage: "19_bewegungsmelder.avif"
 material_number: "19"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – PIR Motion Sensor"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Bewegungsmelder
 
-![Bewegungsmelder](./19_bewegungsmelder.png)
+![Bewegungsmelder](./19_bewegungsmelder.avif)
 
 ## Beschreibung
 Der Bewegungsmelder erkennt in seiner näheren Umgebung sich bewegende Objekte. Der Messbereich liegt zwischen 10cm und 6m. Der Sensor gibt solange ein digitales Signal aus, wie eine Bewegung in der Umgebung wahrgenommen wird.

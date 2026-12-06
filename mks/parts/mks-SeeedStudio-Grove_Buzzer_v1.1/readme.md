@@ -3,7 +3,7 @@ title: 'Summer'
 date: "2018-10-01T14:25:41.000Z"
 tags: 
   - "output"
-coverImage: "45_summer.png"
+coverImage: "45_summer.avif"
 material_number: "45"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – Buzzer"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Summer
 
-![Summer](./45_summer.png)
+![Summer](./45_summer.avif)
 
 
 ## Beschreibung
@@ -35,7 +35,7 @@ Der Summer wird oftmals als Warnton oder auch als akustisches Feedback in divers
 
 ### Aufbau
 
-![Aufbau](./diagram.jpg)
+![Aufbau](./diagram.avif)
 
 Um den Summer zu nutzen, nehme Summer und schließe ihn mit einem Grove-Kabel an den digitalen `D6` Pin des Grove Shields an. Dann nehme den Beispielcode von unten und lade ihn auf den Arduino.
 

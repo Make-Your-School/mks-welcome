@@ -3,7 +3,7 @@ title: 'UV-Lichtsensor'
 date: "2018-10-01T12:49:38.000Z"
 tags: 
   - "sensor"
-coverImage: "mys_mk_6.png"
+coverImage: "mys_mk_6.avif"
 material_number: "6"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove - UV Sensor"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # UV-Lichtsensor
 
-![UV-Lichtsensor](./mys_mk_6.png)
+![UV-Lichtsensor](./mys_mk_6.avif)
 
 ## Beschreibung
 Der UV-Lichtsensor erfasst die Intensität der auf ihn einwirkenden Ultraviolettstrahlung (kurz: UV). UV-Strahlung ist eine elektromagnetische Strahlung mit einer Wellenlänge zwischen 10 nm (Nanometer) und 380 nm. Die Wellenlänge ist damit länger als die von Röntgenstrahlung und kürzer als die von sichtbarem, violettem Licht. UV-Strahlung ist für das menschliche Auge unsichtbar und ist bspw. im kurzwelligen Anteil der Sonnenstrahlung enthalten.

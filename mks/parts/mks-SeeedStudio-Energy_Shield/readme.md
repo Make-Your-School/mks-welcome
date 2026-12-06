@@ -3,7 +3,7 @@ title: 'Energy Shield'
 date: "2018-10-01T15:22:30.000Z"
 tags: 
   - "shield"
-coverImage: "74_energie_shield.png"
+coverImage: "74_energie_shield.avif"
 material_number: "74"
 material_type: "shield"
 material_short_descr: "Seeed Studio Energy Shield"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Energy Shield
 
-![Energy Shield](./74_energie_shield.png)
+![Energy Shield](./74_energie_shield.avif)
 
 ## Beschreibung
 Das Energy Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikrocontroller. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet und werden einfach auf den entsprechenden Controller oder Einplatinencomputer gesteckt. Diese vereinfachen das Anschließen von speziellen Komponenten enorm.

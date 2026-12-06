@@ -3,7 +3,7 @@ title: 'Lautstärkesensor'
 date: "2018-10-01T13:57:42.000Z"
 tags: 
   - "sensor"
-coverImage: "36_lautstaerkesensor.png"
+coverImage: "36_lautstaerkesensor.avif"
 material_number: "36"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Loudness Sensor"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Lautstärkesensor
 
-![Lautstärkesensor](./36_lautstaerkesensor.png)
+![Lautstärkesensor](./36_lautstaerkesensor.avif)
 
 ## Beschreibung
 Der Lautstärkesensor erfasst die Umgebungsgeräusche und misst hieraus die Lautstärke in Form des sogenannten Schalldrucks. Dieser verarbeitet die erfassten Umgebungsgeräusche und gibt ein analoges Signal direkt proportional zur Lautstärke aus. Mit dem integrierten Potentiometer kann die Sensitivität eingestellt werden. Der Sensor wird direkt oder mithilfe des Grove Shields an einen Arduino über einen analogen Pinangeschlossen.

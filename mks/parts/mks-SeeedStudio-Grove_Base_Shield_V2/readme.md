@@ -3,7 +3,7 @@ title: 'Grove Shield (Arduino)'
 date: "2018-08-28T23:43:51.000Z"
 tags: 
   - "shield"
-coverImage: "66_grove_shield_arduino.png"
+coverImage: "66_grove_shield_arduino.avif"
 material_number: "66"
 material_type: "shield"
 material_short_descr: "Seeed Studio Grove Base Shield v2"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Grove Shield (Arduino)
 
-![Grove Shield (Arduino)](./66_grove_shield_arduino.png)
+![Grove Shield (Arduino)](./66_grove_shield_arduino.avif)
 
 ## Beschreibung
 Das Grove Base Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikrocontroller. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet. Sie werden auf den entsprechenden Controller oder Einplatinencomputer gesteckt und vereinfachen das Anschließen von speziellen Komponenten.

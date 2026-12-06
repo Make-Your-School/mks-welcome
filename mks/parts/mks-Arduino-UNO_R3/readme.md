@@ -3,7 +3,7 @@ title: 'Arduino UNO'
 date: '2018-08-16T19:55:36.000Z'
 tags:
     - 'controller'
-coverImage: '1_arduino.png'
+coverImage: '1_arduino.avif'
 material_number: '1'
 material_type: 'controller'
 material_short_descr: 'Arduino UNO R3'
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Arduino UNO
 
-![Arduino UNO](./1_arduino.png)
+![Arduino UNO](./1_arduino.avif)
 
 ## Beschreibung
 

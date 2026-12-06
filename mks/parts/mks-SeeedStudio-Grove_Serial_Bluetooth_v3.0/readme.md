@@ -3,7 +3,7 @@ title: 'Bluetooth-Modul'
 date: '2018-10-02T07:01:49.000Z'
 tags:
     - 'sensor'
-coverImage: './53_bluetooth-modul.png'
+coverImage: './53_bluetooth-modul.avif'
 material_number: '53'
 material_type: 'sensor'
 material_short_descr: 'Seeed Studio Grove – Serial Bluetooth V3.0'
@@ -21,7 +21,7 @@ difficulty: 'expert'
 
 # Bluetooth-Modul
 
-![Bluetooth-Modul](./53_bluetooth-modul.png)
+![Bluetooth-Modul](./53_bluetooth-modul.avif)
 
 ## Beschreibung
 
@@ -72,7 +72,7 @@ Grundsätzlich:
 
 ### Bluetooth-Modul konfigurieren
 
-![Screenshot: Konfiguration der Arduino IDE zur Benutzung des Bluetooth Moduls](./assets/bluetooth-arduino-ide-config.png)
+![Screenshot: Konfiguration der Arduino IDE zur Benutzung des Bluetooth Moduls](./assets/bluetooth-arduino-ide-config.avif)
 
 Das BT-Modul kann über sogenannte AT-Befehle konfiguriert werden. Diese können händisch in der Arduino IDE über den seriellen Monitor verschickt werden (siehe Screenshot). 
 Dies muss nur einmalig gemacht werden. Das Modul speichert die Konfiguration dauerhaft.

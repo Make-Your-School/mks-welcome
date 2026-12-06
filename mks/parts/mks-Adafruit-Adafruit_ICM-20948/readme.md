@@ -3,7 +3,7 @@ title: 'Inertialsensor'
 date: "2018-10-01T13:25:56.000Z"
 tags: 
   - "sensor"
-coverImage: "12_intertialsensor_rz.png"
+coverImage: "12_intertialsensor_rz.avif"
 material_number: "12"
 material_type: "input"
 material_short_descr: "ICM-20948"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Inertialsensor
 
-![Inertialsensor](./12_intertialsensor_rz.png)
+![Inertialsensor](./12_intertialsensor_rz.avif)
 
 ## Beschreibung
 Der TDK InvenSense ICM-20948 ist ein sogenannter neunachsiger Inertialsensor. 

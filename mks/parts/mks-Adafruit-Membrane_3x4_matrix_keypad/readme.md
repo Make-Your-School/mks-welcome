@@ -3,7 +3,7 @@ title: 'Tastenfeld'
 date: "2018-10-01T14:47:07.000Z"
 tags: 
   - "sensor"
-coverImage: "58_tastenfeld.png"
+coverImage: "58_tastenfeld.avif"
 material_number: "58"
 material_type: "input"
 material_short_descr: "Membrane 3x4 Matrix Keypad + Extras 3x4"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Tastenfeld
 
-![Tastenfeld](./58_tastenfeld.png)
+![Tastenfeld](./58_tastenfeld.avif)
 
 ## Beschreibung
 
@@ -35,15 +35,15 @@ Tastenfelder sind überall. Digital in Handys, an Snackautomaten am Bahnhof oder
 ## Anleitung
 
 1. Nehme dir das Tastenfeld und dazu am besten folgenden kleinen Konnektor (siehe Bild). Wenn du keinen finden kannst, dann suche dir sieben bunte Kabel (male / male) und mache bei Schritt 4 weiter.  
-![connector](./connector.jpeg)
+![connector](./connector.avif)
 1. Stecke diesen Konnektor in den Kontakt des Tastfeldes rein, sodass sieben Stecker herausgucken.  
-![connector-inside.jpeg](./connector-inside.jpeg)
+![connector-inside.avif](./connector-inside.avif)
 1. Biege vorsichtig einen der Pins zur Seite, sodass es etwa so aussieht. Im nächsten Schritt siehst du, warum es das braucht.  
-![connector-bent](./connector-bent.jpeg)
+![connector-bent](./connector-bent.avif)
 1. Stecke diesen Konnektor des Tastfelds in die Pin-Buchsen and der Seite des Arduinos (oder in des Grove-Shields, es geht beides) in die Pins `2` bis `8`. Falls du vor hast viele andere Sachen an den Arduino anzuschließen, verwende z.B. stattdessen die Pins 7 - 13 und aktualisiere den Code. Damit bleiben die Grove Stecker unbelegt.
-![connected](./connector-connected.jpeg)  
+![connected](./connector-connected.avif)  
 Mit Kabeln würde es in etwa so aussehen:  
-![cables-setup](./setup-cables.png)
+![cables-setup](./setup-cables.avif)
 1. Gehe in die Arduino IDE und klicke am linken Rand der Arduino IDE auf den Knopf mit Büchersymbol (das ist der Bibliotheksverwalter) und suche nach `Keypad`, klicke anschließend auf installieren. Das ist eine Bibliothek mit Code, damit man das Tastenfeld leicht bedienen kann.
 1. Gehe in der Arduino IDE oben auf `Werkzeuge` und klicke auf `Serieller Monitor`. Dadurch öffnet sich unten ein Fenster, wo man Nachrichten vom Arduino auf dem Laptop sehen kann.
 1. Nehme einer der  Beispielcodes von unten und lade ihn auf den Arduino. Drücke nun auf den Tasten des Tastenfelds herum und siehe im Seriellen Monitor, ob es funktioniert!

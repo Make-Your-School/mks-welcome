@@ -3,7 +3,7 @@ title: 'Schiebepotentiometer'
 date: "2018-10-01T13:41:55.000Z"
 tags: 
   - "sensor"
-coverImage: "23_schiebepotentiometer.png"
+coverImage: "23_schiebepotentiometer.avif"
 material_number: "23"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Slide Potentiometer"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Schiebepotentiometer
 
-![Schiebepotentiometer](./23_schiebepotentiometer.png)
+![Schiebepotentiometer](./23_schiebepotentiometer.avif)
 
 ## Beschreibung
 Der Schiebepotentiometer ist ein veränderbarer Widerstand. Durch Verschieben des Hebels verändert sich das Widerstandsverhältnis zwischen seinen drei Anschlüssen. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig von der Hebelposition aus. Der Sensor kann direkt oder mithilfe des Grove Shields an einen analogen Pinam Arduino angeschlossen werden.

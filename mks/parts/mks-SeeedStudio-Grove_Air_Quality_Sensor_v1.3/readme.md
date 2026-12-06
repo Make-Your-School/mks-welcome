@@ -3,7 +3,7 @@ title: 'Luftqualitätssensor'
 date: "2018-10-01T12:56:41.000Z"
 tags: 
   - "sensor"
-coverImage: "9_luftqualitaetssensor.png"
+coverImage: "9_luftqualitaetssensor.avif"
 material_number: "9"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Air quality sensor 1.3"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Luftqualitätssensor
 
-![Luftqualitätssensor](./9_luftqualitaetssensor.png)
+![Luftqualitätssensor](./9_luftqualitaetssensor.avif)
 
 ## Beschreibung
 Der Luftqualitätssensor erfasst unterschiedlich auftretende, toxische Gase, wie beispielsweise Kohlenmonoxid, Alkohol, Aceton und Thinner. Jedoch ermöglicht das Messprinzip keine exakten (quantitativen) Angaben über die vorhandenen Gaskonzentrationen. Allerdings reicht der Sensor aus, um deren Präsenz qualitativ in vier groben Konzentrationsstufen einzuteilen.

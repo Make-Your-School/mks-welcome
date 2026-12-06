@@ -1,6 +1,6 @@
 # LEDMatrix - einfacher Start
 
-![bild der animation](<20260203_113029 OP.jpg>)
+![bild der animation](<20260203_113029 OP.avif>)
 
 Du benötigst keine externen Bauteile.
 

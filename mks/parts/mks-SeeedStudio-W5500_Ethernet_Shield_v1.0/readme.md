@@ -3,7 +3,7 @@ title: 'Ethernet Shield'
 date: "2018-10-01T15:04:12.000Z"
 tags: 
   - "shield"
-coverImage: "69_ethernet_shield.png"
+coverImage: "69_ethernet_shield.avif"
 material_number: "69"
 material_type: "shield"
 material_short_descr: "Seeed Studio W5500 Ethernet Shield v1.0"
@@ -22,7 +22,7 @@ difficulty: 'expert'
 
 # Ethernet Shield
 
-![Ethernet Shield](./69_ethernet_shield.png)
+![Ethernet Shield](./69_ethernet_shield.avif)
 
 ## Beschreibung
 Das Ethernet Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikrocontroller. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet und werden einfach auf den entsprechenden Controller oder Einplatinencomputer gesteckt. Diese vereinfachen das Anschließen von speziellen Komponenten enorm.

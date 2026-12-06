@@ -3,7 +3,7 @@ title: 'Lichtschranke'
 date: "2018-10-01T13:28:21.000Z"
 tags: 
   - "sensor"
-coverImage: "14_lichtschranke.png"
+coverImage: "14_lichtschranke.avif"
 material_number: "14"
 material_type: "input"
 material_short_descr: "Gabel-Lichtschranke TCST 2103 Vishay"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Lichtschranke
 
-![Lichtschranke](./14_lichtschranke.png)
+![Lichtschranke](./14_lichtschranke.avif)
 
 ## Beschreibung
 Die Gabellichtschranke funktioniert wie eine klassische Lichtschranke in einer kompakten Bauweise. Das Modul erkennt, sobald die Lichtschranke zwischen den zwei integrierten Dioden durch einen lichtundurchlässigen Gegenstand unterbrochen wird.

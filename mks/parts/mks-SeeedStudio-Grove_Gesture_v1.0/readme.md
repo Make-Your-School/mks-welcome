@@ -3,7 +3,7 @@ title: 'Gestenerkennung'
 date: "2018-10-01T13:56:33.000Z"
 tags: 
   - "sensor"
-coverImage: "34_gestenerkennung.png"
+coverImage: "34_gestenerkennung.avif"
 material_number: "34"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Gesture"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Gestenerkennung
 
-![Gestenerkennung](./34_gestenerkennung.png)
+![Gestenerkennung](./34_gestenerkennung.avif)
 
 ## Beschreibung
 Der Sensor für Gestenerkennung erkennt bis zu neun vorprogrammierte Handbewegungen, die unmittelbar vor oder über ihm ausgeführt werden. Als mögliche Handbewegung ist beispielsweise ein Wischen oder eine Drehbewegung der Finger denkbar. So lässt sich ein angeschlossener Mikrocontroller steuern.

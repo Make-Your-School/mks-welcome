@@ -3,7 +3,7 @@ title: 'LCD-Bildschirm'
 date: "2018-10-01T15:00:27.000Z"
 tags: 
   - "output"
-coverImage: "62_lcd-bildschirm.png"
+coverImage: "62_lcd-bildschirm.avif"
 material_number: "62"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – LCD RGB Backlight"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # LCD-Bildschirm
 
-![LCD-Bildschirm](./62_lcd-bildschirm.png)
+![LCD-Bildschirm](./62_lcd-bildschirm.avif)
 
 ## Beschreibung
 Der LCD Bildschirm ist ein bisschen wie der Bildschirm dieses Laptops, nur *viel* einfacher. Aber genau gleich wie bei einem Laptop kann er dazu benutzt werden, um Informationen anzuzeigen. Der Bildschirm verfügt über zwei Zeilen, auf denen jeweils 16 Zeichen (Buchstaben, Zahlen und Sonderzeichen) dargestellt werden können. Zusätzlich lässt sich die Farbe der Hintergrundbeleuchtung steuern, um einen besonderen Effekt zu erzeugen. Der Bildschirm kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi über die serielle Schnittstelle I2C angeschlossen werden.

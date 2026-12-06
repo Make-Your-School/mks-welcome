@@ -3,7 +3,7 @@ title: 'LED-Streifen'
 date: '2018-08-28T23:41:38.000Z'
 tags:
     - 'output'
-coverImage: '65_led-streifen.png'
+coverImage: '65_led-streifen.avif'
 material_number: '65'
 material_type: 'output'
 material_short_descr: 'Adafruit NeoPixel Digital RGB LED Strip - White 60 LED'
@@ -19,7 +19,7 @@ difficulty: 'advanced'
 
 # LED-Streifen
 
-![LED-Streifen](./65_led-streifen.png)
+![LED-Streifen](./65_led-streifen.avif)
 
 ## Beschreibung
 
@@ -40,8 +40,8 @@ Hierfür wird nur ein digitaler Pin am Mikrocontroller benötigt.
 
 1. Schneide den LED-Streifen an den eingezeichneten weißen Strichen auf die gewünschte Länge zu. Nehme nicht mehr als fünf LEDs, da der Arduino sonst nicht genug Strom hat, um es zu versorgen. Mehr dazu unten.
 1. Nehme ein Grove-Kabel und schneide ein Ende ab. Löte die losen einzelnen Kabel an die Kontakte des LED-Streifens (schwarz = GND, rot = 5V, gelb = Din). **ACHTUNG**: Achte darauf, dass du die Kabel am richtigen Ende des LED-Streifens verlötest. Die eingezeichneten Pfeile müssen von der Lötstelle wegzeigen (siehe Fotos).  
-![lötstelle](./loeten.png)  
-![lötstelle](./grove-kabel.jpeg)  
+![lötstelle](./loeten.avif)  
+![lötstelle](./grove-kabel.avif)  
 1. Schließe das Grove Kabel an digitalen Pin `D2` am Grove Shield an.
 1. Nehme das Codebeispiel von unten und lade es ins Programm. Falls du einen anderen Pin gewählt hast, passe die Variable PIN im Code an.
 1. Ändere im Code die Variable `NUMPIXELS` so ab, sodass sie gleich der Zahl der LEDs auf dem Streifen ist.

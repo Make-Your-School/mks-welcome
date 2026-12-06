@@ -4,7 +4,7 @@ date: "2018-10-01T14:46:28.000Z"
 tags: 
   - "sensor"
   - "controller"
-coverImage: "55_makeymakey.png"
+coverImage: "55_makeymakey.avif"
 material_number: "55"
 material_type: "input"
 material_short_descr: "Makey-Makey – Standard Kit"
@@ -24,7 +24,7 @@ difficulty: 'recommend'
 
 # Makey-Makey
 
-![Makey-Makey](./55_makeymakey.png)
+![Makey-Makey](./55_makeymakey.avif)
 
 ## Beschreibung
 Mit den Makey-Makey-Modulen lassen sich viele Alltagsgegenstände in Eingabegeräte verwandeln. Leitfähige Gegenstände wie Alufolie oder Früchte können einfach mit Krokodilklemmen an das Makey-Makey-Modul angeschlossen werden. Ist man zusätzlich selbst ebenfalls mit dem Makey-Makey verbunden, erkennt das Modul eine Berührung der leitfähigen Gegenstände. Das Makey-Makey wird schließlich mit USB an einen PC angeschlossen und damit können simple Spiele oder Anwendungen gesteuert werden.

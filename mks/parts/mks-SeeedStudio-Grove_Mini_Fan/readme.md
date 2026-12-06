@@ -3,7 +3,7 @@ title: 'Mini-Ventilator'
 date: "2018-10-01T14:25:04.000Z"
 tags: 
   - "output"
-coverImage: "44_mini-ventilator.png"
+coverImage: "44_mini-ventilator.avif"
 material_number: "44"
 material_type: "output"
 material_short_descr: "Seeed Studio Grove – Mini Fan"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Mini-Ventilator
 
-![Mini-Ventilator](./44_mini-ventilator.png)
+![Mini-Ventilator](./44_mini-ventilator.avif)
 
 ## Beschreibung
 Der Mini-Ventilator vereint einen Gleichstrommotor, einen kleinen Schaumstoff-Ventilator und die entsprechende Steuerung direkt in einem Paket. Die Steuerungseinheit übernimmt alle Funktionen und muss nicht zwingend an einen Mikrocontroller angeschlossen werden. Man kann beispielsweise mit einem an die Steuerung angeschlossenen Potentiometer direkt die Geschwindigkeit des Ventilators bestimmen. Alternativ kann der Ventilator ohne Steuerung über einen anderen Motortreiber an einen Mikrocontroller angeschlossen und bedient werden. Der Ventilator ist aus sehr weichem Material, sodass Verletzungen quasi unmöglich sind, selbst bei voller Drehzahl des Motors.

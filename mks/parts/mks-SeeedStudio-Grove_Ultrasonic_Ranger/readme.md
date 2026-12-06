@@ -3,7 +3,7 @@ title: 'Ultraschall-Entfernungssensor'
 date: "2018-10-01T13:31:08.000Z"
 tags: 
   - "sensor"
-coverImage: "17_ultraschallentfernungssensor.png"
+coverImage: "17_ultraschallentfernungssensor.avif"
 material_number: "17"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Ultrasonic Ranger"
@@ -23,7 +23,7 @@ difficulty: 'recommend'
 
 # Ultraschall-Entfernungssensor
 
-![Ultraschall-Entfernungssensor](./17_ultraschallentfernungssensor.png)
+![Ultraschall-Entfernungssensor](./17_ultraschallentfernungssensor.avif)
 
 ## Beschreibung
 Der Ultraschall-Entfernungssensor misst die Entfernung zwischen sich und einem vor ihm positionierten Gegenstand. Der Sensor strahlt eigene Ultraschall-Signale aus und analysiert das vom Objekt reflektierte Echo. So lassen sich Entfernungen zwischen 2cm und 350cm erfassen. Die Genauigkeit liegt hierbei bei 1cm.

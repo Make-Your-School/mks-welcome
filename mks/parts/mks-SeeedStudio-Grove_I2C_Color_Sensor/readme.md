@@ -3,7 +3,7 @@ title: 'Farbsensor'
 date: "2018-10-01T13:57:05.000Z"
 tags: 
   - "sensor"
-coverImage: "35_farbsensor.png"
+coverImage: "35_farbsensor.avif"
 material_number: "35"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – I2C Color Sensor v2"
@@ -22,7 +22,7 @@ difficulty: 'advanced'
 
 # Farbsensor
 
-![Farbsensor](./35_farbsensor.png)
+![Farbsensor](./35_farbsensor.avif)
 
 ## Beschreibung
 Der Farbsensor kann Farben sowohl von Lichtquellen als auch von Gegenständen ermitteln. Um die Erkennung zu verbessern, kann der Sensor mit einer externen gepulsten Lichtquelle synchronisiert werden. Die erkannte Farbe wird in RGB-Werten ausgegeben. Der Sensor wird direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen. Er kommuniziert über die serielle Schnittstelle I2C.

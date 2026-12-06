@@ -3,7 +3,7 @@ title: 'Infrarot-Temperatursensor'
 date: "2018-10-01T13:46:26.000Z"
 tags: 
   - "sensor"
-coverImage: "27_infrarot_temperatursensor.png"
+coverImage: "27_infrarot_temperatursensor.avif"
 material_number: "27"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Digital Infrared Temperature Sensor"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Infrarot-Temperatursensor
 
-![Infrarot-Temperatursensor](./27_infrarot_temperatursensor.png)
+![Infrarot-Temperatursensor](./27_infrarot_temperatursensor.avif)
 
 ## Beschreibung
 Dieser Temperatursensor ermittelt die Wärmestrahlung eines beliebigen Gegenstands kontaktlos über infrarotes Licht. Eine Entfernung des zu messenden Objekts von ca. 3cm wird empfohlen. Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino angeschlossen werden und kommuniziert standardmäßig über eine serielle Schnittstelle namens SMBus. Er kann ebenfalls über die serielle Schnittstelle I2C ausgelesen werden.

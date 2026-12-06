@@ -3,7 +3,7 @@ title: 'Drehwinkelsensor'
 date: "2018-10-01T13:37:36.000Z"
 tags: 
   - "sensor"
-coverImage: "21_drehwinkelsensor.png"
+coverImage: "21_drehwinkelsensor.avif"
 material_number: "21"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove - Rotary Angle Sensor"
@@ -22,7 +22,7 @@ difficulty: 'recommend'
 
 # Drehwinkelsensor
 
-![Drehwinkelsensor](./21_drehwinkelsensor.png)
+![Drehwinkelsensor](./21_drehwinkelsensor.avif)
 
 ## Beschreibung
 Der Drehwinkelsensor kann den Drehwinkel seiner Drehachse bestimmen. Dafür besteht der Sensor aus einem Drehpotentiometer, das abhängig des Drehwinkels die Widerstandsverhältnisse zwischen seinen Anschlüssen verändert. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig vom Drehwinkel aus. Der Sensor kann direkt oder mithilfe des Grove Shields an einen analogen Pin am Arduino angeschlossen werden.

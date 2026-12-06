@@ -3,7 +3,7 @@ title: 'Drehgeschwindigkeitssensor'
 date: "2018-10-01T13:41:01.000Z"
 tags: 
   - "sensor"
-coverImage: "22_drehgeschwindigkeitssensor.png"
+coverImage: "22_drehgeschwindigkeitssensor.avif"
 material_number: "22"
 material_type: "input"
 material_short_descr: "Seeed Studio Grove – Mouse Encoder"
@@ -23,7 +23,7 @@ difficulty: 'advanced'
 
 # Drehgeschwindigkeitssensor
 
-![Drehgeschwindigkeitssensor](./22_drehgeschwindigkeitssensor.png)
+![Drehgeschwindigkeitssensor](./22_drehgeschwindigkeitssensor.avif)
 
 ## Beschreibung
 Der Drehgeschwindigkeitssensor wird eingesetzt, um die Drehgeschwindigkeit einer daran angesteckten Drehachse zu ermitteln. Der Sensor gibt einzelne Spannungsimpulse immer dann aus, wenn bestimmte Winkelpositionen erreicht werden. Über die Länge und Frequenz der ausgegebenen Pulse kann schließlich auf die Drehgeschwindigkeit der Drehachse geschlossen werden. Der Sensor kann direkt oder mithilfe des Grove Shields an einen digitalen Pin des Arduinos oder Raspberry Pis angeschlossen werden.

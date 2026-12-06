@@ -3,7 +3,7 @@ title: 'Calliope mini 3'
 date: '2025-11-23T23:38:00.000Z'
 tags:
     - 'controller'
-coverImage: 'Calliope3_1200px.png'
+coverImage: 'Calliope3_1200px.avif'
 material_number: '2'
 material_type: 'controller'
 manufacture: 'Calliope gGmbH'
@@ -20,7 +20,7 @@ difficulty: 'recommend'
 
 # Calliope mini
 
-![Calliope mini 3](./Calliope3_1200px.png)
+![Calliope mini 3](./Calliope3_1200px.avif)
 
 ## Beschreibung
 

@@ -3,7 +3,7 @@ title: 'SD-Karten-Shield'
 date: "2018-10-01T15:19:28.000Z"
 tags: 
   - "shield"
-coverImage: "73_sd-karten_shield.png"
+coverImage: "73_sd-karten_shield.avif"
 material_number: "73"
 material_type: "shield"
 material_short_descr: "Seeed Studio Grove – SD Card Shield V4"
@@ -22,7 +22,7 @@ difficulty: 'expert'
 
 # SD-Karten-Shield
 
-![SD-Karten-Shield](./73_sd-karten_shield.png)
+![SD-Karten-Shield](./73_sd-karten_shield.avif)
 
 ## Beschreibung
 Das SD-Karten-Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikrocontroller. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet und werden einfach auf den entsprechenden Controller oder Einplatinencomputer gesteckt. Diese vereinfachen das Anschließen von speziellen Komponenten enorm.
