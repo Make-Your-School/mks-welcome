@@ -17,14 +17,61 @@ on:
 
 permissions:
     contents: write
+    actions: write
 
 jobs:
     update-submodules:
         concurrency: ci-${{ github.ref }} # Recommended if you intend to make multiple deployments in quick succession.
         runs-on: ubuntu-latest
         steps:
-            - name: update-submodules
-              uses: runsascoded/update-submodules@gha0.0.2
-              with:
-                  token: ${{ secrets.GITHUB_TOKEN }}
-            - run: echo "Pushed new commit ${{ steps.update.outputs.sha }} with updated submodules"
+            # no submodule checkout: a submodule is only a pinned commit SHA,
+            # so we just ask each remote for its latest SHA (no cloning).
+            - name: Checkout
+              uses: actions/checkout@v6
+
+            - name: Update submodule pointers (without cloning submodules)
+              run: |
+                  update_one() {
+                      path="$1"
+                      # entries are keyed by name; find by path
+                      name=$(git config -f .gitmodules --get-regexp '^submodule\..*\.path$' \
+                          | awk -v p="$path" '$2==p {sub(/^submodule\./,"",$1); sub(/\.path$/,"",$1); print $1}')
+                      url=$(git config -f .gitmodules --get "submodule.${name}.url")
+                      branch=$(git config -f .gitmodules --get "submodule.${name}.branch" || echo HEAD)
+                      [ "$branch" = HEAD ] || branch="refs/heads/${branch}"
+                      sha=$(git ls-remote "$url" "$branch" | awk 'NR==1 {print $1}')
+                      if [ -z "$sha" ]; then
+                          echo "::warning::could not resolve $branch of $url" >&2
+                          return
+                      fi
+                      echo "$path $sha"
+                  }
+                  export -f update_one
+                  git ls-files --stage | awk '$1=="160000" {print $4}' \
+                      | xargs -P 16 -I{} bash -c 'update_one "$@"' _ {} > /tmp/new_shas.txt
+                  while read -r path sha; do
+                      git update-index --cacheinfo "160000,${sha},${path}"
+                  done < /tmp/new_shas.txt
+
+            - name: Commit and push if changed
+              id: commit
+              run: |
+                  if git diff --cached --quiet; then
+                      echo "No submodule changes."
+                      echo "changed=false" >> "$GITHUB_OUTPUT"
+                      exit 0
+                  fi
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git commit -m "update submodules"
+                  git push
+                  echo "changed=true" >> "$GITHUB_OUTPUT"
+                  echo "Pushed new commit $(git rev-parse HEAD) with updated submodules"
+
+            # pushes made with GITHUB_TOKEN do not trigger other workflows,
+            # so start the build & deploy explicitly.
+            - name: Trigger build
+              if: steps.commit.outputs.changed == 'true'
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: gh workflow run build.yml --ref main
