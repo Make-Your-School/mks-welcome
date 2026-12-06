@@ -18,6 +18,7 @@ import { alert as mdit_alert } from '@mdit/plugin-alert'
 // https://github.com/markdown-it/markdown-it-container
 // import mditPluginContainer from "markdown-it-container";
 
+import mditPluginSvgInline from './src/components/markdown-it-plugins/markdown-it-plugin-svg-inline.js'
 import mditPluginImgSrcAbs from './src/components/markdown-it-plugins/markdown-it-plugin-img-src-abs'
 
 import { mditPluginEmbedCodeNodejs } from './src/components/markdown-it-plugins/markdown-it-plugin-embed-code-nodejs.js'
@@ -66,6 +67,8 @@ const markdownItSetup = async (md) => {
     })
 
     md.use(mditPluginImgSrcAbs)
+    // after ImgSrcAbs: replaces local svg <img> with inline <svg>
+    md.use(mditPluginSvgInline)
 
     // md.use(mditPluginContainer, "info");
     // md.use(mditPluginContainer, "tip");

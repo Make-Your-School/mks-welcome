@@ -204,3 +204,22 @@ table {
         background-color: hsla(0, 0%, 50%, 0.2);
     }
 }
+
+// inline svgs from markdown (see markdown-it-plugin-svg-inline.js):
+// they use currentColor and follow the text color of the page (light/dark).
+.md-svg-inline {
+    display: inline-block;
+    color: inherit;
+    max-width: 100%;
+
+    svg {
+        max-width: 100%;
+        height: auto;
+    }
+
+    // svgs without width/height (only a viewBox) would collapse to 0 width
+    // inside the shrink-to-fit span.
+    svg:not([width]) {
+        width: min(100%, 30rem);
+    }
+}
