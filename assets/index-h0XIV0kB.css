@@ -12071,3 +12071,18 @@ table th {
 table tr:nth-child(even) {
   background-color: hsla(0, 0%, 50%, 0.2);
 }
+
+.md-svg-inline {
+  display: inline-block;
+  color: inherit;
+  max-width: 100%;
+}
+
+.md-svg-inline svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.md-svg-inline svg:not([width]) {
+  width: min(100%, 30rem);
+}
