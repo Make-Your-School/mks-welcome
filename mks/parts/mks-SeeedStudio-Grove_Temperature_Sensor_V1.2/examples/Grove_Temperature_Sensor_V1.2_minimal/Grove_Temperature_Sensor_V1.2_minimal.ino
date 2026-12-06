@@ -2,10 +2,6 @@
 
 #include <math.h>
 
-// B value of the thermistor
-const int B = 4275;
-// R0 = 100k
-const int R0 = 100000;
 const int tempSensor_PIN = A0;
 
 void setup() {
@@ -23,6 +19,11 @@ void loop() {
 
 
 float readTemperature(byte sensorPIN) {
+    // B value of the thermistor
+    const int B = 4275;
+    // R0 = 100k
+    const int R0 = 100000;
+    
     int rawValue = analogRead(sensorPIN);
     float R = 1023.0 / a - 1.0;
     R = R0 * R;
