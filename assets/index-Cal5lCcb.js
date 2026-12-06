@@ -13,7 +13,7 @@ import { i as store, r as route, t as AddressbarColor_default } from "./Addressb
 import { t as createPinia } from "./pinia-Bw6b9yUJ.js";
 import { n as createWebHistory, t as createRouter } from "./vue-router-Qur6I4AB.js";
 import { t as __vitePreload } from "./preload-helper-BsSQZHsL.js";
-import { n as routes } from "./routes-BOpjEp2Q.js";
+import { n as routes } from "./routes-DwaB5-CX.js";
 import { t as QSpinner_default } from "./QSpinner-BzjnrJdX.js";
 import { t as QBtn_default } from "./QBtn-Cxb-nNAi.js";
 //#region node_modules/quasar/src/plugins/screen/Screen.js
