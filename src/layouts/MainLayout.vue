@@ -53,10 +53,16 @@
                     header
                     class="fixed-bottom appinfo"
                     v-touch-hold:1000.mouse="handleMagicClick"
+                    style="margin-bottom: 30px"
                 >
                     {{ appinfo.productName }} v{{ appinfo.version }}
                     <br />
                     Quasar v{{ $q.version }}
+                    <br />
+                    last update {{ lastHmrUpdate }}
+                    <q-tooltip>
+                        {{ buildinfo_formatted }}
+                    </q-tooltip>
                 </q-item-label>
             </q-list>
         </q-drawer>
@@ -94,6 +100,17 @@ function handleMagicClick() {
 }
 
 const appinfo = process.env.appinfo
+const buildinfo = process.env.buildinfo
+const buildinfo_formatted = JSON.stringify(buildinfo, null, 4)
+
+// e.g. in a small composable/store
+const lastHmrUpdate = ref(buildinfo.buildDate) // fallback: prod build value
+
+if (import.meta.hot) {
+    import.meta.hot.on('vite:beforeUpdate', () => {
+        lastHmrUpdate.value = new Date().toISOString()
+    })
+}
 
 const $q = useQuasar()
 

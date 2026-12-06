@@ -28,6 +28,25 @@ import path from 'path'
 import fs from 'fs'
 // console.log("__dirname", __dirname);
 
+import { execFileSync } from 'node:child_process'
+// build.env values are stringified and inlined at build time (same
+// mechanism already used for `appinfo` below) -- this is evaluated once,
+// when the Quasar/Vite config is built, so it reflects the state of the
+// working tree at build/dev-server-start time, not live per file change.
+function getGitInfo() {
+    const run = (args) => execFileSync('git', args, { encoding: 'utf-8' }).trim()
+    try {
+        return {
+            commitHash: run(['rev-parse', '--short', 'HEAD']),
+            commitDate: run(['log', '-1', '--format=%cI']),
+            branch: run(['rev-parse', '--abbrev-ref', 'HEAD']),
+            dirty: run(['status', '--porcelain']).length > 0,
+        }
+    } catch {
+        return { commitHash: 'unknown', commitDate: 'unknown', branch: 'unknown', dirty: false }
+    }
+}
+
 // required for the gray-matter plugin.
 // https://github.com/davidmyersdev/vite-plugin-node-polyfills
 import { nodePolyfills } from 'vite-plugin-node-polyfills'
@@ -55,6 +74,8 @@ logger.warn = (msg, options) => {
 
 // export default defineConfig((ctx) => {
 export default defineConfig(() => {
+    const gitInfo = getGitInfo()
+
     return {
         // https://v2.quasar.dev/quasar-cli-vite/prefetch-feature
         // preFetch: true,
@@ -114,6 +135,13 @@ export default defineConfig(() => {
                     description: packageInfo.description,
                     projectUrl: packageInfo.projectUrl,
                     previewUrl: packageInfo.previewUrl,
+                },
+                buildinfo: {
+                    buildDate: new Date().toISOString(),
+                    gitCommitHash: gitInfo.commitHash,
+                    gitCommitDate: gitInfo.commitDate,
+                    gitBranch: gitInfo.branch,
+                    gitDirty: gitInfo.dirty,
                 },
                 submodules: JSON.stringify(getsubmodules()),
             },

@@ -24,6 +24,7 @@
     },
     "dependencies": {
         "@mdit/plugin-alert": "^0.16.0",
+        "@quasar/cli": "^5.0.10",
         "@quasar/extras": "^1.18.0",
         "@types/markdown-it": "*",
         "@wdns/vue-code-block": "^2.3.3",
