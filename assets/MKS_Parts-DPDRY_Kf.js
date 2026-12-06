@@ -7,7 +7,7 @@ import { t as QCard_default } from "./QCard-BhdpB8Js.js";
 import { r as useFormProps, t as useFormInject } from "./private.use-form-YUmNbOUv.js";
 import { t as QPage_default } from "./QPage-DIp43ivT.js";
 import { t as QCardSection_default } from "./QCardSection-3COtoNPj.js";
-import { t as useMDContentStore } from "./mdContent-D6sqX_Np.js";
+import { t as useMDContentStore } from "./mdContent-D-GM6ZUJ.js";
 import { t as QInput_default } from "./QInput-pWrZIuQX.js";
 //#region node_modules/quasar/src/components/btn-group/QBtnGroup.js
 var QBtnGroup_default = createComponent({

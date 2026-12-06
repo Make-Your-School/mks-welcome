@@ -185,8 +185,8 @@ var readme_exports$153 = /* @__PURE__ */ __exportAll({
 	title: () => title$75
 });
 var _hoisted_1$76 = { class: "markdown-body" };
-var _hoisted_2$21 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
-var _hoisted_3$19 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_2$22 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
+var _hoisted_3$20 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
 var title$75 = "Inertialsensor";
 var date$75 = "2018-10-01T13:25:56.000Z";
 var tags$76 = ["sensor"];
@@ -261,7 +261,7 @@ var _sfc_main$76 = {
 				}),
 				_cache[16] || (_cache[16] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://learn.adafruit.com/adafruit-tdk-invensense-icm-20948-9-dof-imu/arduino\">Für Arduino</a></li><li><a href=\"https://learn.adafruit.com/adafruit-tdk-invensense-icm-20948-9-dof-imu/python-circuitpython\">Für Raspberry Pi</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/naveenbskumar/handwriting-recognition-7583e3\">Handwriting Recognition</a></li><li><a href=\"https://www.hackster.io/312619/ecen-2440-smartwatch-945a26\">Smart Watch</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$21, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$22, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("UART")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "Serielle Schnittstelle", -1),
@@ -270,7 +270,7 @@ var _sfc_main$76 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" – Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$19, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$20, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -471,8 +471,8 @@ var readme_exports$151 = /* @__PURE__ */ __exportAll({
 	title: () => title$73
 });
 var _hoisted_1$74 = { class: "markdown-body" };
-var _hoisted_2$20 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$18 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$21 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$19 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$16 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$73 = "Arduino UNO";
 var date$73 = "2018-08-16T19:55:36.000Z";
@@ -570,7 +570,7 @@ var _sfc_main$74 = {
 					_cache[11] || (_cache[11] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
 					_cache[12] || (_cache[12] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Do_it_yourself" }, "DIY - Wikipedia Artikel")], -1)),
 					_cache[13] || (_cache[13] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$20, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$21, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -579,7 +579,7 @@ var _sfc_main$74 = {
 						])),
 						_: 1
 					}), _cache[3] || (_cache[3] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$18, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$19, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -752,8 +752,8 @@ var readme_exports$149 = /* @__PURE__ */ __exportAll({
 	title: () => title$71
 });
 var _hoisted_1$72 = { class: "markdown-body" };
-var _hoisted_2$19 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$17 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$20 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$18 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$15 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$71 = "Calliope mini";
 var date$71 = "2018-08-28T23:44:25.000Z";
@@ -808,7 +808,7 @@ var _sfc_main$72 = {
 					_cache[11] || (_cache[11] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
 					_cache[12] || (_cache[12] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Do_it_yourself" }, "DIY - Wikipedia Artikel")], -1)),
 					_cache[13] || (_cache[13] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$19, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$20, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -817,7 +817,7 @@ var _sfc_main$72 = {
 						])),
 						_: 1
 					}), _cache[3] || (_cache[3] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$17, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$18, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -936,7 +936,7 @@ var readme_exports$147 = /* @__PURE__ */ __exportAll({
 	title: () => title$69
 });
 var _hoisted_1$70 = { class: "markdown-body" };
-var _hoisted_2$18 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
+var _hoisted_2$19 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$69 = "MP3-Modul";
 var date$69 = "2018-10-01T15:20:08.000Z";
 var tags$70 = ["output", "audio"];
@@ -1077,7 +1077,7 @@ var _sfc_main$70 = {
 					_cache[28] || (_cache[28] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://wiki.dfrobot.com/Voice_Module_SKU__DFR0534#target_0" }, "DFRobot Wiki")], -1)),
 					_cache[29] || (_cache[29] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://github.com/codingABI/DFR0534" }, "library repository"), createTextVNode(" Hier findest du die Dokumentation zur Library und auch viele weitere Informationen und Möglichkeiten.")], -1)),
 					_cache[30] || (_cache[30] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://sparks.gogo.co.nz/assets/_site_/downloads/JQ8400_English.pdf" }, "Datenblatt (grobe übersetzung ins Englische) ")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$18, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$19, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[25] || (_cache[25] = [createTextVNode("UART")])),
 						abbrDescription: withCtx(() => _cache[26] || (_cache[26] = [
 							createBaseVNode("h1", null, "Serielle Schnittstelle", -1),
@@ -1202,8 +1202,8 @@ var readme_exports$145 = /* @__PURE__ */ __exportAll({
 	title: () => title$67
 });
 var _hoisted_1$68 = { class: "markdown-body" };
-var _hoisted_2$17 = { href: "https://de.wikipedia.org/wiki/Internet_der_Dinge" };
-var _hoisted_3$16 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_2$18 = { href: "https://de.wikipedia.org/wiki/Internet_der_Dinge" };
+var _hoisted_3$17 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
 var _hoisted_4$14 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_5$4 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$67 = "Raspberry Pi 4 B";
@@ -1282,13 +1282,13 @@ var _sfc_main$68 = {
 					_cache[18] || (_cache[18] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Einplatinencomputer" }, "Einplatinencomputer - Wikipedia Artikel")], -1)),
 					_cache[19] || (_cache[19] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
 					_cache[20] || (_cache[20] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Do_it_yourself" }, "DIY - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$17, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$18, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("IoT")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [createBaseVNode("p", null, "IoT (Internet of Things): „Internet of Things“ (kurz IoT, deutsch: Internet der Dinge) wird als Sammelbegriff für Technologien verwendet, die es erlauben physische und virtuelle Gegenstände miteinander zu vernetzen. Virtuelle Netzwerke und Infrastrukturen (bspw. Server, Webseiten, Social-Media-Kanäle, Nachrichten, …) werden mit physischen Gegenständen (bspw. Maschinen, Autos, Beleuchtung, Armbanduhren…) erweitert, um eine Interaktion zwischen Maschinen aber auch zwischen Maschinen und Menschen zu ermöglichen.", -1)])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Internet-of-things - Wikipedia Artikel"))])]),
 					_cache[21] || (_cache[21] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$16, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$17, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -1495,7 +1495,7 @@ var readme_exports$142 = /* @__PURE__ */ __exportAll({
 	title: () => title$64
 });
 var _hoisted_1$65 = { class: "markdown-body" };
-var _hoisted_2$16 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
+var _hoisted_2$17 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$64 = "RFID-Leser";
 var date$64 = "2018-10-01T14:44:10.000Z";
 var tags$65 = ["sensor"];
@@ -1566,7 +1566,7 @@ var _sfc_main$65 = {
 					src: "https://www.youtube-nocookie.com/embed/dJXTgtIMUPw"
 				})]),
 				_cache[10] || (_cache[10] = createStaticVNode("<h2 id=\"siehe-auch\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#siehe-auch\">Siehe Auch</a></h2><ul><li><a href=\"https://wiki.seeedstudio.com/Grove-125KHz_RFID_Reader/\">Seeed Studio Wiki – RFID Reader</a></li></ul><h2 id=\"projektbeispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele\">Projektbeispiele</a></h2><ul><li><a href=\"https://www.hackster.io/ArduinoBasics/arduino-based-security-project-using-cayenne-eb379b\">Hackster – Haus-Sicherheitssystem</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen\">Weiterführende Hintergrundinformationen</a></h2>", 5)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$16, [createVNode(_component_MDAbbr, null, {
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$17, [createVNode(_component_MDAbbr, null, {
 					default: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("UART")])),
 					abbrDescription: withCtx(() => _cache[4] || (_cache[4] = [
 						createBaseVNode("h1", null, "Serielle Schnittstelle", -1),
@@ -1703,8 +1703,8 @@ var readme_exports$140 = /* @__PURE__ */ __exportAll({
 	title: () => title$62
 });
 var _hoisted_1$63 = { class: "markdown-body" };
-var _hoisted_2$15 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$15 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$16 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$16 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var title$62 = "Barometer und Temperatur Sensor";
 var date$62 = "2018-10-01T12:52:13.000Z";
 var tags$63 = ["sensor"];
@@ -1788,7 +1788,7 @@ var _sfc_main$63 = {
 				createBaseVNode("ul", null, [
 					_cache[14] || (_cache[14] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Barometer" }, "Barometer – Wikipedia Artikel")], -1)),
 					_cache[15] || (_cache[15] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/H%C3%B6henmesser" }, "Barometrische Höhenmessung – Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$15, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$16, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -1797,7 +1797,7 @@ var _sfc_main$63 = {
 						])),
 						_: 1
 					}), _cache[10] || (_cache[10] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$15, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$16, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[12] || (_cache[12] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -1833,8 +1833,8 @@ var readme_exports$139 = /* @__PURE__ */ __exportAll({
 	title: () => title$61
 });
 var _hoisted_1$62 = { class: "markdown-body" };
-var _hoisted_2$14 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$14 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$15 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$15 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$13 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$61 = "Grove Shield (Arduino)";
 var date$61 = "2018-08-28T23:43:51.000Z";
@@ -1926,7 +1926,7 @@ var _sfc_main$62 = {
 					_cache[18] || (_cache[18] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
 					_cache[19] || (_cache[19] = createBaseVNode("li", null, [createBaseVNode("a", { href: "http://playground.arduino.cc/Main/SimilarBoards#goShie" }, "Arduino.cc - Liste von Shields")], -1)),
 					_cache[20] || (_cache[20] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$14, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$15, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -1935,7 +1935,7 @@ var _sfc_main$62 = {
 						])),
 						_: 1
 					}), _cache[10] || (_cache[10] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$14, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$15, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[12] || (_cache[12] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -2265,8 +2265,8 @@ var readme_exports$136 = /* @__PURE__ */ __exportAll({
 	title: () => title$58
 });
 var _hoisted_1$59 = { class: "markdown-body" };
-var _hoisted_2$13 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$13 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$14 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$14 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$12 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$58 = "Temperatur- und Luft­feuchtigkeitssensor";
 var date$58 = "2018-08-28T23:39:41.000Z";
@@ -2349,7 +2349,7 @@ var _sfc_main$59 = {
 				})]),
 				_cache[24] || (_cache[24] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/\">Seeed Studio Wiki – Temperatur- und Luftfeuchtigkeitssensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://simple-circuit.com/arduino-grove-dht11-sensor-1602-lcd/\">Simple Projects – DHT11 mit 1602 LCD</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$13, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$14, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -2358,7 +2358,7 @@ var _sfc_main$59 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$13, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$14, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -2516,8 +2516,8 @@ var readme_exports$134 = /* @__PURE__ */ __exportAll({
 	title: () => title$56
 });
 var _hoisted_1$57 = { class: "markdown-body" };
-var _hoisted_2$12 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$12 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$13 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$13 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$11 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$56 = "Infrarot-Temperatursensor";
 var date$56 = "2018-10-01T13:46:26.000Z";
@@ -2599,7 +2599,7 @@ var _sfc_main$57 = {
 					href: "#weiterf%C3%BChrende-hintergrundinformationen%3A"
 				}, "Weiterführende Hintergrundinformationen:")], -1)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$12, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$13, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -2608,7 +2608,7 @@ var _sfc_main$57 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$12, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$13, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -2983,8 +2983,8 @@ var readme_exports$129 = /* @__PURE__ */ __exportAll({
 	title: () => "GPS"
 });
 var _hoisted_1$52 = { class: "markdown-body" };
-var _hoisted_2$11 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$11 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$12 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$12 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$10 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var date$51 = "2018-10-01T14:32:35.000Z";
 var tags$52 = ["sensor"];
@@ -3059,7 +3059,7 @@ var _sfc_main$52 = {
 				}),
 				_cache[20] || (_cache[20] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-GPS/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-GPS/\">- GPS</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$11, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$12, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -3068,7 +3068,7 @@ var _sfc_main$52 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$11, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$12, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -3293,8 +3293,8 @@ var readme_exports$126 = /* @__PURE__ */ __exportAll({
 	title: () => title$48
 });
 var _hoisted_1$49 = { class: "markdown-body" };
-var _hoisted_2$10 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$10 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$11 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$11 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$9 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$48 = "Gestenerkennung";
 var date$48 = "2018-10-01T13:56:33.000Z";
@@ -3372,7 +3372,7 @@ var _sfc_main$49 = {
 				}),
 				_cache[20] || (_cache[20] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Gesture_v1.0/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Gesture_v1.0/\">- Gestenerkennung</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/Momy93/jesty-control-your-pc-with-gestures-5d4a3e\">Hackster - PC per Gestensteuerung kontrollieren</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$10, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$11, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -3381,7 +3381,7 @@ var _sfc_main$49 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$10, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$11, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -3425,8 +3425,8 @@ var readme_exports$125 = /* @__PURE__ */ __exportAll({
 	title: () => title$47
 });
 var _hoisted_1$48 = { class: "markdown-body" };
-var _hoisted_2$9 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$9 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$10 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$10 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$8 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$47 = "Farbsensor";
 var date$47 = "2018-10-01T13:57:05.000Z";
@@ -3501,7 +3501,7 @@ var _sfc_main$48 = {
 				}),
 				_cache[20] || (_cache[20] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/\">- Farbsensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.makerblog.at/2015/01/farben-erkennen-mit-dem-rgb-sensor-tcs34725-und-dem-arduino/\">Makerblog - Beispielhafte Farberkennung</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$9, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$10, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -3510,7 +3510,7 @@ var _sfc_main$48 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$9, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$10, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -3556,8 +3556,8 @@ var readme_exports$124 = /* @__PURE__ */ __exportAll({
 	title: () => title$46
 });
 var _hoisted_1$47 = { class: "markdown-body" };
-var _hoisted_2$8 = { href: "https://de.wikipedia.org/wiki/Schrittmotor" };
-var _hoisted_3$8 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_2$9 = { href: "https://de.wikipedia.org/wiki/Schrittmotor" };
+var _hoisted_3$9 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
 var title$46 = "Motortreiber";
 var date$46 = "2018-10-01T15:07:22.000Z";
 var tags$47 = [
@@ -3686,12 +3686,12 @@ var _sfc_main$47 = {
 				_cache[25] || (_cache[25] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/\">Seeed Studio Wiki - Motortreiber</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
 				createBaseVNode("ul", null, [
 					_cache[17] || (_cache[17] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Gleichstrommaschine" }, "Gleichstrommotor - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$8, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$9, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("Schrittmotor")])),
 						abbrDescription: withCtx(() => _cache[12] || (_cache[12] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 						_: 1
 					}), _cache[13] || (_cache[13] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$8, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$9, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[14] || (_cache[14] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[15] || (_cache[15] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -4023,8 +4023,8 @@ var readme_exports$120 = /* @__PURE__ */ __exportAll({
 	title: () => title$42
 });
 var _hoisted_1$43 = { class: "markdown-body" };
-var _hoisted_2$7 = { href: "https://funduino.de/nr-19-i%C2%B2c-display" };
-var _hoisted_3$7 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_2$8 = { href: "https://funduino.de/nr-19-i%C2%B2c-display" };
+var _hoisted_3$8 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
 var _hoisted_4$7 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_5$3 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$42 = "LCD-Bildschirm";
@@ -4132,7 +4132,7 @@ var _sfc_main$43 = {
 					_: 1
 				}),
 				_cache[30] || (_cache[30] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.</p><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/\">- LCD Display</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2>", 4)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$7, [
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$8, [
 					_cache[14] || (_cache[14] = createTextVNode("Funduino - ")),
 					createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[12] || (_cache[12] = [createTextVNode("I2C")])),
@@ -4153,7 +4153,7 @@ var _sfc_main$43 = {
 					href: "#weiterf%C3%BChrende-hintergrundinformationen%3A"
 				}, "Weiterführende Hintergrundinformationen:")], -1)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$7, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$8, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[17] || (_cache[17] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -4842,8 +4842,8 @@ var readme_exports$112 = /* @__PURE__ */ __exportAll({
 	title: () => title$34
 });
 var _hoisted_1$35 = { class: "markdown-body" };
-var _hoisted_2$6 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$6 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$7 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$7 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$6 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$34 = "OLED-Bildschirm";
 var date$34 = "2018-10-01T15:01:02.000Z";
@@ -4919,7 +4919,7 @@ var _sfc_main$35 = {
 				}),
 				_cache[19] || (_cache[19] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/\">- OLED Display</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$6, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$7, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -4928,7 +4928,7 @@ var _sfc_main$35 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$6, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$7, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -5070,8 +5070,8 @@ var readme_exports$110 = /* @__PURE__ */ __exportAll({
 	title: () => title$32
 });
 var _hoisted_1$33 = { class: "markdown-body" };
-var _hoisted_2$5 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$5 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$6 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$6 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$5 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$32 = "Grove-Shield (Raspberry Pi)";
 var date$32 = "2018-10-01T15:03:37.000Z";
@@ -5129,7 +5129,7 @@ var _sfc_main$33 = {
 					_cache[10] || (_cache[10] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Einplatinencomputer" }, "Einplatinencomputer - Wikipedia Artikel")], -1)),
 					_cache[11] || (_cache[11] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
 					_cache[12] || (_cache[12] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$5, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$6, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -5138,7 +5138,7 @@ var _sfc_main$33 = {
 						])),
 						_: 1
 					}), _cache[3] || (_cache[3] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$5, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$6, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -5280,8 +5280,8 @@ var readme_exports$108 = /* @__PURE__ */ __exportAll({
 	title: () => title$30
 });
 var _hoisted_1$31 = { class: "markdown-body" };
-var _hoisted_2$4 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$4 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$5 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$5 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$4 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$30 = "Berührungssensor";
 var date$30 = "2018-10-02T07:02:32.000Z";
@@ -5334,7 +5334,7 @@ var _sfc_main$31 = {
 				}),
 				_cache[12] || (_cache[12] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Q_Touch_Sensor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Q_Touch_Sensor/\">- QTouch Berührungssensor</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$4, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$5, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -5343,7 +5343,7 @@ var _sfc_main$31 = {
 						])),
 						_: 1
 					}), _cache[3] || (_cache[3] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$4, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$5, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -5563,8 +5563,8 @@ var readme_exports$105 = /* @__PURE__ */ __exportAll({
 	title: () => title$27
 });
 var _hoisted_1$28 = { class: "markdown-body" };
-var _hoisted_2$3 = { href: "https://f-droid.org/packages/com.github.umer0586.droidpad/" };
-var _hoisted_3$3 = { href: "https://f-droid.org/en/packages/net.bluetoothviewer/" };
+var _hoisted_2$4 = { href: "https://f-droid.org/packages/com.github.umer0586.droidpad/" };
+var _hoisted_3$4 = { href: "https://f-droid.org/en/packages/net.bluetoothviewer/" };
 var _hoisted_4$3 = { href: "https://f-droid.org/en/packages/priv.wh201906.serialtest/" };
 var _hoisted_5$2 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$27 = "Bluetooth-Modul";
@@ -5695,7 +5695,7 @@ var _sfc_main$28 = {
 				_cache[62] || (_cache[62] = createStaticVNode("<h3 id=\"bluetooth-modul-und-smartphone-verbinden\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#bluetooth-modul-und-smartphone-verbinden\">Bluetooth-Modul und Smartphone verbinden</a></h3><ul><li>Bluetooth-Modul auf Werkszustand zurücksetzen (oder wie gewünscht konfigurieren)</li><li>Auf dem Smartphone in die Bluetooth-Einstellungen gehen und nach neuen Geräten suchen.</li><li>Nach einigen Sekunden sollte das Bluetooth-Modul als “HMSoft” auftauchen. (<code>HMSoft</code> ist der Standard Name)</li><li>“HMSoft” auswählen und PIN eingeben (Standard: 1234)</li><li>In vielen Fällen wird sich das Smartphone zwar koppeln aber keine Verbindung aufbauen können. Das ist normal.</li><li>Eine der empfohlenen Bluetooth-Apps öffnen (s. Links) und innerhalb der App mit HMSoft verbinden</li></ul><h4 id=\"bluetooth-apps\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#bluetooth-apps\">Bluetooth-Apps</a></h4><div class=\"markdown-alert markdown-alert-wichtig\"><p class=\"markdown-alert-title\">Wichtig</p><p>diese apps sind teilweise Werbe- oder <em>Daten-Sammelnd</em> finanziert! überlege dir gut welche app du wirklich installieren möchtest!</p></div>", 4)),
 				createBaseVNode("ul", null, [
 					createBaseVNode("li", null, [
-						createBaseVNode("a", _hoisted_2$3, [createVNode(_component_MDAbbr, null, {
+						createBaseVNode("a", _hoisted_2$4, [createVNode(_component_MDAbbr, null, {
 							default: withCtx(() => _cache[31] || (_cache[31] = [createTextVNode("F-Droid")])),
 							abbrDescription: withCtx(() => _cache[32] || (_cache[32] = [
 								createBaseVNode("h1", null, "F-Droid", -1),
@@ -5729,7 +5729,7 @@ var _sfc_main$28 = {
 							], -1))
 						])
 					]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$3, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$4, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[42] || (_cache[42] = [createTextVNode("F-Droid")])),
 						abbrDescription: withCtx(() => _cache[43] || (_cache[43] = [
 							createBaseVNode("h1", null, "F-Droid", -1),
@@ -6438,8 +6438,8 @@ var readme_exports$98 = /* @__PURE__ */ __exportAll({
 	title: () => title$20
 });
 var _hoisted_1$21 = { class: "markdown-body" };
-var _hoisted_2$2 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$2 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$3 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$3 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$2 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var _hoisted_5$1 = { href: "https://de.wikipedia.org/wiki/Internet_der_Dinge" };
 var title$20 = "WiFi-Modul";
@@ -6516,7 +6516,7 @@ var _sfc_main$21 = {
 				}),
 				_cache[30] || (_cache[30] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-UART_Wifi/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-UART_Wifi/\">- WiFi</a></li><li><a href=\"https://www.youtube.com/watch?v=5hg0lllDTLk\">Seeed Studio Youtube Kanal – Wirelessproducts comparison</a></li><li><a href=\"https://nurdspace.nl/ESP8266\">nl – Befehlsliste</a></li><li><a href=\"https://github.com/esp8266/esp8266-wiki/wiki\">GitHub – esp8266 Wiki</a></li><li><a href=\"https://www.esp8266.com/viewforum.php?f=25\">ESP8266 Community Forum</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.msxfaq.de/sonst/bastelbude/esp8266/esp8266-projekte.htm\">msxfaq - ESP8266 Beispiel Projekte</a></li><li><a href=\"https://github.com/allthingstalk/arduino-UART-client/blob/master/libraries/ATT_IOT_UART/examples/genuino101/led/led.ino\">GitHub – Demo Sketch</a></li><li><a href=\"https://www.instructables.com/id/How-to-Get-Started-With-ESP8285-Module-/\">Instructables – Getting Started with ESP8285</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$2, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$3, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -6525,7 +6525,7 @@ var _sfc_main$21 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$2, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$3, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -7051,8 +7051,8 @@ var readme_exports$92 = /* @__PURE__ */ __exportAll({
 	title: () => title$14
 });
 var _hoisted_1$15 = { class: "markdown-body" };
-var _hoisted_2$1 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
-var _hoisted_3$1 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
+var _hoisted_2$2 = { href: "https://de.wikipedia.org/wiki/I%C2%B2C" };
+var _hoisted_3$2 = { href: "https://de.wikipedia.org/wiki/Serial_Peripheral_Interface" };
 var _hoisted_4$1 = { href: "https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter" };
 var title$14 = "SD-Karten-Shield";
 var date$14 = "2018-10-01T15:19:28.000Z";
@@ -7123,7 +7123,7 @@ var _sfc_main$15 = {
 				_cache[19] || (_cache[19] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/SD_Card_shield_V4.0/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/SD_Card_shield_V4.0/\">- SD-Karten-Shield</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
 				createBaseVNode("ul", null, [
 					_cache[14] || (_cache[14] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/SD-Karte" }, "SD-Karte - Wikipedia Artikel")], -1)),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$1, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$2, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("I2C")])),
 						abbrDescription: withCtx(() => _cache[6] || (_cache[6] = [
 							createBaseVNode("h1", null, "I²C", -1),
@@ -7132,7 +7132,7 @@ var _sfc_main$15 = {
 						])),
 						_: 1
 					}), _cache[7] || (_cache[7] = createTextVNode(" - Wikipedia Artikel"))])]),
-					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$1, [createVNode(_component_MDAbbr, null, {
+					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$2, [createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("SPI")])),
 						abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
@@ -8112,6 +8112,14 @@ var readme_exports$81 = /* @__PURE__ */ __exportAll({
 	title: () => title$3
 });
 var _hoisted_1$4 = { class: "markdown-body" };
+var _hoisted_2$1 = {
+	id: "warum-braucht-es-einen--widerstand%3F",
+	tabindex: "-1"
+};
+var _hoisted_3$1 = {
+	class: "header-anchor",
+	href: "#warum-braucht-es-einen--widerstand%3F"
+};
 var title$3 = "Taster/Knopf";
 var date$3 = "2018-10-01T14:48:30.000Z";
 var tags$4 = [
@@ -8160,27 +8168,247 @@ var _sfc_main$4 = {
 			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$4, [
-				_cache[9] || (_cache[9] = createStaticVNode("<h1 id=\"taster%2Fknopf\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#taster%2Fknopf\">Taster/Knopf</a></h1><p><img src=\"/mks/parts/mks-generic-Taster/59_taster_knopf.avif\" alt=\"Taster/Knopf\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.</p><p>Diese Taster brauchen ein paar Kabel und einen Widerstand, damit sie benutzt werden können. Schneller geht es mit dem <a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a>, den man direkt per Grove-Kabel anschließen kann.</p><p><img src=\"/mks/parts/mks-generic-Taster/taster2jpg.avif\" alt=\"Taster/Knopf\"></p>", 6)),
+				_cache[129] || (_cache[129] = createStaticVNode("<h1 id=\"taster%2Fknopf\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#taster%2Fknopf\">Taster/Knopf</a></h1><p><img src=\"/mks/parts/mks-generic-Taster/59_taster_knopf.avif\" alt=\"Taster/Knopf\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.</p><p>Diese Taster brauchen ein paar Kabel, damit sie benutzt werden können. Einen externen Widerstand brauchst du nicht: Der Arduino hat dafür einen eingebauten (siehe unten). Schneller geht es mit dem <a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a>, den man direkt per Grove-Kabel anschließen kann.</p><p><img src=\"/mks/parts/mks-generic-Taster/taster2jpg.avif\" alt=\"Taster/Knopf\"></p>", 6)),
 				createBaseVNode("p", null, [createVNode(_component_YTEmbed, {
 					service: "youtube",
 					videoid: "ITsk6dPSsqA",
 					src: "https://www.youtube-nocookie.com/embed/ITsk6dPSsqA"
 				})]),
-				_cache[10] || (_cache[10] = createStaticVNode("<h2 id=\"aufbau\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#aufbau\">Aufbau</a></h2><p>Um diesen Taster zu nutzen, braucht es noch:</p><ul><li>Ein Breadboard</li><li>Zwei Jumperkabel (male/male)</li></ul><p>So bekommt man ihn zum Laufen:</p><ol><li>Stecke den Taster so auf das Breadboard:<br><img src=\"/mks/parts/mks-generic-Taster/taster-nah2.avif\" alt=\"Taster auf Breadboard Nah\"></li><li>Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins <code>GND</code> und <code>4</code> zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. <img src=\"/mks/parts/mks-generic-Taster/diagram.avif\" alt=\"Diagramm\"></li><li>Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt.</li><li>Öffne den <strong>Serial Monitor</strong> auf dem Laptop. Gehe dazu unter <code>Werkzeuge</code> oben im Menü und klicke auf <code>Serieller Monitor</code>. Dann wird unten sich ein Bereich öffnen, in dem mal sehen kann ob der Schalter erkannt wird.</li></ol><h3 id=\"schaltdiagramm-des-tasters\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#schaltdiagramm-des-tasters\">Schaltdiagramm des Tasters</a></h3><p><img src=\"/mks/parts/mks-generic-Taster/button-pins.avif\" alt=\"Anschlüsse des Tasters\"></p><p><img src=\"/mks/parts/mks-generic-Taster/schaltdiagramm.svg\" alt=\"Schaltdiagramm\"></p><p>Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom einfach durch den Taster hindurch ohne geschalten zu werden. Um etwas zu schalten gehen also nur diagonale Verbindungen (A &lt;-&gt; C oder B &lt;-&gt; D), oder U-Verbindungen (A &lt;-&gt; B und C &lt;-&gt; D).</p><h3 id=\"eigentlich-braucht-es-einen-widerstand\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#eigentlich-braucht-es-einen-widerstand\">Eigentlich braucht es einen Widerstand</a></h3><p>Wenn man den Taster drückt, wird ein Kreislauf geschlossen und Strom fließt durch das Kabel. Wenn der Strom ungebremst oder unverbraucht durch den Taster wieder in den Arduino fließt, kann es einen Kurzschluss geben und den Arduino beschädigen. Daher braucht es eigentlich einen Widerstand, welcher den Strom abbremst.</p>", 11)),
-				createBaseVNode("p", null, [
-					_cache[2] || (_cache[2] = createTextVNode("Der Arduino ist allerdings gut ausgerüstet und hat eingebaute Widerstände, welche man per Code aktivieren kann. Sobald man den digitalen ")),
+				_cache[130] || (_cache[130] = createStaticVNode("<h2 id=\"aufbau\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#aufbau\">Aufbau</a></h2><p>Um diesen Taster zu nutzen, braucht es noch:</p><ul><li>Ein Breadboard</li><li>Zwei Jumperkabel (male/male)</li></ul><p>So bekommt man ihn zum Laufen:</p><ol><li>Stecke den Taster so auf das Breadboard:<br><img src=\"/mks/parts/mks-generic-Taster/taster-nah2.avif\" alt=\"Taster auf Breadboard Nah\"></li><li>Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins <code>GND</code> und <code>4</code> zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. <img src=\"/mks/parts/mks-generic-Taster/diagram.avif\" alt=\"Diagramm\"></li><li>Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt.</li><li>Öffne den <strong>Serial Monitor</strong> auf dem Laptop. Gehe dazu unter <code>Werkzeuge</code> oben im Menü und klicke auf <code>Serieller Monitor</code>. Dann öffnet sich unten ein Bereich, in dem dir der Zustand des Tasters angezeigt wird.</li></ol><h3 id=\"schaltdiagramm-des-tasters\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#schaltdiagramm-des-tasters\">Schaltdiagramm des Tasters</a></h3><p><img src=\"/mks/parts/mks-generic-Taster/button-pins.avif\" alt=\"Anschlüsse des Tasters\"></p><p><img src=\"/mks/parts/mks-generic-Taster/schaltdiagramm.svg\" alt=\"Schaltdiagramm\"></p><p>Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom immer durch den Taster hindurch, auch wenn er nicht gedrückt ist. Um etwas zu schalten gehen also nur diagonale Verbindungen (A &lt;-&gt; C oder B &lt;-&gt; D), oder U-Verbindungen (A &lt;-&gt; B und C &lt;-&gt; D).</p>", 9)),
+				createBaseVNode("h3", _hoisted_2$1, [createBaseVNode("a", _hoisted_3$1, [
+					_cache[2] || (_cache[2] = createTextVNode("Warum braucht es einen ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("PullUp")])),
+						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+							createBaseVNode("h1", null, "PullUp", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("ein Hochohmiger - also sehr großer- Widerstand der einen Signal nach "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" zieht. mit "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" ist hier die Betriebsspannung also beim Arduino UNO 5V, beim RaspberryPi 3.3V gemeint. beim Arduino UNO sowie auch beim RPI ist dieser wiederstand so im Bereich 20kOhm bis 50kOhm.")
+							], -1),
+							createBaseVNode("p", null, "siehe auch:", -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", { href: "https://docs.arduino.cc/language-reference/de/variablen/constants/inputOutputPullup/" }, "Arduino Reference PullUp")]), createBaseVNode("li", null, [createBaseVNode("a", { href: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf#page=259&zoom=252,-72,819" }, [createTextVNode("ATmega328 Datasheet Seite 259 "), createBaseVNode("code", null, "28.2 DC Characteristics")])])], -1)
+						])),
 						_: 1
 					}),
-					_cache[3] || (_cache[3] = createTextVNode(" als ")),
-					_cache[4] || (_cache[4] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
-					_cache[5] || (_cache[5] = createTextVNode(" registriert (im Gegensatz zum normalen ")),
-					_cache[6] || (_cache[6] = createBaseVNode("code", null, "INPUT", -1)),
-					_cache[7] || (_cache[7] = createTextVNode("), wird ein Widerstand dazwischengeschalten und der Arduino abgesichert."))
+					_cache[3] || (_cache[3] = createTextVNode("-Widerstand?"))
+				])]),
+				createBaseVNode("p", null, [
+					_cache[8] || (_cache[8] = createTextVNode("Der Mikrocontroller kann nur erkennen, ob an einem ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[9] || (_cache[9] = createTextVNode()),
+					_cache[10] || (_cache[10] = createBaseVNode("code", null, "HIGH", -1)),
+					_cache[11] || (_cache[11] = createTextVNode(" oder ")),
+					_cache[12] || (_cache[12] = createBaseVNode("code", null, "LOW", -1)),
+					_cache[13] || (_cache[13] = createTextVNode(" anliegt: also ob der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[7] || (_cache[7] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[14] || (_cache[14] = createTextVNode(" mit ")),
+					_cache[15] || (_cache[15] = createBaseVNode("code", null, "5V", -1)),
+					_cache[16] || (_cache[16] = createTextVNode(" oder mit ")),
+					_cache[17] || (_cache[17] = createBaseVNode("code", null, "GND", -1)),
+					_cache[18] || (_cache[18] = createTextVNode()),
+					_cache[19] || (_cache[19] = createBaseVNode("em", null, "verbunden", -1)),
+					_cache[20] || (_cache[20] = createTextVNode(" ist."))
 				]),
-				_cache[11] || (_cache[11] = createBaseVNode("h2", {
+				createBaseVNode("p", null, [
+					_cache[27] || (_cache[27] = createTextVNode("Bei uns verbindet der Taster den ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[21] || (_cache[21] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[22] || (_cache[22] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[28] || (_cache[28] = createTextVNode(" mit ")),
+					_cache[29] || (_cache[29] = createBaseVNode("code", null, "GND", -1)),
+					_cache[30] || (_cache[30] = createTextVNode(", wenn man ihn drückt. Doch in welchem Zustand befindet sich der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[23] || (_cache[23] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[24] || (_cache[24] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[31] || (_cache[31] = createTextVNode(", wenn der Taster ")),
+					_cache[32] || (_cache[32] = createBaseVNode("strong", null, "nicht", -1)),
+					_cache[33] || (_cache[33] = createTextVNode(" gedrückt ist?")),
+					_cache[34] || (_cache[34] = createBaseVNode("br", null, null, -1)),
+					_cache[35] || (_cache[35] = createTextVNode(" Unklar bzw. undefiniert: Der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[25] || (_cache[25] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[26] || (_cache[26] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[36] || (_cache[36] = createTextVNode(" „schwebt\" und liest zufällige Werte (er fängt Störungen auf). Genau hier braucht es eine Lösung."))
+				]),
+				createBaseVNode("p", null, [
+					_cache[43] || (_cache[43] = createTextVNode("Wir verbinden den ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[37] || (_cache[37] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[38] || (_cache[38] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[44] || (_cache[44] = createTextVNode(" mit ")),
+					_cache[45] || (_cache[45] = createBaseVNode("code", null, "5V", -1)),
+					_cache[46] || (_cache[46] = createTextVNode(". Dann liegt der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[39] || (_cache[39] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[40] || (_cache[40] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[47] || (_cache[47] = createTextVNode(" an ")),
+					_cache[48] || (_cache[48] = createBaseVNode("code", null, "5V", -1)),
+					_cache[49] || (_cache[49] = createTextVNode(" (")),
+					_cache[50] || (_cache[50] = createBaseVNode("code", null, "HIGH", -1)),
+					_cache[51] || (_cache[51] = createTextVNode("), solange der Taster nicht gedrückt (offen) ist. Wenn du den Taster drückst, wird der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[41] || (_cache[41] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[42] || (_cache[42] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[52] || (_cache[52] = createTextVNode(" mit ")),
+					_cache[53] || (_cache[53] = createBaseVNode("code", null, "GND", -1)),
+					_cache[54] || (_cache[54] = createTextVNode(" verbunden (")),
+					_cache[55] || (_cache[55] = createBaseVNode("code", null, "LOW", -1)),
+					_cache[56] || (_cache[56] = createTextVNode(")."))
+				]),
+				_cache[131] || (_cache[131] = createBaseVNode("p", null, [
+					createTextVNode("Allerdings haben wir jetzt ein kleines Problem: Beim Drücken verbinden wir damit auch "),
+					createBaseVNode("code", null, "5V"),
+					createTextVNode(" direkt mit "),
+					createBaseVNode("code", null, "GND"),
+					createTextVNode(":")
+				], -1)),
+				_cache[132] || (_cache[132] = createBaseVNode("p", null, [createBaseVNode("img", {
+					src: "/mks/parts/mks-generic-Taster/schaltdiagramm-kurzschluss.svg",
+					alt: "Schaltdiagramm: Kurzschluss ohne Widerstand"
+				})], -1)),
+				_cache[133] || (_cache[133] = createBaseVNode("p", null, "Das ergibt einen Kurzschluss. Den wollen wir nicht haben.", -1)),
+				createBaseVNode("p", null, [
+					_cache[61] || (_cache[61] = createTextVNode("Deshalb schalten wir einen hohen Widerstand (z. B. 10 kΩ) zwischen ")),
+					_cache[62] || (_cache[62] = createBaseVNode("code", null, "5V", -1)),
+					_cache[63] || (_cache[63] = createTextVNode(" und ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[57] || (_cache[57] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[58] || (_cache[58] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[64] || (_cache[64] = createTextVNode(". Wenn wir nun den Taster drücken, fließt nur ein sehr kleiner Strom durch den Widerstand. Der ist so klein, dass es kein Kurzschluss ist. Ist der Taster nicht gedrückt, wird der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[59] || (_cache[59] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[60] || (_cache[60] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[65] || (_cache[65] = createTextVNode(" über den Widerstand nach ")),
+					_cache[66] || (_cache[66] = createBaseVNode("code", null, "5V", -1)),
+					_cache[67] || (_cache[67] = createTextVNode()),
+					_cache[68] || (_cache[68] = createBaseVNode("em", null, "gezogen", -1)),
+					_cache[69] || (_cache[69] = createTextVNode(". ")),
+					_cache[70] || (_cache[70] = createBaseVNode("code", null, "5V", -1)),
+					_cache[71] || (_cache[71] = createTextVNode(" nennt man auch ")),
+					_cache[72] || (_cache[72] = createBaseVNode("code", null, "HIGH", -1)),
+					_cache[73] || (_cache[73] = createTextVNode(" oder „oben\". Deshalb heißt dieser Widerstand ")),
+					_cache[74] || (_cache[74] = createBaseVNode("strong", null, "Pull-up", -1)),
+					_cache[75] || (_cache[75] = createTextVNode(" (")),
+					_cache[76] || (_cache[76] = createBaseVNode("em", null, "hoch-ziehen", -1)),
+					_cache[77] || (_cache[77] = createTextVNode(")."))
+				]),
+				_cache[134] || (_cache[134] = createBaseVNode("p", null, "Zum Verstehen zeichnen wir den Widerstand hier extern ein. Im echten Aufbau übernimmt ihn der Arduino (siehe unten).", -1)),
+				_cache[135] || (_cache[135] = createBaseVNode("p", null, [createBaseVNode("img", {
+					src: "/mks/parts/mks-generic-Taster/schaltdiagramm-pullup.svg",
+					alt: "Schaltdiagramm mit externem Pull-up-Widerstand"
+				})], -1)),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [
+					_cache[80] || (_cache[80] = createTextVNode("Taster ")),
+					_cache[81] || (_cache[81] = createBaseVNode("strong", null, "offen", -1)),
+					_cache[82] || (_cache[82] = createTextVNode(": Es fließt kein Strom, der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[78] || (_cache[78] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[79] || (_cache[79] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[83] || (_cache[83] = createTextVNode(" wird über den Widerstand nach ")),
+					_cache[84] || (_cache[84] = createBaseVNode("code", null, "5V", -1)),
+					_cache[85] || (_cache[85] = createTextVNode(" gezogen → ")),
+					_cache[86] || (_cache[86] = createBaseVNode("code", null, "HIGH", -1)),
+					_cache[87] || (_cache[87] = createTextVNode("."))
+				]), createBaseVNode("li", null, [
+					_cache[90] || (_cache[90] = createTextVNode("Taster ")),
+					_cache[91] || (_cache[91] = createBaseVNode("strong", null, "gedrückt", -1)),
+					_cache[92] || (_cache[92] = createTextVNode(": Der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[88] || (_cache[88] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[89] || (_cache[89] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[93] || (_cache[93] = createTextVNode(" ist direkt mit ")),
+					_cache[94] || (_cache[94] = createBaseVNode("code", null, "GND", -1)),
+					_cache[95] || (_cache[95] = createTextVNode(" verbunden → ")),
+					_cache[96] || (_cache[96] = createBaseVNode("code", null, "LOW", -1)),
+					_cache[97] || (_cache[97] = createTextVNode(". Durch den Widerstand fließt nur ein kleiner Strom nach ")),
+					_cache[98] || (_cache[98] = createBaseVNode("code", null, "GND", -1)),
+					_cache[99] || (_cache[99] = createTextVNode("."))
+				])]),
+				createBaseVNode("p", null, [
+					_cache[104] || (_cache[104] = createTextVNode("Da diese Funktion sehr oft gebraucht wird, hat der Mikrocontroller genau so einen ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[100] || (_cache[100] = [createTextVNode("PullUp")])),
+						abbrDescription: withCtx(() => _cache[101] || (_cache[101] = [
+							createBaseVNode("h1", null, "PullUp", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("ein Hochohmiger - also sehr großer- Widerstand der einen Signal nach "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" zieht. mit "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" ist hier die Betriebsspannung also beim Arduino UNO 5V, beim RaspberryPi 3.3V gemeint. beim Arduino UNO sowie auch beim RPI ist dieser wiederstand so im Bereich 20kOhm bis 50kOhm.")
+							], -1),
+							createBaseVNode("p", null, "siehe auch:", -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", { href: "https://docs.arduino.cc/language-reference/de/variablen/constants/inputOutputPullup/" }, "Arduino Reference PullUp")]), createBaseVNode("li", null, [createBaseVNode("a", { href: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf#page=259&zoom=252,-72,819" }, [createTextVNode("ATmega328 Datasheet Seite 259 "), createBaseVNode("code", null, "28.2 DC Characteristics")])])], -1)
+						])),
+						_: 1
+					}),
+					_cache[105] || (_cache[105] = createTextVNode(" schon eingebaut. Diesen kann man per Code ")),
+					_cache[106] || (_cache[106] = createBaseVNode("em", null, "an- und ausschalten", -1)),
+					_cache[107] || (_cache[107] = createTextVNode(": Sobald man den digitalen ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[102] || (_cache[102] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[103] || (_cache[103] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[108] || (_cache[108] = createTextVNode(" in den Modus ")),
+					_cache[109] || (_cache[109] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
+					_cache[110] || (_cache[110] = createTextVNode(" schaltet (im Gegensatz zum normalen ")),
+					_cache[111] || (_cache[111] = createBaseVNode("code", null, "INPUT", -1)),
+					_cache[112] || (_cache[112] = createTextVNode("), wird dieser interne Widerstand (typisch ca. 20–50 kΩ) eingeschaltet."))
+				]),
+				createBaseVNode("p", null, [
+					_cache[115] || (_cache[115] = createBaseVNode("strong", null, "Achtung, die Logik ist umgedreht:", -1)),
+					_cache[116] || (_cache[116] = createTextVNode(" Mit ")),
+					_cache[117] || (_cache[117] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
+					_cache[118] || (_cache[118] = createTextVNode(" liest der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[113] || (_cache[113] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[114] || (_cache[114] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[119] || (_cache[119] = createTextVNode()),
+					_cache[120] || (_cache[120] = createBaseVNode("code", null, "LOW", -1)),
+					_cache[121] || (_cache[121] = createTextVNode(", wenn der Taster ")),
+					_cache[122] || (_cache[122] = createBaseVNode("strong", null, "gedrückt", -1)),
+					_cache[123] || (_cache[123] = createTextVNode(" ist, und ")),
+					_cache[124] || (_cache[124] = createBaseVNode("code", null, "HIGH", -1)),
+					_cache[125] || (_cache[125] = createTextVNode(", wenn er ")),
+					_cache[126] || (_cache[126] = createBaseVNode("strong", null, "nicht gedrückt", -1)),
+					_cache[127] || (_cache[127] = createTextVNode(" ist."))
+				]),
+				_cache[136] || (_cache[136] = createBaseVNode("p", null, [createTextVNode("Siehe auch die "), createBaseVNode("a", { href: "https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/" }, "Arduino Reference - pinMode")], -1)),
+				_cache[137] || (_cache[137] = createBaseVNode("h2", {
 					id: "beispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -8191,10 +8419,10 @@ var _sfc_main$4 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-generic-Taster/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Taster_if_else\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"files\": { \"Taster_if_else.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else/Taster_if_else.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"file_name\": \"Taster_if_else.ino\", \"name\": \"Taster_if_else.\", \"file_ext\": \"ino\", \"content\": \"// Der digitale Pin des Schalters\\nconst int pinTaster = 4;\\n\\n// Eine Variable um den Zustand des Tasters zu merken\\nint zustandTaster = 0;\\n\\nvoid setup() {\\n    // Wir sagen dem Arduino, dass der Schalter ein Input ist\\n    pinMode(pinTaster, INPUT_PULLUP);\\n\\n    // Starte die serielle Verbindung\\n    Serial.begin(9600);\\n}\\n\\nvoid loop(){\\n\\n  // Wir lesen den Schalterzustand aus und speichern ihn ab\\n  zustandTaster = digitalRead(pinTaster);\\n\\n  // WENN der Schalter angeschalten ist, dann ...\\n  if (zustandTaster == LOW) {\\n      // Und wir schreiben es in die Console\\n      Serial.println(\\\"Taster an!\\\");\\n  } else {\\n      // wenn nicht,\\n      // dann schreiben wir es auch in die Konsole\\n      Serial.println(\\\"Taster aus!\\\");\\n  }\\n\\n  // Warte eine halbe Sekunde\\n  delay(500);\\n}\" } } }, \"Taster_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"files\": { \"Taster_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/Taster_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"Taster_minimal.ino\", \"name\": \"Taster_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Taster abzufragen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nconst int tasterPin = 4;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Taster_minimal.ino\\\");\\n\\n    pinMode(tasterPin, INPUT_PULLUP);\\n}\\n\\nvoid loop() {\\n    Serial.println(digitalRead(tasterPin));\\n    delay(500);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Taster\\n\\n- Schließe den Taster an den Arduino an\\n    - ein Pin mit Masse / GND (0V) verbinden\\n    - den anderen Taster-Pin an den Pin D4 des Arduino\\n- lade den Beispiel-Code auf den Arduino\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit des Seriellen Monitor auf 115200\\n- dieser Zeigt nun mit \\n    - 0 das der Taster gedrückt ist (der Pin wird auf Masse = LOW = 0 _gezogen_)\\n    - 1 das der Taster *offen* ist (der Pin wird mit dem internen PullUp auf die Betriebsspannung 5V _gezogen_)\\n\\n## Aufgabe\\nfinde einen Booleschen Operator in der Arduino Hilfe um den gelesenen Wert zu Invertieren.\\ndadurch wird die Anzeige im Serial Monitor für uns *Logischer*: \\n- `0` ist *aus* \\n- `1` ist Taster gedrückt\\n\\n- [Tipp: Arduino Reference](https://docs.arduino.cc/language-reference/de/#struktur)\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[128] || (_cache[128] = [createTextVNode("{ \"Taster_if_else\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"files\": { \"Taster_if_else.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else/Taster_if_else.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"file_name\": \"Taster_if_else.ino\", \"name\": \"Taster_if_else.\", \"file_ext\": \"ino\", \"content\": \"// Der digitale Pin des Schalters\\nconst int pinTaster = 4;\\n\\n// Eine Variable um den Zustand des Tasters zu merken\\nint zustandTaster = 0;\\n\\nvoid setup() {\\n    // Wir sagen dem Arduino, dass der Schalter ein Input ist\\n    pinMode(pinTaster, INPUT_PULLUP);\\n\\n    // Starte die serielle Verbindung\\n    Serial.begin(9600);\\n}\\n\\nvoid loop(){\\n\\n  // Wir lesen den Schalterzustand aus und speichern ihn ab\\n  zustandTaster = digitalRead(pinTaster);\\n\\n  // WENN der Schalter angeschalten ist, dann ...\\n  if (zustandTaster == LOW) {\\n      // Und wir schreiben es in die Console\\n      Serial.println(\\\"Taster an!\\\");\\n  } else {\\n      // wenn nicht,\\n      // dann schreiben wir es auch in die Konsole\\n      Serial.println(\\\"Taster aus!\\\");\\n  }\\n\\n  // Warte eine halbe Sekunde\\n  delay(500);\\n}\" } } }, \"Taster_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"files\": { \"Taster_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/Taster_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"Taster_minimal.ino\", \"name\": \"Taster_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Taster abzufragen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nconst int tasterPin = 4;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Taster_minimal.ino\\\");\\n\\n    pinMode(tasterPin, INPUT_PULLUP);\\n}\\n\\nvoid loop() {\\n    Serial.println(digitalRead(tasterPin));\\n    delay(500);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Taster\\n\\n- Schließe den Taster an den Arduino an\\n    - ein Pin mit Masse / GND (0V) verbinden\\n    - den anderen Taster-Pin an den Pin D4 des Arduino\\n- lade den Beispiel-Code auf den Arduino\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit des Seriellen Monitor auf 115200\\n- dieser Zeigt nun mit \\n    - 0 das der Taster gedrückt ist (der Pin wird auf Masse = LOW = 0 _gezogen_)\\n    - 1 das der Taster *offen* ist (der Pin wird mit dem internen PullUp auf die Betriebsspannung 5V _gezogen_)\\n\\n## Aufgabe\\nfinde einen Booleschen Operator in der Arduino Hilfe um den gelesenen Wert zu Invertieren.\\ndadurch wird die Anzeige im Serial Monitor für uns *Logischer*: \\n- `0` ist *aus* \\n- `1` ist Taster gedrückt\\n\\n- [Tipp: Arduino Reference](https://docs.arduino.cc/language-reference/de/#struktur)\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[12] || (_cache[12] = createStaticVNode("<h2 id=\"weitere-informationen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weitere-informationen\">Weitere Informationen</a></h2><ul><li><a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a></li><li><a href=\"https://www.adafruit.com/product/1010\">Adafruit Button-Sortiment</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-5-taster-am-arduino\">Funduino - Taster Tutorial</a></li></ul><h2 id=\"hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#hintergrundinformationen%3A\">Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Steckplatine\">Steckplatine (Breadboard) - Wikipedia Artikel</a></li></ul>", 6))
+				_cache[138] || (_cache[138] = createStaticVNode("<h2 id=\"weitere-informationen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weitere-informationen\">Weitere Informationen</a></h2><ul><li><a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a></li><li><a href=\"https://www.adafruit.com/product/1010\">Adafruit Button-Sortiment</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-5-taster-am-arduino\">Funduino - Taster Tutorial</a></li></ul><h2 id=\"hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#hintergrundinformationen%3A\">Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Steckplatine\">Steckplatine (Breadboard) - Wikipedia Artikel</a></li></ul>", 6))
 			]);
 		};
 	}
@@ -8961,7 +9189,7 @@ var readme_default$4 = "---\ntitle: 'RFID-Transponder'\ndate: \"2018-10-01T14:41
 //#endregion
 //#region public/mks/parts/mks-generic-Taster/readme.md?raw
 var readme_exports$4 = /* @__PURE__ */ __exportAll({ default: () => readme_default$3 });
-var readme_default$3 = "---\ntitle: 'Taster/Knopf'\ndate: '2018-10-01T14:48:30.000Z'\ntags:\n    - 'input'\n    - 'sensor'\n    - 'button'\n    - 'momentary'\ncoverImage: '59_taster_knopf.avif'\nmaterial_number: '59'\nmaterial_type: 'input'\nmanufacture: 'Generic'\nrepo_name: 'generic-Taster'\nrepo_prefix: 'mks'\nrepo_manufacture: 'generic'\nrepo_part: 'Taster'\nclone_url: 'https://github.com/Make-Your-School/mks-generic-Taster.git'\nembedded_example_file: 'examples/Taster_minimal/Taster_minimal.ino'\nstatus: 'active'\ndifficulty: 'advanced'\n---\n\n# Taster/Knopf\n\n![Taster/Knopf](./59_taster_knopf.avif)\n\n## Beschreibung\n\nTaster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.\n\nDiese Taster brauchen ein paar Kabel und einen Widerstand, damit sie benutzt werden können. Schneller geht es mit dem [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button), den man direkt per Grove-Kabel anschließen kann.\n\n![Taster/Knopf](./taster2jpg.avif)\n\n@[youtube](https://www.youtube.com/watch?v=ITsk6dPSsqA)\n\n## Aufbau \n\nUm diesen Taster zu nutzen, braucht es noch:\n- Ein Breadboard\n- Zwei Jumperkabel (male/male)\n\nSo bekommt man ihn zum Laufen: \n\n1. Stecke den Taster so auf das Breadboard:  \n![Taster auf Breadboard Nah](./taster-nah2.avif)\n1. Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins `GND` und `4` zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. \n![Diagramm](./diagram.avif)\n1. Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt. \n1. Öffne den **Serial Monitor** auf dem Laptop. Gehe dazu unter `Werkzeuge` oben im Menü und klicke auf `Serieller Monitor`. Dann wird unten sich ein Bereich öffnen, in dem mal sehen kann ob der Schalter erkannt wird.\n\n\n### Schaltdiagramm des Tasters\n\n![Anschlüsse des Tasters](./button-pins.avif)\n\n![Schaltdiagramm](./schaltdiagramm.svg)\n\nDer Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom einfach durch den Taster hindurch ohne geschalten zu werden. Um etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).\n\n### Eigentlich braucht es einen Widerstand\n\nWenn man den Taster drückt, wird ein Kreislauf geschlossen und Strom fließt durch das Kabel. Wenn der Strom ungebremst oder unverbraucht durch den Taster wieder in den Arduino fließt, kann es einen Kurzschluss geben und den Arduino beschädigen. Daher braucht es eigentlich einen Widerstand, welcher den Strom abbremst. \n\nDer Arduino ist allerdings gut ausgerüstet und hat eingebaute Widerstände, welche man per Code aktivieren kann. Sobald man den digitalen Pin als `INPUT_PULLUP` registriert (im Gegensatz zum normalen `INPUT`), wird ein Widerstand dazwischengeschalten und der Arduino abgesichert.\n\n## Beispiele\n\n!!!show-examples:./examples/\n\n<!-- infolist -->\n\n## Weitere Informationen\n\n- [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button)\n- [Adafruit Button-Sortiment](https://www.adafruit.com/product/1010)\n\n## Projektbeispiele:\n\n- [Funduino - Taster Tutorial](https://funduino.de/nr-5-taster-am-arduino)\n\n## Hintergrundinformationen:\n\n- [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)\n- [Steckplatine (Breadboard) - Wikipedia Artikel](https://de.wikipedia.org/wiki/Steckplatine)\n";
+var readme_default$3 = "---\ntitle: 'Taster/Knopf'\ndate: '2018-10-01T14:48:30.000Z'\ntags:\n    - 'input'\n    - 'sensor'\n    - 'button'\n    - 'momentary'\ncoverImage: '59_taster_knopf.avif'\nmaterial_number: '59'\nmaterial_type: 'input'\nmanufacture: 'Generic'\nrepo_name: 'generic-Taster'\nrepo_prefix: 'mks'\nrepo_manufacture: 'generic'\nrepo_part: 'Taster'\nclone_url: 'https://github.com/Make-Your-School/mks-generic-Taster.git'\nembedded_example_file: 'examples/Taster_minimal/Taster_minimal.ino'\nstatus: 'active'\ndifficulty: 'advanced'\n---\n\n# Taster/Knopf\n\n![Taster/Knopf](./59_taster_knopf.avif)\n\n## Beschreibung\n\nTaster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.\n\nDiese Taster brauchen ein paar Kabel, damit sie benutzt werden können. Einen externen Widerstand brauchst du nicht: Der Arduino hat dafür einen eingebauten (siehe unten). Schneller geht es mit dem [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button), den man direkt per Grove-Kabel anschließen kann.\n\n![Taster/Knopf](./taster2jpg.avif)\n\n@[youtube](https://www.youtube.com/watch?v=ITsk6dPSsqA)\n\n## Aufbau\n\nUm diesen Taster zu nutzen, braucht es noch:\n\n- Ein Breadboard\n- Zwei Jumperkabel (male/male)\n\nSo bekommt man ihn zum Laufen:\n\n1. Stecke den Taster so auf das Breadboard:  \n   ![Taster auf Breadboard Nah](./taster-nah2.avif)\n1. Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins `GND` und `4` zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten.\n   ![Diagramm](./diagram.avif)\n1. Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt.\n1. Öffne den **Serial Monitor** auf dem Laptop. Gehe dazu unter `Werkzeuge` oben im Menü und klicke auf `Serieller Monitor`. Dann öffnet sich unten ein Bereich, in dem dir der Zustand des Tasters angezeigt wird.\n\n### Schaltdiagramm des Tasters\n\n![Anschlüsse des Tasters](./button-pins.avif)\n\n![Schaltdiagramm](./schaltdiagramm.svg)\n\nDer Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom immer durch den Taster hindurch, auch wenn er nicht gedrückt ist.\nUm etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).\n\n### Warum braucht es einen PullUp-Widerstand?\n\nDer Mikrocontroller kann nur erkennen, ob an einem Pin `HIGH` oder `LOW` anliegt: also ob der Pin mit `5V` oder mit `GND` _verbunden_ ist.\n\nBei uns verbindet der Taster den Pin mit `GND`, wenn man ihn drückt.\nDoch in welchem Zustand befindet sich der Pin, wenn der Taster **nicht** gedrückt ist?  \nUnklar bzw. undefiniert: Der Pin „schwebt\" und liest zufällige Werte (er fängt Störungen auf). Genau hier braucht es eine Lösung.\n\nWir verbinden den Pin mit `5V`.\nDann liegt der Pin an `5V` (`HIGH`), solange der Taster nicht gedrückt (offen) ist.\nWenn du den Taster drückst, wird der Pin mit `GND` verbunden (`LOW`).\n\nAllerdings haben wir jetzt ein kleines Problem: Beim Drücken verbinden wir damit auch `5V` direkt mit `GND`:\n\n![Schaltdiagramm: Kurzschluss ohne Widerstand](./schaltdiagramm-kurzschluss.svg)\n\nDas ergibt einen Kurzschluss. Den wollen wir nicht haben.\n\nDeshalb schalten wir einen hohen Widerstand (z. B. 10 kΩ) zwischen `5V` und Pin.\nWenn wir nun den Taster drücken, fließt nur ein sehr kleiner Strom durch den Widerstand. Der ist so klein, dass es kein Kurzschluss ist.\nIst der Taster nicht gedrückt, wird der Pin über den Widerstand nach `5V` _gezogen_. `5V` nennt man auch `HIGH` oder „oben\". Deshalb heißt dieser Widerstand **Pull-up** (_hoch-ziehen_).\n\nZum Verstehen zeichnen wir den Widerstand hier extern ein. Im echten Aufbau übernimmt ihn der Arduino (siehe unten).\n\n![Schaltdiagramm mit externem Pull-up-Widerstand](./schaltdiagramm-pullup.svg)\n\n- Taster **offen**: Es fließt kein Strom, der Pin wird über den Widerstand nach `5V` gezogen → `HIGH`.\n- Taster **gedrückt**: Der Pin ist direkt mit `GND` verbunden → `LOW`. Durch den Widerstand fließt nur ein kleiner Strom nach `GND`.\n\nDa diese Funktion sehr oft gebraucht wird, hat der Mikrocontroller genau so einen PullUp schon eingebaut. Diesen kann man per Code _an- und ausschalten_:\nSobald man den digitalen Pin in den Modus `INPUT_PULLUP` schaltet (im Gegensatz zum normalen `INPUT`), wird dieser interne Widerstand (typisch ca. 20–50 kΩ) eingeschaltet.\n\n**Achtung, die Logik ist umgedreht:** Mit `INPUT_PULLUP` liest der Pin `LOW`, wenn der Taster **gedrückt** ist, und `HIGH`, wenn er **nicht gedrückt** ist.\n\nSiehe auch die [Arduino Reference - pinMode](https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/)\n\n## Beispiele\n\n!!!show-examples:./examples/\n\n<!-- infolist -->\n\n## Weitere Informationen\n\n- [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button)\n- [Adafruit Button-Sortiment](https://www.adafruit.com/product/1010)\n\n## Projektbeispiele:\n\n- [Funduino - Taster Tutorial](https://funduino.de/nr-5-taster-am-arduino)\n\n## Hintergrundinformationen:\n\n- [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)\n- [Steckplatine (Breadboard) - Wikipedia Artikel](https://de.wikipedia.org/wiki/Steckplatine)\n";
 //#endregion
 //#region public/mks/parts/mks-generic-mico_linear_servo/readme.md?raw
 var readme_exports$3 = /* @__PURE__ */ __exportAll({ default: () => readme_default$2 });

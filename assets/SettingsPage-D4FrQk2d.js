@@ -3,7 +3,7 @@ import { o as createComponent } from "./render-IMHpzE6H.js";
 import { t as QIcon_default } from "./QIcon-BCP9KNZN.js";
 import { n as useCheckboxEmits, r as useCheckboxProps, t as useCheckbox } from "./use-checkbox-BUGpjq5i.js";
 import { t as QPage_default } from "./QPage-DIp43ivT.js";
-import { t as useMDContentStore } from "./mdContent-D6sqX_Np.js";
+import { t as useMDContentStore } from "./mdContent-D-GM6ZUJ.js";
 import { t as QSelect_default } from "./QSelect-BywjsR52.js";
 //#region node_modules/quasar/src/components/toggle/QToggle.js
 var QToggle_default = createComponent({
