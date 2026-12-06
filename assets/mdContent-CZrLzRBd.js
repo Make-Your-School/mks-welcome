@@ -2,7 +2,7 @@ import { n as __exportAll } from "./chunk-f7LOQL_L.js";
 import { L as resolveComponent, N as openBlock, U as withCtx, g as createVNode, h as createTextVNode, m as createStaticVNode, p as createElementBlock, u as createBaseVNode } from "./vue.esm-bundler-DaQ8M3zo.js";
 import { n as defineStore } from "./pinia-BW8ImTCj.js";
 import { n as importSingleFile, t as about_default } from "./about-CZkPVGQQ.js";
-import { n as readme_exports$164 } from "./readme-DQHcwzGV.js";
+import { n as readme_exports$164 } from "./readme-BOoCS8ke.js";
 //#region public/mks/tags/Entfernung/readme.md
 var readme_exports$163 = /* @__PURE__ */ __exportAll({
 	default: () => _sfc_main$81,
@@ -2943,17 +2943,43 @@ var _sfc_main$53 = {
 			"difficulty": "recommend"
 		} });
 		return (_ctx, _cache) => {
+			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$53, [
-				_cache[1] || (_cache[1] = createStaticVNode("<h1 id=\"elektromagnet\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#elektromagnet\">Elektromagnet</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/49_elektromagnet.avif\" alt=\"Elektromagnet\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Beim Elektromagneten handelt es sich um einen Magneten, der über eine angelegte Spannung aktiviert oder deaktiviert werden kann. Das Funktionsprinzip beruht auf der physikalischen Eigenschaft einer stromdurchflossenen Spule, die ein Magnetfeld um sich herum aufbaut. Da Spulen und Elektromagnete Ströme induzieren, die der angelegten Spannung entgegen gerichtet sind, dürfen Mikrocontroller nicht direkt an den Elektromagneten angeschlossen werden. Dieser könnte sonst beschädigt werden. Das hier vorliegende Board beinhaltet alle wichtigen Schutzschaltungen, sodass ein Arduino oder Raspberry Pi direkt oder mithilfe des Grove Shields angeschlossen werden können. Mit einem einfachen digitalen HIGH-Signal wird der Magnet angeschaltet. Der Elektromagnet kann hierbei ein Gewicht von ca. 1 kg tragen.</p><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.</p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 6)),
+				_cache[5] || (_cache[5] = createStaticVNode("<h1 id=\"elektromagnet\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#elektromagnet\">Elektromagnet</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/49_elektromagnet.avif\" alt=\"Elektromagnet\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2>", 3)),
+				createBaseVNode("p", null, [
+					_cache[2] || (_cache[2] = createTextVNode("Beim Elektromagneten handelt es sich um einen Magneten, der über eine angelegte Spannung aktiviert oder deaktiviert werden kann. Das Funktionsprinzip beruht auf der physikalischen Eigenschaft einer stromdurchflossenen Spule, die ein Magnetfeld um sich herum aufbaut. Da Spulen und Elektromagnete Ströme induzieren, die der angelegten Spannung entgegen gerichtet sind, dürfen Mikrocontroller nicht direkt an den Elektromagneten angeschlossen werden. Dieser könnte sonst beschädigt werden. Das hier vorliegende Board beinhaltet alle wichtigen Schutzschaltungen, sodass ein Arduino oder Raspberry Pi direkt oder mithilfe des Grove Shields angeschlossen werden können. Mit einem einfachen digitalen ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("HIGH")])),
+						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[3] || (_cache[3] = createTextVNode("-Signal wird der Magnet angeschaltet. Der Elektromagnet kann hierbei ein Gewicht von ca. 1 kg tragen."))
+				]),
+				_cache[6] || (_cache[6] = createBaseVNode("p", null, "Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.", -1)),
+				_cache[7] || (_cache[7] = createBaseVNode("h2", {
+					id: "beispiele",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#beispiele"
+				}, "Beispiele")], -1)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("{ \"Grove_Electromagnet_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electromagnet/tree/main/examples/Grove_Electromagnet_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/\", \"files\": { \"Grove_Electromagnet_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electromagnet/tree/main/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/\", \"file_name\": \"Grove_Electromagnet_minimal.ino\", \"name\": \"Grove_Electromagnet_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\n/*\\n  Turns on an Electromagnet on for one second, then off for one second, repeatedly.\\n*/\\n\\nint Electromagnet = 2;\\nint LED = 13;\\n\\n// the setup routine runs once when you press reset:\\nvoid setup() {\\n    // initialize the digital pin as an output.\\n    pinMode(Electromagnet, OUTPUT);\\n    pinMode(LED, OUTPUT);\\n}\\n\\n// the loop routine runs over and over again forever:\\nvoid loop() {\\n    digitalWrite(Electromagnet, HIGH);  // turn the Electromagnet on (HIGH is the voltage level)\\n    digitalWrite(LED, HIGH);            // turn the LED on (HIGH is the voltage level)\\n    delay(1000);                        // wait for a second\\n    digitalWrite(Electromagnet, LOW);   // turn the Electromagnet off by making the voltage LOW\\n    digitalWrite(LED, LOW);             // turn the LED off by making the voltage LOW\\n    delay(1000);                        // wait for a second\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("{ \"Grove_Electromagnet_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electromagnet/tree/main/examples/Grove_Electromagnet_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/\", \"files\": { \"Grove_Electromagnet_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electromagnet/tree/main/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/Grove_Electromagnet_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electromagnet/examples/Grove_Electromagnet_minimal/\", \"file_name\": \"Grove_Electromagnet_minimal.ino\", \"name\": \"Grove_Electromagnet_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\n/*\\n  Turns on an Electromagnet on for one second, then off for one second, repeatedly.\\n*/\\n\\nint Electromagnet = 2;\\nint LED = 13;\\n\\n// the setup routine runs once when you press reset:\\nvoid setup() {\\n    // initialize the digital pin as an output.\\n    pinMode(Electromagnet, OUTPUT);\\n    pinMode(LED, OUTPUT);\\n}\\n\\n// the loop routine runs over and over again forever:\\nvoid loop() {\\n    digitalWrite(Electromagnet, HIGH);  // turn the Electromagnet on (HIGH is the voltage level)\\n    digitalWrite(LED, HIGH);            // turn the LED on (HIGH is the voltage level)\\n    delay(1000);                        // wait for a second\\n    digitalWrite(Electromagnet, LOW);   // turn the Electromagnet off by making the voltage LOW\\n    digitalWrite(LED, LOW);             // turn the LED off by making the voltage LOW\\n    delay(1000);                        // wait for a second\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[2] || (_cache[2] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Electromagnet/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Electromagnet/\">- Elektromagnet</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/49-Elektromagnet\">GitHub-Repository: Elektromagnet</a></li></ul>", 4))
+				_cache[8] || (_cache[8] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Electromagnet/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Electromagnet/\">- Elektromagnet</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/49-Elektromagnet\">GitHub-Repository: Elektromagnet</a></li></ul>", 4))
 			]);
 		};
 	}
@@ -5428,17 +5454,44 @@ var _sfc_main$30 = {
 			"difficulty": "recommend"
 		} });
 		return (_ctx, _cache) => {
+			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$30, [
-				_cache[1] || (_cache[1] = createStaticVNode("<h1 id=\"relaiskarte\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#relaiskarte\">Relaiskarte</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Relay/48_relaiskarte.avif\" alt=\"Relaiskarte\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Eine Relaiskarte ist eine Platine, die es einem Mikrocontroller ermöglicht, ein Relais anzusteuern, was im Allgemeinen nicht ohne weitere Komponenten möglich ist. Ein Relais wird zum Schalten von elektronischen Komponenten eingesetzt. Es funktioniert dabei ähnlich wie ein Handschalter, nur, dass ein Elektromagnet die benötigte Stellkraft des Schaltens zur Verfügung stellt. Da ein direkt an einen Mikrocontroller angeschlossener Elektromagnet den Controller zerstören kann, besitzt die Relaiskarte alle notwendigen Schutz- und Wandlungskomponenten. So können auch Geräte mit hoher Leistung oder höheren Spannungen mit einem Mikrocontroller geschaltet werden. Die Relaiskarte lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Mit einem einfachen digitalen HIGH-Signal wird das Relais geschaltet und damit ein Schaltkreis geschlossen.</p><p>Die Relaiskarte kann zum Beispiel zum automatischen Anschalten einer Kaffeemaschine eingesetzt werden.</p><p>Alle weiteren Hintergrundinformationen, sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.</p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 7)),
+				_cache[5] || (_cache[5] = createStaticVNode("<h1 id=\"relaiskarte\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#relaiskarte\">Relaiskarte</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Relay/48_relaiskarte.avif\" alt=\"Relaiskarte\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2>", 3)),
+				createBaseVNode("p", null, [
+					_cache[2] || (_cache[2] = createTextVNode("Eine Relaiskarte ist eine Platine, die es einem Mikrocontroller ermöglicht, ein Relais anzusteuern, was im Allgemeinen nicht ohne weitere Komponenten möglich ist. Ein Relais wird zum Schalten von elektronischen Komponenten eingesetzt. Es funktioniert dabei ähnlich wie ein Handschalter, nur, dass ein Elektromagnet die benötigte Stellkraft des Schaltens zur Verfügung stellt. Da ein direkt an einen Mikrocontroller angeschlossener Elektromagnet den Controller zerstören kann, besitzt die Relaiskarte alle notwendigen Schutz- und Wandlungskomponenten. So können auch Geräte mit hoher Leistung oder höheren Spannungen mit einem Mikrocontroller geschaltet werden. Die Relaiskarte lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Mit einem einfachen digitalen ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("HIGH")])),
+						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[3] || (_cache[3] = createTextVNode("-Signal wird das Relais geschaltet und damit ein Schaltkreis geschlossen."))
+				]),
+				_cache[6] || (_cache[6] = createBaseVNode("p", null, "Die Relaiskarte kann zum Beispiel zum automatischen Anschalten einer Kaffeemaschine eingesetzt werden.", -1)),
+				_cache[7] || (_cache[7] = createBaseVNode("p", null, "Alle weiteren Hintergrundinformationen, sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.", -1)),
+				_cache[8] || (_cache[8] = createBaseVNode("h2", {
+					id: "beispiele",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#beispiele"
+				}, "Beispiele")], -1)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Relay/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("{ \"Grove_Relay_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Relay/tree/main/examples/Grove_Relay_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/\", \"files\": { \"Grove_Relay_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Relay/tree/main/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/\", \"file_name\": \"Grove_Relay_minimal.ino\", \"name\": \"Grove_Relay_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\n// Relay Control\\n\\nvoid setup()\\n{\\n  pinMode(2, INPUT); //Grove Button an Digital 2\\n  pinMode(3, INPUT); //Grove Button an Digital 3\\n  pinMode(4, OUTPUT);\\n}\\n\\nvoid loop()\\n{\\n  if (digitalRead(2)==HIGH)\\n  {\\n    digitalWrite(4, HIGH);\\n    delay(100);\\n  }\\n  if (digitalRead(3)==HIGH)\\n  {\\n    digitalWrite(4, LOW);\\n  }\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("{ \"Grove_Relay_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Relay/tree/main/examples/Grove_Relay_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/\", \"files\": { \"Grove_Relay_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Relay/tree/main/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/Grove_Relay_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Relay/examples/Grove_Relay_minimal/\", \"file_name\": \"Grove_Relay_minimal.ino\", \"name\": \"Grove_Relay_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\n// Relay Control\\n\\nvoid setup()\\n{\\n  pinMode(2, INPUT); //Grove Button an Digital 2\\n  pinMode(3, INPUT); //Grove Button an Digital 3\\n  pinMode(4, OUTPUT);\\n}\\n\\nvoid loop()\\n{\\n  if (digitalRead(2)==HIGH)\\n  {\\n    digitalWrite(4, HIGH);\\n    delay(100);\\n  }\\n  if (digitalRead(3)==HIGH)\\n  {\\n    digitalWrite(4, LOW);\\n  }\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[2] || (_cache[2] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Relay/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Relay/\">- Relaiskarte</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/48-Relaiskarte\">GitHub-Repository: Relaiskarte</a></li></ul>", 4))
+				_cache[9] || (_cache[9] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Relay/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Relay/\">- Relaiskarte</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/48-Relaiskarte\">GitHub-Repository: Relaiskarte</a></li></ul>", 4))
 			]);
 		};
 	}
@@ -6706,8 +6759,9 @@ var _sfc_main$19 = {
 		return (_ctx, _cache) => {
 			const _component_MDExamples = resolveComponent("MDExamples");
 			const _component_YTEmbed = resolveComponent("YTEmbed");
+			const _component_MDAbbr = resolveComponent("MDAbbr");
 			return openBlock(), createElementBlock("div", _hoisted_1$19, [
-				_cache[1] || (_cache[1] = createStaticVNode("<h1 id=\"ultraschall-entfernungssensor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#ultraschall-entfernungssensor\">Ultraschall-Entfernungssensor</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/17_ultraschallentfernungssensor.avif\" alt=\"Ultraschall-Entfernungssensor\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der Ultraschall-Entfernungssensor misst die Entfernung zwischen sich und einem vor ihm positionierten Gegenstand. Der Sensor strahlt eigene Ultraschall-Signale aus und analysiert das vom Objekt reflektierte Echo. So lassen sich Entfernungen zwischen 2cm und 350cm erfassen. Die Genauigkeit liegt hierbei bei 1cm.</p><p>Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Sensor kommuniziert über ein digitales Signal.</p><p>Um den Sensor zum Laufen zu kriegen muss man in der Arduino IDE die Bibliothek “Grove Ultrasonic Ranger” installieren.</p><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnungen. Diese ist normalerweise direkt auf der Platine des Sensors markiert. Im Folgenden sind zwei Anleitungen zu den zwei gängigsten Sensortypen zusammengefasst.</p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 8)),
+				_cache[18] || (_cache[18] = createStaticVNode("<h1 id=\"ultraschall-entfernungssensor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#ultraschall-entfernungssensor\">Ultraschall-Entfernungssensor</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/17_ultraschallentfernungssensor.avif\" alt=\"Ultraschall-Entfernungssensor\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der Ultraschall-Entfernungssensor misst die Entfernung zwischen sich und einem vor ihm positionierten Gegenstand. Der Sensor strahlt eigene Ultraschall-Signale aus und analysiert das vom Objekt reflektierte Echo. So lassen sich Entfernungen zwischen 2cm und 350cm erfassen. Die Genauigkeit liegt hierbei bei 1cm.</p><p>Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Sensor kommuniziert über ein digitales Signal.</p><p>Um den Sensor zum Laufen zu kriegen muss man in der Arduino IDE die Bibliothek “Grove Ultrasonic Ranger” installieren.</p><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnungen. Diese ist normalerweise direkt auf der Platine des Sensors markiert. Im Folgenden sind zwei Anleitungen zu den zwei gängigsten Sensortypen zusammengefasst.</p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 8)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/"
@@ -6720,7 +6774,57 @@ var _sfc_main$19 = {
 					videoid: "J8BHAVSdJe0",
 					src: "https://www.youtube-nocookie.com/embed/J8BHAVSdJe0?start=16"
 				})]),
-				_cache[2] || (_cache[2] = createStaticVNode("<h2 id=\"wichtige-hinweise%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-hinweise%3A\">Wichtige Hinweise:</a></h2><ul><li>Die richtige Bibliothek findet man in der Arduino IDE unter “Grove Ultrasonic Ranger”.</li><li>Es gibt zwei Arten von Ultraschall-Entfernungssensoren, die unterschiedlich verwendet werden müssen. Je nach Sensortyp kann der Anschluss und die Verwendung des Sensors leicht variieren.</li><li>Der allgemeine Ultraschall-Entfernungssensor bezieht sich auf den Sensortyp HC-SR04. Man erkennt diesen an der roten Farbe und den vier folgenden Anschlüssen: VCC, Trig, Echo und GND.</li><li>Der Grove Ultraschall-Entfernungssensor bezieht sich nur auf den speziellen Sensor von der Firma Seeed Studio. Man erkennt diesen an der blauen Platine und am Steckplatz mit den drei belegten Anschlüssen: GND, VCC und SIG. Der vierte Anschluss ist mit „NC“ beschriftet und bedeutet „not connected“ (deutsch: nicht belegt).</li><li>Im Rahmen von _Make-Your-School-_Hackdays wird der im Bild gezeigte Grove Sensor von Seeed eingesetzt. Ihr findet die entsprechende Anleitung unter dem Link bei “Wichtige Links für die ersten Schritte”. Für alle anderen Ultraschall-Entfernungssensoren (HC-SR04) könnt ihr die Projektbeispiele “Instructables - Arduino Ultrasonic Sensor” und “Arduino Project Hub - Blindenstock” als Einführung nutzen.</li></ul><h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/\">Seeed Studio Wiki - Ultraschall Entfernungssensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://simple-circuit.com/arduino-grove-ultrasonic-ranger-distance-meter-lcd/\">Ultraschall-Entfernungssensor mit einem LCD-Bildschirm verbinden</a></li><li><a href=\"https://www.instructables.com/id/Arduino-Ultrasonic-Sensor/\">Instructables – Arduino Ultrasonic Sensor</a></li><li><a href=\"https://create.arduino.cc/projecthub/hadi1234/arduino-blind-stick-19d865?ref=tag&amp;ref_id=ultrasonic&amp;offset=19\">Arduino Project Hub – Blindenstock</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Schallgeschwindigkeit\">Schallgeschwindigkeit – Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/17-Ultraschall-Entfernungssensor\">GitHub-Repository: Ultraschall-Entfernungssensor</a></li></ul>", 8))
+				_cache[19] || (_cache[19] = createBaseVNode("h2", {
+					id: "wichtige-hinweise%3A",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#wichtige-hinweise%3A"
+				}, "Wichtige Hinweise:")], -1)),
+				createBaseVNode("ul", null, [
+					_cache[15] || (_cache[15] = createBaseVNode("li", null, "Die richtige Bibliothek findet man in der Arduino IDE unter “Grove Ultrasonic Ranger”.", -1)),
+					_cache[16] || (_cache[16] = createBaseVNode("li", null, "Es gibt zwei Arten von Ultraschall-Entfernungssensoren, die unterschiedlich verwendet werden müssen. Je nach Sensortyp kann der Anschluss und die Verwendung des Sensors leicht variieren.", -1)),
+					createBaseVNode("li", null, [
+						_cache[5] || (_cache[5] = createTextVNode("Der allgemeine Ultraschall-Entfernungssensor bezieht sich auf den Sensortyp HC-SR04. Man erkennt diesen an der roten Farbe und den vier folgenden Anschlüssen: ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("VCC")])),
+							abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
+								createBaseVNode("h1", null, "VCC", -1),
+								createBaseVNode("p", null, "Betriebsspannung", -1),
+								createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+							])),
+							_: 1
+						}),
+						_cache[6] || (_cache[6] = createTextVNode(", Trig, Echo und ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("GND")])),
+							abbrDescription: withCtx(() => _cache[4] || (_cache[4] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+							_: 1
+						}),
+						_cache[7] || (_cache[7] = createTextVNode("."))
+					]),
+					createBaseVNode("li", null, [
+						_cache[12] || (_cache[12] = createTextVNode("Der Grove Ultraschall-Entfernungssensor bezieht sich nur auf den speziellen Sensor von der Firma Seeed Studio. Man erkennt diesen an der blauen Platine und am Steckplatz mit den drei belegten Anschlüssen: ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("GND")])),
+							abbrDescription: withCtx(() => _cache[9] || (_cache[9] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+							_: 1
+						}),
+						_cache[13] || (_cache[13] = createTextVNode(", ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[10] || (_cache[10] = [createTextVNode("VCC")])),
+							abbrDescription: withCtx(() => _cache[11] || (_cache[11] = [
+								createBaseVNode("h1", null, "VCC", -1),
+								createBaseVNode("p", null, "Betriebsspannung", -1),
+								createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+							])),
+							_: 1
+						}),
+						_cache[14] || (_cache[14] = createTextVNode(" und SIG. Der vierte Anschluss ist mit „NC“ beschriftet und bedeutet „not connected“ (deutsch: nicht belegt)."))
+					]),
+					_cache[17] || (_cache[17] = createBaseVNode("li", null, "Im Rahmen von _Make-Your-School-_Hackdays wird der im Bild gezeigte Grove Sensor von Seeed eingesetzt. Ihr findet die entsprechende Anleitung unter dem Link bei “Wichtige Links für die ersten Schritte”. Für alle anderen Ultraschall-Entfernungssensoren (HC-SR04) könnt ihr die Projektbeispiele “Instructables - Arduino Ultrasonic Sensor” und “Arduino Project Hub - Blindenstock” als Einführung nutzen.", -1))
+				]),
+				_cache[20] || (_cache[20] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/\">Seeed Studio Wiki - Ultraschall Entfernungssensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://simple-circuit.com/arduino-grove-ultrasonic-ranger-distance-meter-lcd/\">Ultraschall-Entfernungssensor mit einem LCD-Bildschirm verbinden</a></li><li><a href=\"https://www.instructables.com/id/Arduino-Ultrasonic-Sensor/\">Instructables – Arduino Ultrasonic Sensor</a></li><li><a href=\"https://create.arduino.cc/projecthub/hadi1234/arduino-blind-stick-19d865?ref=tag&amp;ref_id=ultrasonic&amp;offset=19\">Arduino Project Hub – Blindenstock</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Schallgeschwindigkeit\">Schallgeschwindigkeit – Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/17-Ultraschall-Entfernungssensor\">GitHub-Repository: Ultraschall-Entfernungssensor</a></li></ul>", 6))
 			]);
 		};
 	}
@@ -6787,17 +6891,43 @@ var _sfc_main$18 = {
 			"difficulty": "recommend"
 		} });
 		return (_ctx, _cache) => {
+			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$18, [
-				_cache[1] || (_cache[1] = createStaticVNode("<h1 id=\"vibrationsmotor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#vibrationsmotor\">Vibrationsmotor</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/47_vibratonsmotor.avif\" alt=\"Vibrationsmotor\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der Miniatur-Vibrationsmotor erzeugt trotz des kleinen Bauraums eine relativ starke Vibration. Dadurch kann für diverse Anwendungen beispielsweise ein haptisches Feedback bewirkt werden. Der Motor lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Mit einem einfachen digitalen HIGH-Signalvibriert der Motor dann ähnlich wie ein stumm geschaltetes Smartphone.</p><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.</p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 6)),
+				_cache[5] || (_cache[5] = createStaticVNode("<h1 id=\"vibrationsmotor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#vibrationsmotor\">Vibrationsmotor</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/47_vibratonsmotor.avif\" alt=\"Vibrationsmotor\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2>", 3)),
+				createBaseVNode("p", null, [
+					_cache[2] || (_cache[2] = createTextVNode("Der Miniatur-Vibrationsmotor erzeugt trotz des kleinen Bauraums eine relativ starke Vibration. Dadurch kann für diverse Anwendungen beispielsweise ein haptisches Feedback bewirkt werden. Der Motor lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Mit einem einfachen digitalen ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("HIGH")])),
+						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[3] || (_cache[3] = createTextVNode("-Signalvibriert der Motor dann ähnlich wie ein stumm geschaltetes Smartphone."))
+				]),
+				_cache[6] || (_cache[6] = createBaseVNode("p", null, "Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.", -1)),
+				_cache[7] || (_cache[7] = createBaseVNode("h2", {
+					id: "beispiele",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#beispiele"
+				}, "Beispiele")], -1)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("{ \"Grove_Vibration_Motor_v1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/tree/main/examples/Grove_Vibration_Motor_v1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/\", \"files\": { \"Grove_Vibration_Motor_v1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/tree/main/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/\", \"file_name\": \"Grove_Vibration_Motor_v1.2_minimal.ino\", \"name\": \"Grove_Vibration_Motor_v1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\nint MoPin = 2;    // vibrator Grove connected to digital pin 2\\n\\nvoid setup()  {\\n    pinMode( MoPin, OUTPUT );\\n}\\n\\nvoid loop()  {\\n\\n    digitalWrite(MoPin, HIGH);\\n    delay(1000);\\n\\n    digitalWrite(MoPin, LOW);\\n    delay(1000);\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("{ \"Grove_Vibration_Motor_v1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/tree/main/examples/Grove_Vibration_Motor_v1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/\", \"files\": { \"Grove_Vibration_Motor_v1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/tree/main/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Vibration_Motor_v1.2/examples/Grove_Vibration_Motor_v1.2_minimal/\", \"file_name\": \"Grove_Vibration_Motor_v1.2_minimal.ino\", \"name\": \"Grove_Vibration_Motor_v1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"\\nint MoPin = 2;    // vibrator Grove connected to digital pin 2\\n\\nvoid setup()  {\\n    pinMode( MoPin, OUTPUT );\\n}\\n\\nvoid loop()  {\\n\\n    digitalWrite(MoPin, HIGH);\\n    delay(1000);\\n\\n    digitalWrite(MoPin, LOW);\\n    delay(1000);\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[2] || (_cache[2] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Vibration_Motor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Vibration_Motor/\">- Vibrationsmotor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.arduino-tutorial.de/motorsteuerung-direkt-per-arduino/\">Arduino-Tutorial - Direkte Motoransteuerung</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/47-Vibrationsmotor\">GitHub-Repository: Vibrationsmotor</a></li></ul>", 6))
+				_cache[8] || (_cache[8] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Vibration_Motor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Vibration_Motor/\">- Vibrationsmotor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.arduino-tutorial.de/motorsteuerung-direkt-per-arduino/\">Arduino-Tutorial - Direkte Motoransteuerung</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/47-Vibrationsmotor\">GitHub-Repository: Vibrationsmotor</a></li></ul>", 6))
 			]);
 		};
 	}
@@ -7825,7 +7955,7 @@ var _sfc_main$7 = {
 			const _component_YTEmbed = resolveComponent("YTEmbed");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$7, [
-				_cache[20] || (_cache[20] = createStaticVNode("<h1 id=\"led-streifen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#led-streifen\">LED-Streifen</a></h1><p><img src=\"/mks/parts/mks-generic-Neopixel/65_led-streifen.avif\" alt=\"LED-Streifen\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der LED-Streifen kann Lichteffekte und -animationen erzeugen oder kommt auch einfach zur Beleuchtung zum Einsatz. Er lässt sich dabei beliebig zuschneiden und wieder zusammenlöten. Weiterhin kann jede einzelne LED in Farbe und Helligkeit individuell gesteuert werden. Dadurch ist es möglich, bunte und schöne Lichteffekte zu programmieren.</p>", 4)),
+				_cache[29] || (_cache[29] = createStaticVNode("<h1 id=\"led-streifen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#led-streifen\">LED-Streifen</a></h1><p><img src=\"/mks/parts/mks-generic-Neopixel/65_led-streifen.avif\" alt=\"LED-Streifen\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der LED-Streifen kann Lichteffekte und -animationen erzeugen oder kommt auch einfach zur Beleuchtung zum Einsatz. Er lässt sich dabei beliebig zuschneiden und wieder zusammenlöten. Weiterhin kann jede einzelne LED in Farbe und Helligkeit individuell gesteuert werden. Dadurch ist es möglich, bunte und schöne Lichteffekte zu programmieren.</p>", 4)),
 				createBaseVNode("p", null, [
 					_cache[2] || (_cache[2] = createTextVNode("Der LED-Streifen kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Streifen wird über ein kombiniertes Zeit & Daten-Signal gesteuert. Hierfür wird nur ein digitaler ")),
 					createVNode(_component_MDAbbr, null, {
@@ -7840,7 +7970,7 @@ var _sfc_main$7 = {
 					videoid: "e0CBo3xn858",
 					src: "https://www.youtube-nocookie.com/embed/e0CBo3xn858"
 				})]),
-				_cache[21] || (_cache[21] = createBaseVNode("h3", {
+				_cache[30] || (_cache[30] = createBaseVNode("h3", {
 					id: "anleitung",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -7848,63 +7978,69 @@ var _sfc_main$7 = {
 					href: "#anleitung"
 				}, "Anleitung")], -1)),
 				createBaseVNode("ol", null, [
-					_cache[14] || (_cache[14] = createBaseVNode("li", null, "Schneide den LED-Streifen an den eingezeichneten weißen Strichen auf die gewünschte Länge zu. Nehme nicht mehr als fünf LEDs, da der Arduino sonst nicht genug Strom hat, um es zu versorgen. Mehr dazu unten.", -1)),
-					_cache[15] || (_cache[15] = createBaseVNode("li", null, [
-						createTextVNode("Nehme ein Grove-Kabel und schneide ein Ende ab. Löte die losen einzelnen Kabel an die Kontakte des LED-Streifens (schwarz = GND, rot = 5V, gelb = Din). "),
-						createBaseVNode("strong", null, "ACHTUNG"),
-						createTextVNode(": Achte darauf, dass du die Kabel am richtigen Ende des LED-Streifens verlötest. Die eingezeichneten Pfeile müssen von der Lötstelle wegzeigen (siehe Fotos)."),
-						createBaseVNode("br"),
-						createBaseVNode("img", {
+					_cache[24] || (_cache[24] = createBaseVNode("li", null, "Schneide den LED-Streifen an den eingezeichneten weißen Strichen auf die gewünschte Länge zu. Nehme nicht mehr als fünf LEDs, da der Arduino sonst nicht genug Strom hat, um es zu versorgen. Mehr dazu unten.", -1)),
+					createBaseVNode("li", null, [
+						_cache[6] || (_cache[6] = createTextVNode("Nehme ein Grove-Kabel und schneide ein Ende ab. Löte die losen einzelnen Kabel an die Kontakte des LED-Streifens (schwarz = ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("GND")])),
+							abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+							_: 1
+						}),
+						_cache[7] || (_cache[7] = createTextVNode(", rot = 5V, gelb = Din). ")),
+						_cache[8] || (_cache[8] = createBaseVNode("strong", null, "ACHTUNG", -1)),
+						_cache[9] || (_cache[9] = createTextVNode(": Achte darauf, dass du die Kabel am richtigen Ende des LED-Streifens verlötest. Die eingezeichneten Pfeile müssen von der Lötstelle wegzeigen (siehe Fotos).")),
+						_cache[10] || (_cache[10] = createBaseVNode("br", null, null, -1)),
+						_cache[11] || (_cache[11] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-Neopixel/loeten.avif",
 							alt: "lötstelle"
-						}),
-						createBaseVNode("br"),
-						createBaseVNode("img", {
+						}, null, -1)),
+						_cache[12] || (_cache[12] = createBaseVNode("br", null, null, -1)),
+						_cache[13] || (_cache[13] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-Neopixel/grove-kabel.avif",
 							alt: "lötstelle"
-						})
-					], -1)),
-					createBaseVNode("li", null, [
-						_cache[6] || (_cache[6] = createTextVNode("Schließe das Grove Kabel an digitalen ")),
-						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("Pin")])),
-							abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
-							_: 1
-						}),
-						_cache[7] || (_cache[7] = createTextVNode()),
-						_cache[8] || (_cache[8] = createBaseVNode("code", null, "D2", -1)),
-						_cache[9] || (_cache[9] = createTextVNode(" am Grove Shield an."))
+						}, null, -1))
 					]),
 					createBaseVNode("li", null, [
-						_cache[12] || (_cache[12] = createTextVNode("Nehme das Codebeispiel von unten und lade es ins Programm. Falls du einen anderen ")),
+						_cache[16] || (_cache[16] = createTextVNode("Schließe das Grove Kabel an digitalen ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[10] || (_cache[10] = [createTextVNode("Pin")])),
-							abbrDescription: withCtx(() => _cache[11] || (_cache[11] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+							default: withCtx(() => _cache[14] || (_cache[14] = [createTextVNode("Pin")])),
+							abbrDescription: withCtx(() => _cache[15] || (_cache[15] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 							_: 1
 						}),
-						_cache[13] || (_cache[13] = createTextVNode(" gewählt hast, passe die Variable PIN im Code an."))
+						_cache[17] || (_cache[17] = createTextVNode()),
+						_cache[18] || (_cache[18] = createBaseVNode("code", null, "D2", -1)),
+						_cache[19] || (_cache[19] = createTextVNode(" am Grove Shield an."))
 					]),
-					_cache[16] || (_cache[16] = createBaseVNode("li", null, [
+					createBaseVNode("li", null, [
+						_cache[22] || (_cache[22] = createTextVNode("Nehme das Codebeispiel von unten und lade es ins Programm. Falls du einen anderen ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[20] || (_cache[20] = [createTextVNode("Pin")])),
+							abbrDescription: withCtx(() => _cache[21] || (_cache[21] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+							_: 1
+						}),
+						_cache[23] || (_cache[23] = createTextVNode(" gewählt hast, passe die Variable PIN im Code an."))
+					]),
+					_cache[25] || (_cache[25] = createBaseVNode("li", null, [
 						createTextVNode("Ändere im Code die Variable "),
 						createBaseVNode("code", null, "NUMPIXELS"),
 						createTextVNode(" so ab, sodass sie gleich der Zahl der LEDs auf dem Streifen ist.")
 					], -1)),
-					_cache[17] || (_cache[17] = createBaseVNode("li", null, [
+					_cache[26] || (_cache[26] = createBaseVNode("li", null, [
 						createTextVNode("Klicke am linken Rand der Arduino IDE auf den Knopf mit dem Büchersymbol (der Bibliotheksverwalter) und suche nach "),
 						createBaseVNode("code", null, "Adafruit NeoPixel"),
 						createTextVNode(", klicke anschließend auf installieren.")
 					], -1)),
-					_cache[18] || (_cache[18] = createBaseVNode("li", null, "Lade den Code auf den Arduino hoch. Die LEDs sollten nun sich wiederholend nacheinander an- und ausgehen.", -1))
+					_cache[27] || (_cache[27] = createBaseVNode("li", null, "Lade den Code auf den Arduino hoch. Die LEDs sollten nun sich wiederholend nacheinander an- und ausgehen.", -1))
 				]),
-				_cache[22] || (_cache[22] = createBaseVNode("h3", {
+				_cache[31] || (_cache[31] = createBaseVNode("h3", {
 					id: "stromversorgung",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#stromversorgung"
 				}, "Stromversorgung")], -1)),
-				_cache[23] || (_cache[23] = createBaseVNode("p", null, "Grob gesagt braucht jeder einzelne Pixel bis zu 60mA (wenn du ihn 100% Weiß leuchten lässt). Ab einer Länge von fünf LEDs wird empfohlen, den LED-Streifen an eine externe Stromquelle anzuschließen. ( 5 * 0,06A = 300mA; normales USB erlaubt max. 500mA ). Werden längere LED-Streifen in Betracht gezogen, so sollte eine Stromeinspeisung mindestens jeden Meter erfolgen, um alle LEDs gleichmäßig mit Spannung zu versorgen.", -1)),
-				_cache[24] || (_cache[24] = createBaseVNode("h2", {
+				_cache[32] || (_cache[32] = createBaseVNode("p", null, "Grob gesagt braucht jeder einzelne Pixel bis zu 60mA (wenn du ihn 100% Weiß leuchten lässt). Ab einer Länge von fünf LEDs wird empfohlen, den LED-Streifen an eine externe Stromquelle anzuschließen. ( 5 * 0,06A = 300mA; normales USB erlaubt max. 500mA ). Werden längere LED-Streifen in Betracht gezogen, so sollte eine Stromeinspeisung mindestens jeden Meter erfolgen, um alle LEDs gleichmäßig mit Spannung zu versorgen.", -1)),
+				_cache[33] || (_cache[33] = createBaseVNode("h2", {
 					id: "codebeispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -7915,10 +8051,10 @@ var _sfc_main$7 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-generic-Neopixel/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[19] || (_cache[19] = [createTextVNode("{ \"Neopixel_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Neopixel/tree/main/examples/Neopixel_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/\", \"files\": { \"Neopixel_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Neopixel/tree/main/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/\", \"file_name\": \"Neopixel_minimal.ino\", \"name\": \"Neopixel_minimal.\", \"file_ext\": \"ino\", \"content\": \"#include <Adafruit_NeoPixel.h>\\n\\n// An welchem digitalem Pin der LED Streifen angeschlossen ist\\n#define PIN 2\\n// Wieviele Pixel der LED Streifen hat\\n#define NUMPIXELS 15\\n// Der Zeitabstand in Millisekunden\\n#define DELAYVAL 500\\n\\nAdafruit_NeoPixel pixels(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);\\n\\nvoid setup() {\\n    // Bereite den LED Streifen vor..\\n    pixels.begin();\\n}\\n\\nvoid loop() {\\n    // alles ausmachen\\n    pixels.clear();\\n\\n    // mache alle pixel nach einander an.\\n    for (int i = 0; i < NUMPIXELS; i++) {\\n        // setze die Farbe der LED\\n        // die drei Zahlen setzen die Helligkeit von (rot, grün, blau) von 0 (aus) bis 255 (maximal hell)\\n        // durch mischen kannst du alle Farben erzeugen\\n        pixels.setPixelColor(i, pixels.Color(0, 150, 0));\\n        pixels.show();\\n\\n        // Warte einen Moment\\n        delay(DELAYVAL);\\n    }\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[28] || (_cache[28] = [createTextVNode("{ \"Neopixel_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Neopixel/tree/main/examples/Neopixel_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/\", \"files\": { \"Neopixel_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Neopixel/tree/main/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/Neopixel_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Neopixel/examples/Neopixel_minimal/\", \"file_name\": \"Neopixel_minimal.ino\", \"name\": \"Neopixel_minimal.\", \"file_ext\": \"ino\", \"content\": \"#include <Adafruit_NeoPixel.h>\\n\\n// An welchem digitalem Pin der LED Streifen angeschlossen ist\\n#define PIN 2\\n// Wieviele Pixel der LED Streifen hat\\n#define NUMPIXELS 15\\n// Der Zeitabstand in Millisekunden\\n#define DELAYVAL 500\\n\\nAdafruit_NeoPixel pixels(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);\\n\\nvoid setup() {\\n    // Bereite den LED Streifen vor..\\n    pixels.begin();\\n}\\n\\nvoid loop() {\\n    // alles ausmachen\\n    pixels.clear();\\n\\n    // mache alle pixel nach einander an.\\n    for (int i = 0; i < NUMPIXELS; i++) {\\n        // setze die Farbe der LED\\n        // die drei Zahlen setzen die Helligkeit von (rot, grün, blau) von 0 (aus) bis 255 (maximal hell)\\n        // durch mischen kannst du alle Farben erzeugen\\n        pixels.setPixelColor(i, pixels.Color(0, 150, 0));\\n        pixels.show();\\n\\n        // Warte einen Moment\\n        delay(DELAYVAL);\\n    }\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[25] || (_cache[25] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau sind auf der Produktseite zu finden. Auch eine ausführliche Anleitung zu NeoPixel-LED-Streifen ist weiter unten verlinkt. Die Anleitung sollte mit größter Sorgfalt Schritt für Schritt abgearbeitet werden, um Schäden am LED-Streifen &amp; Controller zu vermeiden. Zusätzliche Informationen findet man über alle gängigen Suchmaschinen, in dem nach „NeoPixel LED-Streifen“ und „Arduino“ gesucht wird.</p><ul><li><a href=\"https://www.adafruit.com/product/1138?length=1\">Adafruit NeoPixel LED-Streifen - Produktseite</a></li><li><a href=\"https://learn.adafruit.com/adafruit-neopixel-uberguide\">Adafruit NeoPixel – Ausführliche Anleitung</a></li><li><a href=\"http://fastled.io/\">FastLED – NeoPixel LED-Streifen Animations-Bibliotheken</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/hackerEsk/indoor-neopixel-thermometer-64f22e\">Hackster – Indoor NeoPixel Thermometer</a></li><li><a href=\"https://learn.adafruit.com/10-minute-neopixel-necklace\">Adafruit - Neopixel Jewel Necklace</a></li><li><a href=\"https://learn.adafruit.com/gemma-powered-neopixel-led-sound-reactive-drums\">Adafruit - NeoPixel LED Sound Reactive Drums</a></li><li><a href=\"https://learn.adafruit.com/neopixel-led-necklace-insert-with-usb-charging\">Adafruit - NeoPixel LED Necklace Insert</a></li><li><a href=\"https://learn.adafruit.com/neopixel-mini-basketball-hoop\">Adafruit - NeoPixel Basketball Hoop</a></li></ul>", 5))
+				_cache[34] || (_cache[34] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau sind auf der Produktseite zu finden. Auch eine ausführliche Anleitung zu NeoPixel-LED-Streifen ist weiter unten verlinkt. Die Anleitung sollte mit größter Sorgfalt Schritt für Schritt abgearbeitet werden, um Schäden am LED-Streifen &amp; Controller zu vermeiden. Zusätzliche Informationen findet man über alle gängigen Suchmaschinen, in dem nach „NeoPixel LED-Streifen“ und „Arduino“ gesucht wird.</p><ul><li><a href=\"https://www.adafruit.com/product/1138?length=1\">Adafruit NeoPixel LED-Streifen - Produktseite</a></li><li><a href=\"https://learn.adafruit.com/adafruit-neopixel-uberguide\">Adafruit NeoPixel – Ausführliche Anleitung</a></li><li><a href=\"http://fastled.io/\">FastLED – NeoPixel LED-Streifen Animations-Bibliotheken</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/hackerEsk/indoor-neopixel-thermometer-64f22e\">Hackster – Indoor NeoPixel Thermometer</a></li><li><a href=\"https://learn.adafruit.com/10-minute-neopixel-necklace\">Adafruit - Neopixel Jewel Necklace</a></li><li><a href=\"https://learn.adafruit.com/gemma-powered-neopixel-led-sound-reactive-drums\">Adafruit - NeoPixel LED Sound Reactive Drums</a></li><li><a href=\"https://learn.adafruit.com/neopixel-led-necklace-insert-with-usb-charging\">Adafruit - NeoPixel LED Necklace Insert</a></li><li><a href=\"https://learn.adafruit.com/neopixel-mini-basketball-hoop\">Adafruit - NeoPixel Basketball Hoop</a></li></ul>", 5))
 			]);
 		};
 	}

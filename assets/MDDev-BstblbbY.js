@@ -1,6 +1,6 @@
 import { N as openBlock, U as withCtx, d as createBlock, g as createVNode, rt as unref, u as createBaseVNode } from "./vue.esm-bundler-DaQ8M3zo.js";
 import { t as QPage_default } from "./QPage-DIp43ivT.js";
-import { n as readme_exports, t as _sfc_main$1 } from "./readme-DQHcwzGV.js";
+import { n as readme_exports, t as _sfc_main$1 } from "./readme-BOoCS8ke.js";
 //#region src/pages/dev/MDDev.vue
 var _hoisted_1 = { style: { "overflow": "scroll" } };
 var _sfc_main = {
