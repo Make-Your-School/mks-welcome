@@ -58,29 +58,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clack/core@npm:1.6.0":
-  version: 1.6.0
-  resolution: "@clack/core@npm:1.6.0"
-  dependencies:
-    fast-string-width: ^3.0.2
-    fast-wrap-ansi: ^0.2.0
-    sisteransi: ^2.0.0
-  checksum: 8448281f89d98dfcaa8424b2a2e22b39302de721f3840a46b7d2d056d457d517799e3e1912c65e7c9c7b205e4d5703b9e810eedf4bfdf93efcb55bccdacad7d0
-  languageName: node
-  linkType: hard
-
-"@clack/prompts@npm:^1.8.1":
-  version: 1.9.0
-  resolution: "@clack/prompts@npm:1.9.0"
-  dependencies:
-    "@clack/core": 1.6.0
-    fast-string-width: ^3.0.2
-    fast-wrap-ansi: ^0.2.0
-    sisteransi: ^2.0.0
-  checksum: 9accf5ff6cc4272121b2bbf6c88476920691bd51d8730a1c487022872317f77393afc5822a38064903103ad4382965e173a73316862c79b450652b9d72e61c53
-  languageName: node
-  linkType: hard
-
 "@emnapi/core@npm:1.9.2":
   version: 1.9.2
   resolution: "@emnapi/core@npm:1.9.2"
@@ -549,15 +526,6 @@ __metadata:
     "@eslint/core": ^0.12.0
     levn: ^0.4.1
   checksum: e5d9be6ae54c7abd4605025e5831ac16dd0636ac5d41fbfcd8898a5d29711a2fb1fc8c784aa68a1469e66c8d41965da70d7a7516f9c2bca1c84342dd344bbb8e
-  languageName: node
-  linkType: hard
-
-"@hono/node-server@npm:^2.1.6":
-  version: 2.1.11
-  resolution: "@hono/node-server@npm:2.1.11"
-  peerDependencies:
-    hono: ^4 || ^5.0.0-0
-  checksum: d6a196fee542de3fa71f2787677ed2e8612d6c379497470371def2f16218114a881daa650f544a4ba129ce907cab82f8b4708b25eee6edf2b62a22f8a9a44b73
   languageName: node
   linkType: hard
 
@@ -1516,34 +1484,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@quasar/art@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "@quasar/art@npm:1.0.0"
-  checksum: 281c51bd56bb2516c89048928b3350e74c6c2f45312f7accdec5e1a519fda4c9f1af0aa2d12b8a249144b3386896eb04e7265126ad2cf3bf766fb6cfe6ccb813
-  languageName: node
-  linkType: hard
-
-"@quasar/cli@npm:^5.0.10":
-  version: 5.0.10
-  resolution: "@quasar/cli@npm:5.0.10"
-  dependencies:
-    "@clack/prompts": ^1.8.1
-    "@hono/node-server": ^2.1.6
-    "@quasar/art": ^1.0.0
-    "@quasar/ssl-certificate": ^2.1.0
-    "@quasar/update-notifier": ^1.1.0
-    ci-info: ^4.4.0
-    cross-spawn: ^7.0.6
-    fs-extra: ^11.4.1
-    hono: ^4.13.17
-    kolorist: ^1.8.0
-    open: ^11.0.4
-  bin:
-    quasar: ./bin/quasar.js
-  checksum: 8b97e647e2225ecab73920834f1ac624cb3970a00d91a0b046671758e9eb057fdc055dbb1289e78a3b8c68be01a6fca07fcc613fda461a8e606a9a41f7d4d2db
-  languageName: node
-  linkType: hard
-
 "@quasar/extras@npm:^1.18.0":
   version: 1.18.0
   resolution: "@quasar/extras@npm:1.18.0"
@@ -1567,25 +1507,6 @@ __metadata:
     fs-extra: ^11.2.0
     selfsigned: ^5.5.0
   checksum: a2547c48aca13318fc6ae700224b06842bad3374f225d4fbfc5a2f9c8feda9afe68008d9395bf2785620feee4f0325c86662e91d498945450b74f4fdea2e4e9b
-  languageName: node
-  linkType: hard
-
-"@quasar/ssl-certificate@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "@quasar/ssl-certificate@npm:2.1.0"
-  dependencies:
-    fs-extra: ^11.4.0
-    selfsigned: ^5.5.0
-  checksum: 56b1db769d9c75b9d9929d1c5674a11fae1844530da277d01889c7874070476b0460d1b140eb2f81b7d917605c7523d02c3148b882a9c9ac80f97785c3b777a1
-  languageName: node
-  linkType: hard
-
-"@quasar/update-notifier@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@quasar/update-notifier@npm:1.1.0"
-  dependencies:
-    ci-info: ^4.4.0
-  checksum: da61e00702c9f312f5b6db62e9bd51ce7bd49b26d29e7f10ffe22614716bde5d2445f7e81433bb23cd1247285474d6a6c5824836a3697c8606494277a1ea10d5
   languageName: node
   linkType: hard
 
@@ -3302,16 +3223,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"default-browser@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "default-browser@npm:5.5.1"
-  dependencies:
-    bundle-name: ^4.1.0
-    default-browser-id: ^5.0.0
-  checksum: e2a74668f0dffff543a2e207ff400a2a99a13f50e99db3c23ad288c6fbc26d6133145e13762c842350ea1d854d876ca6328abc0031e56fd9d33b8f5080ead028
-  languageName: node
-  linkType: hard
-
 "define-data-property@npm:^1.0.1, define-data-property@npm:^1.1.4":
   version: 1.1.4
   resolution: "define-data-property@npm:1.1.4"
@@ -4307,17 +4218,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:^11.4.0, fs-extra@npm:^11.4.1":
-  version: 11.4.1
-  resolution: "fs-extra@npm:11.4.1"
-  dependencies:
-    graceful-fs: ^4.2.0
-    jsonfile: ^6.0.1
-    universalify: ^2.0.0
-  checksum: fa01cdefc9478e8255038beb70a0e723ea18bd9d310dbda28860f5d70488a5df31f42d095a571ee2010cbc385fda0b96b72d1b70cf58104d982d52dbc20514cf
-  languageName: node
-  linkType: hard
-
 "fs-minipass@npm:^3.0.0":
   version: 3.0.3
   resolution: "fs-minipass@npm:3.0.3"
@@ -4583,13 +4483,6 @@ __metadata:
     minimalistic-assert: ^1.0.0
     minimalistic-crypto-utils: ^1.0.1
   checksum: bd30b6a68d7f22d63f10e1888aee497d7c2c5c0bb469e66bbdac99f143904d1dfe95f8131f95b3e86c86dd239963c9d972fcbe147e7cffa00e55d18585c43fe0
-  languageName: node
-  linkType: hard
-
-"hono@npm:^4.13.17":
-  version: 4.13.23
-  resolution: "hono@npm:4.13.23"
-  checksum: 4357b40f178c693f7e1c4cca3bf2f6e7ce0c4b02b2959320720f8c0e575591a663318678046ce6601908891b44af8607989ac1fac4ede74f9567e6f416ed61e9
   languageName: node
   linkType: hard
 
@@ -5624,7 +5517,6 @@ __metadata:
     "@mdit/plugin-alert": ^0.16.0
     "@octokit/core": ^7.0.3
     "@quasar/app-vite": ^2.6.0
-    "@quasar/cli": ^5.0.10
     "@quasar/extras": ^1.18.0
     "@types/markdown-it": "*"
     "@vue/eslint-config-prettier": ^10.2.0
@@ -5939,20 +5831,6 @@ __metadata:
     powershell-utils: ^0.1.0
     wsl-utils: ^0.3.0
   checksum: b13429859acd635ddb66408479ef980ee150eab20eaf82131962710ce3aa6612278d33c645f82d7565499ef9d031812f1606eb293cdcc1c2d3beeee07cdd2e7c
-  languageName: node
-  linkType: hard
-
-"open@npm:^11.0.4":
-  version: 11.0.4
-  resolution: "open@npm:11.0.4"
-  dependencies:
-    default-browser: ^5.5.1
-    define-lazy-prop: ^3.0.0
-    is-in-ssh: ^1.0.0
-    is-inside-container: ^1.0.0
-    powershell-utils: ^0.2.1
-    wsl-utils: ^1.0.0
-  checksum: 91b2db6830be9f28f4d6adc8f4b62a637f29f5be69a126e3770df92524e67a6c10bf500735f2fdca4446187bd0657bebbd6e34b660b7ae7381e94d31a5df7cc2
   languageName: node
   linkType: hard
 
@@ -6277,13 +6155,6 @@ __metadata:
   version: 0.1.0
   resolution: "powershell-utils@npm:0.1.0"
   checksum: 778f84f00e1c37513dfdeff25325813655eb636071ba8822405be7e35caa042ac87f9fbefb5ce6abea84580528b39d083041f56b546f2c8c6d7fceac899283a5
-  languageName: node
-  linkType: hard
-
-"powershell-utils@npm:^0.2.0, powershell-utils@npm:^0.2.1":
-  version: 0.2.1
-  resolution: "powershell-utils@npm:0.2.1"
-  checksum: e718a32f904190d15917a0157b18fec567ef6a3de7dc797845aa19a68da95b14402684bc216c4aa8e4ba483754b6eeb30feec30859efb2b3a5716958f5e6dfa1
   languageName: node
   linkType: hard
 
@@ -7294,13 +7165,6 @@ __metadata:
   version: 4.1.0
   resolution: "signal-exit@npm:4.1.0"
   checksum: 64c757b498cb8629ffa5f75485340594d2f8189e9b08700e69199069c8e3070fb3e255f7ab873c05dc0b3cec412aea7402e10a5990cb6a050bd33ba062a6c549
-  languageName: node
-  linkType: hard
-
-"sisteransi@npm:^2.0.0":
-  version: 2.0.1
-  resolution: "sisteransi@npm:2.0.1"
-  checksum: 7beda75ccb5bb682d22c9947f657519d86278482f5d069bd7d32570b6f7e96e8d694bc4d62e6ac8e33eeb02aaa28d0c0dc17458e10f92c6583fd932d15a4cc1f
   languageName: node
   linkType: hard
 
@@ -8381,16 +8245,6 @@ __metadata:
     is-wsl: ^3.1.0
     powershell-utils: ^0.1.0
   checksum: 46800b92fa4974f2a846a93f0b8c409a455c35897d001a7599b5524766b603c8fb0945d2b21ad6ad27d4b0ae7e72ca2e58d832ccfcaabf659399921c6448b1d0
-  languageName: node
-  linkType: hard
-
-"wsl-utils@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "wsl-utils@npm:1.0.1"
-  dependencies:
-    is-wsl: ^3.1.0
-    powershell-utils: ^0.2.0
-  checksum: 24b4b83795eca684948fdf093165ee34ee775eca33d6fc298cb9f89b6504233f7047b976d1b09bb15c31510d1b40d208ae6c542819f86eb355040fa6bdd7a31e
   languageName: node
   linkType: hard
 
