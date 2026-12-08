@@ -3,7 +3,7 @@ import { t as useMeta } from "./use-meta-KML9tYpJ.js";
 import { o as useRouter } from "./vue-router-ctWEaU81.js";
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as mksTopics } from "./mksTopics-DjKb_mcR.js";
+import { t as mksTopics } from "./mksTopics-BgSwTUAe.js";
 //#region src/pages/MKS_Topic_Details.vue
 var _hoisted_1 = { class: "q-pt-lg" };
 var _hoisted_2 = ["href"];

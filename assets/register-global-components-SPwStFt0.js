@@ -2021,6 +2021,12 @@ var MDAbbr_default = /* @__PURE__ */ _plugin_vue_export_helper_default({
 			cancelHide();
 			showing.value = event.pointerType === "mouse" ? true : !showing.value;
 		};
+		const openLinkInNewTab = (event) => {
+			const link = event.target.closest("a");
+			if (!link) return;
+			link.target = "_blank";
+			link.rel = "noopener";
+		};
 		onBeforeUnmount(cancelHide);
 		return (_ctx, _cache) => {
 			return openBlock(), createElementBlock("span", {
@@ -2045,13 +2051,14 @@ var MDAbbr_default = /* @__PURE__ */ _plugin_vue_export_helper_default({
 					class: "MDAbbrDescriptionContent",
 					onPointerenter: onPointerEnter,
 					onPointerleave: onPointerLeave,
+					onClickCapture: openLinkInNewTab,
 					onClick: _cache[0] || (_cache[0] = withModifiers(() => {}, ["stop"]))
 				}, [renderSlot(_ctx.$slots, "abbrDescription", {}, void 0, true)], 32)]),
 				_: 3
 			}, 8, ["modelValue"])], 32);
 		};
 	}
-}, [["__scopeId", "data-v-a0176898"]]);
+}, [["__scopeId", "data-v-e80da183"]]);
 //#endregion
 //#region node_modules/quasar/src/components/tabs/use-tab.js
 var id = 0;

@@ -2366,13 +2366,13 @@ var _sfc_main$75 = {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$75, [
-				_cache[46] || (_cache[46] = createStaticVNode("<h1 id=\"tastenfeld\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#tastenfeld\">Tastenfeld</a></h1><p><img src=\"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/58_tastenfeld.avif\" alt=\"Tastenfeld\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Tastenfelder sind überall. Digital in Handys, an Snackautomaten am Bahnhof oder an Türen mit Zahlencode. Dieses Tastenfeld hat insgesamt zwölf Tasten, die als Eingabe für jegliche Elektronik-Projekte eingesetzt werden können. Das Tastenfeld lässt sich über sieben digitale Anschlusspins eines Arduinos oder Raspberry Pis ausglesen. Es ist sehr dünn und verfügt über eine selbsthaftende Rückseite, sodass das Tastenfeld sehr leicht aufgeklebt werden kann.</p><h3 id=\"video\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#video\">Video</a></h3>", 5)),
+				_cache[49] || (_cache[49] = createStaticVNode("<h1 id=\"tastenfeld\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#tastenfeld\">Tastenfeld</a></h1><p><img src=\"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/58_tastenfeld.avif\" alt=\"Tastenfeld\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Tastenfelder sind überall. Digital in Handys, an Snackautomaten am Bahnhof oder an Türen mit Zahlencode. Dieses Tastenfeld hat insgesamt zwölf Tasten, die als Eingabe für jegliche Elektronik-Projekte eingesetzt werden können. Das Tastenfeld lässt sich über sieben digitale Anschlusspins eines Arduinos oder Raspberry Pis ausglesen. Es ist sehr dünn und verfügt über eine selbsthaftende Rückseite, sodass das Tastenfeld sehr leicht aufgeklebt werden kann.</p><h3 id=\"video\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#video\">Video</a></h3>", 5)),
 				createBaseVNode("p", null, [createVNode(_component_YTEmbed, {
 					service: "youtube",
 					videoid: "KKbfTAG5HsU",
 					src: "https://www.youtube-nocookie.com/embed/KKbfTAG5HsU"
 				})]),
-				_cache[47] || (_cache[47] = createBaseVNode("h2", {
+				_cache[50] || (_cache[50] = createBaseVNode("h2", {
 					id: "anleitung",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -2380,7 +2380,7 @@ var _sfc_main$75 = {
 					href: "#anleitung"
 				}, "Anleitung")], -1)),
 				createBaseVNode("ol", null, [
-					_cache[42] || (_cache[42] = createBaseVNode("li", null, [
+					_cache[45] || (_cache[45] = createBaseVNode("li", null, [
 						createTextVNode("Nehme dir das Tastenfeld und dazu am besten folgenden kleinen Konnektor (siehe Bild). Wenn du keinen finden kannst, dann suche dir sieben bunte Kabel (male / male) und mache bei Schritt 4 weiter."),
 						createBaseVNode("br"),
 						createBaseVNode("img", {
@@ -2388,7 +2388,7 @@ var _sfc_main$75 = {
 							alt: "connector"
 						})
 					], -1)),
-					_cache[43] || (_cache[43] = createBaseVNode("li", null, [
+					_cache[46] || (_cache[46] = createBaseVNode("li", null, [
 						createTextVNode("Stecke diesen Konnektor in den Kontakt des Tastfeldes rein, sodass sieben Stecker herausgucken."),
 						createBaseVNode("br"),
 						createBaseVNode("img", {
@@ -2396,7 +2396,7 @@ var _sfc_main$75 = {
 							alt: "connector-inside.avif"
 						})
 					], -1)),
-					_cache[44] || (_cache[44] = createBaseVNode("li", null, [
+					_cache[47] || (_cache[47] = createBaseVNode("li", null, [
 						createTextVNode("Biege vorsichtig einen der Pins zur Seite, sodass es etwa so aussieht. Im nächsten Schritt siehst du, warum es das braucht."),
 						createBaseVNode("br"),
 						createBaseVNode("img", {
@@ -2460,7 +2460,7 @@ var _sfc_main$75 = {
 						_cache[25] || (_cache[25] = createTextVNode(", klicke anschließend auf installieren. Das ist eine Bibliothek mit Code, damit man das Tastenfeld leicht bedienen kann."))
 					]),
 					createBaseVNode("li", null, [
-						_cache[30] || (_cache[30] = createTextVNode("Gehe in der ")),
+						_cache[34] || (_cache[34] = createTextVNode("Gehe in der ")),
 						createVNode(_component_MDAbbr, null, {
 							default: withCtx(() => _cache[26] || (_cache[26] = [createTextVNode("Arduino IDE")])),
 							abbrDescription: withCtx(() => [
@@ -2473,30 +2473,41 @@ var _sfc_main$75 = {
 							]),
 							_: 1
 						}),
-						_cache[31] || (_cache[31] = createTextVNode(" oben auf ")),
-						_cache[32] || (_cache[32] = createBaseVNode("code", null, "Werkzeuge", -1)),
-						_cache[33] || (_cache[33] = createTextVNode(" und klicke auf ")),
-						_cache[34] || (_cache[34] = createBaseVNode("code", null, "Serieller Monitor", -1)),
-						_cache[35] || (_cache[35] = createTextVNode(". Dadurch öffnet sich unten ein Fenster, wo man Nachrichten vom Arduino auf dem Laptop sehen kann."))
-					]),
-					createBaseVNode("li", null, [
-						_cache[40] || (_cache[40] = createTextVNode("Nehme einer der Beispielcodes von unten und lade ihn auf den Arduino. Drücke nun auf den Tasten des Tastenfelds herum und siehe im ")),
+						_cache[35] || (_cache[35] = createTextVNode(" oben auf ")),
+						_cache[36] || (_cache[36] = createBaseVNode("code", null, "Werkzeuge", -1)),
+						_cache[37] || (_cache[37] = createTextVNode(" und klicke auf ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[36] || (_cache[36] = [createTextVNode("Seriellen Monitor")])),
+							default: withCtx(() => _cache[30] || (_cache[30] = [createBaseVNode("code", null, "Serieller Monitor", -1)])),
 							abbrDescription: withCtx(() => [
-								_cache[38] || (_cache[38] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
-								_cache[39] || (_cache[39] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
+								_cache[32] || (_cache[32] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
+								_cache[33] || (_cache[33] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
 								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/SerialMonitor" }, {
-									default: withCtx(() => _cache[37] || (_cache[37] = [createTextVNode("Mehr dazu →")])),
+									default: withCtx(() => _cache[31] || (_cache[31] = [createTextVNode("Mehr dazu →")])),
 									_: 1
 								})])
 							]),
 							_: 1
 						}),
-						_cache[41] || (_cache[41] = createTextVNode(", ob es funktioniert!"))
+						_cache[38] || (_cache[38] = createTextVNode(". Dadurch öffnet sich unten ein Fenster, wo man Nachrichten vom Arduino auf dem Laptop sehen kann."))
+					]),
+					createBaseVNode("li", null, [
+						_cache[43] || (_cache[43] = createTextVNode("Nehme einer der Beispielcodes von unten und lade ihn auf den Arduino. Drücke nun auf den Tasten des Tastenfelds herum und siehe im ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[39] || (_cache[39] = [createTextVNode("Seriellen Monitor")])),
+							abbrDescription: withCtx(() => [
+								_cache[41] || (_cache[41] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
+								_cache[42] || (_cache[42] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
+								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/SerialMonitor" }, {
+									default: withCtx(() => _cache[40] || (_cache[40] = [createTextVNode("Mehr dazu →")])),
+									_: 1
+								})])
+							]),
+							_: 1
+						}),
+						_cache[44] || (_cache[44] = createTextVNode(", ob es funktioniert!"))
 					])
 				]),
-				_cache[48] || (_cache[48] = createBaseVNode("h2", {
+				_cache[51] || (_cache[51] = createBaseVNode("h2", {
 					id: "beispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -2507,10 +2518,10 @@ var _sfc_main$75 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[45] || (_cache[45] = [createTextVNode("{ \"tastfeld_minimal\": { \"example_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_minimal\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/\", \"files\": { \"tastfeld_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"file_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/\", \"file_name\": \"tastfeld_minimal.ino\", \"name\": \"tastfeld_minimal.\", \"file_ext\": \"ino\", \"content\": \"// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen\\n#include <Keypad.h>\\n\\n// Wieviele Tasten Reihen und Spalten es gibt\\nconst byte REIHEN = 4;  \\nconst byte SPALTEN = 3;  \\n\\n// Hier sagen wir was für Tasten es gibt\\nchar tasten[REIHEN][SPALTEN] = {\\n  { '1', '2', '3' },\\n  { '4', '5', '6' },\\n  { '7', '8', '9' },\\n  { '*', '0', '#' }\\n};\\n\\nbyte rowPins[REIHEN] = { 8, 7, 6, 5 };\\nbyte colPins[SPALTEN] = { 4, 3, 2 };\\n\\n// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können\\nKeypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);\\n\\nvoid setup() {\\n  // Beginne die Kommunikation mit dem Laptop\\n  Serial.begin(9600);\\n}\\n\\nvoid loop() {\\n  // Lese aus ob eine Taste gedrückt wird\\n  char taste = keypad.getKey();\\n\\n  // Schreibe in den Seriellen Monitor, wenn eine Taste gedrückt wird\\n  if (taste) {\\n    Serial.print(\\\"Taste wurde gedrückt: \\\");\\n    Serial.println(taste);\\n  }\\n}\" } } }, \"tastfeld_pincode\": { \"example_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode\", \"example_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_pincode\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/\", \"files\": { \"tastfeld_pincode.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"file_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"file_path_web\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/\", \"file_name\": \"tastfeld_pincode.ino\", \"name\": \"tastfeld_pincode.\", \"file_ext\": \"ino\", \"content\": \"// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen\\n#include <Keypad.h>\\n\\n// Wieviele Tasten Reihen und Spalten es gibt\\nconst byte REIHEN = 4;\\nconst byte SPALTEN = 3;\\n\\n// Hier sagen wir was für Tasten es gibt\\nchar tasten[REIHEN][SPALTEN] = {\\n  { '1', '2', '3' },\\n  { '4', '5', '6' },\\n  { '7', '8', '9' },\\n  { '*', '0', '#' }\\n};\\n\\nbyte rowPins[REIHEN] = { 8, 7, 6, 5 };\\nbyte colPins[SPALTEN] = { 4, 3, 2 };\\n\\n// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können\\nKeypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);\\n\\n// Der Pin, welcher eingegeben werden soll (4-stellig)\\nString korrekterPin = \\\"1234\\\";\\n// Eine Variable um zu merken, welche Zahlen gedrückt werden\\nString eingegebenerPin = \\\"\\\";\\n\\nvoid setup() {\\n  // Beginne die Kommunikation mit dem Laptop\\n  Serial.begin(9600);\\n  Serial.println(\\\"Bitte geben Sie den 4-stelligen Pin ein:\\\");\\n}\\n\\nvoid loop() {\\n  // Lese aus ob eine Taste gedrückt wird\\n  char taste = keypad.getKey();\\n\\n  // Wenn eine taste gedrückt wird, dann ...\\n  if (taste) {\\n    // Wenn # gedrückt wird, prüfe den Pin\\n    if (taste == '#') {\\n      if (eingegebenerPin.length() == 4) {\\n        if (eingegebenerPin == korrekterPin) {\\n          Serial.println(\\\"\\\\nPin korrekt! Zugang gewährt.\\\");\\n        } else {\\n          Serial.println(\\\"\\\\nPin falsch! Bitte versuchen Sie es erneut.\\\");\\n        }\\n        eingegebenerPin = \\\"\\\";\\n        Serial.println(\\\"\\\\nBitte geben Sie den 4-stelligen Pin ein:\\\");\\n      } else {\\n        Serial.println(\\\"\\\\nPin muss 4-stellig sein! Bitte erneut eingeben:\\\");\\n        eingegebenerPin = \\\"\\\";\\n      }\\n    }\\n\\n    // Wenn * gedrückt wird, lösche die letzte Ziffer\\n    else if (taste == '*') {\\n      if (eingegebenerPin.length() > 0) {\\n        eingegebenerPin.remove(eingegebenerPin.length() - 1);\\n        Serial.println(\\\"\\\\nLetzte Ziffer gelöscht.\\\");\\n      }\\n    }\\n\\n    // Sonst füge die Ziffer zum aktuellen Pin hinzu\\n    else {\\n      eingegebenerPin += taste;\\n      Serial.print(\\\"*\\\");\\n    }\\n  }\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[48] || (_cache[48] = [createTextVNode("{ \"tastfeld_minimal\": { \"example_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_minimal\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/\", \"files\": { \"tastfeld_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"file_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/tastfeld_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_minimal/\", \"file_name\": \"tastfeld_minimal.ino\", \"name\": \"tastfeld_minimal.\", \"file_ext\": \"ino\", \"content\": \"// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen\\n#include <Keypad.h>\\n\\n// Wieviele Tasten Reihen und Spalten es gibt\\nconst byte REIHEN = 4;  \\nconst byte SPALTEN = 3;  \\n\\n// Hier sagen wir was für Tasten es gibt\\nchar tasten[REIHEN][SPALTEN] = {\\n  { '1', '2', '3' },\\n  { '4', '5', '6' },\\n  { '7', '8', '9' },\\n  { '*', '0', '#' }\\n};\\n\\nbyte rowPins[REIHEN] = { 8, 7, 6, 5 };\\nbyte colPins[SPALTEN] = { 4, 3, 2 };\\n\\n// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können\\nKeypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);\\n\\nvoid setup() {\\n  // Beginne die Kommunikation mit dem Laptop\\n  Serial.begin(9600);\\n}\\n\\nvoid loop() {\\n  // Lese aus ob eine Taste gedrückt wird\\n  char taste = keypad.getKey();\\n\\n  // Schreibe in den Seriellen Monitor, wenn eine Taste gedrückt wird\\n  if (taste) {\\n    Serial.print(\\\"Taste wurde gedrückt: \\\");\\n    Serial.println(taste);\\n  }\\n}\" } } }, \"tastfeld_pincode\": { \"example_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode\", \"example_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_pincode\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/\", \"files\": { \"tastfeld_pincode.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad/tree/main/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"file_path\": \"public/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"file_path_web\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/tastfeld_pincode.ino\", \"example_path_app\": \"/mks/parts/mks-Adafruit-Membrane_3x4_matrix_keypad/examples/tastfeld_pincode/\", \"file_name\": \"tastfeld_pincode.ino\", \"name\": \"tastfeld_pincode.\", \"file_ext\": \"ino\", \"content\": \"// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen\\n#include <Keypad.h>\\n\\n// Wieviele Tasten Reihen und Spalten es gibt\\nconst byte REIHEN = 4;\\nconst byte SPALTEN = 3;\\n\\n// Hier sagen wir was für Tasten es gibt\\nchar tasten[REIHEN][SPALTEN] = {\\n  { '1', '2', '3' },\\n  { '4', '5', '6' },\\n  { '7', '8', '9' },\\n  { '*', '0', '#' }\\n};\\n\\nbyte rowPins[REIHEN] = { 8, 7, 6, 5 };\\nbyte colPins[SPALTEN] = { 4, 3, 2 };\\n\\n// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können\\nKeypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);\\n\\n// Der Pin, welcher eingegeben werden soll (4-stellig)\\nString korrekterPin = \\\"1234\\\";\\n// Eine Variable um zu merken, welche Zahlen gedrückt werden\\nString eingegebenerPin = \\\"\\\";\\n\\nvoid setup() {\\n  // Beginne die Kommunikation mit dem Laptop\\n  Serial.begin(9600);\\n  Serial.println(\\\"Bitte geben Sie den 4-stelligen Pin ein:\\\");\\n}\\n\\nvoid loop() {\\n  // Lese aus ob eine Taste gedrückt wird\\n  char taste = keypad.getKey();\\n\\n  // Wenn eine taste gedrückt wird, dann ...\\n  if (taste) {\\n    // Wenn # gedrückt wird, prüfe den Pin\\n    if (taste == '#') {\\n      if (eingegebenerPin.length() == 4) {\\n        if (eingegebenerPin == korrekterPin) {\\n          Serial.println(\\\"\\\\nPin korrekt! Zugang gewährt.\\\");\\n        } else {\\n          Serial.println(\\\"\\\\nPin falsch! Bitte versuchen Sie es erneut.\\\");\\n        }\\n        eingegebenerPin = \\\"\\\";\\n        Serial.println(\\\"\\\\nBitte geben Sie den 4-stelligen Pin ein:\\\");\\n      } else {\\n        Serial.println(\\\"\\\\nPin muss 4-stellig sein! Bitte erneut eingeben:\\\");\\n        eingegebenerPin = \\\"\\\";\\n      }\\n    }\\n\\n    // Wenn * gedrückt wird, lösche die letzte Ziffer\\n    else if (taste == '*') {\\n      if (eingegebenerPin.length() > 0) {\\n        eingegebenerPin.remove(eingegebenerPin.length() - 1);\\n        Serial.println(\\\"\\\\nLetzte Ziffer gelöscht.\\\");\\n      }\\n    }\\n\\n    // Sonst füge die Ziffer zum aktuellen Pin hinzu\\n    else {\\n      eingegebenerPin += taste;\\n      Serial.print(\\\"*\\\");\\n    }\\n  }\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[49] || (_cache[49] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf der Produktseite zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen.</p><ul><li><a href=\"https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/\">How to Set Up a Keypad on an Arduino</a> (Englisch)</li><li><a href=\"https://lastminuteengineers.com/arduino-keypad-tutorial/\">Interface 4×3 &amp; 4×4 Membrane Keypad with Arduino</a> (Englisch)</li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/tastenfeld-schloss\">Funduino - Digitales Schloss</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://www.adafruit.com/product/419\">Adafruit Tastenfeld</a></li><li><a href=\"https://github.com/MakeYourSchool/58-Tastenfeld\">GitHub-Repository: Tastenfeld</a></li></ul>", 7))
+				_cache[52] || (_cache[52] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><p>Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf der Produktseite zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen.</p><ul><li><a href=\"https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/\">How to Set Up a Keypad on an Arduino</a> (Englisch)</li><li><a href=\"https://lastminuteengineers.com/arduino-keypad-tutorial/\">Interface 4×3 &amp; 4×4 Membrane Keypad with Arduino</a> (Englisch)</li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/tastenfeld-schloss\">Funduino - Digitales Schloss</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://www.adafruit.com/product/419\">Adafruit Tastenfeld</a></li><li><a href=\"https://github.com/MakeYourSchool/58-Tastenfeld\">GitHub-Repository: Tastenfeld</a></li></ul>", 7))
 			]);
 		};
 	}
@@ -2585,10 +2596,11 @@ var _sfc_main$74 = {
 		} });
 		return (_ctx, _cache) => {
 			const _component_YTEmbed = resolveComponent("YTEmbed");
-			const _component_MDExamples = resolveComponent("MDExamples");
+			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
+			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$74, [
-				_cache[14] || (_cache[14] = createStaticVNode("<h1 id=\"arduino-uno\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-uno\">Arduino UNO</a></h1><p><img src=\"/mks/parts/mks-Arduino-UNO_R3/1_arduino.avif\" alt=\"Arduino UNO\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der Arduino UNO ist ein kleiner Computer. Er hat praktisch alles was ein Laptop oder Handy auch hat, nur keine Tastatur oder Bildschirm. Diese Form von Computer nennt man auch Mikrocontroller. Sie sind oft in Geräten verbaut und steuern z.B. Waschmaschinen, Klimaanlagen und solche Dinge. Sie werden oft genutzt um technische Vorgänge zu automatisieren oder miteinander zu koordinieren. Also z.B. bei der Klimaanlage: <code>Wenn die Temperatur über 30°C steigt, dann schalte die Lüftung an</code>.</p><p>Dafür besitzt der Mikrocontroller viele Ein- und Ausgänge (Inputs und Outputs). Diese sind elektrische Anschlüsse, an die verschiedene technische Komponenten, wie Sensoren oder auch Aktoren (Motoren, Leuchten etc.), angeschlossen werden können. Wird der Mikrocontroller entsprechend programmiert, können diese Komponenten logisch miteinander verknüpft werden. Dadurch können die Komponenten gemeinsam eine technische Aufgabe erfüllen.</p><p>Man kann es ein bisschen wie der menschliche Körper vergleichen. Der Arduino ist das Gehirn, und wir können Augen und Nase anschließen (Sensoren, um die Umgebung wahrzunehmen) oder Arme und Beine (Aktoren, um die Umgebund zu beeinflussen). Der Code, den wir programmieren ist das was das Gehirn tun will.</p><p>Durch die große Beliebtheit des Arduino in der wachsenden Community lässt sich fast jedes erdenkliche Projekt mithilfe von im Internet veröffentlichten Erfahrungsberichten umsetzen. Es reicht oftmals nur die Komponenten, die man verbinden möchte, in eine Suchmaschine einzugeben, um entsprechende (Video-)Tutorials zu finden.</p><p>Der Arduino UNO ist ein Mikrocontroller, der ursprünglich speziell für Bildungszwecke entwickelt wurde. Durch die einfache Programmierung und den niedrigen Preis hat er allerdings sehr schnell auch in anderen Branchen an Beliebtheit gewonnen. Sowohl Wissenschaftler*innen als auch Studierende, Hobby-Bastler*innen, DIY-Begeisterte und viele mehr setzen den Mikrocontroller ein, um unterschiedlichste automatisierte Projekte umzusetzen.</p><h3 id=\"videos\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#videos\">Videos</a></h3><p>Hier sind ein paar Videos, die einen Überblick über den Arduino verschaffen</p>", 10)),
+				_cache[22] || (_cache[22] = createStaticVNode("<h1 id=\"arduino-uno\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-uno\">Arduino UNO</a></h1><p><img src=\"/mks/parts/mks-Arduino-UNO_R3/1_arduino.avif\" alt=\"Arduino UNO\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Der Arduino UNO ist ein kleiner Computer. Er hat praktisch alles was ein Laptop oder Handy auch hat, nur keine Tastatur oder Bildschirm. Diese Form von Computer nennt man auch Mikrocontroller. Sie sind oft in Geräten verbaut und steuern z.B. Waschmaschinen, Klimaanlagen und solche Dinge. Sie werden oft genutzt um technische Vorgänge zu automatisieren oder miteinander zu koordinieren. Also z.B. bei der Klimaanlage: <code>Wenn die Temperatur über 30°C steigt, dann schalte die Lüftung an</code>.</p><p>Dafür besitzt der Mikrocontroller viele Ein- und Ausgänge (Inputs und Outputs). Diese sind elektrische Anschlüsse, an die verschiedene technische Komponenten, wie Sensoren oder auch Aktoren (Motoren, Leuchten etc.), angeschlossen werden können. Wird der Mikrocontroller entsprechend programmiert, können diese Komponenten logisch miteinander verknüpft werden. Dadurch können die Komponenten gemeinsam eine technische Aufgabe erfüllen.</p><p>Man kann es ein bisschen wie der menschliche Körper vergleichen. Der Arduino ist das Gehirn, und wir können Augen und Nase anschließen (Sensoren, um die Umgebung wahrzunehmen) oder Arme und Beine (Aktoren, um die Umgebund zu beeinflussen). Der Code, den wir programmieren ist das was das Gehirn tun will.</p><p>Durch die große Beliebtheit des Arduino in der wachsenden Community lässt sich fast jedes erdenkliche Projekt mithilfe von im Internet veröffentlichten Erfahrungsberichten umsetzen. Es reicht oftmals nur die Komponenten, die man verbinden möchte, in eine Suchmaschine einzugeben, um entsprechende (Video-)Tutorials zu finden.</p><p>Der Arduino UNO ist ein Mikrocontroller, der ursprünglich speziell für Bildungszwecke entwickelt wurde. Durch die einfache Programmierung und den niedrigen Preis hat er allerdings sehr schnell auch in anderen Branchen an Beliebtheit gewonnen. Sowohl Wissenschaftler*innen als auch Studierende, Hobby-Bastler*innen, DIY-Begeisterte und viele mehr setzen den Mikrocontroller ein, um unterschiedlichste automatisierte Projekte umzusetzen.</p><h3 id=\"videos\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#videos\">Videos</a></h3><p>Hier sind ein paar Videos, die einen Überblick über den Arduino verschaffen</p>", 10)),
 				createBaseVNode("p", null, [createVNode(_component_YTEmbed, {
 					service: "youtube",
 					videoid: "iTs9vjSfEi0",
@@ -2604,22 +2616,33 @@ var _sfc_main$74 = {
 					videoid: "EEa-0fhb2WA",
 					src: "https://www.youtube-nocookie.com/embed/EEa-0fhb2WA"
 				})]),
-				_cache[15] || (_cache[15] = createBaseVNode("h3", {
+				_cache[23] || (_cache[23] = createBaseVNode("h3", {
 					id: "programmieren",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#programmieren"
 				}, "Programmieren")], -1)),
-				_cache[16] || (_cache[16] = createBaseVNode("p", null, [
-					createTextVNode("Um den Arduino zu programmieren (also zu sagen, was er machen soll), muss man Code schreiben. Code ist eine Sprache, die Computer gut verstehen. Hierzu benutzen wir ein bestimmtes Programm. So wie man Text für Menschen in einem Programm wie "),
-					createBaseVNode("code", null, "Word"),
-					createTextVNode(" schreibt, schreiben wir Text für Computer in einem anderen Programm. Das nennt sich "),
-					createBaseVNode("code", null, "Arduino IDE"),
-					createTextVNode(". Wenn es noch nicht offen ist, dann suche es auf deinem Laptop und öffne es.")
-				], -1)),
-				_cache[17] || (_cache[17] = createBaseVNode("p", null, "Ein simples Projektbeispiel ist eine Leuchte, die immer dann aufleuchtet, wenn die Umgebung zu dunkel wird. Hierfür wird ein Lichtsensor benötigt, um das Umgebungslicht zu messen. Der Arduino liest den Sensor aus und steuert schließlich die Leuchte, abhängig von der gemessenen Helligkeit.", -1)),
-				_cache[18] || (_cache[18] = createBaseVNode("h2", {
+				createBaseVNode("p", null, [
+					_cache[4] || (_cache[4] = createTextVNode("Um den Arduino zu programmieren (also zu sagen, was er machen soll), muss man Code schreiben. Code ist eine Sprache, die Computer gut verstehen. Hierzu benutzen wir ein bestimmtes Programm. So wie man Text für Menschen in einem Programm wie ")),
+					_cache[5] || (_cache[5] = createBaseVNode("code", null, "Word", -1)),
+					_cache[6] || (_cache[6] = createTextVNode(" schreibt, schreiben wir Text für Computer in einem anderen Programm. Das nennt sich ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[0] || (_cache[0] = [createBaseVNode("code", null, "Arduino IDE", -1)])),
+						abbrDescription: withCtx(() => [
+							_cache[2] || (_cache[2] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+							_cache[3] || (_cache[3] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
+								default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("Mehr dazu →")])),
+								_: 1
+							})])
+						]),
+						_: 1
+					}),
+					_cache[7] || (_cache[7] = createTextVNode(". Wenn es noch nicht offen ist, dann suche es auf deinem Laptop und öffne es."))
+				]),
+				_cache[24] || (_cache[24] = createBaseVNode("p", null, "Ein simples Projektbeispiel ist eine Leuchte, die immer dann aufleuchtet, wenn die Umgebung zu dunkel wird. Hierfür wird ein Lichtsensor benötigt, um das Umgebungslicht zu messen. Der Arduino liest den Sensor aus und steuert schließlich die Leuchte, abhängig von der gemessenen Helligkeit.", -1)),
+				_cache[25] || (_cache[25] = createBaseVNode("h2", {
 					id: "beispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -2630,38 +2653,38 @@ var _sfc_main$74 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-Arduino-UNO_R3/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("{ \"UNO_R3_minimal\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R3/tree/main/examples/UNO_R3_minimal\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/\", \"files\": { \"UNO_R3_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R3/tree/main/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/\", \"file_name\": \"UNO_R3_minimal.ino\", \"name\": \"UNO_R3_minimal.\", \"file_ext\": \"ino\", \"content\": \"// *Hallo Welt* in Hardware.\\n// Lasse die eingebaute LED Blinken.\\n\\nconst int led_pin = LED_BUILTIN;\\n\\nvoid setup() { \\n    pinMode(led_pin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    digitalWrite(led_pin, HIGH);\\n    delay(500);\\n    digitalWrite(led_pin, LOW);\\n    delay(2 * 1000);\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"UNO_R3_minimal\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R3/tree/main/examples/UNO_R3_minimal\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/\", \"files\": { \"UNO_R3_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R3/tree/main/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/UNO_R3_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R3/examples/UNO_R3_minimal/\", \"file_name\": \"UNO_R3_minimal.ino\", \"name\": \"UNO_R3_minimal.\", \"file_ext\": \"ino\", \"content\": \"// *Hallo Welt* in Hardware.\\n// Lasse die eingebaute LED Blinken.\\n\\nconst int led_pin = LED_BUILTIN;\\n\\nvoid setup() { \\n    pinMode(led_pin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    digitalWrite(led_pin, HIGH);\\n    delay(500);\\n    digitalWrite(led_pin, LOW);\\n    delay(2 * 1000);\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[19] || (_cache[19] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://www.arduino.cc/\">Arduino Webseite</a></li><li><a href=\"https://www.arduino.cc/en/Main/Software\">Arduino IDE</a></li><li><a href=\"https://store.arduino.cc/arduino-uno-rev3\">Technische Daten zum Arduino UNO</a></li><li><a href=\"https://www.arduino.cc/reference/de/\">Programmiersprache</a></li><li><a href=\"https://www.instructables.com/class/Arduino-Class/\">Instructables Arduino Class (englisch)</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://create.arduino.cc/projecthub\">Arduino Project HUB (englisch)</a></li><li><a href=\"https://www.hackster.io/arduino/projects\">Hackster (englisch)</a></li><li><a href=\"https://www.arduino-tutorial.de/arduino-projekte/\">Arduino Tutorial (deutsch)</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
+				_cache[26] || (_cache[26] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://www.arduino.cc/\">Arduino Webseite</a></li><li><a href=\"https://www.arduino.cc/en/Main/Software\">Arduino IDE</a></li><li><a href=\"https://store.arduino.cc/arduino-uno-rev3\">Technische Daten zum Arduino UNO</a></li><li><a href=\"https://www.arduino.cc/reference/de/\">Programmiersprache</a></li><li><a href=\"https://www.instructables.com/class/Arduino-Class/\">Instructables Arduino Class (englisch)</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://create.arduino.cc/projecthub\">Arduino Project HUB (englisch)</a></li><li><a href=\"https://www.hackster.io/arduino/projects\">Hackster (englisch)</a></li><li><a href=\"https://www.arduino-tutorial.de/arduino-projekte/\">Arduino Tutorial (deutsch)</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 5)),
 				createBaseVNode("ul", null, [
-					_cache[10] || (_cache[10] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Arduino_(Plattform)" }, "Arduino - Wikipedia Artikel")], -1)),
-					_cache[11] || (_cache[11] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
-					_cache[12] || (_cache[12] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Do_it_yourself" }, "DIY - Wikipedia Artikel")], -1)),
-					_cache[13] || (_cache[13] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
+					_cache[18] || (_cache[18] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Arduino_(Plattform)" }, "Arduino - Wikipedia Artikel")], -1)),
+					_cache[19] || (_cache[19] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Mikrocontroller" }, "Mikrocontroller - Wikipedia Artikel")], -1)),
+					_cache[20] || (_cache[20] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Do_it_yourself" }, "DIY - Wikipedia Artikel")], -1)),
+					_cache[21] || (_cache[21] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)),
 					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_2$21, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("I2C")])),
-						abbrDescription: withCtx(() => _cache[2] || (_cache[2] = [
+						default: withCtx(() => _cache[9] || (_cache[9] = [createTextVNode("I2C")])),
+						abbrDescription: withCtx(() => _cache[10] || (_cache[10] = [
 							createBaseVNode("h1", null, "I²C", -1),
 							createBaseVNode("p", null, "I²C InterInterCircuit", -1),
 							createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden, an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise angegeben.", -1)
 						])),
 						_: 1
-					}), _cache[3] || (_cache[3] = createTextVNode(" - Wikipedia Artikel"))])]),
+					}), _cache[11] || (_cache[11] = createTextVNode(" - Wikipedia Artikel"))])]),
 					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_3$19, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("SPI")])),
-						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
+						default: withCtx(() => _cache[12] || (_cache[12] = [createTextVNode("SPI")])),
+						abbrDescription: withCtx(() => _cache[13] || (_cache[13] = [createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen / Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Microcontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise immer mit angegeben.", -1)])),
 						_: 1
-					}), _cache[6] || (_cache[6] = createTextVNode(" - Wikipedia Artikel"))])]),
+					}), _cache[14] || (_cache[14] = createTextVNode(" - Wikipedia Artikel"))])]),
 					createBaseVNode("li", null, [createBaseVNode("a", _hoisted_4$16, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[7] || (_cache[7] = [createTextVNode("UART")])),
-						abbrDescription: withCtx(() => _cache[8] || (_cache[8] = [
+						default: withCtx(() => _cache[15] || (_cache[15] = [createTextVNode("UART")])),
+						abbrDescription: withCtx(() => _cache[16] || (_cache[16] = [
 							createBaseVNode("h1", null, "Serielle Schnittstelle", -1),
 							createBaseVNode("p", null, "UART = Universal Asynchronous Receiver Transmitter", -1),
 							createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise mit angegeben.", -1)
 						])),
 						_: 1
-					}), _cache[9] || (_cache[9] = createTextVNode(" - Wikipedia Artikel"))])])
+					}), _cache[17] || (_cache[17] = createTextVNode(" - Wikipedia Artikel"))])])
 				])
 			]);
 		};
@@ -4368,67 +4391,87 @@ var _sfc_main$60 = {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$60, [
-				_cache[22] || (_cache[22] = createStaticVNode("<h1 id=\"summer\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#summer\">Summer</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/45_summer.avif\" alt=\"Summer\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2>", 3)),
+				_cache[24] || (_cache[24] = createStaticVNode("<h1 id=\"summer\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#summer\">Summer</a></h1><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/45_summer.avif\" alt=\"Summer\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2>", 3)),
 				createBaseVNode("p", null, [
-					_cache[2] || (_cache[2] = createTextVNode("Der Summer (oder engl. Buzzer) gibt Pieptöne in unterschiedlichen Tonhöhen aus. Achtung, er kann ganz schön nervig sein! 😉 Dafür wird der Summer direkt oder mithilfe des ")),
-					_cache[3] || (_cache[3] = createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_Base_Shield_V2/" }, "Grove Shields", -1)),
-					_cache[4] || (_cache[4] = createTextVNode(" an einen Arduino oder Raspberry Pi angeschlossen. Durch ein einfaches digitales ")),
-					_cache[5] || (_cache[5] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[6] || (_cache[6] = createTextVNode(" oder ")),
-					_cache[7] || (_cache[7] = createBaseVNode("code", null, "LOW", -1)),
-					_cache[8] || (_cache[8] = createTextVNode("-Signal (also Strom an oder Strom aus) kann der Pieper an- oder ausgeschaltet werden. Alternativ kann er auch Effekte oder unterschiedliche Tonhöhen ausgeben, wenn er durch ein ")),
+					_cache[6] || (_cache[6] = createTextVNode("Der Summer (oder engl. Buzzer) gibt Pieptöne in unterschiedlichen Tonhöhen aus. Achtung, er kann ganz schön nervig sein! 😉 Dafür wird der Summer direkt oder mithilfe des ")),
+					_cache[7] || (_cache[7] = createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_Base_Shield_V2/" }, "Grove Shields", -1)),
+					_cache[8] || (_cache[8] = createTextVNode(" an einen Arduino oder Raspberry Pi angeschlossen. Durch ein einfaches digitales ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("PWM")])),
-						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [createBaseVNode("p", null, "Pulsweitenmodulation (PWM): Pulsweitenmodulation ist eine Methode zur Simulierung von analogen Informationen mittels digitaler Signale. Der Informationsinhalt wird hier durch die Pulsweite (zeitliche Länge eines Impulses) definiert und erzeugt, nicht durch dessen Intensität. Zu dieser Kategorie gehören auch andere Signalarten, die regelmäßig aufeinander folgende Spannungsimpulse nutzen, um die gewünschten Informationen zu übertragen.", -1)])),
+						default: withCtx(() => _cache[0] || (_cache[0] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
 						_: 1
 					}),
-					_cache[9] || (_cache[9] = createTextVNode("-Signal angesteuert wird."))
+					_cache[9] || (_cache[9] = createTextVNode(" oder ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[2] || (_cache[2] = [createBaseVNode("code", null, "LOW", -1)])),
+						abbrDescription: withCtx(() => _cache[3] || (_cache[3] = [createBaseVNode("h1", null, "LOW", -1), createBaseVNode("p", null, [
+							createTextVNode("Pegel "),
+							createBaseVNode("em", null, "unten"),
+							createTextVNode(" normalerweise GND = 0V")
+						], -1)])),
+						_: 1
+					}),
+					_cache[10] || (_cache[10] = createTextVNode("-Signal (also Strom an oder Strom aus) kann der Pieper an- oder ausgeschaltet werden. Alternativ kann er auch Effekte oder unterschiedliche Tonhöhen ausgeben, wenn er durch ein ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[4] || (_cache[4] = [createTextVNode("PWM")])),
+						abbrDescription: withCtx(() => _cache[5] || (_cache[5] = [createBaseVNode("p", null, "Pulsweitenmodulation (PWM): Pulsweitenmodulation ist eine Methode zur Simulierung von analogen Informationen mittels digitaler Signale. Der Informationsinhalt wird hier durch die Pulsweite (zeitliche Länge eines Impulses) definiert und erzeugt, nicht durch dessen Intensität. Zu dieser Kategorie gehören auch andere Signalarten, die regelmäßig aufeinander folgende Spannungsimpulse nutzen, um die gewünschten Informationen zu übertragen.", -1)])),
+						_: 1
+					}),
+					_cache[11] || (_cache[11] = createTextVNode("-Signal angesteuert wird."))
 				]),
-				_cache[23] || (_cache[23] = createBaseVNode("p", null, "Der Summer wird oftmals als Warnton oder auch als akustisches Feedback in diversen Projekten eingesetzt.", -1)),
-				_cache[24] || (_cache[24] = createBaseVNode("h3", {
+				_cache[25] || (_cache[25] = createBaseVNode("p", null, "Der Summer wird oftmals als Warnton oder auch als akustisches Feedback in diversen Projekten eingesetzt.", -1)),
+				_cache[26] || (_cache[26] = createBaseVNode("h3", {
 					id: "aufbau",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#aufbau"
 				}, "Aufbau")], -1)),
-				_cache[25] || (_cache[25] = createBaseVNode("p", null, [createBaseVNode("img", {
+				_cache[27] || (_cache[27] = createBaseVNode("p", null, [createBaseVNode("img", {
 					src: "/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/diagram.avif",
 					alt: "Aufbau"
 				})], -1)),
 				createBaseVNode("p", null, [
-					_cache[16] || (_cache[16] = createTextVNode("Um den Summer zu nutzen, nehme Summer und schließe ihn mit einem ")),
+					_cache[18] || (_cache[18] = createTextVNode("Um den Summer zu nutzen, nehme Summer und schließe ihn mit einem ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[10] || (_cache[10] = [createTextVNode("Grove-Kabel")])),
+						default: withCtx(() => _cache[12] || (_cache[12] = [createTextVNode("Grove-Kabel")])),
 						abbrDescription: withCtx(() => [
-							_cache[12] || (_cache[12] = createBaseVNode("h1", null, "Grove System", -1)),
-							_cache[13] || (_cache[13] = createBaseVNode("p", null, "Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.", -1)),
+							_cache[14] || (_cache[14] = createBaseVNode("h1", null, "Grove System", -1)),
+							_cache[15] || (_cache[15] = createBaseVNode("p", null, "Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.", -1)),
 							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/GroveSystem" }, {
-								default: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("Mehr dazu →")])),
+								default: withCtx(() => _cache[13] || (_cache[13] = [createTextVNode("Mehr dazu →")])),
 								_: 1
 							})])
 						]),
 						_: 1
 					}),
-					_cache[17] || (_cache[17] = createTextVNode(" an den digitalen ")),
-					_cache[18] || (_cache[18] = createBaseVNode("code", null, "D6", -1)),
-					_cache[19] || (_cache[19] = createTextVNode()),
+					_cache[19] || (_cache[19] = createTextVNode(" an den digitalen ")),
+					_cache[20] || (_cache[20] = createBaseVNode("code", null, "D6", -1)),
+					_cache[21] || (_cache[21] = createTextVNode()),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[14] || (_cache[14] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[15] || (_cache[15] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[17] || (_cache[17] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[20] || (_cache[20] = createTextVNode(" des Grove Shields an. Dann nehme den Beispielcode von unten und lade ihn auf den Arduino."))
+					_cache[22] || (_cache[22] = createTextVNode(" des Grove Shields an. Dann nehme den Beispielcode von unten und lade ihn auf den Arduino."))
 				]),
-				_cache[26] || (_cache[26] = createBaseVNode("h3", {
+				_cache[28] || (_cache[28] = createBaseVNode("h3", {
 					id: "weitere-informationen",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#weitere-informationen"
 				}, "Weitere Informationen")], -1)),
-				_cache[27] || (_cache[27] = createBaseVNode("p", null, "Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.", -1)),
-				_cache[28] || (_cache[28] = createBaseVNode("h2", {
+				_cache[29] || (_cache[29] = createBaseVNode("p", null, "Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.", -1)),
+				_cache[30] || (_cache[30] = createBaseVNode("h2", {
 					id: "beispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -4439,10 +4482,10 @@ var _sfc_main$60 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[21] || (_cache[21] = [createTextVNode("{ \"Grove_Buzzer_v1.1_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Grove_Buzzer_v1.1_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/\", \"files\": { \"Grove_Buzzer_v1.1_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/\", \"file_name\": \"Grove_Buzzer_v1.1_minimal.ino\", \"name\": \"Grove_Buzzer_v1.1_minimal.\", \"file_ext\": \"ino\", \"content\": \"// schließe den Summer an Pin D6 des Grove-Shields an.\\n// lade den sketch hoch\\n// der Summer sollte nun im 1-Sekunden Takt Piepen.\\n\\nvoid setup() {\\n    // Setze digitaler Pin 6 als Output für den Summer\\n    pinMode(6, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // Mache Summer an\\n    digitalWrite(6, HIGH);\\n    // Warte eine Sekunde\\n    delay(1000);\\n    // Mache Summer aus\\n    digitalWrite(6, LOW);\\n    // Warte eine Sekunde\\n    delay(1000);\\n}\\n\" } } }, \"Summer_Melodie\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Melodie\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/\", \"files\": { \"Summer_Melodie.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Melodie/Summer_Melodie.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/Summer_Melodie.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/Summer_Melodie.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/\", \"file_name\": \"Summer_Melodie.ino\", \"name\": \"Summer_Melodie.\", \"file_ext\": \"ino\", \"content\": \"/*\\n Buzzer\\n Das ist ein Beispiel damit der Summer Melodien spielen kann.\\n Weitere Informationen in Englisch:\\n\\n The circuit:\\n * Buzzer attached to pin 6\\n * one side pin (either one) to ground\\n * the other side pin to VCC\\n * LED anode (long leg) attached to RED_LED\\n * LED cathode (short leg) attached to ground\\n\\n * Note:\\n This example code is in the public domain.\\n\\n https://www.seeedstudio.com/wiki/index.php?title=GROVE_-_Starter_Kit_v1.1b#Grove_-_Buzzer\\n\\n*/\\n\\n/* Macro Define */\\n#define BUZZER_PIN 6 \\n\\nint length = 15;         /* the number of notes */\\nchar notes[] = \\\"ccggaagffeeddc \\\";\\nint beats[] = { 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 4 };\\nint tempo = 300;\\n\\nvoid setup()\\n{\\n    /* set buzzer pin as output */\\n    pinMode(BUZZER_PIN, OUTPUT);\\n}\\n\\nvoid loop()\\n{\\n    for(int i = 0; i < length; i++) {\\n        if(notes[i] == ' ') {\\n            delay(beats[i] * tempo);\\n        } else {\\n            playNote(notes[i], beats[i] * tempo);\\n        }\\n        delay(tempo / 2);    /* delay between notes */\\n    }\\n\\n}\\n\\n/* play tone */\\nvoid playTone(int tone, int duration) {\\n    for (long i = 0; i < duration * 1000L; i += tone * 2) {\\n        digitalWrite(BUZZER_PIN, HIGH);\\n        delayMicroseconds(tone);\\n        digitalWrite(BUZZER_PIN, LOW);\\n        delayMicroseconds(tone);\\n    }\\n}\\n\\nvoid playNote(char note, int duration) {\\n    char names[] = { 'c', 'd', 'e', 'f', 'g', 'a', 'b', 'C' };\\n    int tones[] = { 1915, 1700, 1519, 1432, 1275, 1136, 1014, 956 };\\n\\n    // play the tone corresponding to the note name\\n    for (int i = 0; i < 8; i++) {\\n        if (names[i] == note) {\\n            playTone(tones[i], duration);\\n        }\\n    }\\n}\" } } }, \"Summer_Standardcode\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Standardcode\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/\", \"files\": { \"Summer_Standardcode.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/\", \"file_name\": \"Summer_Standardcode.ino\", \"name\": \"Summer_Standardcode.\", \"file_ext\": \"ino\", \"content\": \"#define SUMMER_PIN 6  // must be a PWM pin\\n#define LAUTSTAERKE 8 // Wie laut es ist, von 0 - 255\\n\\nvoid setup() {\\n  // Setze den Summer Pin auf Output\\n  pinMode(SUMMER_PIN, OUTPUT);\\n}\\n\\nvoid loop() {\\n  // Mache den Summer an\\n  analogWrite(SUMMER_PIN, LAUTSTAERKE);\\n  // Warte eine Sekunde\\n  delay(1000);\\n  // Mache den Summer aus\\n  analogWrite(SUMMER_PIN, 0); \\n  // Warte eine Sekunde\\n  delay(2000);\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[23] || (_cache[23] = [createTextVNode("{ \"Grove_Buzzer_v1.1_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Grove_Buzzer_v1.1_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/\", \"files\": { \"Grove_Buzzer_v1.1_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Grove_Buzzer_v1.1_minimal/\", \"file_name\": \"Grove_Buzzer_v1.1_minimal.ino\", \"name\": \"Grove_Buzzer_v1.1_minimal.\", \"file_ext\": \"ino\", \"content\": \"// schließe den Summer an Pin D6 des Grove-Shields an.\\n// lade den sketch hoch\\n// der Summer sollte nun im 1-Sekunden Takt Piepen.\\n\\nvoid setup() {\\n    // Setze digitaler Pin 6 als Output für den Summer\\n    pinMode(6, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // Mache Summer an\\n    digitalWrite(6, HIGH);\\n    // Warte eine Sekunde\\n    delay(1000);\\n    // Mache Summer aus\\n    digitalWrite(6, LOW);\\n    // Warte eine Sekunde\\n    delay(1000);\\n}\\n\" } } }, \"Summer_Melodie\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Melodie\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/\", \"files\": { \"Summer_Melodie.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Melodie/Summer_Melodie.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/Summer_Melodie.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/Summer_Melodie.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Melodie/\", \"file_name\": \"Summer_Melodie.ino\", \"name\": \"Summer_Melodie.\", \"file_ext\": \"ino\", \"content\": \"/*\\n Buzzer\\n Das ist ein Beispiel damit der Summer Melodien spielen kann.\\n Weitere Informationen in Englisch:\\n\\n The circuit:\\n * Buzzer attached to pin 6\\n * one side pin (either one) to ground\\n * the other side pin to VCC\\n * LED anode (long leg) attached to RED_LED\\n * LED cathode (short leg) attached to ground\\n\\n * Note:\\n This example code is in the public domain.\\n\\n https://www.seeedstudio.com/wiki/index.php?title=GROVE_-_Starter_Kit_v1.1b#Grove_-_Buzzer\\n\\n*/\\n\\n/* Macro Define */\\n#define BUZZER_PIN 6 \\n\\nint length = 15;         /* the number of notes */\\nchar notes[] = \\\"ccggaagffeeddc \\\";\\nint beats[] = { 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 4 };\\nint tempo = 300;\\n\\nvoid setup()\\n{\\n    /* set buzzer pin as output */\\n    pinMode(BUZZER_PIN, OUTPUT);\\n}\\n\\nvoid loop()\\n{\\n    for(int i = 0; i < length; i++) {\\n        if(notes[i] == ' ') {\\n            delay(beats[i] * tempo);\\n        } else {\\n            playNote(notes[i], beats[i] * tempo);\\n        }\\n        delay(tempo / 2);    /* delay between notes */\\n    }\\n\\n}\\n\\n/* play tone */\\nvoid playTone(int tone, int duration) {\\n    for (long i = 0; i < duration * 1000L; i += tone * 2) {\\n        digitalWrite(BUZZER_PIN, HIGH);\\n        delayMicroseconds(tone);\\n        digitalWrite(BUZZER_PIN, LOW);\\n        delayMicroseconds(tone);\\n    }\\n}\\n\\nvoid playNote(char note, int duration) {\\n    char names[] = { 'c', 'd', 'e', 'f', 'g', 'a', 'b', 'C' };\\n    int tones[] = { 1915, 1700, 1519, 1432, 1275, 1136, 1014, 956 };\\n\\n    // play the tone corresponding to the note name\\n    for (int i = 0; i < 8; i++) {\\n        if (names[i] == note) {\\n            playTone(tones[i], duration);\\n        }\\n    }\\n}\" } } }, \"Summer_Standardcode\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Standardcode\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/\", \"files\": { \"Summer_Standardcode.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1/tree/main/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/Summer_Standardcode.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Buzzer_v1.1/examples/Summer_Standardcode/\", \"file_name\": \"Summer_Standardcode.ino\", \"name\": \"Summer_Standardcode.\", \"file_ext\": \"ino\", \"content\": \"#define SUMMER_PIN 6  // must be a PWM pin\\n#define LAUTSTAERKE 8 // Wie laut es ist, von 0 - 255\\n\\nvoid setup() {\\n  // Setze den Summer Pin auf Output\\n  pinMode(SUMMER_PIN, OUTPUT);\\n}\\n\\nvoid loop() {\\n  // Mache den Summer an\\n  analogWrite(SUMMER_PIN, LAUTSTAERKE);\\n  // Warte eine Sekunde\\n  delay(1000);\\n  // Mache den Summer aus\\n  analogWrite(SUMMER_PIN, 0); \\n  // Warte eine Sekunde\\n  delay(2000);\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[29] || (_cache[29] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Buzzer/\">Seeed Studio Wiki - Summer</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.arduino-tutorial.de/so-baut-man-einen-tisch-pac-man/\">Arduino-Tutorials - PacMan mit Sound</a></li><li><a href=\"https://funduino.de/nr-08-toene-erzeugen\">Funduino - Sound erzeugen</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/45-Summer\">GitHub-Repository: Summer</a></li></ul>", 6))
+				_cache[31] || (_cache[31] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Buzzer/\">Seeed Studio Wiki - Summer</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.arduino-tutorial.de/so-baut-man-einen-tisch-pac-man/\">Arduino-Tutorials - PacMan mit Sound</a></li><li><a href=\"https://funduino.de/nr-08-toene-erzeugen\">Funduino - Sound erzeugen</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/45-Summer\">GitHub-Repository: Summer</a></li></ul>", 6))
 			]);
 		};
 	}
@@ -10761,7 +10804,7 @@ var _sfc_main$4 = {
 			const _component_YTEmbed = resolveComponent("YTEmbed");
 			const _component_MDExamples = resolveComponent("MDExamples");
 			return openBlock(), createElementBlock("div", _hoisted_1$4, [
-				_cache[163] || (_cache[163] = createStaticVNode("<h1 id=\"taster%2Fknopf\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#taster%2Fknopf\">Taster/Knopf</a></h1><p><img src=\"/mks/parts/mks-generic-Taster/59_taster_knopf.avif\" alt=\"Taster/Knopf\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.</p>", 4)),
+				_cache[192] || (_cache[192] = createStaticVNode("<h1 id=\"taster%2Fknopf\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#taster%2Fknopf\">Taster/Knopf</a></h1><p><img src=\"/mks/parts/mks-generic-Taster/59_taster_knopf.avif\" alt=\"Taster/Knopf\"></p><h2 id=\"beschreibung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beschreibung\">Beschreibung</a></h2><p>Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.</p>", 4)),
 				createBaseVNode("p", null, [
 					_cache[4] || (_cache[4] = createTextVNode("Diese Taster brauchen ein paar Kabel, damit sie benutzt werden können. Einen externen Widerstand brauchst du nicht: Der Arduino hat dafür einen eingebauten (siehe unten). Schneller geht es mit dem ")),
 					_cache[5] || (_cache[5] = createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_Button" }, "Taster/Knopf (Platine)", -1)),
@@ -10780,7 +10823,7 @@ var _sfc_main$4 = {
 					}),
 					_cache[7] || (_cache[7] = createTextVNode(" anschließen kann."))
 				]),
-				_cache[164] || (_cache[164] = createBaseVNode("p", null, [createBaseVNode("img", {
+				_cache[193] || (_cache[193] = createBaseVNode("p", null, [createBaseVNode("img", {
 					src: "/mks/parts/mks-generic-Taster/taster2jpg.avif",
 					alt: "Taster/Knopf"
 				})], -1)),
@@ -10789,14 +10832,14 @@ var _sfc_main$4 = {
 					videoid: "ITsk6dPSsqA",
 					src: "https://www.youtube-nocookie.com/embed/ITsk6dPSsqA"
 				})]),
-				_cache[165] || (_cache[165] = createBaseVNode("h2", {
+				_cache[194] || (_cache[194] = createBaseVNode("h2", {
 					id: "aufbau",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#aufbau"
 				}, "Aufbau")], -1)),
-				_cache[166] || (_cache[166] = createBaseVNode("p", null, "Um diesen Taster zu nutzen, braucht es noch:", -1)),
+				_cache[195] || (_cache[195] = createBaseVNode("p", null, "Um diesen Taster zu nutzen, braucht es noch:", -1)),
 				createBaseVNode("ul", null, [createBaseVNode("li", null, [_cache[12] || (_cache[12] = createTextVNode("Ein ")), createVNode(_component_MDAbbr, null, {
 					default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("Breadboard")])),
 					abbrDescription: withCtx(() => [
@@ -10809,7 +10852,7 @@ var _sfc_main$4 = {
 					]),
 					_: 1
 				})]), _cache[13] || (_cache[13] = createBaseVNode("li", null, "Zwei Jumperkabel (male/male)", -1))]),
-				_cache[167] || (_cache[167] = createBaseVNode("p", null, "So bekommt man ihn zum Laufen:", -1)),
+				_cache[196] || (_cache[196] = createBaseVNode("p", null, "So bekommt man ihn zum Laufen:", -1)),
 				createBaseVNode("ol", null, [
 					createBaseVNode("li", null, [
 						_cache[18] || (_cache[18] = createTextVNode("Stecke den Taster so auf das ")),
@@ -10832,51 +10875,66 @@ var _sfc_main$4 = {
 							alt: "Taster auf Breadboard Nah"
 						}, null, -1))
 					]),
-					_cache[32] || (_cache[32] = createBaseVNode("li", null, [
-						createTextVNode("Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins "),
-						createBaseVNode("code", null, "GND"),
-						createTextVNode(" und "),
-						createBaseVNode("code", null, "4"),
-						createTextVNode(" zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. "),
-						createBaseVNode("img", {
+					createBaseVNode("li", null, [
+						_cache[24] || (_cache[24] = createTextVNode("Verbinde die beiden Kabel mit dem Taster und den Arduino wie auf diesem Diagramm. Achte darauf die Pins ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[22] || (_cache[22] = [createBaseVNode("code", null, "GND", -1)])),
+							abbrDescription: withCtx(() => _cache[23] || (_cache[23] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+							_: 1
+						}),
+						_cache[25] || (_cache[25] = createTextVNode(" und ")),
+						_cache[26] || (_cache[26] = createBaseVNode("code", null, "4", -1)),
+						_cache[27] || (_cache[27] = createTextVNode(" zu nutzen. Achte dabei darauf, dass die Beine diagonal gegenüber angeschlossen werden. Mehr dazu unten. ")),
+						_cache[28] || (_cache[28] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-Taster/diagram.avif",
 							alt: "Diagramm"
-						})
-					], -1)),
-					_cache[33] || (_cache[33] = createBaseVNode("li", null, "Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt.", -1)),
+						}, null, -1))
+					]),
+					_cache[42] || (_cache[42] = createBaseVNode("li", null, "Füge dann den Code von unten ein. Mit dem Code kannst du testen, ob der Schalter funktioniert und der Arduino ihn erkennt.", -1)),
 					createBaseVNode("li", null, [
-						_cache[26] || (_cache[26] = createTextVNode("Öffne den ")),
+						_cache[37] || (_cache[37] = createTextVNode("Öffne den ")),
 						createBaseVNode("strong", null, [createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[22] || (_cache[22] = [createTextVNode("Serial Monitor")])),
+							default: withCtx(() => _cache[29] || (_cache[29] = [createTextVNode("Serial Monitor")])),
 							abbrDescription: withCtx(() => [
-								_cache[24] || (_cache[24] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
-								_cache[25] || (_cache[25] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
+								_cache[31] || (_cache[31] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
+								_cache[32] || (_cache[32] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
 								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/SerialMonitor" }, {
-									default: withCtx(() => _cache[23] || (_cache[23] = [createTextVNode("Mehr dazu →")])),
+									default: withCtx(() => _cache[30] || (_cache[30] = [createTextVNode("Mehr dazu →")])),
 									_: 1
 								})])
 							]),
 							_: 1
 						})]),
-						_cache[27] || (_cache[27] = createTextVNode(" auf dem Laptop. Gehe dazu unter ")),
-						_cache[28] || (_cache[28] = createBaseVNode("code", null, "Werkzeuge", -1)),
-						_cache[29] || (_cache[29] = createTextVNode(" oben im Menü und klicke auf ")),
-						_cache[30] || (_cache[30] = createBaseVNode("code", null, "Serieller Monitor", -1)),
-						_cache[31] || (_cache[31] = createTextVNode(". Dann öffnet sich unten ein Bereich, in dem dir der Zustand des Tasters angezeigt wird."))
+						_cache[38] || (_cache[38] = createTextVNode(" auf dem Laptop. Gehe dazu unter ")),
+						_cache[39] || (_cache[39] = createBaseVNode("code", null, "Werkzeuge", -1)),
+						_cache[40] || (_cache[40] = createTextVNode(" oben im Menü und klicke auf ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[33] || (_cache[33] = [createBaseVNode("code", null, "Serieller Monitor", -1)])),
+							abbrDescription: withCtx(() => [
+								_cache[35] || (_cache[35] = createBaseVNode("h1", null, "Serieller Monitor", -1)),
+								_cache[36] || (_cache[36] = createBaseVNode("p", null, "Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.", -1)),
+								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/SerialMonitor" }, {
+									default: withCtx(() => _cache[34] || (_cache[34] = [createTextVNode("Mehr dazu →")])),
+									_: 1
+								})])
+							]),
+							_: 1
+						}),
+						_cache[41] || (_cache[41] = createTextVNode(". Dann öffnet sich unten ein Bereich, in dem dir der Zustand des Tasters angezeigt wird."))
 					])
 				]),
-				_cache[168] || (_cache[168] = createBaseVNode("h3", {
+				_cache[197] || (_cache[197] = createBaseVNode("h3", {
 					id: "schaltdiagramm-des-tasters",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#schaltdiagramm-des-tasters"
 				}, "Schaltdiagramm des Tasters")], -1)),
-				_cache[169] || (_cache[169] = createBaseVNode("p", null, [createBaseVNode("img", {
+				_cache[198] || (_cache[198] = createBaseVNode("p", null, [createBaseVNode("img", {
 					src: "/mks/parts/mks-generic-Taster/button-pins.avif",
 					alt: "Anschlüsse des Tasters"
 				})], -1)),
-				_cache[170] || (_cache[170] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
+				_cache[199] || (_cache[199] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
 					xmlns: "http://www.w3.org/2000/svg",
 					viewBox: "0 0 280 210",
 					width: "280",
@@ -11005,12 +11063,12 @@ var _sfc_main$4 = {
 						}
 					}, "C")
 				])])], -1)),
-				_cache[171] || (_cache[171] = createBaseVNode("p", null, "Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom immer durch den Taster hindurch, auch wenn er nicht gedrückt ist. Um etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).", -1)),
+				_cache[200] || (_cache[200] = createBaseVNode("p", null, "Der Taster ist so wie im Bild aufgebaut. Wenn man also zwei Beine gegenüber anschließt, fließt der Strom immer durch den Taster hindurch, auch wenn er nicht gedrückt ist. Um etwas zu schalten gehen also nur diagonale Verbindungen (A <-> C oder B <-> D), oder U-Verbindungen (A <-> B und C <-> D).", -1)),
 				createBaseVNode("h3", _hoisted_2$1, [createBaseVNode("a", _hoisted_3$1, [
-					_cache[36] || (_cache[36] = createTextVNode("Warum braucht es einen ")),
+					_cache[45] || (_cache[45] = createTextVNode("Warum braucht es einen ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[34] || (_cache[34] = [createTextVNode("PullUp")])),
-						abbrDescription: withCtx(() => _cache[35] || (_cache[35] = [
+						default: withCtx(() => _cache[43] || (_cache[43] = [createTextVNode("PullUp")])),
+						abbrDescription: withCtx(() => _cache[44] || (_cache[44] = [
 							createBaseVNode("h1", null, "PullUp", -1),
 							createBaseVNode("p", null, [
 								createTextVNode("ein Hochohmiger - also sehr großer- Widerstand der einen Signal nach "),
@@ -11024,99 +11082,155 @@ var _sfc_main$4 = {
 						])),
 						_: 1
 					}),
-					_cache[37] || (_cache[37] = createTextVNode("-Widerstand?"))
+					_cache[46] || (_cache[46] = createTextVNode("-Widerstand?"))
 				])]),
 				createBaseVNode("p", null, [
-					_cache[42] || (_cache[42] = createTextVNode("Der Mikrocontroller kann nur erkennen, ob an einem ")),
+					_cache[57] || (_cache[57] = createTextVNode("Der Mikrocontroller kann nur erkennen, ob an einem ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[38] || (_cache[38] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[39] || (_cache[39] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[47] || (_cache[47] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[48] || (_cache[48] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[43] || (_cache[43] = createTextVNode()),
-					_cache[44] || (_cache[44] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[45] || (_cache[45] = createTextVNode(" oder ")),
-					_cache[46] || (_cache[46] = createBaseVNode("code", null, "LOW", -1)),
-					_cache[47] || (_cache[47] = createTextVNode(" anliegt: also ob der ")),
+					_cache[58] || (_cache[58] = createTextVNode()),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[40] || (_cache[40] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[41] || (_cache[41] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[49] || (_cache[49] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[50] || (_cache[50] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
 						_: 1
 					}),
-					_cache[48] || (_cache[48] = createTextVNode(" mit ")),
-					_cache[49] || (_cache[49] = createBaseVNode("code", null, "5V", -1)),
-					_cache[50] || (_cache[50] = createTextVNode(" oder mit ")),
-					_cache[51] || (_cache[51] = createBaseVNode("code", null, "GND", -1)),
-					_cache[52] || (_cache[52] = createTextVNode()),
-					_cache[53] || (_cache[53] = createBaseVNode("em", null, "verbunden", -1)),
-					_cache[54] || (_cache[54] = createTextVNode(" ist."))
+					_cache[59] || (_cache[59] = createTextVNode(" oder ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[51] || (_cache[51] = [createBaseVNode("code", null, "LOW", -1)])),
+						abbrDescription: withCtx(() => _cache[52] || (_cache[52] = [createBaseVNode("h1", null, "LOW", -1), createBaseVNode("p", null, [
+							createTextVNode("Pegel "),
+							createBaseVNode("em", null, "unten"),
+							createTextVNode(" normalerweise GND = 0V")
+						], -1)])),
+						_: 1
+					}),
+					_cache[60] || (_cache[60] = createTextVNode(" anliegt: also ob der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[53] || (_cache[53] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[54] || (_cache[54] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[61] || (_cache[61] = createTextVNode(" mit ")),
+					_cache[62] || (_cache[62] = createBaseVNode("code", null, "5V", -1)),
+					_cache[63] || (_cache[63] = createTextVNode(" oder mit ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[55] || (_cache[55] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[56] || (_cache[56] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+						_: 1
+					}),
+					_cache[64] || (_cache[64] = createTextVNode()),
+					_cache[65] || (_cache[65] = createBaseVNode("em", null, "verbunden", -1)),
+					_cache[66] || (_cache[66] = createTextVNode(" ist."))
 				]),
 				createBaseVNode("p", null, [
-					_cache[61] || (_cache[61] = createTextVNode("Bei uns verbindet der Taster den ")),
+					_cache[75] || (_cache[75] = createTextVNode("Bei uns verbindet der Taster den ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[55] || (_cache[55] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[56] || (_cache[56] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[67] || (_cache[67] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[68] || (_cache[68] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[62] || (_cache[62] = createTextVNode(" mit ")),
-					_cache[63] || (_cache[63] = createBaseVNode("code", null, "GND", -1)),
-					_cache[64] || (_cache[64] = createTextVNode(", wenn man ihn drückt. Doch in welchem Zustand befindet sich der ")),
+					_cache[76] || (_cache[76] = createTextVNode(" mit ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[57] || (_cache[57] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[58] || (_cache[58] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[69] || (_cache[69] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[70] || (_cache[70] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
 						_: 1
 					}),
-					_cache[65] || (_cache[65] = createTextVNode(", wenn der Taster ")),
-					_cache[66] || (_cache[66] = createBaseVNode("strong", null, "nicht", -1)),
-					_cache[67] || (_cache[67] = createTextVNode(" gedrückt ist?")),
-					_cache[68] || (_cache[68] = createBaseVNode("br", null, null, -1)),
-					_cache[69] || (_cache[69] = createTextVNode(" Unklar bzw. undefiniert: Der ")),
-					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[59] || (_cache[59] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[60] || (_cache[60] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
-						_: 1
-					}),
-					_cache[70] || (_cache[70] = createTextVNode(" „schwebt\" und liest zufällige Werte (er fängt Störungen auf). Genau hier braucht es eine Lösung."))
-				]),
-				createBaseVNode("p", null, [
-					_cache[77] || (_cache[77] = createTextVNode("Wir verbinden den ")),
+					_cache[77] || (_cache[77] = createTextVNode(", wenn man ihn drückt. Doch in welchem Zustand befindet sich der ")),
 					createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[71] || (_cache[71] = [createTextVNode("Pin")])),
 						abbrDescription: withCtx(() => _cache[72] || (_cache[72] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[78] || (_cache[78] = createTextVNode(" mit ")),
-					_cache[79] || (_cache[79] = createBaseVNode("code", null, "5V", -1)),
-					_cache[80] || (_cache[80] = createTextVNode(". Dann liegt der ")),
+					_cache[78] || (_cache[78] = createTextVNode(", wenn der Taster ")),
+					_cache[79] || (_cache[79] = createBaseVNode("strong", null, "nicht", -1)),
+					_cache[80] || (_cache[80] = createTextVNode(" gedrückt ist?")),
+					_cache[81] || (_cache[81] = createBaseVNode("br", null, null, -1)),
+					_cache[82] || (_cache[82] = createTextVNode(" Unklar bzw. undefiniert: Der ")),
 					createVNode(_component_MDAbbr, null, {
 						default: withCtx(() => _cache[73] || (_cache[73] = [createTextVNode("Pin")])),
 						abbrDescription: withCtx(() => _cache[74] || (_cache[74] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[81] || (_cache[81] = createTextVNode(" an ")),
-					_cache[82] || (_cache[82] = createBaseVNode("code", null, "5V", -1)),
-					_cache[83] || (_cache[83] = createTextVNode(" (")),
-					_cache[84] || (_cache[84] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[85] || (_cache[85] = createTextVNode("), solange der Taster nicht gedrückt (offen) ist. Wenn du den Taster drückst, wird der ")),
+					_cache[83] || (_cache[83] = createTextVNode(" „schwebt\" und liest zufällige Werte (er fängt Störungen auf). Genau hier braucht es eine Lösung."))
+				]),
+				createBaseVNode("p", null, [
+					_cache[96] || (_cache[96] = createTextVNode("Wir verbinden den ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[75] || (_cache[75] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[76] || (_cache[76] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[84] || (_cache[84] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[85] || (_cache[85] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[86] || (_cache[86] = createTextVNode(" mit ")),
-					_cache[87] || (_cache[87] = createBaseVNode("code", null, "GND", -1)),
-					_cache[88] || (_cache[88] = createTextVNode(" verbunden (")),
-					_cache[89] || (_cache[89] = createBaseVNode("code", null, "LOW", -1)),
-					_cache[90] || (_cache[90] = createTextVNode(")."))
+					_cache[97] || (_cache[97] = createTextVNode(" mit ")),
+					_cache[98] || (_cache[98] = createBaseVNode("code", null, "5V", -1)),
+					_cache[99] || (_cache[99] = createTextVNode(". Dann liegt der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[86] || (_cache[86] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[87] || (_cache[87] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[100] || (_cache[100] = createTextVNode(" an ")),
+					_cache[101] || (_cache[101] = createBaseVNode("code", null, "5V", -1)),
+					_cache[102] || (_cache[102] = createTextVNode(" (")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[88] || (_cache[88] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[89] || (_cache[89] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[103] || (_cache[103] = createTextVNode("), solange der Taster nicht gedrückt (offen) ist. Wenn du den Taster drückst, wird der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[90] || (_cache[90] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[91] || (_cache[91] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						_: 1
+					}),
+					_cache[104] || (_cache[104] = createTextVNode(" mit ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[92] || (_cache[92] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[93] || (_cache[93] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+						_: 1
+					}),
+					_cache[105] || (_cache[105] = createTextVNode(" verbunden (")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[94] || (_cache[94] = [createBaseVNode("code", null, "LOW", -1)])),
+						abbrDescription: withCtx(() => _cache[95] || (_cache[95] = [createBaseVNode("h1", null, "LOW", -1), createBaseVNode("p", null, [
+							createTextVNode("Pegel "),
+							createBaseVNode("em", null, "unten"),
+							createTextVNode(" normalerweise GND = 0V")
+						], -1)])),
+						_: 1
+					}),
+					_cache[106] || (_cache[106] = createTextVNode(")."))
 				]),
-				_cache[172] || (_cache[172] = createBaseVNode("p", null, [
-					createTextVNode("Allerdings haben wir jetzt ein kleines Problem: Beim Drücken verbinden wir damit auch "),
-					createBaseVNode("code", null, "5V"),
-					createTextVNode(" direkt mit "),
-					createBaseVNode("code", null, "GND"),
-					createTextVNode(":")
-				], -1)),
-				_cache[173] || (_cache[173] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
+				createBaseVNode("p", null, [
+					_cache[109] || (_cache[109] = createTextVNode("Allerdings haben wir jetzt ein kleines Problem: Beim Drücken verbinden wir damit auch ")),
+					_cache[110] || (_cache[110] = createBaseVNode("code", null, "5V", -1)),
+					_cache[111] || (_cache[111] = createTextVNode(" direkt mit ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[107] || (_cache[107] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[108] || (_cache[108] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+						_: 1
+					}),
+					_cache[112] || (_cache[112] = createTextVNode(":"))
+				]),
+				_cache[201] || (_cache[201] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
 					xmlns: "http://www.w3.org/2000/svg",
 					viewBox: "0 0 360 300",
 					width: "360",
@@ -11318,38 +11432,50 @@ var _sfc_main$4 = {
 						}
 					}, "kein Widerstand")
 				])])], -1)),
-				_cache[174] || (_cache[174] = createBaseVNode("p", null, "Das ergibt einen Kurzschluss. Den wollen wir nicht haben.", -1)),
+				_cache[202] || (_cache[202] = createBaseVNode("p", null, "Das ergibt einen Kurzschluss. Den wollen wir nicht haben.", -1)),
 				createBaseVNode("p", null, [
-					_cache[95] || (_cache[95] = createTextVNode("Deshalb schalten wir einen hohen Widerstand (z. B. 10 kΩ) zwischen ")),
-					_cache[96] || (_cache[96] = createBaseVNode("code", null, "5V", -1)),
-					_cache[97] || (_cache[97] = createTextVNode(" und ")),
+					_cache[119] || (_cache[119] = createTextVNode("Deshalb schalten wir einen hohen Widerstand (z. B. 10 kΩ) zwischen ")),
+					_cache[120] || (_cache[120] = createBaseVNode("code", null, "5V", -1)),
+					_cache[121] || (_cache[121] = createTextVNode(" und ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[91] || (_cache[91] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[92] || (_cache[92] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[113] || (_cache[113] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[114] || (_cache[114] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[98] || (_cache[98] = createTextVNode(". Wenn wir nun den Taster drücken, fließt nur ein sehr kleiner Strom durch den Widerstand. Der ist so klein, dass es kein Kurzschluss ist. Ist der Taster nicht gedrückt, wird der ")),
+					_cache[122] || (_cache[122] = createTextVNode(". Wenn wir nun den Taster drücken, fließt nur ein sehr kleiner Strom durch den Widerstand. Der ist so klein, dass es kein Kurzschluss ist. Ist der Taster nicht gedrückt, wird der ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[93] || (_cache[93] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[94] || (_cache[94] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[115] || (_cache[115] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[116] || (_cache[116] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[99] || (_cache[99] = createTextVNode(" über den Widerstand nach ")),
-					_cache[100] || (_cache[100] = createBaseVNode("code", null, "5V", -1)),
-					_cache[101] || (_cache[101] = createTextVNode()),
-					_cache[102] || (_cache[102] = createBaseVNode("em", null, "gezogen", -1)),
-					_cache[103] || (_cache[103] = createTextVNode(". ")),
-					_cache[104] || (_cache[104] = createBaseVNode("code", null, "5V", -1)),
-					_cache[105] || (_cache[105] = createTextVNode(" nennt man auch ")),
-					_cache[106] || (_cache[106] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[107] || (_cache[107] = createTextVNode(" oder „oben\". Deshalb heißt dieser Widerstand ")),
-					_cache[108] || (_cache[108] = createBaseVNode("strong", null, "Pull-up", -1)),
-					_cache[109] || (_cache[109] = createTextVNode(" (")),
-					_cache[110] || (_cache[110] = createBaseVNode("em", null, "hoch-ziehen", -1)),
-					_cache[111] || (_cache[111] = createTextVNode(")."))
+					_cache[123] || (_cache[123] = createTextVNode(" über den Widerstand nach ")),
+					_cache[124] || (_cache[124] = createBaseVNode("code", null, "5V", -1)),
+					_cache[125] || (_cache[125] = createTextVNode()),
+					_cache[126] || (_cache[126] = createBaseVNode("em", null, "gezogen", -1)),
+					_cache[127] || (_cache[127] = createTextVNode(". ")),
+					_cache[128] || (_cache[128] = createBaseVNode("code", null, "5V", -1)),
+					_cache[129] || (_cache[129] = createTextVNode(" nennt man auch ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[117] || (_cache[117] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[118] || (_cache[118] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[130] || (_cache[130] = createTextVNode(" oder „oben\". Deshalb heißt dieser Widerstand ")),
+					_cache[131] || (_cache[131] = createBaseVNode("strong", null, "Pull-up", -1)),
+					_cache[132] || (_cache[132] = createTextVNode(" (")),
+					_cache[133] || (_cache[133] = createBaseVNode("em", null, "hoch-ziehen", -1)),
+					_cache[134] || (_cache[134] = createTextVNode(")."))
 				]),
-				_cache[175] || (_cache[175] = createBaseVNode("p", null, "Zum Verstehen zeichnen wir den Widerstand hier extern ein. Im echten Aufbau übernimmt ihn der Arduino (siehe unten).", -1)),
-				_cache[176] || (_cache[176] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
+				_cache[203] || (_cache[203] = createBaseVNode("p", null, "Zum Verstehen zeichnen wir den Widerstand hier extern ein. Im echten Aufbau übernimmt ihn der Arduino (siehe unten).", -1)),
+				_cache[204] || (_cache[204] = createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
 					xmlns: "http://www.w3.org/2000/svg",
 					viewBox: "0 0 360 300",
 					width: "360",
@@ -11562,41 +11688,69 @@ var _sfc_main$4 = {
 					}, "GND")
 				])])], -1)),
 				createBaseVNode("ul", null, [createBaseVNode("li", null, [
-					_cache[114] || (_cache[114] = createTextVNode("Taster ")),
-					_cache[115] || (_cache[115] = createBaseVNode("strong", null, "offen", -1)),
-					_cache[116] || (_cache[116] = createTextVNode(": Es fließt kein Strom, der ")),
+					_cache[139] || (_cache[139] = createTextVNode("Taster ")),
+					_cache[140] || (_cache[140] = createBaseVNode("strong", null, "offen", -1)),
+					_cache[141] || (_cache[141] = createTextVNode(": Es fließt kein Strom, der ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[112] || (_cache[112] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[113] || (_cache[113] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[135] || (_cache[135] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[136] || (_cache[136] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[117] || (_cache[117] = createTextVNode(" wird über den Widerstand nach ")),
-					_cache[118] || (_cache[118] = createBaseVNode("code", null, "5V", -1)),
-					_cache[119] || (_cache[119] = createTextVNode(" gezogen → ")),
-					_cache[120] || (_cache[120] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[121] || (_cache[121] = createTextVNode("."))
+					_cache[142] || (_cache[142] = createTextVNode(" wird über den Widerstand nach ")),
+					_cache[143] || (_cache[143] = createBaseVNode("code", null, "5V", -1)),
+					_cache[144] || (_cache[144] = createTextVNode(" gezogen → ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[137] || (_cache[137] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[138] || (_cache[138] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[145] || (_cache[145] = createTextVNode("."))
 				]), createBaseVNode("li", null, [
-					_cache[124] || (_cache[124] = createTextVNode("Taster ")),
-					_cache[125] || (_cache[125] = createBaseVNode("strong", null, "gedrückt", -1)),
-					_cache[126] || (_cache[126] = createTextVNode(": Der ")),
+					_cache[154] || (_cache[154] = createTextVNode("Taster ")),
+					_cache[155] || (_cache[155] = createBaseVNode("strong", null, "gedrückt", -1)),
+					_cache[156] || (_cache[156] = createTextVNode(": Der ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[122] || (_cache[122] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[123] || (_cache[123] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[146] || (_cache[146] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[147] || (_cache[147] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[127] || (_cache[127] = createTextVNode(" ist direkt mit ")),
-					_cache[128] || (_cache[128] = createBaseVNode("code", null, "GND", -1)),
-					_cache[129] || (_cache[129] = createTextVNode(" verbunden → ")),
-					_cache[130] || (_cache[130] = createBaseVNode("code", null, "LOW", -1)),
-					_cache[131] || (_cache[131] = createTextVNode(". Durch den Widerstand fließt nur ein kleiner Strom nach ")),
-					_cache[132] || (_cache[132] = createBaseVNode("code", null, "GND", -1)),
-					_cache[133] || (_cache[133] = createTextVNode("."))
+					_cache[157] || (_cache[157] = createTextVNode(" ist direkt mit ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[148] || (_cache[148] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[149] || (_cache[149] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+						_: 1
+					}),
+					_cache[158] || (_cache[158] = createTextVNode(" verbunden → ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[150] || (_cache[150] = [createBaseVNode("code", null, "LOW", -1)])),
+						abbrDescription: withCtx(() => _cache[151] || (_cache[151] = [createBaseVNode("h1", null, "LOW", -1), createBaseVNode("p", null, [
+							createTextVNode("Pegel "),
+							createBaseVNode("em", null, "unten"),
+							createTextVNode(" normalerweise GND = 0V")
+						], -1)])),
+						_: 1
+					}),
+					_cache[159] || (_cache[159] = createTextVNode(". Durch den Widerstand fließt nur ein kleiner Strom nach ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[152] || (_cache[152] = [createBaseVNode("code", null, "GND", -1)])),
+						abbrDescription: withCtx(() => _cache[153] || (_cache[153] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+						_: 1
+					}),
+					_cache[160] || (_cache[160] = createTextVNode("."))
 				])]),
 				createBaseVNode("p", null, [
-					_cache[138] || (_cache[138] = createTextVNode("Da diese Funktion sehr oft gebraucht wird, hat der Mikrocontroller genau so einen ")),
+					_cache[165] || (_cache[165] = createTextVNode("Da diese Funktion sehr oft gebraucht wird, hat der Mikrocontroller genau so einen ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[134] || (_cache[134] = [createTextVNode("PullUp")])),
-						abbrDescription: withCtx(() => _cache[135] || (_cache[135] = [
+						default: withCtx(() => _cache[161] || (_cache[161] = [createTextVNode("PullUp")])),
+						abbrDescription: withCtx(() => _cache[162] || (_cache[162] = [
 							createBaseVNode("h1", null, "PullUp", -1),
 							createBaseVNode("p", null, [
 								createTextVNode("ein Hochohmiger - also sehr großer- Widerstand der einen Signal nach "),
@@ -11610,42 +11764,62 @@ var _sfc_main$4 = {
 						])),
 						_: 1
 					}),
-					_cache[139] || (_cache[139] = createTextVNode(" schon eingebaut. Diesen kann man per Code ")),
-					_cache[140] || (_cache[140] = createBaseVNode("em", null, "an- und ausschalten", -1)),
-					_cache[141] || (_cache[141] = createTextVNode(": Sobald man den digitalen ")),
+					_cache[166] || (_cache[166] = createTextVNode(" schon eingebaut. Diesen kann man per Code ")),
+					_cache[167] || (_cache[167] = createBaseVNode("em", null, "an- und ausschalten", -1)),
+					_cache[168] || (_cache[168] = createTextVNode(": Sobald man den digitalen ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[136] || (_cache[136] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[137] || (_cache[137] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[163] || (_cache[163] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[164] || (_cache[164] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[142] || (_cache[142] = createTextVNode(" in den Modus ")),
-					_cache[143] || (_cache[143] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
-					_cache[144] || (_cache[144] = createTextVNode(" schaltet (im Gegensatz zum normalen ")),
-					_cache[145] || (_cache[145] = createBaseVNode("code", null, "INPUT", -1)),
-					_cache[146] || (_cache[146] = createTextVNode("), wird dieser interne Widerstand (typisch ca. 20–50 kΩ) eingeschaltet."))
+					_cache[169] || (_cache[169] = createTextVNode(" in den Modus ")),
+					_cache[170] || (_cache[170] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
+					_cache[171] || (_cache[171] = createTextVNode(" schaltet (im Gegensatz zum normalen ")),
+					_cache[172] || (_cache[172] = createBaseVNode("code", null, "INPUT", -1)),
+					_cache[173] || (_cache[173] = createTextVNode("), wird dieser interne Widerstand (typisch ca. 20–50 kΩ) eingeschaltet."))
 				]),
 				createBaseVNode("p", null, [
-					_cache[149] || (_cache[149] = createBaseVNode("strong", null, "Achtung, die Logik ist umgedreht:", -1)),
-					_cache[150] || (_cache[150] = createTextVNode(" Mit ")),
-					_cache[151] || (_cache[151] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
-					_cache[152] || (_cache[152] = createTextVNode(" liest der ")),
+					_cache[180] || (_cache[180] = createBaseVNode("strong", null, "Achtung, die Logik ist umgedreht:", -1)),
+					_cache[181] || (_cache[181] = createTextVNode(" Mit ")),
+					_cache[182] || (_cache[182] = createBaseVNode("code", null, "INPUT_PULLUP", -1)),
+					_cache[183] || (_cache[183] = createTextVNode(" liest der ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[147] || (_cache[147] = [createTextVNode("Pin")])),
-						abbrDescription: withCtx(() => _cache[148] || (_cache[148] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+						default: withCtx(() => _cache[174] || (_cache[174] = [createTextVNode("Pin")])),
+						abbrDescription: withCtx(() => _cache[175] || (_cache[175] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 						_: 1
 					}),
-					_cache[153] || (_cache[153] = createTextVNode()),
-					_cache[154] || (_cache[154] = createBaseVNode("code", null, "LOW", -1)),
-					_cache[155] || (_cache[155] = createTextVNode(", wenn der Taster ")),
-					_cache[156] || (_cache[156] = createBaseVNode("strong", null, "gedrückt", -1)),
-					_cache[157] || (_cache[157] = createTextVNode(" ist, und ")),
-					_cache[158] || (_cache[158] = createBaseVNode("code", null, "HIGH", -1)),
-					_cache[159] || (_cache[159] = createTextVNode(", wenn er ")),
-					_cache[160] || (_cache[160] = createBaseVNode("strong", null, "nicht gedrückt", -1)),
-					_cache[161] || (_cache[161] = createTextVNode(" ist."))
+					_cache[184] || (_cache[184] = createTextVNode()),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[176] || (_cache[176] = [createBaseVNode("code", null, "LOW", -1)])),
+						abbrDescription: withCtx(() => _cache[177] || (_cache[177] = [createBaseVNode("h1", null, "LOW", -1), createBaseVNode("p", null, [
+							createTextVNode("Pegel "),
+							createBaseVNode("em", null, "unten"),
+							createTextVNode(" normalerweise GND = 0V")
+						], -1)])),
+						_: 1
+					}),
+					_cache[185] || (_cache[185] = createTextVNode(", wenn der Taster ")),
+					_cache[186] || (_cache[186] = createBaseVNode("strong", null, "gedrückt", -1)),
+					_cache[187] || (_cache[187] = createTextVNode(" ist, und ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[178] || (_cache[178] = [createBaseVNode("code", null, "HIGH", -1)])),
+						abbrDescription: withCtx(() => _cache[179] || (_cache[179] = [
+							createBaseVNode("h1", null, "HIGH", -1),
+							createBaseVNode("p", null, [
+								createTextVNode("Pegel "),
+								createBaseVNode("em", null, "oben"),
+								createTextVNode(" der der Betriebsspannung entspricht.")
+							], -1),
+							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+						])),
+						_: 1
+					}),
+					_cache[188] || (_cache[188] = createTextVNode(", wenn er ")),
+					_cache[189] || (_cache[189] = createBaseVNode("strong", null, "nicht gedrückt", -1)),
+					_cache[190] || (_cache[190] = createTextVNode(" ist."))
 				]),
-				_cache[177] || (_cache[177] = createBaseVNode("p", null, [createTextVNode("Siehe auch die "), createBaseVNode("a", { href: "https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/" }, "Arduino Reference - pinMode")], -1)),
-				_cache[178] || (_cache[178] = createBaseVNode("h2", {
+				_cache[205] || (_cache[205] = createBaseVNode("p", null, [createTextVNode("Siehe auch die "), createBaseVNode("a", { href: "https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/" }, "Arduino Reference - pinMode")], -1)),
+				_cache[206] || (_cache[206] = createBaseVNode("h2", {
 					id: "beispiele",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -11656,10 +11830,10 @@ var _sfc_main$4 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-generic-Taster/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[162] || (_cache[162] = [createTextVNode("{ \"Taster_if_else\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"files\": { \"Taster_if_else.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else/Taster_if_else.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"file_name\": \"Taster_if_else.ino\", \"name\": \"Taster_if_else.\", \"file_ext\": \"ino\", \"content\": \"// Der digitale Pin des Schalters\\nconst int pinTaster = 4;\\n\\n// Eine Variable um den Zustand des Tasters zu merken\\nint zustandTaster = 0;\\n\\nvoid setup() {\\n    // Wir sagen dem Arduino, dass der Schalter ein Input ist\\n    pinMode(pinTaster, INPUT_PULLUP);\\n\\n    // Starte die serielle Verbindung\\n    Serial.begin(9600);\\n}\\n\\nvoid loop(){\\n\\n  // Wir lesen den Schalterzustand aus und speichern ihn ab\\n  zustandTaster = digitalRead(pinTaster);\\n\\n  // WENN der Schalter angeschalten ist, dann ...\\n  if (zustandTaster == LOW) {\\n      // Und wir schreiben es in die Console\\n      Serial.println(\\\"Taster an!\\\");\\n  } else {\\n      // wenn nicht,\\n      // dann schreiben wir es auch in die Konsole\\n      Serial.println(\\\"Taster aus!\\\");\\n  }\\n\\n  // Warte eine halbe Sekunde\\n  delay(500);\\n}\" } } }, \"Taster_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"files\": { \"Taster_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/Taster_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"Taster_minimal.ino\", \"name\": \"Taster_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Taster abzufragen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nconst int tasterPin = 4;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Taster_minimal.ino\\\");\\n\\n    pinMode(tasterPin, INPUT_PULLUP);\\n}\\n\\nvoid loop() {\\n    Serial.println(digitalRead(tasterPin));\\n    delay(500);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Taster\\n\\n- Schließe den Taster an den Arduino an\\n    - ein Pin mit Masse / GND (0V) verbinden\\n    - den anderen Taster-Pin an den Pin D4 des Arduino\\n- lade den Beispiel-Code auf den Arduino\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit des Seriellen Monitor auf 115200\\n- dieser Zeigt nun mit \\n    - 0 das der Taster gedrückt ist (der Pin wird auf Masse = LOW = 0 _gezogen_)\\n    - 1 das der Taster *offen* ist (der Pin wird mit dem internen PullUp auf die Betriebsspannung 5V _gezogen_)\\n\\n## Aufgabe\\nfinde einen Booleschen Operator in der Arduino Hilfe um den gelesenen Wert zu Invertieren.\\ndadurch wird die Anzeige im Serial Monitor für uns *Logischer*: \\n- `0` ist *aus* \\n- `1` ist Taster gedrückt\\n\\n- [Tipp: Arduino Reference](https://docs.arduino.cc/language-reference/de/#struktur)\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[191] || (_cache[191] = [createTextVNode("{ \"Taster_if_else\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"files\": { \"Taster_if_else.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_if_else/Taster_if_else.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/Taster_if_else.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_if_else/\", \"file_name\": \"Taster_if_else.ino\", \"name\": \"Taster_if_else.\", \"file_ext\": \"ino\", \"content\": \"// Der digitale Pin des Schalters\\nconst int pinTaster = 4;\\n\\n// Eine Variable um den Zustand des Tasters zu merken\\nint zustandTaster = 0;\\n\\nvoid setup() {\\n    // Wir sagen dem Arduino, dass der Schalter ein Input ist\\n    pinMode(pinTaster, INPUT_PULLUP);\\n\\n    // Starte die serielle Verbindung\\n    Serial.begin(9600);\\n}\\n\\nvoid loop(){\\n\\n  // Wir lesen den Schalterzustand aus und speichern ihn ab\\n  zustandTaster = digitalRead(pinTaster);\\n\\n  // WENN der Schalter angeschalten ist, dann ...\\n  if (zustandTaster == LOW) {\\n      // Und wir schreiben es in die Console\\n      Serial.println(\\\"Taster an!\\\");\\n  } else {\\n      // wenn nicht,\\n      // dann schreiben wir es auch in die Konsole\\n      Serial.println(\\\"Taster aus!\\\");\\n  }\\n\\n  // Warte eine halbe Sekunde\\n  delay(500);\\n}\" } } }, \"Taster_minimal\": { \"example_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"files\": { \"Taster_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/Taster_minimal.ino\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/Taster_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"Taster_minimal.ino\", \"name\": \"Taster_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Taster abzufragen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nconst int tasterPin = 4;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Taster_minimal.ino\\\");\\n\\n    pinMode(tasterPin, INPUT_PULLUP);\\n}\\n\\nvoid loop() {\\n    Serial.println(digitalRead(tasterPin));\\n    delay(500);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-Taster/tree/main/examples/Taster_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-generic-Taster/examples/Taster_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Taster\\n\\n- Schließe den Taster an den Arduino an\\n    - ein Pin mit Masse / GND (0V) verbinden\\n    - den anderen Taster-Pin an den Pin D4 des Arduino\\n- lade den Beispiel-Code auf den Arduino\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit des Seriellen Monitor auf 115200\\n- dieser Zeigt nun mit \\n    - 0 das der Taster gedrückt ist (der Pin wird auf Masse = LOW = 0 _gezogen_)\\n    - 1 das der Taster *offen* ist (der Pin wird mit dem internen PullUp auf die Betriebsspannung 5V _gezogen_)\\n\\n## Aufgabe\\nfinde einen Booleschen Operator in der Arduino Hilfe um den gelesenen Wert zu Invertieren.\\ndadurch wird die Anzeige im Serial Monitor für uns *Logischer*: \\n- `0` ist *aus* \\n- `1` ist Taster gedrückt\\n\\n- [Tipp: Arduino Reference](https://docs.arduino.cc/language-reference/de/#struktur)\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[179] || (_cache[179] = createStaticVNode("<h2 id=\"weitere-informationen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weitere-informationen\">Weitere Informationen</a></h2><ul><li><a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a></li><li><a href=\"https://www.adafruit.com/product/1010\">Adafruit Button-Sortiment</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-5-taster-am-arduino\">Funduino - Taster Tutorial</a></li></ul><h2 id=\"hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#hintergrundinformationen%3A\">Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Steckplatine\">Steckplatine (Breadboard) - Wikipedia Artikel</a></li></ul>", 6))
+				_cache[207] || (_cache[207] = createStaticVNode("<h2 id=\"weitere-informationen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weitere-informationen\">Weitere Informationen</a></h2><ul><li><a href=\"/mks-welcome/part/mks-SeeedStudio-Grove_Button\">Taster/Knopf (Platine)</a></li><li><a href=\"https://www.adafruit.com/product/1010\">Adafruit Button-Sortiment</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-5-taster-am-arduino\">Funduino - Taster Tutorial</a></li></ul><h2 id=\"hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#hintergrundinformationen%3A\">Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Steckplatine\">Steckplatine (Breadboard) - Wikipedia Artikel</a></li></ul>", 6))
 			]);
 		};
 	}
@@ -11916,11 +12090,11 @@ var _sfc_main$1 = {
 					abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
 				})])]),
-				_cache[98] || (_cache[98] = createBaseVNode("p", null, [createBaseVNode("img", {
+				_cache[119] || (_cache[119] = createBaseVNode("p", null, [createBaseVNode("img", {
 					src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/40_schrittmotor.avif",
 					alt: "Schrittmotor"
 				})], -1)),
-				_cache[99] || (_cache[99] = createBaseVNode("h2", {
+				_cache[120] || (_cache[120] = createBaseVNode("h2", {
 					id: "beschreibung",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -11953,14 +12127,14 @@ var _sfc_main$1 = {
 					}),
 					_cache[14] || (_cache[14] = createTextVNode(" kommt durch seine genaue und einfache Positionierbarkeit oft in der Bewegung von Maschinen oder Robotern zum Einsatz."))
 				]),
-				_cache[100] || (_cache[100] = createBaseVNode("p", null, [
+				_cache[121] || (_cache[121] = createBaseVNode("p", null, [
 					createTextVNode("Du findest zwei Anleitungen, wie man Schrittmotoren benutzt auf dieser Seite weiter unten. Weitere Informationen sind beim "),
 					createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/" }, "Motortreiber"),
 					createTextVNode(" Beispiel "),
 					createBaseVNode("code", null, "Stepper-Motor"),
 					createTextVNode(" zusammengefasst.")
 				], -1)),
-				_cache[101] || (_cache[101] = createBaseVNode("h2", {
+				_cache[122] || (_cache[122] = createBaseVNode("h2", {
 					id: "video",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -11972,7 +12146,7 @@ var _sfc_main$1 = {
 					videoid: "wVxcmO2YuxA",
 					src: "https://www.youtube-nocookie.com/embed/wVxcmO2YuxA"
 				})]),
-				_cache[102] || (_cache[102] = createBaseVNode("h2", {
+				_cache[123] || (_cache[123] = createBaseVNode("h2", {
 					id: "anleitung-f%C3%BCr-den-gro%C3%9Fen-motortreiber",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -11980,7 +12154,7 @@ var _sfc_main$1 = {
 					href: "#anleitung-f%C3%BCr-den-gro%C3%9Fen-motortreiber"
 				}, "Anleitung für den großen Motortreiber")], -1)),
 				createBaseVNode("ol", null, [
-					_cache[34] || (_cache[34] = createBaseVNode("li", null, [
+					_cache[35] || (_cache[35] = createBaseVNode("li", null, [
 						createTextVNode("Wie oben erwähnt, braucht dieser Motor einen Motortreiber. Überprüfe, ob dein Motortreiber so aussieht wie in diesem Bild. Falls ja, ist das die richtige Anleitung und gehe zu Schritt 2. Falls nein, dann gucke weiter unten weiter."),
 						createBaseVNode("br"),
 						createBaseVNode("img", {
@@ -11989,9 +12163,9 @@ var _sfc_main$1 = {
 						})
 					], -1)),
 					createBaseVNode("li", null, [
-						_cache[20] || (_cache[20] = createTextVNode("Nimm den ")),
-						_cache[21] || (_cache[21] = createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/" }, "Motortreiber", -1)),
-						_cache[22] || (_cache[22] = createTextVNode(" und schließe ihn mit einem ")),
+						_cache[22] || (_cache[22] = createTextVNode("Nimm den ")),
+						_cache[23] || (_cache[23] = createBaseVNode("a", { href: "/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/" }, "Motortreiber", -1)),
+						_cache[24] || (_cache[24] = createTextVNode(" und schließe ihn mit einem ")),
 						createVNode(_component_MDAbbr, null, {
 							default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("Grove-Kabel")])),
 							abbrDescription: withCtx(() => [
@@ -12004,27 +12178,35 @@ var _sfc_main$1 = {
 							]),
 							_: 1
 						}),
-						_cache[23] || (_cache[23] = createTextVNode(" an eine ")),
-						_cache[24] || (_cache[24] = createBaseVNode("code", null, "I2C", -1)),
-						_cache[25] || (_cache[25] = createTextVNode("-Schnittstelle des Arduinos an."))
-					]),
-					createBaseVNode("li", null, [
-						_cache[28] || (_cache[28] = createTextVNode("Verbinde den ")),
+						_cache[25] || (_cache[25] = createTextVNode(" an eine ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[26] || (_cache[26] = [createTextVNode("Schrittmotor")])),
-							abbrDescription: withCtx(() => _cache[27] || (_cache[27] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							default: withCtx(() => _cache[20] || (_cache[20] = [createBaseVNode("code", null, "I2C", -1)])),
+							abbrDescription: withCtx(() => _cache[21] || (_cache[21] = [
+								createBaseVNode("h1", null, "I²C", -1),
+								createBaseVNode("p", null, "I²C InterInterCircuit", -1),
+								createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden, an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise angegeben.", -1)
+							])),
 							_: 1
 						}),
-						_cache[29] || (_cache[29] = createTextVNode(" mit dem Motortreiber wie auf dem Bild dargestellt. Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (")),
-						_cache[30] || (_cache[30] = createBaseVNode("em", null, "steckt neben", -1)),
-						_cache[31] || (_cache[31] = createTextVNode(" dem Stecker)")),
-						_cache[32] || (_cache[32] = createBaseVNode("br", null, null, -1)),
-						_cache[33] || (_cache[33] = createBaseVNode("img", {
+						_cache[26] || (_cache[26] = createTextVNode("-Schnittstelle des Arduinos an."))
+					]),
+					createBaseVNode("li", null, [
+						_cache[29] || (_cache[29] = createTextVNode("Verbinde den ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[27] || (_cache[27] = [createTextVNode("Schrittmotor")])),
+							abbrDescription: withCtx(() => _cache[28] || (_cache[28] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							_: 1
+						}),
+						_cache[30] || (_cache[30] = createTextVNode(" mit dem Motortreiber wie auf dem Bild dargestellt. Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (")),
+						_cache[31] || (_cache[31] = createBaseVNode("em", null, "steckt neben", -1)),
+						_cache[32] || (_cache[32] = createTextVNode(" dem Stecker)")),
+						_cache[33] || (_cache[33] = createBaseVNode("br", null, null, -1)),
+						_cache[34] || (_cache[34] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/verbindung.avif",
 							alt: "Verbindung"
 						}, null, -1))
 					]),
-					_cache[35] || (_cache[35] = createBaseVNode("li", null, [
+					_cache[36] || (_cache[36] = createBaseVNode("li", null, [
 						createTextVNode("prüfe das der Motortreiber vom Arduino mit Strom mit versorgt wird. dafür muss die Steckbrücke "),
 						createBaseVNode("strong", null, "neben"),
 						createTextVNode(" der Power-EingangsKlemme "),
@@ -12036,38 +12218,38 @@ var _sfc_main$1 = {
 				]),
 				createBaseVNode("ol", null, [
 					createBaseVNode("li", null, [
-						_cache[40] || (_cache[40] = createTextVNode("Öffne die ")),
+						_cache[41] || (_cache[41] = createTextVNode("Öffne die ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[36] || (_cache[36] = [createTextVNode("Arduino IDE")])),
+							default: withCtx(() => _cache[37] || (_cache[37] = [createTextVNode("Arduino IDE")])),
 							abbrDescription: withCtx(() => [
-								_cache[38] || (_cache[38] = createBaseVNode("h1", null, "Arduino IDE", -1)),
-								_cache[39] || (_cache[39] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+								_cache[39] || (_cache[39] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+								_cache[40] || (_cache[40] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
 								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
-									default: withCtx(() => _cache[37] || (_cache[37] = [createTextVNode("Mehr dazu →")])),
+									default: withCtx(() => _cache[38] || (_cache[38] = [createTextVNode("Mehr dazu →")])),
 									_: 1
 								})])
 							]),
 							_: 1
 						}),
-						_cache[41] || (_cache[41] = createTextVNode(" und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). ")),
-						_cache[42] || (_cache[42] = createBaseVNode("ul", null, [
+						_cache[42] || (_cache[42] = createTextVNode(" und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). ")),
+						_cache[43] || (_cache[43] = createBaseVNode("ul", null, [
 							createBaseVNode("li", null, [createTextVNode("Suche nach "), createBaseVNode("code", null, "Grove I2C Motor Driver")]),
 							createBaseVNode("li", null, "klicke anschließend auf Installieren"),
 							createBaseVNode("li", null, "Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.")
 						], -1))
 					]),
-					_cache[43] || (_cache[43] = createBaseVNode("li", null, [
+					_cache[44] || (_cache[44] = createBaseVNode("li", null, [
 						createTextVNode("Nimm den untenstehenden Code mit dem Namen "),
 						createBaseVNode("code", null, "Steppermotor-mit-großem-Motortreiber"),
 						createTextVNode(" und lade ihn auf den Arduino hoch.")
 					], -1)),
-					_cache[44] || (_cache[44] = createBaseVNode("li", null, [createTextVNode("Der Motor sollte sich nun abwechselnd hin- und herdrehen. "), createBaseVNode("ul", null, [createBaseVNode("li", null, [createTextVNode("spiele mit den Werten in "), createBaseVNode("code", null, "Motor.StepperRun(512);")]), createBaseVNode("li", null, [
+					_cache[45] || (_cache[45] = createBaseVNode("li", null, [createTextVNode("Der Motor sollte sich nun abwechselnd hin- und herdrehen. "), createBaseVNode("ul", null, [createBaseVNode("li", null, [createTextVNode("spiele mit den Werten in "), createBaseVNode("code", null, "Motor.StepperRun(512);")]), createBaseVNode("li", null, [
 						createTextVNode("finde heraus wie viele "),
 						createBaseVNode("em", null, "Schritte"),
 						createTextVNode(" es braucht damit die Welle sich genau einmal herum dreht.")
 					])])], -1))
 				]),
-				_cache[103] || (_cache[103] = createBaseVNode("h2", {
+				_cache[124] || (_cache[124] = createBaseVNode("h2", {
 					id: "anleitung-f%C3%BCr-den-kleinen-motortreiber",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
@@ -12075,124 +12257,169 @@ var _sfc_main$1 = {
 					href: "#anleitung-f%C3%BCr-den-kleinen-motortreiber"
 				}, "Anleitung für den kleinen Motortreiber")], -1)),
 				createBaseVNode("p", null, [
-					_cache[47] || (_cache[47] = createTextVNode("Es gibt für den ")),
+					_cache[48] || (_cache[48] = createTextVNode("Es gibt für den ")),
 					createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[45] || (_cache[45] = [createTextVNode("Schrittmotor")])),
-						abbrDescription: withCtx(() => _cache[46] || (_cache[46] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+						default: withCtx(() => _cache[46] || (_cache[46] = [createTextVNode("Schrittmotor")])),
+						abbrDescription: withCtx(() => _cache[47] || (_cache[47] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 						_: 1
 					}),
-					_cache[48] || (_cache[48] = createTextVNode(" auch noch einen kleinen Motortreiber, der sieht so aus:")),
-					_cache[49] || (_cache[49] = createBaseVNode("br", null, null, -1)),
-					_cache[50] || (_cache[50] = createBaseVNode("img", {
+					_cache[49] || (_cache[49] = createTextVNode(" auch noch einen kleinen Motortreiber, der sieht so aus:")),
+					_cache[50] || (_cache[50] = createBaseVNode("br", null, null, -1)),
+					_cache[51] || (_cache[51] = createBaseVNode("img", {
 						src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/Motortreiber-ULN2003.avif",
 						alt: "Der Kleine Motortreiber"
 					}, null, -1))
 				]),
-				_cache[104] || (_cache[104] = createBaseVNode("p", null, "Hier ist eine Anleitung, wie man ihn benutzt:", -1)),
+				_cache[125] || (_cache[125] = createBaseVNode("p", null, "Hier ist eine Anleitung, wie man ihn benutzt:", -1)),
 				createBaseVNode("ol", null, [
 					createBaseVNode("li", null, [
-						_cache[53] || (_cache[53] = createTextVNode("Hier ist ein Bild von dem Motortreiber von nah. Stecke den Motortreiber rechts mit dem weißen Klip an. Den Motortreiber selbst müssen wir an sechs Stellen mit dem Arduino verbinden: ")),
+						_cache[58] || (_cache[58] = createTextVNode("Hier ist ein Bild von dem Motortreiber von nah. Stecke den Motortreiber rechts mit dem weißen Klip an. Den Motortreiber selbst müssen wir an sechs Stellen mit dem Arduino verbinden: ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[51] || (_cache[51] = [createTextVNode("Pin")])),
-							abbrDescription: withCtx(() => _cache[52] || (_cache[52] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
+							default: withCtx(() => _cache[52] || (_cache[52] = [createTextVNode("Pin")])),
+							abbrDescription: withCtx(() => _cache[53] || (_cache[53] = [createBaseVNode("p", null, "Die Mikrocontroller besitzen kleine metallische Kontakte, an die Komponenten, Shields oder andere Platinen angeschlossen werden können. Diese Kontakte werden Pins genannt und können oft als sogenannte GPIO’s (Allzweck Ein- und Ausgabe) eingesetzt werden. Dies bedeutet, dass diese Pins direkt über die Programmierung des Mikrocontrollers angesprochen werden können und hierbei sogar bestimmt werden kann, ob dieser Pin als Eingang (beispielsweise zum Auslesen eines Sensors) oder als Ausgang (beispielsweise zur Steuerung eines Motors) genutzt werden kann. Praktisches Beispiel: Wird am Arduino eine LED an Pin 1 angeschlossen, kann im Programm direkt der Pin 1 als „An” oder „Aus” definiert werden und damit die LED an- oder ausgeschaltet werden.", -1)])),
 							_: 1
 						}),
-						_cache[54] || (_cache[54] = createTextVNode()),
-						_cache[55] || (_cache[55] = createBaseVNode("code", null, "IN1", -1)),
-						_cache[56] || (_cache[56] = createTextVNode(" - ")),
-						_cache[57] || (_cache[57] = createBaseVNode("code", null, "IN4", -1)),
-						_cache[58] || (_cache[58] = createTextVNode(", sowie ")),
-						_cache[59] || (_cache[59] = createBaseVNode("code", null, "GND", -1)),
-						_cache[60] || (_cache[60] = createTextVNode(" und ")),
-						_cache[61] || (_cache[61] = createBaseVNode("code", null, "VCC", -1)),
-						_cache[62] || (_cache[62] = createTextVNode(".")),
-						_cache[63] || (_cache[63] = createBaseVNode("br", null, null, -1)),
-						_cache[64] || (_cache[64] = createBaseVNode("img", {
+						_cache[59] || (_cache[59] = createTextVNode()),
+						_cache[60] || (_cache[60] = createBaseVNode("code", null, "IN1", -1)),
+						_cache[61] || (_cache[61] = createTextVNode(" - ")),
+						_cache[62] || (_cache[62] = createBaseVNode("code", null, "IN4", -1)),
+						_cache[63] || (_cache[63] = createTextVNode(", sowie ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[54] || (_cache[54] = [createBaseVNode("code", null, "GND", -1)])),
+							abbrDescription: withCtx(() => _cache[55] || (_cache[55] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+							_: 1
+						}),
+						_cache[64] || (_cache[64] = createTextVNode(" und ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[56] || (_cache[56] = [createBaseVNode("code", null, "VCC", -1)])),
+							abbrDescription: withCtx(() => _cache[57] || (_cache[57] = [
+								createBaseVNode("h1", null, "VCC", -1),
+								createBaseVNode("p", null, "Betriebsspannung", -1),
+								createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+							])),
+							_: 1
+						}),
+						_cache[65] || (_cache[65] = createTextVNode(".")),
+						_cache[66] || (_cache[66] = createBaseVNode("br", null, null, -1)),
+						_cache[67] || (_cache[67] = createBaseVNode("img", {
 							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/nah.avif",
 							alt: ""
 						}, null, -1))
 					]),
-					_cache[83] || (_cache[83] = createStaticVNode("<li>Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:<br><img src=\"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/uebersicht.avif\" alt=\"\"><br> So stecken die Pins <code>IN1</code> - <code>IN4</code> vom Motortreiber bei dem Arduino in den Pins <code>3</code> - <code>6</code>. Jetzt müssen wir noch <code>GND</code> und <code>VCC</code> verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.</li>", 1)),
 					createBaseVNode("li", null, [
-						_cache[67] || (_cache[67] = createTextVNode("Um den ")),
+						_cache[72] || (_cache[72] = createTextVNode("Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:")),
+						_cache[73] || (_cache[73] = createBaseVNode("br", null, null, -1)),
+						_cache[74] || (_cache[74] = createBaseVNode("img", {
+							src: "/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/uebersicht.avif",
+							alt: ""
+						}, null, -1)),
+						_cache[75] || (_cache[75] = createBaseVNode("br", null, null, -1)),
+						_cache[76] || (_cache[76] = createTextVNode(" So stecken die Pins ")),
+						_cache[77] || (_cache[77] = createBaseVNode("code", null, "IN1", -1)),
+						_cache[78] || (_cache[78] = createTextVNode(" - ")),
+						_cache[79] || (_cache[79] = createBaseVNode("code", null, "IN4", -1)),
+						_cache[80] || (_cache[80] = createTextVNode(" vom Motortreiber bei dem Arduino in den Pins ")),
+						_cache[81] || (_cache[81] = createBaseVNode("code", null, "3", -1)),
+						_cache[82] || (_cache[82] = createTextVNode(" - ")),
+						_cache[83] || (_cache[83] = createBaseVNode("code", null, "6", -1)),
+						_cache[84] || (_cache[84] = createTextVNode(". Jetzt müssen wir noch ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[65] || (_cache[65] = [createTextVNode("Schrittmotor")])),
-							abbrDescription: withCtx(() => _cache[66] || (_cache[66] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							default: withCtx(() => _cache[68] || (_cache[68] = [createBaseVNode("code", null, "GND", -1)])),
+							abbrDescription: withCtx(() => _cache[69] || (_cache[69] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
 							_: 1
 						}),
-						_cache[68] || (_cache[68] = createTextVNode(" zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld ")),
-						_cache[69] || (_cache[69] = createBaseVNode("code", null, "Stepper", -1)),
-						_cache[70] || (_cache[70] = createTextVNode(" ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen)."))
+						_cache[85] || (_cache[85] = createTextVNode(" und ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[70] || (_cache[70] = [createBaseVNode("code", null, "VCC", -1)])),
+							abbrDescription: withCtx(() => _cache[71] || (_cache[71] = [
+								createBaseVNode("h1", null, "VCC", -1),
+								createBaseVNode("p", null, "Betriebsspannung", -1),
+								createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
+							])),
+							_: 1
+						}),
+						_cache[86] || (_cache[86] = createTextVNode(" verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code."))
 					]),
 					createBaseVNode("li", null, [
-						_cache[75] || (_cache[75] = createTextVNode("Öffne unten das Codebeispiel mit dem Namen ")),
-						_cache[76] || (_cache[76] = createBaseVNode("code", null, "NAMEN", -1)),
-						_cache[77] || (_cache[77] = createTextVNode(" und kopiere es und füge es in der ")),
+						_cache[89] || (_cache[89] = createTextVNode("Um den ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[71] || (_cache[71] = [createTextVNode("Arduino IDE")])),
+							default: withCtx(() => _cache[87] || (_cache[87] = [createTextVNode("Schrittmotor")])),
+							abbrDescription: withCtx(() => _cache[88] || (_cache[88] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+							_: 1
+						}),
+						_cache[90] || (_cache[90] = createTextVNode(" zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld ")),
+						_cache[91] || (_cache[91] = createBaseVNode("code", null, "Stepper", -1)),
+						_cache[92] || (_cache[92] = createTextVNode(" ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen)."))
+					]),
+					createBaseVNode("li", null, [
+						_cache[97] || (_cache[97] = createTextVNode("Öffne unten das Codebeispiel mit dem Namen ")),
+						_cache[98] || (_cache[98] = createBaseVNode("code", null, "NAMEN", -1)),
+						_cache[99] || (_cache[99] = createTextVNode(" und kopiere es und füge es in der ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[93] || (_cache[93] = [createTextVNode("Arduino IDE")])),
 							abbrDescription: withCtx(() => [
-								_cache[73] || (_cache[73] = createBaseVNode("h1", null, "Arduino IDE", -1)),
-								_cache[74] || (_cache[74] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+								_cache[95] || (_cache[95] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+								_cache[96] || (_cache[96] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
 								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
-									default: withCtx(() => _cache[72] || (_cache[72] = [createTextVNode("Mehr dazu →")])),
+									default: withCtx(() => _cache[94] || (_cache[94] = [createTextVNode("Mehr dazu →")])),
 									_: 1
 								})])
 							]),
 							_: 1
 						}),
-						_cache[78] || (_cache[78] = createTextVNode(" ein. Falls du den Motortreiber nicht genau mit den Pins ")),
-						_cache[79] || (_cache[79] = createBaseVNode("code", null, "3", -1)),
-						_cache[80] || (_cache[80] = createTextVNode(" - ")),
-						_cache[81] || (_cache[81] = createBaseVNode("code", null, "6", -1)),
-						_cache[82] || (_cache[82] = createTextVNode(" verbunden hast, dann ändere die Pins im Code entsprechend."))
+						_cache[100] || (_cache[100] = createTextVNode(" ein. Falls du den Motortreiber nicht genau mit den Pins ")),
+						_cache[101] || (_cache[101] = createBaseVNode("code", null, "3", -1)),
+						_cache[102] || (_cache[102] = createTextVNode(" - ")),
+						_cache[103] || (_cache[103] = createBaseVNode("code", null, "6", -1)),
+						_cache[104] || (_cache[104] = createTextVNode(" verbunden hast, dann ändere die Pins im Code entsprechend."))
 					]),
-					_cache[84] || (_cache[84] = createBaseVNode("li", null, "Lade den Code auf den Arduino hoch und teste ob es funktioniert.", -1))
+					_cache[105] || (_cache[105] = createBaseVNode("li", null, "Lade den Code auf den Arduino hoch und teste ob es funktioniert.", -1))
 				]),
-				_cache[105] || (_cache[105] = createStaticVNode("<p>Dieser Motortreiber hat den Namen “28BYJ-48”. Hier sind ein paar Anleitungen dazu: <a href=\"https://funduino.com/en/blogs/instructions/no-15-stepper-motor\">Funduino</a>, <a href=\"https://joy-it.net/files/files/Produkte/SBC-Moto1/SBC-Moto1_Anleitung_2024-05-08.pdf\">joy.it</a> <a href=\"https://wiki.hshl.de/wiki/index.php/Schrittmotor_28BYJ-48_mit_ULN2003_Treiberplatine\">Hochschule Hamm-Lippstadt</a></p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 2)),
+				_cache[126] || (_cache[126] = createStaticVNode("<p>Dieser Motortreiber hat den Namen “28BYJ-48”. Hier sind ein paar Anleitungen dazu: <a href=\"https://funduino.com/en/blogs/instructions/no-15-stepper-motor\">Funduino</a>, <a href=\"https://joy-it.net/files/files/Produkte/SBC-Moto1/SBC-Moto1_Anleitung_2024-05-08.pdf\">joy.it</a> <a href=\"https://wiki.hshl.de/wiki/index.php/Schrittmotor_28BYJ-48_mit_ULN2003_Treiberplatine\">Hochschule Hamm-Lippstadt</a></p><h2 id=\"beispiele\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele\">Beispiele</a></h2>", 2)),
 				createVNode(_component_MDExamples, {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[85] || (_cache[85] = [createTextVNode("{ \"Steppermotor-28BYJ-48\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"files\": { \"Steppermotor-28BYJ-48.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"file_name\": \"Steppermotor-28BYJ-48.ino\", \"name\": \"Steppermotor-28BYJ-48.\", \"file_ext\": \"ino\", \"content\": \"// Die Bibliothek, die wir brauchen, damit es funktioniert\\n#include <Stepper.h>\\n\\n// Wie viele Schritte eine Umdrehung hat\\nconst int SPU = 2048;\\n\\n// Wir sagen dem Arduino, wo er angeschlossen ist\\nStepper Motor(SPU, 3,5,4,6);\\n\\nvoid setup() {\\n  // Wir setzen die Geschwindigkeit auf 4 Umdrehungen pro Minute. \\n  // Es geht 1 - 10 \\n  Motor.setSpeed(4);\\n}\\n\\nvoid loop() {\\n  // Eine halbe Umdrehung vorwärts\\n  Motor.step(1024);\\n  delay(1000);\\n  // Eine halbe Umdrehung Rückwärts\\n  Motor.step(-1024);\\n  delay(1000); \\n} \" } } }, \"Steppermotor-mit-großem-Motortreiber\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"files\": { \"Steppermotor-mit-großem-Motortreiber.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"file_name\": \"Steppermotor-mit-großem-Motortreiber.ino\", \"name\": \"Steppermotor-mit-großem-Motortreiber.\", \"file_ext\": \"ino\", \"content\": \"// steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\\n\\n// verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.\\n// schließe einen 5V Stepper-Motor am Pin-Header an.\\n// wenn der StepperMotor 5 Kabel hat, bleibt wahrscheinlich das Rote-Kabel\\n// übrig. dieses hat dann keine Verbindung zum Motortreiber. installiere die\\n// Grove_I2C_Motor_Driver library mithilfe des Library-Managers. lade den Sketch\\n// auf den Arduino drücke den Reset Knopf auf dem Motortreiber und dem Arduino\\n// nun sollten sich der Stepper-Motor wie unten beschrieben Drehen\\n\\n// einbinden der Motortreiber-Bibliothek\\n#include <Grove_I2C_Motor_Driver.h>\\n\\n// Das ist die I2C Standardadresse\\n#define I2C_ADDRESS 0x0f\\n\\nvoid setup() {\\n    // Verbinde mit Motortreiber\\n    Motor.begin(I2C_ADDRESS);\\n}\\n\\nvoid loop() {\\n    // Drehe 512 Schritte im Uhrzeigersinn\\n    Motor.StepperRun(512);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n    // Drehe 1024 Schritte gegen den Uhrzeigersinn\\n    Motor.StepperRun(-1024);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n}\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[106] || (_cache[106] = [createTextVNode("{ \"Steppermotor-28BYJ-48\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"files\": { \"Steppermotor-28BYJ-48.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/Steppermotor-28BYJ-48.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-28BYJ-48/\", \"file_name\": \"Steppermotor-28BYJ-48.ino\", \"name\": \"Steppermotor-28BYJ-48.\", \"file_ext\": \"ino\", \"content\": \"// Die Bibliothek, die wir brauchen, damit es funktioniert\\n#include <Stepper.h>\\n\\n// Wie viele Schritte eine Umdrehung hat\\nconst int SPU = 2048;\\n\\n// Wir sagen dem Arduino, wo er angeschlossen ist\\nStepper Motor(SPU, 3,5,4,6);\\n\\nvoid setup() {\\n  // Wir setzen die Geschwindigkeit auf 4 Umdrehungen pro Minute. \\n  // Es geht 1 - 10 \\n  Motor.setSpeed(4);\\n}\\n\\nvoid loop() {\\n  // Eine halbe Umdrehung vorwärts\\n  Motor.step(1024);\\n  delay(1000);\\n  // Eine halbe Umdrehung Rückwärts\\n  Motor.step(-1024);\\n  delay(1000); \\n} \" } } }, \"Steppermotor-mit-großem-Motortreiber\": { \"example_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber\", \"example_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"files\": { \"Steppermotor-mit-großem-Motortreiber.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/tree/main/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path\": \"public/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"file_path_web\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/Steppermotor-mit-großem-Motortreiber.ino\", \"example_path_app\": \"/mks/parts/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/examples/Steppermotor-mit-großem-Motortreiber/\", \"file_name\": \"Steppermotor-mit-großem-Motortreiber.ino\", \"name\": \"Steppermotor-mit-großem-Motortreiber.\", \"file_ext\": \"ino\", \"content\": \"// steppermotor_5VDC_32-Step_1-16_Gearing_minimal.ino\\n\\n// verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.\\n// schließe einen 5V Stepper-Motor am Pin-Header an.\\n// wenn der StepperMotor 5 Kabel hat, bleibt wahrscheinlich das Rote-Kabel\\n// übrig. dieses hat dann keine Verbindung zum Motortreiber. installiere die\\n// Grove_I2C_Motor_Driver library mithilfe des Library-Managers. lade den Sketch\\n// auf den Arduino drücke den Reset Knopf auf dem Motortreiber und dem Arduino\\n// nun sollten sich der Stepper-Motor wie unten beschrieben Drehen\\n\\n// einbinden der Motortreiber-Bibliothek\\n#include <Grove_I2C_Motor_Driver.h>\\n\\n// Das ist die I2C Standardadresse\\n#define I2C_ADDRESS 0x0f\\n\\nvoid setup() {\\n    // Verbinde mit Motortreiber\\n    Motor.begin(I2C_ADDRESS);\\n}\\n\\nvoid loop() {\\n    // Drehe 512 Schritte im Uhrzeigersinn\\n    Motor.StepperRun(512);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n    // Drehe 1024 Schritte gegen den Uhrzeigersinn\\n    Motor.StepperRun(-1024);\\n    // Warte eine halbe Sekunde\\n    delay(500);\\n}\\n\" } } } }")])),
 					_: 1
 				}),
-				_cache[106] || (_cache[106] = createBaseVNode("h2", {
+				_cache[127] || (_cache[127] = createBaseVNode("h2", {
 					id: "wichtige-links-f%C3%BCr-die-ersten-schritte%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#wichtige-links-f%C3%BCr-die-ersten-schritte%3A"
 				}, "Wichtige Links für die ersten Schritte:")], -1)),
-				_cache[107] || (_cache[107] = createBaseVNode("p", null, "Weitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.", -1)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_4, [_cache[88] || (_cache[88] = createTextVNode("Adafruit ")), createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[86] || (_cache[86] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[87] || (_cache[87] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				_cache[128] || (_cache[128] = createBaseVNode("p", null, "Weitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.", -1)),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_4, [_cache[109] || (_cache[109] = createTextVNode("Adafruit ")), createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[107] || (_cache[107] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[108] || (_cache[108] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
-				})]), _cache[89] || (_cache[89] = createBaseVNode("ul", null, [createBaseVNode("li", null, "hier findest du Bilder wie der Steppermotor innen aussieht.")], -1))]), _cache[90] || (_cache[90] = createBaseVNode("li", null, [createBaseVNode("a", { href: "http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/" }, "Seeed Studio Wiki – Motortreiber")], -1))]),
-				_cache[108] || (_cache[108] = createBaseVNode("h2", {
+				})]), _cache[110] || (_cache[110] = createBaseVNode("ul", null, [createBaseVNode("li", null, "hier findest du Bilder wie der Steppermotor innen aussieht.")], -1))]), _cache[111] || (_cache[111] = createBaseVNode("li", null, [createBaseVNode("a", { href: "http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/" }, "Seeed Studio Wiki – Motortreiber")], -1))]),
+				_cache[129] || (_cache[129] = createBaseVNode("h2", {
 					id: "projektbeispiele%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#projektbeispiele%3A"
 				}, "Projektbeispiele:")], -1)),
-				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_5, [_cache[93] || (_cache[93] = createTextVNode("Funduino - ")), createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[91] || (_cache[91] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[92] || (_cache[92] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [createBaseVNode("a", _hoisted_5, [_cache[114] || (_cache[114] = createTextVNode("Funduino - ")), createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[112] || (_cache[112] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[113] || (_cache[113] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
 				})])])]),
-				_cache[109] || (_cache[109] = createBaseVNode("h2", {
+				_cache[130] || (_cache[130] = createBaseVNode("h2", {
 					id: "weiterf%C3%BChrende-hintergrundinformationen%3A",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#weiterf%C3%BChrende-hintergrundinformationen%3A"
 				}, "Weiterführende Hintergrundinformationen:")], -1)),
-				createBaseVNode("ul", null, [_cache[97] || (_cache[97] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)), createBaseVNode("li", null, [createBaseVNode("a", _hoisted_6, [createVNode(_component_MDAbbr, null, {
-					default: withCtx(() => _cache[94] || (_cache[94] = [createTextVNode("Schrittmotor")])),
-					abbrDescription: withCtx(() => _cache[95] || (_cache[95] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
+				createBaseVNode("ul", null, [_cache[118] || (_cache[118] = createBaseVNode("li", null, [createBaseVNode("a", { href: "https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe" }, "GPIO - Wikipedia Artikel")], -1)), createBaseVNode("li", null, [createBaseVNode("a", _hoisted_6, [createVNode(_component_MDAbbr, null, {
+					default: withCtx(() => _cache[115] || (_cache[115] = [createTextVNode("Schrittmotor")])),
+					abbrDescription: withCtx(() => _cache[116] || (_cache[116] = [createBaseVNode("p", null, "Ein Schrittmotor wird immer mithilfe eines Motortreibers angesteuert. Er kann sehr genau positioniert werden, selbst ohne Sensoren, da er in einzelnen immer gleichbleibenden Schritten weiterdreht, unabhängig von seiner äußeren Belastung (innerhalb der angegebenen Belastungsgrenzen). Praktisch bedeutet das: Der Mikrocontroller sendet an den Motortreiber die Richtung und die Anzahl an Schritten, die weitergedreht werden sollen. Solange man die Anfangsposition kennt und den Überblick der vorwärts und rückwärts gedrehten Schritten behält, ist die Position des Motors bekannt. Der Schrittmotor ist dadurch sehr präzise, jedoch oftmals nicht so schnell wie ein einfacher DC-Motor.", -1)])),
 					_: 1
-				}), _cache[96] || (_cache[96] = createTextVNode(" - Wikipedia Artikel"))])])])
+				}), _cache[117] || (_cache[117] = createTextVNode(" - Wikipedia Artikel"))])])])
 			]);
 		};
 	}
