@@ -58,6 +58,10 @@ console.log('part', part)
 
 const mysLink = location.href
 
+import { useMeta } from 'quasar'
+// soft hyphens are only for line breaks in the page - not wanted in the tab title
+useMeta(() => ({ title: part.meta.title.replaceAll('\u00AD', '') }))
+
 const publicPath = process.env.publicPath
 // console.log('publicPath', publicPath)
 const coverImage = `${publicPath}${part.path_base}/${part.meta.coverImage}`

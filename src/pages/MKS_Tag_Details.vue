@@ -21,4 +21,7 @@ const mdContent = useMDContentStore()
 console.log('mdContent', mdContent)
 const tag = mdContent.mks.tags[props.tag_name]
 console.log('tag', tag)
+
+import { useMeta } from 'quasar'
+useMeta(() => ({ title: props.tag_name }))
 </script>

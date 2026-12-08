@@ -44,6 +44,8 @@
 // import { ref, computed } from "vue";
 // import { useQuasar } from "quasar";
 import { useMDContentStore } from 'src/stores/mdContent'
+import { useMeta } from 'quasar'
+useMeta({ title: 'Settings' })
 
 const mdContent = useMDContentStore()
 console.log('mdContent', mdContent)

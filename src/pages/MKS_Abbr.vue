@@ -38,6 +38,8 @@
 import { ref } from 'vue'
 import { watchEffect } from 'vue'
 // import { useQuasar } from "quasar";
+import { useMeta } from 'quasar'
+useMeta({ title: 'Glossar' })
 
 // defineProps({
 const props = defineProps({

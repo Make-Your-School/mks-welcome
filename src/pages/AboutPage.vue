@@ -28,6 +28,8 @@
 
 <script setup>
 // import { ref} from "vue";
+import { useMeta } from 'quasar'
+useMeta({ title: 'About' })
 
 const appinfo = process.env.appinfo;
 import about from "src/content_md/about";

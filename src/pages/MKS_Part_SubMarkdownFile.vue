@@ -48,6 +48,15 @@ const part = mdContent.mks.parts[props.part_name]
 console.log('part', part)
 
 const mysLink = location.href
+
+import { useMeta } from 'quasar'
+useMeta(() => {
+    const fileName = props.pathMatch.at(-1).replace(/\.md$/, '')
+    // soft hyphens are only for line breaks in the page - not wanted in the tab title
+    const partTitle = part.meta.title.replaceAll('\u00AD', '')
+    return { title: `${fileName} - ${partTitle}` }
+})
+
 const urlWebSource = part.submodule.urlWeb + '/blob/main/' + props.pathMatch.join('/')
 
 const appPartURL = ref(`/part/${props.part_name}`)
