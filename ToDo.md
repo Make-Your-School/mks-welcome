@@ -149,6 +149,12 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Touch_Sensor` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Tilt_Switch` - `minimal` (new wiring: D2, built-in
       LED): which position is `an`?
+- [ ] `mks-SeeedStudio-Grove_LED_Socket` - `minimal`, `blitzen`
+- [ ] `mks-SeeedStudio-Grove_Vibration_Motor_v1.2` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Relay` - `minimal`: one button switches on, the other
+      off.
+- [ ] `mks-SeeedStudio-Grove_Servo` - `minimal`, `HinUndHer`
+- [ ] `mks-generic-mico_linear_servo` - `minimal`, `HinUndHer`
 - (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
 
 ### Not marked
