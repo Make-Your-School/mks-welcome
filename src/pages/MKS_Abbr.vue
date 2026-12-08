@@ -81,10 +81,12 @@ function focusAbbrDescription(abbr_name) {
     if (abbr_name.startsWith("#")) {
         abbr_name = abbr_name.replace("#","")
     }
-    const selector = `#${abbr_name}`
-    // console.log('selector', selector)
-    const abbr_el = document.querySelector(selector)
-    scrollToElement(abbr_el)
+    // not `querySelector`: entry names are not always valid css selectors
+    const abbr_el = document.getElementById(abbr_name)
+    // the hash can be empty or unknown
+    if (abbr_el) {
+        scrollToElement(abbr_el)
+    }
 }
 
 import { scroll } from 'quasar'
