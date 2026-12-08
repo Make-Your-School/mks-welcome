@@ -125,7 +125,7 @@ on what to look for.
       follow the magnet.
 - [ ] `mks-SeeedStudio-Grove_Slide_Potentiometer` - `minimal`: LED above 500.
 - [ ] `mks-SeeedStudio-Grove_Barometer_Sensor-BMP280` - `minimal`
-- [ ] `mks-SeeedStudio-Grove_DHT11` - `minimal`: plausible values.
+- [x] `mks-SeeedStudio-Grove_DHT11` - `minimal` (tested on the R4)
 - [ ] `mks-generic-Force_Sensitive_Resistor` - `minimal`: LED follows pressure.
 - [ ] `mks-SeeedStudio-Grove_Infrared_Emitter` - `minimal` (ported to `IRremote`):
       does a Sony device react?
