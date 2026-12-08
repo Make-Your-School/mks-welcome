@@ -73,6 +73,10 @@ Mehr infos zu diesem Prozess findest du in [docu/contributions.md](./docu/contri
 
 [docu/neues_thema_hinzufuegen.md](./docu/neues_thema_hinzufuegen.md)
 
+### Schaltpläne zeichnen
+
+[docu/schaltplaene.md](./docu/schaltplaene.md)
+
 ## DEV
 
 Für development des renderings an sich, siehe [./docu/dev.md](./docu/dev.md)

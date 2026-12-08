@@ -17,3 +17,10 @@
 - Why: every push to `main` triggers the CI build
   (`.github/workflows/build.yml`), and we do not want to spend these resources
   so often.
+
+## SVG schematics and diagrams
+
+- Schematics must follow the light/dark auto-switching: draw in `currentColor`,
+  no background.
+- Read `docu/schaltplaene.md` before creating or changing one.
+- This also applies to SVGs in the submodules under `public/mks/parts/`.
