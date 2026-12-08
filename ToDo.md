@@ -104,8 +104,7 @@ on what to look for.
 
 ### From the open check-issues (not changed in behaviour, apart from 115200)
 
-- [ ] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal` (converted to the
-      conventions)
+- [x] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal` (tested)
 - [ ] #49 `mks-DFRobot-DFR0534` - `minimal`
 - [x] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples (tested on the R4)
 - [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `config`,
