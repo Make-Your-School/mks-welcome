@@ -5,8 +5,6 @@
 // import MarkdownIt from "markdown-it-async";
 import MarkdownIt from 'markdown-it'
 
-import matter from 'gray-matter'
-
 import hljs from 'highlight.js'
 // import "highlight.js/styles/night-owl.css";
 // import 'highlight.js/styles/base16/solarized-dark.css';
@@ -149,20 +147,11 @@ mdo.use(mditPluginInternalLinks)
 // ------------------------------------------
 // rendering
 
-// const preProcessingMD = (source, path_base=undefined) => {
-export const preProcessingMD = (source) => {
-    // console.group("preProcessingMD");
-    // console.log("source:", source);
-    // console.log("path_base:", path_base);
-    // gray-matter needs vite-plugin-node-polyfills setup in quasar.config.js
-    const processedObj = matter(source, {
-        eval: false,
-        excerpt_separator: '<!-- more_details -->',
-    })
-    // console.log("processedObj:", processedObj);
-    // console.groupEnd();
-    return processedObj
-}
+// this also runs in the browser, so no `gray-matter` here - it needs Node's `Buffer`.
+// we only render the content, so it is enough to cut off the front matter.
+const FRONT_MATTER_RE = /^\uFEFF?---\r?\n(?:[\s\S]*?\r?\n)?---[ \t]*(?:\r?\n|$)/
+
+export const preProcessingMD = (source) => ({ content: source.replace(FRONT_MATTER_RE, '') })
 
 export const md2html = (source, filePath = undefined) => {
     // https://github.com/markdown-it/markdown-it/issues/256#issuecomment-224700130
