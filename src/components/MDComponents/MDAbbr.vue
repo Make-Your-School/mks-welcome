@@ -1,47 +1,84 @@
 <template>
-    <span class="MDAbbr">
-        <slot></slot><q-tooltip
+    <span
+        class="MDAbbr"
+        tabindex="0"
+        @pointerenter="onPointerEnter"
+        @pointerleave="onPointerLeave"
+        @click="onClick"
+        @keydown.enter="onClick"
+    >
+        <!-- QTooltip ignores all pointer events, so links inside would not be clickable.
+             we use a QMenu and handle opening / closing ourself. -->
+        <slot></slot
+        ><q-menu
+            v-model="showing"
+            no-parent-event
+            no-focus
+            no-refocus
             anchor="top middle"
             self="bottom middle"
             class="MDAbbrDescription bg-amber text-black shadow-4"
-            max-width="40em"
-        ><slot name="abbrDescription"></slot></q-tooltip>
+            max-width="min(40em, 95vw)"
+            ><div
+                class="MDAbbrDescriptionContent"
+                @pointerenter="onPointerEnter"
+                @pointerleave="onPointerLeave"
+                @click.stop
+            >
+                <slot name="abbrDescription"></slot></div
+        ></q-menu>
     </span>
 </template>
 
 <script setup>
-{/* <div>
-                <!-- <mdrender></mdrender> -->
-                <!-- <component :is="{template:abbrDescription}"></component> -->
-                <div v-html="abbrDescription"></div>
-            </div
-        > */}
+import { onBeforeUnmount, ref } from 'vue'
 
-// import { h } from "vue";
-// import MyMarkdown from "components/MDComponents/MyMarkdown.vue";
-// const props = defineProps({
-// defineProps({
-//     abbrDescription: String,
-// });
+// time to move the mouse from the word into the popup (and over the gap between them)
+const HIDE_DELAY_MS = 300
 
-// const mdrender = () => {
-//     return h('div', props.abbrDescription);
-// };
+const showing = ref(false)
+let hideTimer = null
 
-// teh component template version is not possible -
-// it is missing
-// [Vue warn]: Component provided template option but runtime compilation is not supported in this build of Vue. Configure your bundler to alias "vue" to "vue/dist/vue.esm-bundler.js".
+const cancelHide = () => clearTimeout(hideTimer)
+
+// touch devices fire enter/leave around every tap - there only the click counts.
+const onPointerEnter = (event) => {
+    if (event.pointerType === 'touch') return
+    cancelHide()
+    showing.value = true
+}
+
+const onPointerLeave = (event) => {
+    if (event.pointerType === 'touch') return
+    cancelHide()
+    hideTimer = setTimeout(() => (showing.value = false), HIDE_DELAY_MS)
+}
+
+const onClick = (event) => {
+    cancelHide()
+    // a mouse click on an already hovered word must not close the popup again
+    showing.value = event.pointerType === 'mouse' ? true : !showing.value
+}
+
+onBeforeUnmount(cancelHide)
 </script>
 
 <style lang="sass" scoped>
 .MDAbbr
     text-decoration: underline dotted
+    cursor: help
 </style>
 
 <!-- we need unscoped css here! -->
 <style lang="sass">
-.q-tooltip.MDAbbrDescription
-    margin: 0
+.q-menu.MDAbbrDescription
+    .MDAbbrDescriptionContent
+        padding: 6px 10px
+        font-size: 0.8rem
+    a
+        color: inherit
+        text-decoration: underline
+        overflow-wrap: anywhere
     h1
         font-size: 1.5rem
         line-height: 110%
