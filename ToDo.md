@@ -96,6 +96,16 @@ on what to look for.
 - [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_MYS` (typo fixed).
 - [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_Text` (typo fixed).
 
+### From the open check-issues (not changed in behaviour, apart from 115200)
+
+- [ ] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal`
+- [ ] #49 `mks-DFRobot-DFR0534` - `minimal`
+- [ ] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples
+- [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `config`,
+      `client_LED`, `client__DroidPad`
+- [ ] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
+      `UNO_R4_WiFi-RTC_NetworkTime`
+
 ### Not marked
 
 - [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `LOW` with a
