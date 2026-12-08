@@ -1,7 +1,5 @@
 # LEDMatrix - scrolling Text
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
-
 Du benötigst keine externen Bauteile.
 
 - Lade den Sketch hoch.

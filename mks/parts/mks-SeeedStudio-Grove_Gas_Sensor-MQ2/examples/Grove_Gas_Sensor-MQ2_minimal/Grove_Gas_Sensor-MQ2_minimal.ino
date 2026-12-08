@@ -1,19 +1,34 @@
 // minimal Beispiel für den Gas Sensor MQ2.
 // für eine Anleitung schaue in die readme.md Datei.
 
+// Pin, an dem der Gas Sensor angeschlossen ist
+const int sensorPin = A0;
+// die Spannung, die dem größten Messwert entspricht (in Volt)
+const float maximalSpannung = 5.0;
+// Pause zwischen zwei Messungen (in Millisekunden)
+const int wartezeit = 1000;
+
 void setup() {
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Gas_Sensor-MQ2_minimal.ino");
 }
 
 void loop() {
-    float sensor_volt;
-    float sensorValue;
+    // lese den analogen Pin: eine Zahl von 0 bis 1023
+    int messwert = analogRead(sensorPin);
+    // rechne den Messwert in eine Spannung um
+    float spannung = messwert / 1024.0 * maximalSpannung;
 
-    sensorValue = analogRead(A0);
-    sensor_volt = sensorValue/1024*5.0;
-
-    Serial.print("sensor_volt = ");
-    Serial.print(sensor_volt);
-    Serial.println("V");
-    delay(1000);
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Spannung_V:");
+    Serial.println(spannung);
+    delay(wartezeit);
 }

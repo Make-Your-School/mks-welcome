@@ -1,28 +1,31 @@
 // minimal Beispiel für den Touch Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Pinnummer wo der Touchsensor angeschlossen wird
-const int TouchPin = 2;
-// Pinnummer, wo die LED angeschlossen wird
+// Pin, an dem der Touch Sensor angeschlossen ist
+const int sensorPin = 2;
+// Pin, an dem die LED angeschlossen ist
 const int ledPin = 3;
 
 void setup() {
-  // Der Touchsensor ist ein Input
-  pinMode(TouchPin, INPUT);
-  // Die LED ein Output
-  pinMode(ledPin, OUTPUT);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Touch_Sensor_minimal.ino");
+
+    // der Sensor ist ein Eingang, die LED ein Ausgang
+    pinMode(sensorPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-  // Wir schauen nach, ob der Touch-Sensor etwas detektiert und speichern es ab
-  int sensorValue = digitalRead(TouchPin);
-
-  // Falls jemand berührt, dann ...
-  if( sensorValue == 1) {
-    // Schalte die LED an
-    digitalWrite(ledPin, HIGH);
-  } else {
-    // sonst, schalte die LED aus.
-    digitalWrite(ledPin, LOW);
-  }
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: der Sensor wird berührt
+    bool istBeruehrt = digitalRead(sensorPin) == HIGH;
+    // die LED leuchtet, solange der Sensor berührt wird
+    digitalWrite(ledPin, istBeruehrt);
 }

@@ -16,25 +16,26 @@
 
 #include "RFID.h"
 
-
 void setup() {
-  Serial.begin(115200);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("RFID_125kHz_RDM6300__withIdDecoding.ino");
 
-  Serial.println("RFID_125kHz_RDM6300__withIdDecoding.ino");
-  RFID_setup();
-  Serial.println("INIT DONE");
+    starteRFID();
 }
 
 void loop() {
-  uint32_t tag = RFID_update();
-  if (tag > 0) {
-      tag_found(tag);
-  }
-}
-
-
-void tag_found(uint32_t tag) {
-  Serial.print("Found Tag: ");
-  Serial.print(tag);
-  Serial.println();
+    // 0 bedeutet: (noch) keine Karte gelesen
+    uint32_t kartenID = leseKartenID();
+    if (kartenID != 0) {
+        Serial.print("Karte erkannt: ");
+        Serial.println(kartenIDAlsText(kartenID));
+    }
 }

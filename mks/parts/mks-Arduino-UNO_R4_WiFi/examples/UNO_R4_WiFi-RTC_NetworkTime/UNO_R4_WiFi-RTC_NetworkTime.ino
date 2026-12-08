@@ -1,89 +1,91 @@
-// Extra benötigte Libraries:
-// - NTPClient
-// - ArduinoGraphics
+// Beispiel: holt die Uhrzeit aus dem Internet und zeigt sie auf der LED-Matrix.
+// für eine Anleitung schaue in die readme.md Datei.
 
+// Achtung: installiere die Libraries "NTPClient" und "ArduinoGraphics"!
 #include "RTC.h"
-
 #include <NTPClient.h>
 
+// die WLAN Zugangsdaten stehen in der Datei arduino_secrets.h
 #include "arduino_secrets.h"
 #include <WiFiS3.h>
 #include <WiFiUdp.h>
 
+// ArduinoGraphics muss vor der Arduino_LED_Matrix Library eingebunden werden
 #include <ArduinoGraphics.h>
 #include <Arduino_LED_Matrix.h>
 
-// bitte deine Sensitiven-Daten in dem tab/arduino_secrets.h anpassen.
 char ssid[] = SECRET_SSID;
-char pass[] = SECRET_PASS;
+char passwort[] = SECRET_PASS;
 
-auto timeZoneOffsetHours = 1;
+// Unterschied zur Weltzeit (UTC) in Stunden. Winterzeit: 1, Sommerzeit: 2
+const int zeitzoneStunden = 1;
 
-int wifiStatus = WL_IDLE_STATUS;
-WiFiUDP Udp;
-NTPClient timeClient(Udp);
-
+WiFiUDP udp;
+// NTP = Network Time Protocol
+NTPClient ntpClient(udp);
 ArduinoLEDMatrix matrix;
 
-void printWifiStatus() {
-    // ssid == WiFi netzwerk name
-    Serial.print("SSID: ");
-    Serial.println(WiFi.SSID());
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("UNO_R4_WiFi-RTC_NetworkTime.ino");
 
-    IPAddress ip = WiFi.localIP();
-    Serial.print("IP Address: ");
-    Serial.println(ip);
+    matrix.begin();
+    // solange wir die Uhrzeit nicht kennen
+    zeigeFragezeichen();
 
-    // zeige wie gut das Signal ist
-    long rssi = WiFi.RSSI();
-    Serial.print("signal strength (RSSI):");
-    Serial.print(rssi);
-    Serial.println(" dBm");
+    verbindeMitWLAN();
+    RTC.begin();
+    stelleUhr();
 }
 
-void connectToWiFi() {
-    // check for the WiFi module:
-    if (WiFi.status() == WL_NO_MODULE) {
-        Serial.println("Verbindung zu WiFi module fehlgeschlagen!");
-        // wir können hier nicht weitermachen.
-        // also bleiben wir extra in einer Endlosschleife hängen.
-        while (true)
-            ;
-    }
-
-    String fv = WiFi.firmwareVersion();
-    if (fv < WIFI_FIRMWARE_LATEST_VERSION) {
-        Serial.println(
-            "Bitte die firmware des Wifi-Sub-Systems aktualisieren.");
-        Serial.println("https://support.arduino.cc/hc/en-us/articles/"
-                       "9670986058780-Update-the-connectivity-module-firmware-"
-                       "on-UNO-R4-WiFi");
-    }
-
-    while (wifiStatus != WL_CONNECTED) {
-        Serial.println("verbinden mit SSID '" + String(ssid) + "' ...");
-        // verbinde mit WPA/WPA2 netzwerk.
-        wifiStatus = WiFi.begin(ssid, pass);
-
-        // warte 10s:
-        Serial.print("warten ");
-        for (int i; i < 10; i++) {
-            delay(1000);
-            Serial.print(". ");
-        }
-        Serial.println();
-    }
-
-    Serial.println("Erfolgreich mit WiFi '" + String(ssid) + "' verbunden.");
-    printWifiStatus();
+void loop() {
+    // läuft solange, bis die Uhrzeit einmal durchgelaufen ist
+    zeigeUhrzeit();
 }
 
-void displayTime() {
-    RTCTime tempTime;
-    RTC.getTime(tempTime);
-    char text[] = "00:00:00\0";
-    sprintf(text, "%02d:%02d:%02d", tempTime.getHour(), tempTime.getMinutes(),
-            tempTime.getSeconds());
+void stelleUhr() {
+    Serial.println("frage die Uhrzeit beim NTP Server an...");
+    ntpClient.begin();
+    // forceUpdate meldet, ob eine Antwort kam. sonst versuchen wir es nochmal
+    while (!ntpClient.forceUpdate()) {
+        Serial.println("keine Antwort - neuer Versuch");
+        delay(2000);
+    }
+
+    // die "Unix Zeit" zählt die Sekunden seit dem 1.1.1970
+    unsigned long unixZeit = ntpClient.getEpochTime() + (zeitzoneStunden * 3600);
+    RTCTime neueZeit(unixZeit);
+    RTC.setTime(neueZeit);
+
+    RTCTime jetzt;
+    RTC.getTime(jetzt);
+    Serial.println("die Uhr ist nun gestellt: " + String(jetzt));
+}
+
+void zeigeFragezeichen() {
+    matrix.beginDraw();
+    matrix.clear();
+    matrix.stroke(0xFFFFFFFF);
+    matrix.textFont(Font_5x7);
+    matrix.text("??", 0, 0);
+    matrix.endDraw();
+}
+
+void zeigeUhrzeit() {
+    RTCTime jetzt;
+    RTC.getTime(jetzt);
+    // Platz für "HH:MM:SS" und die Ende-Markierung
+    char text[9];
+    // sprintf setzt die Zahlen in den Text ein. %02d = zweistellig
+    sprintf(text, "%02d:%02d:%02d", jetzt.getHour(), jetzt.getMinutes(), jetzt.getSeconds());
 
     matrix.beginDraw();
     matrix.textScrollSpeed(80);
@@ -95,53 +97,55 @@ void displayTime() {
     matrix.endDraw();
 }
 
-void setup() {
-    delay(1000);
-    Serial.begin(115200);
-    while (!Serial) {
-        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
-        ;
+// prüft ob das WLAN Modul bereit ist
+void pruefeWLANModul() {
+    if (WiFi.status() == WL_NO_MODULE) {
+        Serial.println("Verbindung zum WLAN Modul fehlgeschlagen!");
+        // hier geht es nicht weiter: Endlosschleife
+        while (true) {
+        }
     }
-    delay(500);
-    Serial.println("UNO_R4_WiFi_RTC_NetworkTime.ino");
 
-    matrix.begin();
-
-    matrix.beginDraw();
-    matrix.stroke(0xFFFFFFFF);
-    matrix.textFont(Font_5x7);
-    matrix.clear();
-    matrix.text("??", 0, 0);
-    matrix.endDraw();
-    delay(100);
-
-    connectToWiFi();
-    RTC.begin();
-
-    Serial.println("\nStarte Verbindung zu NTP Server...");
-    timeClient.begin();
-    timeClient.update();
-
-    // hole aktuelle Zeit und konvertiere diese entsprechend.
-    auto unixTime = timeClient.getEpochTime() + (timeZoneOffsetHours * 3600);
-    Serial.print("Unix time = ");
-    Serial.println(unixTime);
-    RTCTime timeToSet = RTCTime(unixTime);
-    RTC.setTime(timeToSet);
-
-    // Retrieve the date and time from the RTC and print them
-    RTCTime currentTime;
-    RTC.getTime(currentTime);
-    Serial.println("Die RTC ist nun auf '" + String(currentTime) +
-                   "' gesetzt.");
-
-    matrix.beginDraw();
-    matrix.clear();
-    matrix.endDraw();
+    if (String(WiFi.firmwareVersion()) < WIFI_FIRMWARE_LATEST_VERSION) {
+        Serial.println("Bitte die Firmware des WLAN Moduls aktualisieren:");
+        Serial.println("https://support.arduino.cc/hc/en-us/articles/"
+                       "9670986058780-Update-the-connectivity-module-firmware-on-UNO-R4-WiFi");
+    }
 }
 
-void loop() {
-    // diese Funktion läuft solange bis der Text einmal über die LEDMatrix
-    // gescrollt hat.
-    displayTime();
+// verbindet sich mit dem WLAN - und versucht es so lange bis es klappt
+void verbindeMitWLAN() {
+    pruefeWLANModul();
+
+    int wlanStatus = WL_IDLE_STATUS;
+    while (wlanStatus != WL_CONNECTED) {
+        Serial.println("verbinde mit SSID '" + String(ssid) + "' ...");
+        wlanStatus = WiFi.begin(ssid, passwort);
+
+        // warte 10s
+        Serial.print("warten ");
+        for (int i = 0; i < 10; i++) {
+            delay(1000);
+            Serial.print(". ");
+        }
+        Serial.println();
+    }
+
+    Serial.println("erfolgreich mit WLAN '" + String(ssid) + "' verbunden.");
+    zeigeWLANStatus();
+}
+
+// zeigt Informationen zur WLAN Verbindung
+void zeigeWLANStatus() {
+    // SSID = Name des WLAN Netzwerks
+    Serial.print("SSID: ");
+    Serial.println(WiFi.SSID());
+
+    Serial.print("IP Adresse: ");
+    Serial.println(WiFi.localIP());
+
+    // RSSI = Stärke des Signals. näher an 0 ist besser
+    Serial.print("Signalstärke: ");
+    Serial.print(WiFi.RSSI());
+    Serial.println(" dBm");
 }

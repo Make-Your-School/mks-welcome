@@ -1,24 +1,36 @@
 // Beispiel um einen Stepper-Motor mit dem Motortreiber zu steuern.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// einbinden der Motortreiber-Bibliothek
 #include <Grove_I2C_Motor_Driver.h>
 
-// Das ist die I2C Standardadresse
-#define I2C_ADDRESS 0x0f
+// die I2C Adresse des Motortreibers (Standard)
+const int treiberAdresse = 0x0f;
+// Pause zwischen den Bewegungen (in Millisekunden)
+const int pausenDauer = 500;
 
 void setup() {
-    // Verbinde mit Motortreiber
-    Motor.begin(I2C_ADDRESS);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_I2C_Motor_Driver_V1.3-StepperMotor.ino");
+
+    // verbinde mit dem Motortreiber
+    Motor.begin(treiberAdresse);
 }
 
 void loop() {
-    // Drehe 512 Schritte im Uhrzeigersinn
+    Serial.println("512 Schritte im Uhrzeigersinn");
+    // StepperRun: drehe so viele Schritte, das Vorzeichen gibt die Richtung an
     Motor.StepperRun(512);
-    // Warte eine halbe Sekunde
-    delay(500);
-    // Drehe 1024 Schritte gegen den Uhrzeigersinn
+    delay(pausenDauer);
+
+    Serial.println("1024 Schritte gegen den Uhrzeigersinn");
     Motor.StepperRun(-1024);
-    // Warte eine halbe Sekunde
-    delay(500);
+    delay(pausenDauer);
 }

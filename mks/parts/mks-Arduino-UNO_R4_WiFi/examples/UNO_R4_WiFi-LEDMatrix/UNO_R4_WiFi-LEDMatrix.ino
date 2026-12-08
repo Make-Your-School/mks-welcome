@@ -1,17 +1,29 @@
+// Beispiel um eine eingebaute Animation auf der LED-Matrix zu zeigen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 #include "Arduino_LED_Matrix.h"
 
 ArduinoLEDMatrix matrix;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("UNO_R4_WiFi-LEDMatrix.ino");
 
-    // lade eine eingebaute Animation
-    // weiter mögliche animationen:
-    // https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/#animation-generation
-    matrix.loadSequence(LEDMATRIX_ANIMATION_OPENSOURCE);
     matrix.begin();
-    // spiele die animation ab.
+    // lade eine der eingebauten Animationen
+    matrix.loadSequence(LEDMATRIX_ANIMATION_OPENSOURCE);
+    // spiele die Animation ab. true bedeutet: immer wieder von vorne
     matrix.play(true);
 }
 
-void loop() {}
+void loop() {
+    // hier gibt es nichts zu tun.
+}

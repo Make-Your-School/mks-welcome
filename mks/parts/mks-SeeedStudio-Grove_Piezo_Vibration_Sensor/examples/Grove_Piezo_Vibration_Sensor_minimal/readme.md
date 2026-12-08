@@ -1,5 +1,7 @@
 # Piezo Vibrations Sensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Vibrations Sensor getestet.
+
 Erschütterungen schalten die eingebaute LED ein.
 
 - schließe den Sensor an Pin D2 auf dem Grove Shield an
@@ -10,4 +12,4 @@ Erschütterungen schalten die eingebaute LED ein.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `1` = Vibration erkannt, `0` = keine Vibration
+- dort erscheint `Vibration erkannt` oder `keine Vibration`

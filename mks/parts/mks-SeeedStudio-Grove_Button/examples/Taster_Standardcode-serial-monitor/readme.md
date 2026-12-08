@@ -10,4 +10,9 @@ Der Zustand des Tasters wird im Seriellen Monitor angezeigt.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `1` = gedrückt, `0` = nicht gedrückt
+- `Taster:1` = gedrückt, `Taster:0` = nicht gedrückt
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

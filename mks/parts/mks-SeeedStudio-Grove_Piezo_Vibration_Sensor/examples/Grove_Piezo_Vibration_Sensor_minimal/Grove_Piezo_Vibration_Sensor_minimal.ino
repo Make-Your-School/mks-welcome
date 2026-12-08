@@ -1,25 +1,40 @@
 // minimal Beispiel für den Piezo Vibrations Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Nutze digitalen Pin13 um anzuzeigen, ob eine Vibration detektiert wird.
-const int ledPin=13;
-// Alternativ kann auch über die Serielle Ausgabe der Zustand von Pin13 ausgegeben werden. Somit wird keine LED benötigt.
+// Pin, an dem der Vibrations Sensor angeschlossen ist
+const int sensorPin = 2;
+// die eingebaute LED des Arduino
+const int ledPin = LED_BUILTIN;
+// Pause zwischen zwei Abfragen (in Millisekunden)
+const int wartezeit = 100;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-    pinMode(ledPin,OUTPUT);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Piezo_Vibration_Sensor_minimal.ino");
+
+    // der Sensor ist ein Eingang, die LED ein Ausgang
+    pinMode(sensorPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-    int sensorState = digitalRead(2);
-    Serial.println(sensorState);
-    delay(100);
-    if(sensorState == HIGH)
-    {
-        digitalWrite(ledPin,HIGH);
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Vibration erkannt
+    bool istVibration = digitalRead(sensorPin) == HIGH;
+    // die LED zeigt an, ob eine Vibration erkannt wurde
+    digitalWrite(ledPin, istVibration);
+
+    if (istVibration) {
+        Serial.println("Vibration erkannt");
+    } else {
+        Serial.println("keine Vibration");
     }
-    else
-    {
-        digitalWrite(ledPin,LOW);
-    }
+    delay(wartezeit);
 }

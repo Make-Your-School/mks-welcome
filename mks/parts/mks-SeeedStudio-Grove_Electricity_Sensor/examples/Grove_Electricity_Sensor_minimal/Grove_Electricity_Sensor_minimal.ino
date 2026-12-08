@@ -1,56 +1,59 @@
 // minimal Beispiel um einen Wechselstrom zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-/****************************************************************************/
-//  Function: Measure the amplitude current of the alternating current and
-//            the effective current of the sinusoidal alternating current.
-//  Hardware: Grove - Electricity Sensor
-//  Date:    Jan 19,2013
-//  by www.seeedstudio.com
-// Analog Pin, an dem der Sensor angeschlossen ist
-#define ELECTRICITY_SENSOR A0
+// basiert auf dem Beispiel für den Grove - Electricity Sensor
+// von www.seeedstudio.com (19.01.2013)
 
-// Scheitelwert des Stroms
-float amplitude_current;
-// Effektivwert des Stroms
-float effective_value;
+// Analog Pin, an dem der Sensor angeschlossen ist
+const int sensorPin = A0;
+// so lange wird nach dem größten Wert gesucht (in Millisekunden)
+const unsigned long messDauer = 1000;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-    pins_init();
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Electricity_Sensor_minimal.ino");
+
+    pinMode(sensorPin, INPUT);
 }
+
 void loop() {
-    int sensor_max;
-    sensor_max = getMaxValue();
-    Serial.print("sensor_max = ");
-    Serial.println(sensor_max);
-    // der Grove Anschluss des Sensors hat 5V
-    amplitude_current = (float)sensor_max / 1024 * 5 / 800 * 2000000;
-    // kleinster messbarer Strom: 1/1024*5/800*2000000/1.414 = 8.6mA
-    // gilt nur für sinusförmigen Wechselstrom
-    effective_value = amplitude_current / 1.414;
-    Serial.println("The amplitude of the current is(in mA)");
+    int maximalWert = leseMaximalWert();
+    // Scheitelwert des Stroms in mA.
+    // der Grove Anschluss des Sensors hat 5V.
+    float scheitelWert = (float)maximalWert / 1024 * 5 / 800 * 2000000;
+    // Effektivwert in mA - gilt nur für sinusförmigen Wechselstrom.
+    // kleinster messbarer Strom: 8.6mA
+    float effektivWert = scheitelWert / 1.414;
+
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Sensor:");
+    Serial.print(maximalWert);
+    Serial.print(",Scheitelwert_mA:");
     // nur eine Nachkommastelle ausgeben
-    Serial.println(amplitude_current, 1);
-    Serial.println("The effective value of the current is(in mA)");
-    Serial.println(effective_value, 1);
+    Serial.print(scheitelWert, 1);
+    Serial.print(",Effektivwert_mA:");
+    Serial.println(effektivWert, 1);
 }
-void pins_init() {
-    pinMode(ELECTRICITY_SENSOR, INPUT);
-}
-// messe 1000ms lang und gib den größten Wert zurück
-int getMaxValue() {
-    // vom Sensor gelesener Wert
-    int sensorValue;
-    int sensorMax = 0;
-    uint32_t start_time = millis();
-    // 1000ms lang messen
-    while ((millis() - start_time) < 1000) {
-        sensorValue = analogRead(ELECTRICITY_SENSOR);
-        if (sensorValue > sensorMax) {
-            // merke dir den größten Wert
-            sensorMax = sensorValue;
+
+// misst eine Zeit lang und gibt den größten Wert zurück
+int leseMaximalWert() {
+    int maximalWert = 0;
+    unsigned long startZeit = millis();
+    while ((millis() - startZeit) < messDauer) {
+        // analogRead liefert einen Wert von 0 bis 1023
+        int sensorWert = analogRead(sensorPin);
+        // merke dir den größten Wert
+        if (sensorWert > maximalWert) {
+            maximalWert = sensorWert;
         }
     }
-    return sensorMax;
+    return maximalWert;
 }

@@ -14,3 +14,8 @@ Der Sensor bewertet die Luftqualität in Stufen.
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen der Messwert und die Bewertung, z.B. `frische Luft` oder `starke Verschmutzung`
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

@@ -16,64 +16,69 @@
 
 #include "RFID.h"
 
-struct person_t {
-    int32_t tag;
+// das gehört zu einer Person
+struct Person {
+    uint32_t kartenID;
     String name;
-    uint8_t age;
+    int alter;
 };
 
-const person_t person_list[] = {
-    // tag
-    {230583729,
-     "Bob", 17},
-    // tag
-    {272930485,
-     "Orange", 35},
+// hier die eigenen Karten eintragen.
+// die ID ohne führende Nullen schreiben!
+const Person personen[] = {
+    {334016718, "Bob", 17},
+    {13007523, "Orange", 35},
 };
 
-// get size of memory for person, divide by size of type to get count...
-const uint8_t person_list_COUNT = sizeof(person_list) / sizeof(person_t);
+// Anzahl der Einträge: Größe der Liste geteilt durch die Größe eines Eintrags
+const int anzahlPersonen = sizeof(personen) / sizeof(Person);
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
     Serial.println("RFID_125kHz_RDM6300__withIdDecoding__cardLookup.ino");
-    RFID_setup();
-    Serial.println("INIT DONE");
+
+    starteRFID();
 }
 
 void loop() {
-    int32_t tag = RFID_update();
-    if (tag > -1) {
-        tag_found(tag);
+    // 0 bedeutet: (noch) keine Karte gelesen
+    uint32_t kartenID = leseKartenID();
+    if (kartenID != 0) {
+        zeigePerson(kartenID);
     }
 }
 
-void tag_found(int32_t tag) {
-    Serial.print("Found Tag: ");
-    Serial.print(tag);
-    Serial.println();
-    int8_t person_index = find_person_index(tag);
-    if (person_index != -1) {
-        // person found:
-        Serial.print("Found Person: ");
-        Serial.print(person_list[person_index].name);
-        Serial.print(" (");
-        Serial.print(person_list[person_index].age);
-        Serial.print(")");
-        Serial.println();
-    } else {
-        Serial.println("Tag Unknown.");
+// suche die Person zur Karte und zeige sie an
+void zeigePerson(uint32_t kartenID) {
+    Serial.print("Karte erkannt: ");
+    Serial.println(kartenIDAlsText(kartenID));
+
+    int nummer = findePerson(kartenID);
+    if (nummer == -1) {
+        Serial.println("unbekannte Karte");
+        return;
     }
+    Serial.print("Person: ");
+    Serial.print(personen[nummer].name);
+    Serial.print(" (");
+    Serial.print(personen[nummer].alter);
+    Serial.println(" Jahre)");
 }
 
-int8_t find_person_index(int32_t tag) {
-    // we return -1 if we do not find a match...
-    int8_t person_index = -1;
-    for (size_t i = 0; i < person_list_COUNT; i++) {
-        if (person_list[i].tag == tag) {
-            person_index = i;
+// gibt die Nummer in der Liste zurück, oder -1 wenn die Karte unbekannt ist
+int findePerson(uint32_t kartenID) {
+    for (int i = 0; i < anzahlPersonen; i++) {
+        if (personen[i].kartenID == kartenID) {
+            return i;
         }
     }
-    return person_index;
+    return -1;
 }

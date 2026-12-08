@@ -1,44 +1,46 @@
 // minimal Beispiel für den Magnet Schalter.
 // für eine Anleitung schaue in die readme.md Datei.
 
-/*******************************************************************************/
-
-// Pins des Magnet Schalters und der LED
-#define MAGNECTIC_SWITCH 2
+// Pin, an dem der Magnet Schalter angeschlossen ist
+const int schalterPin = 2;
 // die eingebaute LED des Arduino
-#define LED 13
+const int ledPin = LED_BUILTIN;
+
+// war beim letzten Mal ein Magnet in der Nähe?
+bool warMagnetDa = false;
 
 void setup() {
-    pinsInit();
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Magnetic_Switch_minimal.ino");
+
+    // der Schalter ist ein Eingang, die LED ein Ausgang
+    pinMode(schalterPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-    // ist ein Magnet in der Nähe?
-    if (isNearMagnet()) {
-        turnOnLED();
-    } else {
-        turnOffLED();
-    }
-}
-void pinsInit() {
-    pinMode(MAGNECTIC_SWITCH, INPUT);
-    pinMode(LED, OUTPUT);
-}
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Magnet erkannt
+    bool istMagnetDa = digitalRead(schalterPin) == HIGH;
+    // die LED zeigt an, ob ein Magnet in der Nähe ist
+    digitalWrite(ledPin, istMagnetDa);
 
-// gibt true zurück, wenn ein Magnet in der Nähe ist,
-// sonst false
-boolean isNearMagnet() {
-    int sensorValue = digitalRead(MAGNECTIC_SWITCH);
-    // HIGH bedeutet: Magnet erkannt
-    if (sensorValue == HIGH) {
-        return true;
-    } else {
-        return false;
+    // nur Änderungen im Seriellen Monitor anzeigen
+    if (istMagnetDa != warMagnetDa) {
+        if (istMagnetDa) {
+            Serial.println("Magnet erkannt");
+        } else {
+            Serial.println("Magnet entfernt");
+        }
+        warMagnetDa = istMagnetDa;
     }
-}
-void turnOnLED() {
-    digitalWrite(LED, HIGH);
-}
-void turnOffLED() {
-    digitalWrite(LED, LOW);
+    // kurz warten, damit der Schalter zur Ruhe kommt
+    delay(20);
 }

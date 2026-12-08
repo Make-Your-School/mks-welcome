@@ -1,5 +1,7 @@
 # Motortreiber - DC-Motoren
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Motortreiber getestet.
+
 Zwei DC-Motoren drehen sich in verschiedene Richtungen.
 
 - schließe den Motortreiber an einen der I2C Steckplätze auf dem Grove Shield an
@@ -10,3 +12,9 @@ Zwei DC-Motoren drehen sich in verschiedene Richtungen.
 - die Motoren drehen sich 2s, wechseln für 2s die Richtung und stoppen dann für 2s
 
 Die Geschwindigkeit kann von -255 bis 255 eingestellt werden. Bei Werten kleiner als 50 drehen sich die Motoren oft nicht.
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint, was die Motoren gerade tun

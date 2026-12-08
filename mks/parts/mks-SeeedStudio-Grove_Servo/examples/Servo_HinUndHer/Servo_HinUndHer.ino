@@ -3,40 +3,57 @@
 
 #include <Servo.h>
 
-// erstellt ein Servo-Objekt, um einen Servomotor zu steuern
+// Pin, an dem der Servo angeschlossen ist
+const int servoPin = 5;
+// kürzester und längster Puls für diesen Servo (in Mikrosekunden).
+// ermittelt mit dem Beispiel Servo_Kalibrieren
+const int pulsMin = 600;
+const int pulsMax = 2500;
+// Wartezeit nach jedem 1° Schritt (in Millisekunden). größer = langsamer
+const int schrittDauer = 20;
+// Pause nach einem Hin und Her (in Millisekunden)
+const int pausenDauer = 1000;
+
+// ein Servo-Objekt, um den Servomotor zu steuern
 Servo meinServo;
 
 void setup() {
     delay(500);
-    // verknüpft das meinServo Object mit dem Pin 5
-    meinServo.attach(5);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Servo_HinUndHer.ino");
+
+    // verknüpfe meinServo mit dem Pin des Servos
+    meinServo.attach(servoPin, pulsMin, pulsMax);
 }
 
 void loop() {
-    // fahre das Servo langsam von 0° bis 180°
-    servoLangsamLinksrum(0, 180);
-    servoLangsamRechtsrum(180, 0);
-    // pause 1s
-    delay(1000);
+    // fahre den Servo langsam von 0° bis 180° und wieder zurück
+    fahreLangsamLinksrum(0, 180);
+    fahreLangsamRechtsrum(180, 0);
+    delay(pausenDauer);
 }
 
-void servoLangsamLinksrum(int start, int ziel) {
-    // bewege den Servo langsam in 1° schritten linksrum
-    // (gegen den Uhrzeigersinn)
-    for (int pos = start; pos <= ziel; pos += 1) {
-        // sage dem Servo es soll die neue Position `pos` anfahren.
-        meinServo.write(pos);
-        // warte 15ms damit das Servo die neue Position erreichen kann
-        delay(20);
+// bewege den Servo in 1° Schritten linksrum (gegen den Uhrzeigersinn)
+void fahreLangsamLinksrum(int start, int ziel) {
+    for (int position = start; position <= ziel; position++) {
+        // sage dem Servo, welche Position er anfahren soll
+        meinServo.write(position);
+        // warte, damit der Servo die Position erreichen kann
+        delay(schrittDauer);
     }
 }
-void servoLangsamRechtsrum(int start, int ziel) {
-    // bewege den Servo langsam in 1° schritten rechtsrum
-    // (mit dem Uhrzeigersinn)
-    for (int pos = start; pos >= ziel; pos -= 1) {
-        // sage dem Servo es soll die neue Position `pos` anfahren.
-        meinServo.write(pos);
-        // warte 15ms damit das Servo die neue Position erreichen kann
-        delay(20);
+
+// bewege den Servo in 1° Schritten rechtsrum (mit dem Uhrzeigersinn)
+void fahreLangsamRechtsrum(int start, int ziel) {
+    for (int position = start; position >= ziel; position--) {
+        meinServo.write(position);
+        delay(schrittDauer);
     }
 }

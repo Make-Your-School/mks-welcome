@@ -44,7 +44,7 @@ Hierfür wird nur ein digitaler Pin am Mikrocontroller benötigt.
 ![lötstelle](./grove-kabel.avif)  
 1. Schließe das Grove Kabel an digitalen Pin `D2` am Grove Shield an.
 1. Nehme das Codebeispiel von unten und lade es ins Programm. Falls du einen anderen Pin gewählt hast, passe die Variable PIN im Code an.
-1. Ändere im Code die Variable `NUMPIXELS` so ab, sodass sie gleich der Zahl der LEDs auf dem Streifen ist.
+1. Ändere im Code die Konstante `anzahlPixel` so ab, sodass sie gleich der Zahl der LEDs auf dem Streifen ist.
 1. Klicke am linken Rand der Arduino IDE auf den Knopf mit dem Büchersymbol (der Bibliotheksverwalter) und suche nach `Adafruit NeoPixel`, klicke anschließend auf installieren.
 1. Lade den Code auf den Arduino hoch. Die LEDs sollten nun sich wiederholend nacheinander an- und ausgehen.
 

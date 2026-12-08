@@ -4,27 +4,32 @@
 // Achtung: installiere die Library "Grove Ultrasonic Ranger" von Seeed Studio!
 #include "Ultrasonic.h"
 
-Ultrasonic ultrasonic(7);
-void setup()
-{
- Serial.begin(115200);
+// Pin, an dem der Sensor angeschlossen ist
+const int sensorPin = 7;
+// Pause zwischen zwei Messungen (in Millisekunden)
+const int wartezeit = 250;
+
+Ultrasonic entfernungsSensor(sensorPin);
+
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Ultrasonic_Ranger_minimal.ino");
 }
-void loop()
-{
- long RangeInInches;
- long RangeInCentimeters;
 
- Serial.println("The distance to obstacles in front is: ");
- RangeInInches = ultrasonic.MeasureInInches();
- //0~157 inches
- Serial.print(RangeInInches);
- Serial.println(" inch");
- delay(250);
+void loop() {
+    // messe den Abstand in cm (ungefähr 0 bis 400)
+    long abstand = entfernungsSensor.MeasureInCentimeters();
 
- // two measurements should keep an interval
- RangeInCentimeters = ultrasonic.MeasureInCentimeters();
- //0~400cm
- Serial.print(RangeInCentimeters);
- Serial.println(" cm");
- delay(250);
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Abstand_cm:");
+    Serial.println(abstand);
+    delay(wartezeit);
 }

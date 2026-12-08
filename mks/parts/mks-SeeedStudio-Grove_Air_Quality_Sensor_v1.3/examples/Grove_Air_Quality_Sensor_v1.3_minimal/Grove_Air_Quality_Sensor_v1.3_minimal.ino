@@ -34,9 +34,10 @@ void setup() {
 void loop() {
     int qualitaet = sensor.slope();
 
-    Serial.print("Sensor: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Sensor:");
     Serial.print(sensor.getValue());
-    Serial.print(" → ");
+    Serial.println();
 
     if (qualitaet == AirQualitySensor::FORCE_SIGNAL) {
         Serial.println("sehr starke Verschmutzung!");

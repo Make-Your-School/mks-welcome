@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" width="700" height="410" role="img" aria-labelledby="t d">
+  <title id="t">Schaltplan: Grove LCD am Arduino UNO R4 mit Pull-up Widerständen</title>
+  <desc id="d">5V, SDA, SCL und GND des Arduino sind mit VCC, SDA, SCL und GND des Displays verbunden. Zusätzlich liegt je ein 4,7 kΩ Widerstand zwischen 5V und SDA sowie zwischen 5V und SCL.</desc>
+  <style>
+    :root { color: #000; }
+    @media (prefers-color-scheme: dark) { :root { color: #fff; } }
+    .l { stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+    .d { fill: currentColor; }
+    .f { fill: currentColor; fill-opacity: 0.12; stroke: currentColor; stroke-width: 2.5; }
+    text { fill: currentColor; font-family: sans-serif; font-size: 18px; }
+    .b { font-weight: bold; }
+  </style>
+  <rect class="f" x="20" y="30" width="140" height="350" rx="8"/>
+  <rect class="f" x="540" y="30" width="140" height="350" rx="8"/>
+  <polyline class="l" points="160,60 540,60"/>
+  <polyline class="l" points="160,220 540,220"/>
+  <polyline class="l" points="160,290 540,290"/>
+  <polyline class="l" points="160,350 540,350"/>
+  <polyline class="l" points="260,60 260,95"/>
+  <rect class="l" x="246" y="95" width="28" height="70" rx="0"/>
+  <polyline class="l" points="260,165 260,220"/>
+  <polyline class="l" points="390,60 390,95"/>
+  <rect class="l" x="376" y="95" width="28" height="70" rx="0"/>
+  <polyline class="l" points="390,165 390,290"/>
+  <circle class="d" cx="260" cy="60" r="4.5"/>
+  <circle class="d" cx="390" cy="60" r="4.5"/>
+  <circle class="d" cx="260" cy="220" r="4.5"/>
+  <circle class="d" cx="390" cy="290" r="4.5"/>
+  <text x="148" y="66" text-anchor="end">5V</text>
+  <text x="148" y="226" text-anchor="end">SDA</text>
+  <text x="148" y="296" text-anchor="end">SCL</text>
+  <text x="148" y="356" text-anchor="end">GND</text>
+  <text x="552" y="66">VCC</text>
+  <text x="552" y="226">SDA</text>
+  <text x="552" y="296">SCL</text>
+  <text x="552" y="356">GND</text>
+  <text class="b" x="90" y="140" text-anchor="middle">Arduino</text>
+  <text class="b" x="90" y="164" text-anchor="middle">UNO R4</text>
+  <text class="b" x="610" y="150" text-anchor="middle">Grove LCD</text>
+  <text x="284" y="126">R1</text>
+  <text x="284" y="148">4,7 kΩ</text>
+  <text x="414" y="126">R2</text>
+  <text x="414" y="148">4,7 kΩ</text>
+</svg>

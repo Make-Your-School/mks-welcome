@@ -4,25 +4,41 @@
 #include <Wire.h>
 #include "paj7620.h"
 
-void setup()
-{
-  paj7620Init();
+// Pin, an dem die LED angeschlossen ist
+const int ledPin = 4;
+
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Gesture_v1.0_minimal.ino");
+
+    // die LED ist ein Ausgang
+    pinMode(ledPin, OUTPUT);
+    // starte den Gesten Sensor
+    paj7620Init();
 }
 
-void loop()
-{
- // Read Bank_0_Reg_0x43/0x44 for gesture result.
- uint8_t data = 0;
+void loop() {
+    // hier speichert der Sensor, welche Geste er erkannt hat
+    uint8_t geste = 0;
+    // lese das Ergebnis aus dem Sensor: Register 0x43
+    paj7620ReadReg(0x43, 1, &geste);
 
- // When different gestures be detected, the variable 'data' will be set to different values by paj7620ReadReg(0x43, 1, &data).
- paj7620ReadReg(0x43, 1, &data);
-
- // When up gesture be detected,the variable 'data' will be set to GES_UP_FLAG.
- if (data == GES_UP_FLAG)
-  // turn the LED on (HIGH is the voltage level)
-  digitalWrite(4, HIGH);
- // When down gesture be detected,the variable 'data' will be set to GES_DOWN_FLAG.
- if (data == GES_DOWN_FLAG)
-        // turn the LED off by making the voltage LOW
-        digitalWrite(4, LOW);
+    // Hand nach oben bewegt
+    if (geste == GES_UP_FLAG) {
+        digitalWrite(ledPin, HIGH);
+        Serial.println("nach oben: LED an");
+    }
+    // Hand nach unten bewegt
+    if (geste == GES_DOWN_FLAG) {
+        digitalWrite(ledPin, LOW);
+        Serial.println("nach unten: LED aus");
+    }
 }

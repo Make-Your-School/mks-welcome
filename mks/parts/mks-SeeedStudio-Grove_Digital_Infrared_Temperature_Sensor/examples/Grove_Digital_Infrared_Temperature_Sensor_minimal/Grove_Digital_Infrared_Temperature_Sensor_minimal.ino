@@ -26,11 +26,11 @@ void loop() {
     float objekt = sensor.getTemperature(MLX90615_OBJECT_TEMPERATURE);
     float umgebung = sensor.getTemperature(MLX90615_AMBIENT_TEMPERATURE);
 
-    Serial.print("Objekt: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Objekt_°C:");
     Serial.print(objekt);
-    Serial.print(" °C → Umgebung: ");
-    Serial.print(umgebung);
-    Serial.println(" °C");
+    Serial.print(",Umgebung_°C:");
+    Serial.println(umgebung);
 
     delay(1000);
 }

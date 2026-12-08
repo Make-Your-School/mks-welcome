@@ -2,26 +2,40 @@
 // für eine Anleitung schaue in die readme.md Datei.
 
 // Analog Pin, an dem der Schiebe-Regler angeschlossen ist
-int adcPin = A0;
-// Pin der LED
-int ledPin = A1;
-// gemessener Wert
-int adcIn = 0;
+const int reglerPin = A0;
+// Pin der LED auf dem Modul
+const int ledPin = A1;
+// über diesem Wert leuchtet die LED
+const int schwellWert = 500;
+
 void setup() {
-    // Verbindung zum Computer starten
+    delay(500);
     Serial.begin(115200);
-    // der LED Pin ist ein Ausgang
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Slide_Potentiometer_minimal.ino");
+
     pinMode(ledPin, OUTPUT);
-    Serial.println("Sliding Potentiometer Test Code!!");
 }
+
 void loop() {
-    // lese den Sensor aus
-    adcIn = analogRead(adcPin);
-    // ist der Wert größer als 500, leuchtet die LED
-    if (adcIn > 500)
+    // analogRead liefert einen Wert von 0 bis 1023
+    int reglerWert = analogRead(reglerPin);
+
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Regler:");
+    Serial.print(reglerWert);
+    if (reglerWert > schwellWert) {
         digitalWrite(ledPin, HIGH);
-    else
+        Serial.println(",LED:1");
+    } else {
         digitalWrite(ledPin, LOW);
-    Serial.println(adcIn);
+        Serial.println(",LED:0");
+    }
     delay(100);
 }

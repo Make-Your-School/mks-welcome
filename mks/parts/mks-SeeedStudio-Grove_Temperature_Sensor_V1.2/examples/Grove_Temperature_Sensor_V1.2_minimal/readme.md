@@ -13,3 +13,8 @@ Die gemessene Temperatur wird angezeigt.
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
 - dort erscheint die Temperatur in °C
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

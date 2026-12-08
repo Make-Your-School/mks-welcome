@@ -1,28 +1,40 @@
 // minimal Beispiel um einen Elektromagneten zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
 
-int Electromagnet = 2;
-int LED = 13;
+// Pin, an dem der Elektromagnet angeschlossen ist
+const int magnetPin = 2;
+// die eingebaute LED des Arduino
+const int ledPin = LED_BUILTIN;
+// so lange ist der Magnet an und aus (in Millisekunden)
+const int wartezeit = 1000;
 
-// the setup routine runs once when you press reset:
 void setup() {
-    // initialize the digital pin as an output.
-    pinMode(Electromagnet, OUTPUT);
-    pinMode(LED, OUTPUT);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Electromagnet_minimal.ino");
+
+    // Magnet und LED sind Ausgänge
+    pinMode(magnetPin, OUTPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
-// the loop routine runs over and over again forever:
 void loop() {
-    // turn the Electromagnet on (HIGH is the voltage level)
-    digitalWrite(Electromagnet, HIGH);
-    // turn the LED on (HIGH is the voltage level)
-    digitalWrite(LED, HIGH);
-    // wait for a second
-    delay(1000);
-    // turn the Electromagnet off by making the voltage LOW
-    digitalWrite(Electromagnet, LOW);
-    // turn the LED off by making the voltage LOW
-    digitalWrite(LED, LOW);
-    // wait for a second
-    delay(1000);
+    // schalte Magnet und LED ein
+    digitalWrite(magnetPin, HIGH);
+    digitalWrite(ledPin, HIGH);
+    Serial.println("Magnet an");
+    delay(wartezeit);
+
+    // schalte Magnet und LED aus
+    digitalWrite(magnetPin, LOW);
+    digitalWrite(ledPin, LOW);
+    Serial.println("Magnet aus");
+    delay(wartezeit);
 }

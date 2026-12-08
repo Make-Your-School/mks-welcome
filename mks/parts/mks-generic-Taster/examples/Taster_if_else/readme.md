@@ -1,5 +1,7 @@
 # Taster mit if / else
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Taster getestet.
+
 Der Zustand des Tasters wird als Text angezeigt.
 
 - verbinde einen Pin des Tasters mit GND
@@ -11,4 +13,4 @@ Der Zustand des Tasters wird als Text angezeigt.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `Taster an!` oder `Taster aus!`
+- `Taster gedrückt` oder `Taster nicht gedrückt`

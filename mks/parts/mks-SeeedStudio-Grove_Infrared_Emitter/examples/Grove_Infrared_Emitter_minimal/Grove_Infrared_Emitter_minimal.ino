@@ -1,50 +1,47 @@
 // minimal Beispiel um ein Infrarot Signal zu senden.
 // für eine Anleitung schaue in die readme.md Datei.
 
-/* send.ino Example sketch for IRLib2
- *  Illustrates how to send a code.
- */
+// basiert auf: SimpleSender, Beispiel der Library IRremote
 
-// First include the send base
-#include <IRLibSendBase.h>
+#include <IRremote.hpp>
 
-// Now include only the protocols you wish to actually use.
-// The lowest numbered protocol should be first but remainder
-// can be any order.
-#include <IRLib_P01_NEC.h>
-#include <IRLib_P02_Sony.h>
+// Pin, an dem der Infrarot Sender angeschlossen ist
+const int senderPin = 3;
 
-// After all protocols, include this
-#include <IRLibCombo.h>
-// All of the above automatically creates a universal sending
-// class called "IRsend" containing only the protocols you want.
-// Now declare an instance of that sender.
-
-IRsend mySender;
-
-#define IR_SEND_PWM_PIN D3
+// das Signal, das gesendet wird: Sony DVD Player Ein/Aus
+const uint16_t adresse = 0xA7A;
+const uint8_t befehl = 0x15;
+// Länge des Signals in Bit
+const uint8_t anzahlBits = 20;
+// Sony Geräte erwarten das Signal mehrmals hintereinander
+const int wiederholungen = 2;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-    delay(2000);
-    // delay for Leonardo
-    while (!Serial)
-        ;
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Infrared_Emitter_minimal.ino");
+
+    // starte den Sender
+    IrSender.begin(senderPin);
     Serial.println(
-        F("Every time you press a key is a serial monitor we will send."));
+        "sende ein beliebiges Zeichen, um das Infrarot Signal zu senden.");
 }
 
 void loop() {
+    // Serial.read liefert -1, wenn nichts vom Computer angekommen ist
     if (Serial.read() != -1) {
-        // send a code every time a character is received from the
-        //  serial port. You could modify this sketch to send when you
-        //  push a button connected to an digital input pin.
-        // Substitute values and protocols in the following statement
-        //  for device you have available.
-        // Sony DVD power A8BCA, 20 bits
-        mySender.send(SONY, 0xa8bca, 20);
-        // mySender.send(NEC,0x61a0f00f,0);//NEC TV power button=0x61a0f00f
-        Serial.println(F("Sent signal."));
+        // sende das Signal im Sony Format.
+        // du könntest auch senden, wenn ein Taster gedrückt wird.
+        IrSender.sendSony(adresse, befehl, wiederholungen, anzahlBits);
+        // Beispiel für einen Fernseher mit NEC Format, Ein/Aus:
+        // IrSender.sendNEC(0x586, 0x0F, 0);
+        Serial.println("Signal gesendet.");
     }
 }
-

@@ -1,7 +1,5 @@
 # UDP Connect Empfänger
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
-
 ![](./demo_connect.avif)
 
 Für dieses Beispiel brauchst du zwei Arduino UNO R4 WiFi.
@@ -16,6 +14,14 @@ Du benötigst keine externen Bauteile.
 
 - Lade den Sketch hoch.
 - Wenn der Sender eine Info sendet, wird die On-Board-LED entsprechend ein- oder ausgeschaltet.
+
+Starte zuerst den Empfänger: er erzeugt das WLAN, mit dem sich der Sender verbindet.
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint der Name des Netzwerks und bei jeder Nachricht z.B. `Taster gedrückt`
 
 ## Aufgabe
 

@@ -12,9 +12,15 @@ Der Sensor misst den Abstand zu einem Hindernis.
 - installiere die Library `Grove Ultrasonic Ranger` von *Seeed Studio* mit dem Library-Manager
 - lade den Beispiel-Code auf den Arduino
 - halte deine Hand vor den Sensor
+- eine Hand wird nur bis etwa 70 cm erkannt - für größere Abstände brauchst du ein größeres Ziel
 
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der Abstand in Inch und in cm
+- dort erscheint der Abstand, z.B. `Abstand_cm:23`
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

@@ -1,43 +1,52 @@
-// Beispiel um ein Infrarot Signal aufzuzeichnen.
+// minimal Beispiel um die Signale einer Fernbedienung zu empfangen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-/* rawR&cv.ino Example sketch for IRLib2
- *  Illustrate how to capture raw timing values for an unknow protocol.
- *  You will capture a signal using this sketch. It will output data the 
- *  serial monitor that you can cut and paste into the "rawSend.ino"
- *  sketch.
- */
-// Recommend only use IRLibRecvPCI or IRLibRecvLoop for best results
-#include <IRLibRecvPCI.h> 
+// basiert auf: SimpleReceiver, Beispiel der Library IRremote
 
-//pin number for the receiver
-IRrecvPCI myReceiver(2);
+#include <IRremote.hpp>
+
+// Pin, an dem der Infrarot Empfänger angeschlossen ist
+const int empfaengerPin = 2;
 
 void setup() {
-  Serial.begin(115200);
-  //delay for Leonardo
-  delay(2000); while (!Serial);
-  // Start the receiver
-  myReceiver.enableIRIn();
-  Serial.println(F("Ready to receive IR signals"));
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Infrared_Receiver_minimal.ino");
+
+    // starte den Empfänger.
+    // die eingebaute LED blinkt, wenn ein Signal ankommt
+    IrReceiver.begin(empfaengerPin, ENABLE_LED_FEEDBACK);
+    Serial.println("drücke eine Taste auf der Fernbedienung.");
 }
 
 void loop() {
-  //Continue looping until you get a complete signal received
-  if (myReceiver.getResults()) { 
-    Serial.println(F("Do a cut-and-paste of the following lines into the "));
-    Serial.println(F("designated location in rawSend.ino"));
-    Serial.print(F("\n#define RAW_DATA_LEN "));
-    Serial.println(recvGlobal.recvLength,DEC);
-    Serial.print(F("uint16_t rawData[RAW_DATA_LEN]={\n\t"));
-    for(bufIndex_t i=1;i<recvGlobal.recvLength;i++) {
-      Serial.print(recvGlobal.recvBuffer[i],DEC);
-      Serial.print(F(", "));
-      if( (i % 8)==0) Serial.print(F("\n\t"));
+    // decode liefert true, wenn ein Signal empfangen wurde
+    if (IrReceiver.decode()) {
+        // beim Gedrückthalten wiederholt sich das Signal - das überspringen wir
+        bool istWiederholung = IrReceiver.decodedIRData.flags & IRDATA_FLAGS_IS_REPEAT;
+        if (IrReceiver.decodedIRData.protocol == UNKNOWN) {
+            Serial.println("unbekanntes Signal");
+        } else if (!istWiederholung) {
+            // Protokoll: die "Sprache" der Fernbedienung
+            Serial.print("Protokoll: ");
+            Serial.print(IrReceiver.getProtocolString());
+            // Adresse: für welches Gerät ist das Signal?
+            Serial.print("  Adresse: 0x");
+            Serial.print(IrReceiver.decodedIRData.address, HEX);
+            // Befehl: welche Taste wurde gedrückt?
+            Serial.print("  Befehl: 0x");
+            Serial.print(IrReceiver.decodedIRData.command, HEX);
+            Serial.print("  Bits: ");
+            Serial.println(IrReceiver.decodedIRData.numberOfBits);
+        }
+        // bereit für das nächste Signal
+        IrReceiver.resume();
     }
-    //Add arbitrary trailing space
-    Serial.println(F("1000};"));
-    //Restart receiver
-    myReceiver.enableIRIn();
-  }
 }

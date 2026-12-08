@@ -1,37 +1,46 @@
 // minimal Beispiel um mit einem Schalter eine LED zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Der digitale Pin des Schalters
-const int pinSchalter = 2;
-// Der digitale Pin der LED
-const int pinLed =  6;
+// Pin, an dem der Schalter angeschlossen ist
+const int schalterPin = 2;
+// Pin, an dem die LED angeschlossen ist
+const int ledPin = 6;
 
-// Eine Variable um den Zustand des Schalters zu merken
-int zustandSchalter = 0;
+// war der Schalter beim letzten Mal an?
+bool warAn = false;
 
 void setup() {
-    // Wir sagen dem Arduino, dass der Schalter ein Input ist
-    pinMode(pinSchalter, INPUT);
-    // Wir sagen dem Arduino, dass die LED ein Output ist 
-    pinMode(pinLed, OUTPUT);
-
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Switch-P_minimal.ino");
+
+    // der Schalter ist ein Eingang, die LED ein Ausgang
+    pinMode(schalterPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
-void loop(){
-    // Wir lesen den Schalterzustand aus und speichern ihn ab
-    zustandSchalter = digitalRead(pinSchalter);
+void loop() {
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Schalter an
+    bool istAn = digitalRead(schalterPin) == HIGH;
+    // die LED zeigt den Zustand an
+    digitalWrite(ledPin, istAn);
 
-    // WENN der Schalter angeschalten ist, dann ...
-    if (zustandSchalter == HIGH) {
-        // Mach die LED an
-        digitalWrite(pinLed, HIGH);
-        // Und wir schreiben es auch noch in die Console
-        Serial.println("Schalter an!");
-    } else {
-        // wenn nicht, dann mach sie aus
-        digitalWrite(pinLed, LOW);
-        // und schreib es auch in die Konsole
-        Serial.println("Schalter aus!");
+    // nur Änderungen im Seriellen Monitor anzeigen
+    if (istAn != warAn) {
+        if (istAn) {
+            Serial.println("Schalter an");
+        } else {
+            Serial.println("Schalter aus");
+        }
+        warAn = istAn;
     }
+    // kurz warten, damit der Kontakt zur Ruhe kommt (entprellen)
+    delay(20);
 }

@@ -3,24 +3,41 @@
 
 #include <Servo.h>
 
-// erstellt ein Servo-Objekt, um einen Servomotor zu steuern
+// Pin, an dem der Servo angeschlossen ist
+const int servoPin = 5;
+// so lange hat der Servo Zeit, eine Position zu erreichen (in Millisekunden)
+const int wartezeit = 1000;
+
+// ein Servo-Objekt, um den Servomotor zu steuern
 Servo meinServo;
 
 void setup() {
-    // verknüpft das meinServo Object mit dem Pin 5
-    meinServo.attach(5);
-    
-    // fahre Servo zu Position 0 (Links Anschlag)
-    meinServo.write(0);
-    delay(1000);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Servo_minimal.ino");
 
-    // fahre Servo zu Position 180 (Rechts Anschlag)
+    // verknüpfe meinServo mit dem Pin des Servos
+    meinServo.attach(servoPin);
+
+    // fahre zur Position 0 (linker Anschlag)
+    meinServo.write(0);
+    delay(wartezeit);
+
+    // fahre zur Position 180 (rechter Anschlag)
     meinServo.write(180);
-    delay(1000);
-    
-    // fahre Servo zu Position 90 (genau die Mitte)
+    delay(wartezeit);
+
+    // fahre zur Position 90 (genau die Mitte)
     meinServo.write(90);
 }
 
 void loop() {
+    // hier gibt es nichts zu tun.
 }

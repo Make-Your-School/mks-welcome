@@ -1,7 +1,10 @@
 // Beispiel um den Zustand eines Tasters anzuzeigen.
 // für eine Anleitung schaue in die readme.md Datei.
 
+// Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 2;
+// Pause zwischen zwei Abfragen (in Millisekunden)
+const int wartezeit = 50;
 
 void setup() {
     delay(500);
@@ -13,13 +16,16 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Button_minimal.ino");
+    Serial.println("Taster_Standardcode-serial-monitor.ino");
 
+    // der Taster ist ein Eingang
     pinMode(tasterPin, INPUT);
 }
 
 void loop() {
-    Serial.print("Taster 1: ");
+    // Name:Wert ohne Leerzeichen - so versteht es auch der Serielle Plotter
+    Serial.print("Taster:");
+    // lese den Pin: 1 (HIGH, gedrückt) oder 0 (LOW, nicht gedrückt)
     Serial.println(digitalRead(tasterPin));
-    delay(500);
+    delay(wartezeit);
 }

@@ -29,9 +29,9 @@ void setup() {
 void loop() {
     float temperatur = leseTemperatur();
 
-    Serial.print("Temperatur: ");
-    Serial.print(temperatur);
-    Serial.println(" °C");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Temperatur_°C:");
+    Serial.println(temperatur);
 
     delay(500);
 }

@@ -1,28 +1,57 @@
+// minimal Beispiel für den Kippschalter.
+// für eine Anleitung schaue in die readme.md Datei.
 
-//Connect a Grove - Tilt Switch to port D5, then connect a Grove - Button and Grove - Red LED to port D7 and D2 of a Base Shield.
+// Pin, an dem der Kippschalter angeschlossen ist
+const int schalterPin = 2;
+// die eingebaute LED des Arduino
+const int ledPin = LED_BUILTIN;
 
-void setup()
-{
-    pinMode(1, OUTPUT);
-    pinMode(5, INPUT);
-    pinMode(7, INPUT);
+// so lange muss das Signal gleich bleiben, bis es gilt (in Millisekunden)
+const unsigned long ruheZeit = 100;
+
+// der gültige Zustand des Schalters
+bool istAn = false;
+// die letzte Messung und wann sie sich zuletzt geändert hat
+bool letzteMessung = false;
+unsigned long letzteAenderung = 0;
+
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Tilt_Switch_minimal.ino");
+
+    // der Schalter ist ein Eingang, die LED ein Ausgang
+    pinMode(schalterPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
-void loop()
-{
+void loop() {
+    // lese den Pin: HIGH oder LOW
+    bool messung = digitalRead(schalterPin) == HIGH;
 
-    if (digitalRead(5)==HIGH)
-    {
-        digitalWrite(1, HIGH);
-        delay(100);
-        digitalWrite(1, LOW);
+    // die Kugeln im Schalter klappern: das Signal springt schnell hin und her.
+    // bei jedem Sprung merken wir uns die Zeit (millis = Millisekunden seit dem Start)
+    if (messung != letzteMessung) {
+        letzteMessung = messung;
+        letzteAenderung = millis();
     }
 
-    if (digitalRead(7)==HIGH)
-    {
-        digitalWrite(1, HIGH);
-        delay(200);
-        digitalWrite(1, LOW);
+    // erst wenn das Signal lange genug ruhig war, übernehmen wir es (entprellen)
+    if ((messung != istAn) && (millis() - letzteAenderung >= ruheZeit)) {
+        istAn = messung;
+        // die LED zeigt den Zustand des Schalters
+        digitalWrite(ledPin, istAn);
+        if (istAn) {
+            Serial.println("Schalter ist an");
+        } else {
+            Serial.println("Schalter ist aus");
+        }
     }
-
 }

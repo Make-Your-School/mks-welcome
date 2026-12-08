@@ -3,33 +3,43 @@
 
 #include <Adafruit_NeoPixel.h>
 
-// An welchem digitalem Pin der LED Streifen angeschlossen ist
-#define PIN 2
-// Wieviele Pixel der LED Streifen hat
-#define NUMPIXELS 15
-// Der Zeitabstand in Millisekunden
-#define DELAYVAL 500
+// Pin, an dem der LED Streifen angeschlossen ist
+const int streifenPin = 2;
+// so viele LEDs hat der Streifen
+const int anzahlPixel = 15;
+// Zeit zwischen zwei LEDs (in Millisekunden)
+const int wartezeit = 500;
 
-Adafruit_NeoPixel pixels(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
+// NEO_GRB + NEO_KHZ800 beschreibt die Art der LEDs
+Adafruit_NeoPixel streifen(anzahlPixel, streifenPin, NEO_GRB + NEO_KHZ800);
 
 void setup() {
-    // Bereite den LED Streifen vor..
-    pixels.begin();
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Neopixel_minimal.ino");
+
+    // bereite den LED Streifen vor
+    streifen.begin();
 }
 
 void loop() {
-    // alles ausmachen
-    pixels.clear();
+    // alle LEDs aus
+    streifen.clear();
 
-    // mache alle pixel nach einander an.
-    for (int i = 0; i < NUMPIXELS; i++) {
-        // setze die Farbe der LED
-        // die drei Zahlen setzen die Helligkeit von (rot, grün, blau) von 0 (aus) bis 255 (maximal hell)
-        // durch mischen kannst du alle Farben erzeugen
-        pixels.setPixelColor(i, pixels.Color(0, 150, 0));
-        pixels.show();
-
-        // Warte einen Moment
-        delay(DELAYVAL);
+    // mache alle LEDs nacheinander an
+    for (int i = 0; i < anzahlPixel; i++) {
+        // setze die Farbe der LED Nummer i.
+        // die drei Zahlen sind die Helligkeit von (rot, grün, blau): 0 bis 255
+        streifen.setPixelColor(i, streifen.Color(0, 150, 0));
+        // zeige die Änderung auf dem Streifen an
+        streifen.show();
+        delay(wartezeit);
     }
 }

@@ -1,38 +1,54 @@
 // minimal Beispiel für den Staub Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
 
-int pin = 8;
-unsigned long duration;
-unsigned long starttime;
-// Messdauer: 30s
-unsigned long sampletime_ms = 30000;
-unsigned long lowpulseoccupancy = 0;
-float ratio = 0;
-float concentration = 0;
+// Pin, an dem der Sensor angeschlossen ist
+const int sensorPin = 8;
+// so lange wird für einen Wert gemessen (in Millisekunden)
+const unsigned long messDauer = 30000;
+
+// Zeitpunkt, an dem die Messung begonnen hat
+unsigned long messStart = 0;
+// so lange war das Signal während der Messung LOW (in Mikrosekunden)
+unsigned long lowZeit = 0;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-    pinMode(pin, INPUT);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Dust_Sensor_minimal.ino");
+
+    pinMode(sensorPin, INPUT);
     // merke dir den Startzeitpunkt
-    starttime = millis();
+    messStart = millis();
 }
 
 void loop() {
-    duration = pulseIn(pin, LOW);
-    lowpulseoccupancy = lowpulseoccupancy + duration;
+    // warte auf den nächsten LOW Puls und addiere seine Länge
+    lowZeit = lowZeit + pulseIn(sensorPin, LOW);
 
     // wenn die Messdauer vorbei ist..
-    if ((millis() - starttime) > sampletime_ms) {
+    if ((millis() - messStart) > messDauer) {
         // Anteil der Zeit in Prozent (0 bis 100), in der das Signal LOW war
-        ratio = lowpulseoccupancy / (sampletime_ms * 10.0);
+        float anteil = lowZeit / (messDauer * 10.0);
         // Konzentration berechnen (Kurve aus dem Datenblatt)
-        concentration = 1.1 * pow(ratio, 3) - 3.8 * pow(ratio, 2) + 520 * ratio + 0.62;
-        Serial.print(lowpulseoccupancy);
-        Serial.print(",");
-        Serial.print(ratio);
-        Serial.print(",");
-        Serial.println(concentration);
-        lowpulseoccupancy = 0;
-        starttime = millis();
+        float konzentration = 1.1 * pow(anteil, 3) - 3.8 * pow(anteil, 2) + 520 * anteil + 0.62;
+
+        // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+        Serial.print("LOW-Zeit_µs:");
+        Serial.print(lowZeit);
+        Serial.print(",Anteil_%:");
+        Serial.print(anteil);
+        Serial.print(",Konzentration:");
+        Serial.println(konzentration);
+
+        // beginne die nächste Messung
+        lowZeit = 0;
+        messStart = millis();
     }
 }

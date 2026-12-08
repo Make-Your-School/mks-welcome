@@ -1,36 +1,45 @@
 // Beispiel um zwei DC-Motoren mit dem Motortreiber zu steuern.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// einbinden der Motortreiber-Bibliothek
-#include "Grove_I2C_Motor_Driver.h"
+#include <Grove_I2C_Motor_Driver.h>
 
-// Das ist die I2C Standardadresse
-#define I2C_ADDRESS 0x0f
+// die I2C Adresse des Motortreibers (Standard)
+const int treiberAdresse = 0x0f;
+// so lange läuft jeder Abschnitt (in Millisekunden)
+const int wartezeit = 2000;
 
 void setup() {
-    // Verbinde mit Motortreiber
-    Motor.begin(I2C_ADDRESS);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_I2C_Motor_Driver_V1.3-DCMotor.ino");
+
+    // verbinde mit dem Motortreiber
+    Motor.begin(treiberAdresse);
 }
 
 void loop() {
-    // Die Drehgeschwindigkeit kann von -255 bis 255 eingestellt werden
-    // oft drehen sich die Motoren bei Werte kleiner als 50 nicht.
-
-    // drehe Motor1 schnell im Uhrzeigersinn
+    // die Geschwindigkeit geht von -255 bis 255, das Vorzeichen gibt die Richtung an.
+    // oft drehen sich die Motoren bei Werten kleiner als 50 nicht.
+    Serial.println("Motor 1 schnell vorwärts, Motor 2 langsam rückwärts");
+    // speed: stelle Geschwindigkeit und Richtung eines Motors ein
     Motor.speed(MOTOR1, 255);
-    // drehe Motor2 langsam gegen den Uhrzeigersinn
     Motor.speed(MOTOR2, -80);
-    // warte 2 Sekunden
-    delay(2000);
+    delay(wartezeit);
 
-    // lasse Motor1 langsam gegen den Uhrzeigersinn laufen
+    Serial.println("Motor 1 langsam rückwärts, Motor 2 langsam vorwärts");
     Motor.speed(MOTOR1, -90);
-    // lasse Motor2 langsam mit dem Uhrzeigersinn laufen
     Motor.speed(MOTOR2, 100);
-    delay(2000);
+    delay(wartezeit);
 
-    // Stoppe MOTOR1 und MOTOR2
+    Serial.println("Stopp");
     Motor.stop(MOTOR1);
     Motor.stop(MOTOR2);
-    delay(2000);
+    delay(wartezeit);
 }

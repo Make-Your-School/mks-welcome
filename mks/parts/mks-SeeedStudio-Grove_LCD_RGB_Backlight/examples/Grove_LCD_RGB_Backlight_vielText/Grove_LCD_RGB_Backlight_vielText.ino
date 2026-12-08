@@ -1,23 +1,34 @@
 // Beispiel um viel Text auf dem Grove LCD anzuzeigen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-#include "rgb_lcd.h"
-
-rgb_lcd lcd;
-const int colorR = 80;
-const int colorG = 0;
-const int colorB = 255;
-
-const int TEXT_ZEILEN = 136;
-const int ZEILE_MAXIMAL_LAENGE = 17;
-
-typedef struct {
-    char description[ZEILE_MAXIMAL_LAENGE];
-} descriptionType;
-
 // Quelle des Textes:
 // https://de.wikisource.org/wiki/Alice_im_Wunderland
-const descriptionType derGanzeText[TEXT_ZEILEN] PROGMEM = {
+
+#include "rgb_lcd.h"
+
+// die Hintergrundfarbe des Displays (Rot, Grün, Blau: 0 bis 255)
+const int farbeRot = 80;
+const int farbeGruen = 0;
+const int farbeBlau = 255;
+// so lange werden zwei Zeilen angezeigt (in Millisekunden)
+const int anzeigeDauer = 1100;
+
+// so viele Zeilen hat der Text
+const int anzahlZeilen = 136;
+// 16 Zeichen passen in eine Zeile, plus eines für das Ende des Textes
+const int zeilenLaenge = 17;
+
+// eine Textzeile
+struct TextZeile {
+    char zeichen[zeilenLaenge];
+};
+
+rgb_lcd lcd;
+
+// PROGMEM: der Text bleibt im großen Programm-Speicher
+// und braucht keinen Platz im kleinen Arbeits-Speicher.
+// Umlaute kann das Display nicht anzeigen, deshalb ae, oe, ue und ss
+const TextZeile derGanzeText[anzahlZeilen] PROGMEM = {
     {"Alice'sAbenteuer"},
     {"im Wunderland"},
     {"von"},
@@ -62,9 +73,9 @@ const descriptionType derGanzeText[TEXT_ZEILEN] PROGMEM = {
     {"o fange an!"},
     {"Und mach' es so,"},
     {"die Zweite bat,"},
-    {"Daß man recht"},
+    {"Dass man recht"},
     {"lachen kann!"},
-    {"Die Dritte ließ"},
+    {"Die Dritte liess"},
     {"ihm keine Ruh"},
     {"Mit wie? und wo?"},
     {"und wann?"},
@@ -117,10 +128,10 @@ const descriptionType derGanzeText[TEXT_ZEILEN] PROGMEM = {
     {"freundlich an!"},
     {"Leg' es mit "},
     {"guet'ger Hand "},
-    {"Zum Strauße, den"},
-    {"Erinnerung Aus "},
-    {"Kindheitstraeumen"},
-    {"band, "},
+    {"Zum Strausse,"},
+    {"den Erinnerung"},
+    {"Aus Kindheits-"},
+    {"traeumen band,"},
     {"Gleich welken"},
     {"Bluethen,"},
     {"mitgebracht Aus"},
@@ -135,7 +146,7 @@ const descriptionType derGanzeText[TEXT_ZEILEN] PROGMEM = {
     {"Alice fing an"},
     {"sich zu"},
     {"langweilen;"},
-    {"sie saß schon"},
+    {"sie sass schon"},
     {"lange bei ihrer"},
     {"Schwester am"},
     {"Ufer und hatte "},
@@ -148,8 +159,8 @@ const descriptionType derGanzeText[TEXT_ZEILEN] PROGMEM = {
     {"weder Bilder"},
     {"noch Gespraeche"},
     {"darin."},
-    {"'Und was"},
-    {"nuetzen Buecher,'"},
+    {"'Und was nuetzen"},
+    {"Buecher,'"},
     {"dachte Alice,"},
     {"'ohne Bilder"},
     {"und Gespraeche?'"},
@@ -162,20 +173,14 @@ void setup() {
     unsigned long startZeit = millis();
     while ((!Serial) && ((millis() - startZeit) < 6000)) {
         // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
-        // oder mache nach ueber 6s warten ohne Verbindung weiter.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
         1;
     }
     delay(500);
-    Serial.println("");
-    Serial.println("");
-    Serial.println("");
     Serial.println("Grove_LCD_RGB_Backlight_vielText.ino");
-    Serial.println("");
-    Serial.println("");
 
     lcd.begin(16, 2);
-    lcd.setRGB(colorR, colorG, colorB);
-    lcd.setCursor(0, 0);
+    lcd.setRGB(farbeRot, farbeGruen, farbeBlau);
     lcd.print("Beispiel fuer");
     lcd.setCursor(0, 1);
     lcd.print("viel Text :-)");
@@ -184,26 +189,24 @@ void setup() {
 
 void loop() {
     Serial.println("Zeige Text:");
-    for (int i = 0; i < TEXT_ZEILEN; i = i + 2) {
-        showText(i);
-        delay(1100);
+    // immer zwei Zeilen auf einmal
+    for (int i = 0; i < anzahlZeilen; i += 2) {
+        lcd.clear();
+        zeigeZeile(i, 0);
+        zeigeZeile(i + 1, 1);
+        delay(anzeigeDauer);
     }
     Serial.println("");
     delay(2000);
 }
 
-void showText(int textIndex) {
-    lcd.clear();
-    // schreibe Zeile 1
-    lcd.setCursor(0, 0);
-    descriptionType zeileEins;
-    memcpy_P(&zeileEins, &derGanzeText[textIndex], sizeof zeileEins);
-    Serial.println(zeileEins.description);
-    lcd.print(zeileEins.description);
-    // schreibe Zeile 2
-    lcd.setCursor(0, 1);
-    descriptionType zeileZwei;
-    memcpy_P(&zeileZwei, &derGanzeText[textIndex+1], sizeof zeileZwei);
-    Serial.println(zeileZwei.description);
-    lcd.print(zeileZwei.description);
+// zeige eine Zeile des Textes in der Display-Zeile 0 oder 1
+void zeigeZeile(int nummer, int displayZeile) {
+    TextZeile zeile;
+    // memcpy_P kopiert die Zeile aus dem Programm-Speicher in den Arbeits-Speicher
+    memcpy_P(&zeile, &derGanzeText[nummer], sizeof(zeile));
+
+    Serial.println(zeile.zeichen);
+    lcd.setCursor(0, displayZeile);
+    lcd.print(zeile.zeichen);
 }

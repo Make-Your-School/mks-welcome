@@ -31,41 +31,46 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
  * THE SOFTWARE.
  */
+
 #include "Seeed_BMP280.h"
 #include <Wire.h>
 
-BMP280 bmp280;
+BMP280 barometer;
 
-void setup()
-{
-  Serial.begin(115200);
-  if(!bmp280.init()){
-    Serial.println("Device error!");
-  }
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Barometer_Sensor-BMP280_minimal.ino");
+
+    // starte den Sensor. das ! bedeutet: wenn das nicht klappt..
+    if (!barometer.init()) {
+        Serial.println("Sensor nicht gefunden - prüfe die Verkabelung!");
+    }
 }
 
-void loop()
-{
-  float pressure;
+void loop() {
+    // Temperatur in °C lesen
+    float temperatur = barometer.getTemperature();
+    // Luftdruck in Pascal lesen
+    float luftdruck = barometer.getPressure();
+    // Höhe in Metern aus dem Luftdruck berechnen
+    float hoehe = barometer.calcAltitude(luftdruck);
 
-  //get and print temperatures
-  Serial.print("Temp: ");
-  Serial.print(bmp280.getTemperature());
-  // The unit for  Celsius because original arduino don't support speical symbols
-  Serial.println("C");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Temperatur_°C:");
+    Serial.print(temperatur);
+    Serial.print(",Luftdruck_Pa:");
+    // ohne Nachkommastellen
+    Serial.print(luftdruck, 0);
+    Serial.print(",Höhe_m:");
+    Serial.println(hoehe);
 
-  //get and print atmospheric pressure data
-  Serial.print("Pressure: ");
-  Serial.print(pressure = bmp280.getPressure());
-  Serial.println("Pa");
-
-  //get and print altitude data
-  Serial.print("Altitude: ");
-  Serial.print(bmp280.calcAltitude(pressure));
-  Serial.println("m");
-
-  //add a line between output of different times.
-  Serial.println("\n");
-
-  delay(1000);
+    delay(1000);
 }

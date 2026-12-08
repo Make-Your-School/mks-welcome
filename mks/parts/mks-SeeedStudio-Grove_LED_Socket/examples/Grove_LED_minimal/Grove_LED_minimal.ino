@@ -1,20 +1,32 @@
 // minimal Beispiel um eine LED blinken zu lassen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-const int meineLED_PIN =  2;
+// Pin, an dem die LED angeschlossen ist
+const int ledPin = 2;
+// so lange ist die LED an und aus (in Millisekunden)
+const int wartezeit = 500;
 
 void setup() {
-    // setze den Pin für die LED als Ausgang
-    pinMode(meineLED_PIN, OUTPUT);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_LED_minimal.ino");
+
+    // die LED ist ein Ausgang
+    pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
     // schalte die LED an
-    digitalWrite(meineLED_PIN, HIGH);
-    // warte 0.5s
-    delay(500);
+    digitalWrite(ledPin, HIGH);
+    delay(wartezeit);
     // schalte die LED aus
-    digitalWrite(meineLED_PIN, LOW);
-    // warte 0.5s
-    delay(500);
+    digitalWrite(ledPin, LOW);
+    delay(wartezeit);
 }

@@ -4,7 +4,7 @@
 /*
   RFID_Lesegeraet_programmieren
 
-  based on https://github.com/MakeYourSchool/52-RFID-Leser 
+  based on https://github.com/MakeYourSchool/52-RFID-Leser
   and https://www.youtube.com/watch?v=dJXTgtIMUPw
 
   modified on 16 Dec 2025
@@ -13,58 +13,70 @@
 
 #include <SoftwareSerial.h>
 
-// RFID-Leser an PIN 2 (RX/Empfangen) und PIN 3 (TX/Senden) anschließen
-SoftwareSerial SoftSerial(2, 3);
+// auf diesem Pin empfängt der Arduino Daten vom RFID Leser
+const int rxPin = 2;
+// auf diesem Pin sendet der Arduino Daten an den RFID Leser
+const int txPin = 3;
+// ID unserer Zugangskarte (12 Zeichen)
+const char zugangsKarte[] = "0113E8B0CE84";
 
-char Karten_ID[64];
-char Zwischenspeicher;
-int Zaehler = 0;
-bool zugang_erlaubt = false;
+// eine zweite Serielle Verbindung - zum RFID Leser
+SoftwareSerial rfidSerial(rxPin, txPin);
 
-// ID unserer Zugangskarte
-char Zugangskarte[12] = "020077115F3B";
+// eine Karten ID hat 12 Zeichen. dazu kommt die Ende-Markierung '\0'
+const int idLaenge = 12;
+char kartenID[idLaenge + 1];
+// Anzahl der bisher empfangenen Zeichen
+int anzahl = 0;
 
-void setup()
-{
-  SoftSerial.begin(9600);
-  Serial.begin(115200);
-}
-
-void loop()
-{
-
-  if (SoftSerial.available()) {
-
-    Zwischenspeicher = SoftSerial.read();
-
-    if (Zwischenspeicher == 0x02) {
-      // Zeichen 0x02 markiert den Start der Karten ID
-      Zaehler = 0;
-      clear_card_value();
-    } else if (Zwischenspeicher == 0x03) {
-	    // Zeichen 0x03 markiert das Ende der Karten ID
-
-	    // vergleiche die angelegte Karte mit unserer Zugangskarte
-      if (strcmp(Karten_ID, Zugangskarte) == 0) {
-        // angelegte Karte ist unsere Zugangskarte -> Zugang erlaubt
-        zugang_erlaubt = 1;
-      } else {
-        // angelegte Karte ist NICHT unsere Zugangskarte -> Zugang NICHT erlaubt
-        zugang_erlaubt = 0;
-      }
-
-      Serial.println(Karten_ID);
-      Serial.println("Zugang erlaubt: " + String(zugang_erlaubt));
-    } else {
-      // alle anderen Zeichen sind Teil der Karten ID und werden in den Karten_ID Speicher geschrieben
-      Karten_ID[Zaehler] = Zwischenspeicher;
-      Zaehler += 1;
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
     }
-  }
+    delay(500);
+    Serial.println("RFID_Lesegeraet_programmieren.ino");
+
+    // die Geschwindigkeit des RFID Lesers
+    rfidSerial.begin(9600);
 }
 
-void clear_card_value() {
-  for (int i = 0; i < 64; i++) {
-    Karten_ID[i] = NULL;
-  }
+void loop() {
+    // gibt es nichts zu lesen, sind wir fertig
+    if (rfidSerial.available() == 0) {
+        return;
+    }
+    char zeichen = rfidSerial.read();
+
+    if (zeichen == 0x02) {
+        // das Zeichen 0x02 markiert den Start der Karten ID
+        anzahl = 0;
+    } else if (zeichen == 0x03) {
+        // das Zeichen 0x03 markiert das Ende der Karten ID.
+        // mit '\0' wird daraus ein Text
+        kartenID[anzahl] = '\0';
+        pruefeKarte();
+        anzahl = 0;
+    } else if (anzahl < idLaenge) {
+        // alle anderen Zeichen sind Teil der Karten ID
+        kartenID[anzahl] = zeichen;
+        anzahl++;
+    }
+}
+
+// vergleiche die Karte mit unserer Zugangskarte
+void pruefeKarte() {
+    Serial.print("Karte: ");
+    Serial.println(kartenID);
+
+    // strcmp vergleicht zwei Texte. 0 bedeutet: sie sind gleich
+    if (strcmp(kartenID, zugangsKarte) == 0) {
+        Serial.println("Zugang erlaubt");
+    } else {
+        Serial.println("Zugang verweigert");
+    }
 }

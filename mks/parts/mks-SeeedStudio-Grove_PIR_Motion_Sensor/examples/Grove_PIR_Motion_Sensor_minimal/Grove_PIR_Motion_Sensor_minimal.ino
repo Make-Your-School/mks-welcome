@@ -1,24 +1,33 @@
 // minimal Beispiel für den Bewegungs Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
 
-/*macro definitions of PIR motion sensor pin and LED pin*/
-//Use pin 2 to receive the signal from the module
-#define PIR_MOTION_SENSOR 2
+// Pin, an dem der Bewegungs Sensor angeschlossen ist
+const int sensorPin = 2;
+// Pause zwischen zwei Abfragen (in Millisekunden)
+const int wartezeit = 200;
 
-void setup()
-{
-    pinMode(PIR_MOTION_SENSOR, INPUT);
-    Serial.begin(115200);  
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_PIR_Motion_Sensor_minimal.ino");
 
+    // der Sensor ist ein Eingang
+    pinMode(sensorPin, INPUT);
 }
 
-void loop()
-{
-    //if it detects the moving people?
-    if(digitalRead(PIR_MOTION_SENSOR))
-        Serial.println("Hi,people is coming");
-    else
-        Serial.println("Watching");
-
- delay(200);
+void loop() {
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Bewegung erkannt
+    if (digitalRead(sensorPin) == HIGH) {
+        Serial.println("Bewegung erkannt");
+    } else {
+        Serial.println("keine Bewegung");
+    }
+    delay(wartezeit);
 }

@@ -1,5 +1,7 @@
 # Gabel-Lichtschranke
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit der Gabel-Lichtschranke getestet.
+
 Die Lichtschranke erkennt, ob etwas in der Gabel ist.
 
 ## Ausprobieren
@@ -12,5 +14,5 @@ Die Lichtschranke erkennt, ob etwas in der Gabel ist.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `Input is LOW`: die Gabel ist frei
-- `Input is HIGH`: etwas unterbricht die Lichtschranke
+- `Gabel ist frei`: nichts ist in der Gabel
+- `Gabel ist unterbrochen`: etwas unterbricht die Lichtschranke

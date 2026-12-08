@@ -1,5 +1,7 @@
 # Summer - Melodie
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Summer getestet.
+
 Der Summer spielt immer wieder eine Melodie.
 
 - schließe den Summer an Pin D6 auf dem Grove Shield an
@@ -9,7 +11,6 @@ Der Summer spielt immer wieder eine Melodie.
 
 Im Sketch kannst du ändern:
 
-- `notes` - die Noten (`c d e f g a b C`, ein Leerzeichen ist eine Pause)
-- `beats` - die Länge jeder Note
-- `length` - die Anzahl der Noten
-- `tempo` - die Geschwindigkeit
+- `noten` - die Noten (`c d e f g a b C`, ein Leerzeichen ist eine Pause)
+- `laengen` - die Länge jeder Note (genau eine Zahl pro Note)
+- `schlagDauer` - die Geschwindigkeit

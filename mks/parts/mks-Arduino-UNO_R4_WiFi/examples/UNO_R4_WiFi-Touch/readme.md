@@ -9,9 +9,15 @@ Dieses Beispiel zeigt dir, wie das funktioniert.
 - Installiere die folgende Library über den Library-Manager:
     - `Arduino_CapacitiveTouch`
 - Lade den Sketch hoch.
-- Öffne den seriellen Monitor.
-- Dort wird der aktuell gelesene Wert des Sensors angezeigt.
-- Wenn du den Sensor berührst, wird der Wert größer.
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint z.B. `Rohwert:850,berührt:0`
+- wenn du den Sensor berührst, wird der Rohwert größer und `berührt` wird `1`
+
+Mit dem _Seriellen Plotter_ kannst du die Werte auch als Kurve ansehen.
 
 ## Aufgabe
 

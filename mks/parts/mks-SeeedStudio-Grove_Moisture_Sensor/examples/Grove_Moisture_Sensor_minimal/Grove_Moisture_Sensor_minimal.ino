@@ -1,16 +1,29 @@
 // minimal Beispiel für den Feuchtigkeits Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
 
-int sensorPin = A0;
-int sensorValue = 0;
+// Pin, an dem der Sensor angeschlossen ist
+const int sensorPin = A0;
+// Pause zwischen zwei Messungen (in Millisekunden)
+const int wartezeit = 1000;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Moisture_Sensor_minimal.ino");
 }
+
 void loop() {
-    // read the value from the sensor:
-    sensorValue = analogRead(sensorPin);
-    Serial.print("Moisture = " );
-    Serial.println(sensorValue);
-    delay(1000);
+    // lese den analogen Pin: eine Zahl von 0 bis 1023
+    int messwert = analogRead(sensorPin);
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Feuchtigkeit:");
+    Serial.println(messwert);
+    delay(wartezeit);
 }

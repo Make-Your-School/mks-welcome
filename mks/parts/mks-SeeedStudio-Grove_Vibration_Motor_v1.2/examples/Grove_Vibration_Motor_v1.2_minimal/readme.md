@@ -1,5 +1,7 @@
 # Vibrations Motor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Vibrations Motor getestet.
+
 Der Motor vibriert im Sekundentakt.
 
 - schließe den Vibrations Motor an Pin D2 auf dem Grove Shield an

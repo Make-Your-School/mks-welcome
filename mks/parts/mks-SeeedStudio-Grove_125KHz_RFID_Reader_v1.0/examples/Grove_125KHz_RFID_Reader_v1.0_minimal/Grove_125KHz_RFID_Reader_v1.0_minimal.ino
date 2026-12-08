@@ -3,53 +3,46 @@
 
 #include <SoftwareSerial.h>
 
-SoftwareSerial RFID(2, 3);
-// buffer array for data receive over serial port
-unsigned char buffer[64];
-// counter for buffer array
-int count = 0;
+// auf diesem Pin empfängt der Arduino Daten vom RFID Leser
+const int rxPin = 2;
+// auf diesem Pin sendet der Arduino Daten an den RFID Leser
+const int txPin = 3;
+// mit diesem Zeichen beendet der RFID Leser die Daten einer Karte
+const char endeZeichen = 0x03;
+
+// eine zweite Serielle Verbindung - zum RFID Leser
+SoftwareSerial rfidSerial(rxPin, txPin);
 
 void setup() {
-    RFID.begin(9600);
-
+    delay(500);
     Serial.begin(115200);
-    delay(100);
-    Serial.flush();
-    Serial.println("RFID Reader - Los geht's");
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_125KHz_RFID_Reader_v1.0_minimal.ino");
+
+    // die Geschwindigkeit des RFID Lesers
+    rfidSerial.begin(9600);
 }
 
 void loop() {
-    // if date is coming from software serial port ==> data is coming from
-    // RFID shield
-    if (RFID.available()) {
-        // reading data into char array
-        while (RFID.available()) {
-            // writing data into array
-            buffer[count++] = RFID.read();
-            if (count == 64)
-                break;
+    // wenn Daten vom RFID Leser ankommen..
+    if (rfidSerial.available()) {
+        char zeichen = rfidSerial.read();
+        // ..sende sie an den Computer
+        Serial.write(zeichen);
+        // nach jeder Karte eine neue Zeile beginnen
+        if (zeichen == endeZeichen) {
+            Serial.println();
         }
-        // if no data transmission ends, write
-        // buffer to hardware serial port
-        Serial.write(buffer, count);
-        // call clearBufferArray function to clear the
-        // stored data from the array
-        clearBufferArray();
-        // set counter of while loop to zero
-        count = 0;
     }
-    // if data is available on hardware serial port ==>
-    // data is coming from PC or notebook
+    // wenn Daten vom Computer ankommen..
     if (Serial.available()) {
-        // write it to the RFID shield
-        RFID.write(Serial.read());
-    }
-}
-
-void clearBufferArray() {
-    // function to clear buffer array
-    // clear all index of array with command NULL
-    for (int i = 0; i < count; i++) {
-        buffer[i] = NULL;
+        // ..sende sie an den RFID Leser
+        rfidSerial.write(Serial.read());
     }
 }

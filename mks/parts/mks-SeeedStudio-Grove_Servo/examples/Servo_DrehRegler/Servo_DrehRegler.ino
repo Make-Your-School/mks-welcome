@@ -9,6 +9,10 @@ Servo meinServo;
 // Analog Pin, an dem das Potentiometer angeschlossen ist
 const int drehreglerPin = A0;
 const int servoPin = 5;
+// kürzester und längster Puls für diesen Servo (in Mikrosekunden).
+// ermittelt mit dem Beispiel Servo_Kalibrieren
+const int pulsMin = 600;
+const int pulsMax = 2500;
 
 void setup() {
     delay(500);
@@ -25,7 +29,7 @@ void setup() {
     // definiere den Pin des Dreh-Reglers als Eingang.
     pinMode(drehreglerPin, INPUT);
     // verknüpft das meinServo Object mit dem Pin 5
-    meinServo.attach(servoPin);
+    meinServo.attach(servoPin, pulsMin, pulsMax);
 }
 
 void loop() {
@@ -37,8 +41,10 @@ void loop() {
     int valServo = map(valRoh, 0, 1023, 0, 180);
 
     // gibt die Wert im Seriellen Monitor aus
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Regler:");
     Serial.print(valRoh);
-    Serial.print(" → ");
+    Serial.print(",Winkel:");
     Serial.print(valServo);
     Serial.println();
 

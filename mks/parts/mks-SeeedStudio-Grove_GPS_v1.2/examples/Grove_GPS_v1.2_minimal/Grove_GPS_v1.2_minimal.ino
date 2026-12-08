@@ -2,44 +2,54 @@
 // für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
-SoftwareSerial SoftSerial(2, 3);
+
+// auf diesem Pin empfängt der Arduino Daten vom GPS Modul
+const int rxPin = 2;
+// auf diesem Pin sendet der Arduino Daten an das GPS Modul
+const int txPin = 3;
+// Größe des Zwischenspeichers
+const int speicherGroesse = 64;
+
+// eine zweite Serielle Verbindung - zum GPS Modul
+SoftwareSerial gpsSerial(rxPin, txPin);
+
 // Zwischenspeicher für die empfangenen Daten
-unsigned char buffer[64];
+unsigned char speicher[speicherGroesse];
 // Anzahl der Zeichen im Zwischenspeicher
-int count = 0;
+int anzahl = 0;
+
 void setup() {
-    // Verbindung zum GPS Modul (Geschwindigkeit des Moduls)
-    SoftSerial.begin(9600);
-    // Verbindung zum Computer
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_GPS_v1.2_minimal.ino");
+
+    // die Geschwindigkeit des GPS Moduls
+    gpsSerial.begin(9600);
 }
 
 void loop() {
     // wenn Daten vom GPS Modul ankommen..
-    if (SoftSerial.available()) {
+    if (gpsSerial.available()) {
         // lese alle Daten in den Zwischenspeicher
-        while (SoftSerial.available()) {
-            buffer[count++] = SoftSerial.read();
-            if (count == 64)
-                break;
+        while (gpsSerial.available() && anzahl < speicherGroesse) {
+            speicher[anzahl] = gpsSerial.read();
+            anzahl = anzahl + 1;
         }
         // sende den Zwischenspeicher an den Computer
-        Serial.write(buffer, count);
-        // leere den Zwischenspeicher
-        clearBufferArray();
-        // und beginne wieder von vorne zu zählen
-        count = 0;
+        Serial.write(speicher, anzahl);
+        // der Zwischenspeicher ist wieder leer
+        anzahl = 0;
     }
     // wenn Daten vom Computer ankommen..
-    if (Serial.available())
+    if (Serial.available()) {
         // ..sende sie an das GPS Modul
-        SoftSerial.write(Serial.read());
-}
-
-// leert den Zwischenspeicher
-void clearBufferArray() {
-    // setze jede Stelle auf NULL
-    for (int i = 0; i < count; i++) {
-        buffer[i] = NULL;
+        gpsSerial.write(Serial.read());
     }
 }

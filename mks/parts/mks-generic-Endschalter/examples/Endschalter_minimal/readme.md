@@ -1,5 +1,7 @@
 # Endschalter
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Endschalter getestet.
+
 Jedes Drücken und Loslassen des Endschalters wird angezeigt.
 
 - verbinde den Anschluss `C` des Schalters mit GND des Arduino

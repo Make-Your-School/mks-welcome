@@ -1,43 +1,42 @@
 ---
 title: 'Infrarot-Empfänger'
-date: "2018-10-01T13:45:07.000Z"
-tags: 
-  - "sensor"
-coverImage: "16_infrarot_empfaenger.avif"
-material_number: "16"
-material_type: "input"
-material_short_descr: "Seeed Studio Grove – Infrared Receiver"
-manufacture: "Seeed Studio"
-manufacture_url: "https://www.seeedstudio.com/"
-repo_name: "mks-SeeedStudio-Grove_Infrared_Receiver"
-product_url: "https://wiki.seeedstudio.com/Grove-Infrared_Receiver/"
-clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Infrared_Receiver.git"
-repo_prefix: "mks"
-repo_part: "Grove_Infrared_Receiver"
-embedded_example_file: "examples/Grove_Infrared_Receiver_minimal/Grove_Infrared_Receiver_minimal.ino"
+date: '2018-10-01T13:45:07.000Z'
+tags:
+    - 'sensor'
+coverImage: '16_infrarot_empfaenger.avif'
+material_number: '16'
+material_type: 'input'
+material_short_descr: 'Seeed Studio Grove – Infrared Receiver'
+manufacture: 'Seeed Studio'
+manufacture_url: 'https://www.seeedstudio.com/'
+repo_name: 'mks-SeeedStudio-Grove_Infrared_Receiver'
+product_url: 'https://wiki.seeedstudio.com/Grove-Infrared_Receiver/'
+clone_url: 'https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Infrared_Receiver.git'
+repo_prefix: 'mks'
+repo_part: 'Grove_Infrared_Receiver'
+embedded_example_file: 'examples/Grove_Infrared_Receiver_minimal/Grove_Infrared_Receiver_minimal.ino'
 status: 'active'
 difficulty: 'expert'
 ---
-
 
 # Infrarot-Empfänger
 
 ![Infrarot-Empfänger](./16_infrarot_empfaenger.avif)
 
 ## Beschreibung
-Der Infrarot-Empfänger wird zu Empfangen von Signalen über infrarotes Licht eingesetzt. Als Partner kommt meist der Infrarot-Sender von Grove zum Einsatz, der die Signale generiert. Die maximale Reichweite beträgt ca. 10m. Der Empfänger kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden. Er wird hierbei über einen digitalen Pin angesteuert.
 
-Infrarot-Emitter und Infrarot-Empfänger können kombiniert als Signalübertragung genutzt werden oder auch als Lichtschranke verwendet werden. Der Infrarot-Emitter kann ebenfalls eingesetzt werden, um Fernbedienungen zu simulieren.
+Der Infrarot-Empfänger wird zu Empfangen von Signalen über infrarotes Licht eingesetzt.
+Als Partner kommt meist der [Grove Infrarot-Sender](/part/mks-SeeedStudio-Grove_Infrared_Emitter) zum Einsatz, der die Signale generiert.
+Die maximale Reichweite beträgt ca. 10m.
+Der Empfänger kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden.
+Er wird hierbei über einen digitalen Pin eingelesen.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
-
-
+Infrarot-Emitter und Infrarot-Empfänger können kombiniert als Signalübertragung genutzt werden oder auch als Lichtschranke verwendet werden.
+Der Infrarot-Empfänger kann ebenfalls eingesetzt werden, um _normale_ Fernseh-Fernbedienungen zu empfangen.
 
 ## Beispiele
 
 !!!show-examples:./examples/
-
-
 
 <!-- infolist -->
 
@@ -55,6 +54,3 @@ Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwend
 
 - [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)
 - [GitHub-Repository: Infrarot-Emitter und -Empfänger](https://github.com/MakeYourSchool/15-16-Infrarot-Emitter-und-Empfaenger)
-
-
-

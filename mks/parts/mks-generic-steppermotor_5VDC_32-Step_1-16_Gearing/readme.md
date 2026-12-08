@@ -77,7 +77,7 @@ Hier ist eine Anleitung, wie man ihn benutzt:
 ![](./uebersicht.avif)  
 So stecken die Pins `IN1` - `IN4` vom Motortreiber bei dem Arduino in den Pins `3` - `6`. Jetzt müssen wir noch `GND` und `VCC` verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.
 1. Um den Schrittmotor zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld `Stepper` ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen).
-1. Öffne unten das Codebeispiel mit dem Namen `NAMEN` und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins `3` - `6` verbunden hast, dann ändere die Pins im Code entsprechend. 
+1. Öffne unten das Codebeispiel mit dem Namen `Steppermotor-28BYJ-48` und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins `3` - `6` verbunden hast, dann ändere die Pins im Code entsprechend. 
 1. Lade den Code auf den Arduino hoch und teste ob es funktioniert. 
 
 Dieser Motortreiber hat den Namen "28BYJ-48". Hier sind ein paar Anleitungen dazu: [Funduino](https://funduino.com/en/blogs/instructions/no-15-stepper-motor), [joy.it](https://joy-it.net/files/files/Produkte/SBC-Moto1/SBC-Moto1_Anleitung_2024-05-08.pdf) [Hochschule Hamm-Lippstadt](https://wiki.hshl.de/wiki/index.php/Schrittmotor_28BYJ-48_mit_ULN2003_Treiberplatine)

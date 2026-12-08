@@ -4,7 +4,7 @@ import { i as onBeforeRouteUpdate, o as useRouter, r as onBeforeRouteLeave } fro
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-BplhZBOL.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-Cozm6Y5W.js";
+import { t as useMDContentStore } from "./mdContent-DjJ93xpT.js";
 //#region src/pages/MKS_Part_Details.vue
 var _hoisted_1 = { class: "info" };
 var _hoisted_2 = { class: "material_number" };

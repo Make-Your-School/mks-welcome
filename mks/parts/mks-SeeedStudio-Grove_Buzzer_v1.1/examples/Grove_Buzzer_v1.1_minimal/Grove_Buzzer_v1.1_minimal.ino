@@ -1,18 +1,32 @@
 // minimal Beispiel um den Summer piepen zu lassen.
 // für eine Anleitung schaue in die readme.md Datei.
 
+// Pin, an dem der Summer angeschlossen ist
+const int summerPin = 6;
+// so lange ist der Summer an und aus (in Millisekunden)
+const int wartezeit = 1000;
+
 void setup() {
-    // Setze digitaler Pin 6 als Output für den Summer
-    pinMode(6, OUTPUT);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Buzzer_v1.1_minimal.ino");
+
+    // der Summer ist ein Ausgang
+    pinMode(summerPin, OUTPUT);
 }
 
 void loop() {
-    // Mache Summer an
-    digitalWrite(6, HIGH);
-    // Warte eine Sekunde
-    delay(1000);
-    // Mache Summer aus
-    digitalWrite(6, LOW);
-    // Warte eine Sekunde
-    delay(1000);
+    // mache den Summer an
+    digitalWrite(summerPin, HIGH);
+    delay(wartezeit);
+    // mache den Summer aus
+    digitalWrite(summerPin, LOW);
+    delay(wartezeit);
 }

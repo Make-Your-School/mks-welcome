@@ -4,6 +4,7 @@ Dieses Beispiel zeigt, wie du viel Text im Arduino speichern kannst. Das braucht
 
 - installiere die Library `Grove_LCD_RGB_Backlight`
 - schließe das Grove LCD an einen der I2C Steckplätze auf dem Grove Shield an
+- beim Arduino UNO R4 beachte außerdem den Abschnitt _Anschließen_ weiter oben
 - lade den Beispiel-Code auf den Arduino
 - alle Zeilen werden nacheinander auf dem Display angezeigt
 

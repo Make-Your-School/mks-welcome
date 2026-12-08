@@ -1,39 +1,45 @@
 // ein einfaches Beispiel für einen Endschalter.
 // für eine Anleitung schaue in die readme.md Datei.
 
+// Pin, an dem der Endschalter angeschlossen ist
 const int endschalterPin = 2;
-bool endschalterStatus = HIGH;
+// so lange prellt der Kontakt höchstens (in Millisekunden)
+const int entprellZeit = 30;
+
+// der Zustand beim letzten Mal. HIGH = nicht gedrückt
+bool letzterZustand = HIGH;
 
 void setup() {
-    // wir warten 1 sekunde bis der Computer so weit ist..
-    delay(1000);
-    // initialisiere die serielle Schnittstelle
+    delay(500);
     Serial.begin(115200);
-    // und zeigen was gerade auf dem Arduino *läuft*..
-    Serial.println("Make Your School Beispiel Sketch: Endschalter_minimal.ino");
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Endschalter_minimal.ino");
 
-    // wir nutzen den im Arduino eingebauten PULLUP Widerstand.
-    // dadurch invertiert sich die abfragelogik unten.
+    // wir nutzen den im Arduino eingebauten Pull-up Widerstand.
+    // dadurch ist die Logik umgedreht: LOW bedeutet gedrückt
     pinMode(endschalterPin, INPUT_PULLUP);
 }
 
 void loop() {
-    // lese endschalter ein und speichere den Status in einer Variable.
-    bool endschalterStatusNeu = digitalRead(endschalterPin);
-    // prüfe oder der Status sich verändert hat
-    if (endschalterStatus != endschalterStatusNeu) {
-        // status hat sich verändert!!
-        // wir warten nun 30ms. damit *entprellen* wir den taster
-        delay(30);
-        // update unsere  globale Status Variable
-        endschalterStatus = endschalterStatusNeu;
+    // lese den Pin: HIGH oder LOW
+    bool neuerZustand = digitalRead(endschalterPin);
 
-        // reagiere nun auf die Status Veränderung
-        // Wenn der Status == LOW ist, ist der Endschalter gedrückt worden.
-        if (endschalterStatus == LOW) {
-            Serial.println("Endschalter wurde gerade gedrückt!");
+    // hat sich der Zustand verändert?
+    if (neuerZustand != letzterZustand) {
+        // warte, bis der Kontakt nicht mehr hin und her springt (entprellen)
+        delay(entprellZeit);
+        letzterZustand = neuerZustand;
+
+        if (neuerZustand == LOW) {
+            Serial.println("Endschalter wurde gerade gedrückt");
         } else {
-            Serial.println("Endschalter wurde wieder geöffnet.");
+            Serial.println("Endschalter wurde wieder geöffnet");
         }
     }
 }

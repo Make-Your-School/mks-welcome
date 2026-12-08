@@ -15,6 +15,11 @@ Durch Biegen des Sensors ändert sich die Helligkeit einer LED.
 - stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen der gemessene Wert und die Helligkeit der LED
 
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).
+
 Weitere Informationen: [ardumotive - flex sensor](http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html)
 
 Tipp: lies im Seriellen Monitor die Werte für den geraden und den gebogenen Sensor ab und trage sie im Sketch bei `wertGerade` und `wertGebogen` ein.

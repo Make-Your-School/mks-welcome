@@ -37,8 +37,10 @@ void loop() {
     int valServo = map(valRoh, 0, 1023, 0, 180);
 
     // gibt die Wert im Seriellen Monitor aus
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Regler:");
     Serial.print(valRoh);
-    Serial.print(" → ");
+    Serial.print(",Winkel:");
     Serial.print(valServo);
     Serial.println();
 

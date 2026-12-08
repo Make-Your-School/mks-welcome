@@ -42,9 +42,10 @@ void loop() {
     analogWrite(ledPin, helligkeit);
 
     // gib die Werte im Seriellen Monitor aus
-    Serial.print("Sensor: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Sensor:");
     Serial.print(valRoh);
-    Serial.print(" → Helligkeit: ");
+    Serial.print(",Helligkeit:");
     Serial.println(helligkeit);
 
     delay(100);

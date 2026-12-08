@@ -1,82 +1,25 @@
+// Beispiel: sendet einen Analogwert per WLAN an einen zweiten Arduino.
+// für eine Anleitung schaue in die readme.md Datei.
 
+// die WLAN Zugangsdaten stehen in der Datei arduino_secrets.h
 #include "arduino_secrets.h"
 #include <WiFiS3.h>
 #include <WiFiUdp.h>
 
-// bitte deine Sensitiven-Daten in dem tab/arduino_secrets.h anpassen.
 char ssid[] = SECRET_SSID;
-char pass[] = SECRET_PASS;
+char passwort[] = SECRET_PASS;
 
-int wifiStatus = WL_IDLE_STATUS;
-WiFiUDP Udp;
+// über diesen UDP Port reden Sender und Empfänger
 const unsigned int udpPort = 2390;
+WiFiUDP udp;
 
-const int inputPin = A0;
-int inputOld = 0;
+// Pin, an dem der Dreh-Regler angeschlossen ist
+const int reglerPin = A0;
+// so oft wird der Wert angezeigt (in Millisekunden)
+const unsigned long anzeigeAbstand = 500;
 
-void printWifiStatus() {
-    // ssid == WiFi netzwerk name
-    Serial.print("SSID: ");
-    Serial.println(WiFi.SSID());
-
-    IPAddress ip = WiFi.localIP();
-    Serial.print("IP Address: ");
-    Serial.println(ip);
-
-    IPAddress ipGateway = WiFi.gatewayIP();
-    Serial.print("Gateway/AccessPoint IP Address: ");
-    Serial.println(ipGateway);
-
-    // zeige wie gut das Signal ist
-    long rssi = WiFi.RSSI();
-    Serial.print("signal strength (RSSI):");
-    Serial.print(rssi);
-    Serial.println(" dBm");
-}
-
-void connectToWiFi() {
-    if (WiFi.status() == WL_NO_MODULE) {
-        Serial.println("Verbindung zu WiFi module fehlgeschlagen!");
-        // wir können hier nicht weitermachen.
-        // also bleiben wir extra in einer Endlosschleife hängen.
-        while (true)
-            ;
-    }
-
-    String fv = WiFi.firmwareVersion();
-    if (fv < WIFI_FIRMWARE_LATEST_VERSION) {
-        Serial.println(
-            "Bitte die firmware des Wifi-Sub-Systems aktualisieren.");
-        Serial.println("https://support.arduino.cc/hc/en-us/articles/"
-                       "9670986058780-Update-the-connectivity-module-firmware-"
-                       "on-UNO-R4-WiFi");
-    }
-
-    while (wifiStatus != WL_CONNECTED) {
-        Serial.println("verbinden mit SSID '" + String(ssid) + "' ...");
-        // verbinde mit WPA/WPA2 netzwerk.
-        wifiStatus = WiFi.begin(ssid, pass);
-
-        // warte 10s:
-        Serial.print("warten ");
-        for (int i; i < 10; i++) {
-            delay(1000);
-            Serial.print(". ");
-        }
-        Serial.println();
-    }
-
-    Serial.println("Erfolgreich mit WiFi '" + String(ssid) + "' verbunden.");
-    printWifiStatus();
-}
-
-void sendeWertAnEmpfaenger(auto inputValue) {
-    Serial.println("sende Wert '" + String(inputValue) + "' an Empfänger.");
-    Udp.beginPacket(WiFi.gatewayIP(), udpPort);
-    // wir senden den inputValue als Text.
-    Udp.write(String(inputValue).c_str());
-    Udp.endPacket();
-}
+int alterWert = -1;
+unsigned long letzteAnzeige = 0;
 
 void setup() {
     delay(500);
@@ -88,28 +31,91 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("UNO_R4_WiFi_Connect_Sender.ino");
+    Serial.println("UNO_R4_WiFi-Connect_Analog_Sender.ino");
 
-    pinMode(inputPin, INPUT_PULLUP);
-
-    connectToWiFi();
-
-    Udp.begin(udpPort);
+    verbindeMitWLAN();
+    udp.begin(udpPort);
 }
 
-unsigned long timeStamp_lastPrint = millis();
-
 void loop() {
-    int inputNow = map(analogRead(inputPin), 0, 1023, 0, 99);
-    if (inputOld != inputNow) {
-        inputOld = inputNow;
-        // taster hat sich verändert.
-        sendeWertAnEmpfaenger(inputNow);
+    // map rechnet den Messwert (0 bis 1023) in den Bereich 0 bis 99 um
+    int wert = map(analogRead(reglerPin), 0, 1023, 0, 99);
+    // nur senden, wenn sich etwas geändert hat
+    if (wert != alterWert) {
+        alterWert = wert;
+        sendeWert(wert);
     }
 
-    // zeige alle 0.5s im SerialMonitor
-    while ((millis() - timeStamp_lastPrint) > 500) {
-        timeStamp_lastPrint = millis();
-        Serial.println(inputNow);
+    if (millis() - letzteAnzeige >= anzeigeAbstand) {
+        letzteAnzeige = millis();
+        // Name:Wert ohne Leerzeichen - so versteht es auch der Serielle Plotter
+        Serial.print("Regler:");
+        Serial.println(wert);
     }
+}
+
+// schickt den Wert an den Empfänger
+void sendeWert(int wert) {
+    Serial.println("sende Wert: " + String(wert));
+    // der Empfänger ist der Access Point, also unser "Gateway"
+    udp.beginPacket(WiFi.gatewayIP(), udpPort);
+    // sende die Zahl als Text
+    udp.print(wert);
+    udp.endPacket();
+}
+
+// prüft ob das WLAN Modul bereit ist
+void pruefeWLANModul() {
+    if (WiFi.status() == WL_NO_MODULE) {
+        Serial.println("Verbindung zum WLAN Modul fehlgeschlagen!");
+        // hier geht es nicht weiter: Endlosschleife
+        while (true) {
+        }
+    }
+
+    if (String(WiFi.firmwareVersion()) < WIFI_FIRMWARE_LATEST_VERSION) {
+        Serial.println("Bitte die Firmware des WLAN Moduls aktualisieren:");
+        Serial.println("https://support.arduino.cc/hc/en-us/articles/"
+                       "9670986058780-Update-the-connectivity-module-firmware-on-UNO-R4-WiFi");
+    }
+}
+
+// verbindet sich mit dem WLAN - und versucht es so lange bis es klappt
+void verbindeMitWLAN() {
+    pruefeWLANModul();
+
+    int wlanStatus = WL_IDLE_STATUS;
+    while (wlanStatus != WL_CONNECTED) {
+        Serial.println("verbinde mit SSID '" + String(ssid) + "' ...");
+        wlanStatus = WiFi.begin(ssid, passwort);
+
+        // warte 10s
+        Serial.print("warten ");
+        for (int i = 0; i < 10; i++) {
+            delay(1000);
+            Serial.print(". ");
+        }
+        Serial.println();
+    }
+
+    Serial.println("erfolgreich mit WLAN '" + String(ssid) + "' verbunden.");
+    zeigeWLANStatus();
+}
+
+// zeigt Informationen zur WLAN Verbindung
+void zeigeWLANStatus() {
+    // SSID = Name des WLAN Netzwerks
+    Serial.print("SSID: ");
+    Serial.println(WiFi.SSID());
+
+    Serial.print("IP Adresse: ");
+    Serial.println(WiFi.localIP());
+
+    Serial.print("IP Adresse des Access Points: ");
+    Serial.println(WiFi.gatewayIP());
+
+    // RSSI = Stärke des Signals. näher an 0 ist besser
+    Serial.print("Signalstärke: ");
+    Serial.print(WiFi.RSSI());
+    Serial.println(" dBm");
 }

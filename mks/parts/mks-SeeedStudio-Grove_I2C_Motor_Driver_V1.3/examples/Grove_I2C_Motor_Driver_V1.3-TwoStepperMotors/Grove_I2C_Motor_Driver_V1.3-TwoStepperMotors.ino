@@ -1,38 +1,47 @@
 // Beispiel um zwei Stepper-Motoren mit zwei Motortreibern zu steuern.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// einbinden der Motortreiber-Bibliothek
 #include <Grove_I2C_Motor_Driver.h>
 
-// I2C-Adressen der beiden Motortreiber
-// Standard-Adresse (alle Jumper offen)
-#define I2C_ADDRESS_1 0x0f
-// zweite Adresse (A0 gebrückt)
-#define I2C_ADDRESS_2 0x0e
+// I2C Adresse des ersten Motortreibers (Standard, alle Jumper offen)
+const int treiber1Adresse = 0x0f;
+// I2C Adresse des zweiten Motortreibers (A0 gebrückt)
+const int treiber2Adresse = 0x0e;
 
-// Die Bibliothek stellt eine globale Instanz "Motor" bereit.
-// Für den zweiten Motortreiber legen wir eine eigene Instanz an.
-I2CMotorDriver Motor2;
+// die Library stellt den ersten Treiber als `Motor` bereit.
+// für den zweiten legen wir einen eigenen an
+I2CMotorDriver zweiterMotor;
+
+// Pause zwischen den Bewegungen (in Millisekunden)
+const int pausenDauer = 500;
 
 void setup() {
-    // Verbinde mit erstem Motortreiber (globale Instanz der Bibliothek)
-    Motor.begin(I2C_ADDRESS_1);
-    // Verbinde mit zweitem Motortreiber (eigene Instanz)
-    Motor2.begin(I2C_ADDRESS_2);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_I2C_Motor_Driver_V1.3-TwoStepperMotors.ino");
+
+    // verbinde mit beiden Motortreibern
+    Motor.begin(treiber1Adresse);
+    zweiterMotor.begin(treiber2Adresse);
 }
 
 void loop() {
-    // Drehe Motor 1: 512 Schritte im Uhrzeigersinn
-    // Drehe Motor 2: 512 Schritte gegen den Uhrzeigersinn (entgegengesetzt)
+    // StepperRun: drehe so viele Schritte, das Vorzeichen gibt die Richtung an.
+    // der Arduino wartet, bis ein Motor fertig ist, erst dann dreht der nächste
+    Serial.println("Motor 1: 512 vorwärts, Motor 2: 512 rückwärts");
     Motor.StepperRun(512);
-    Motor2.StepperRun(-512);
-    // Warte eine halbe Sekunde
-    delay(500);
+    zweiterMotor.StepperRun(-512);
+    delay(pausenDauer);
 
-    // Drehe Motor 1: 1024 Schritte gegen den Uhrzeigersinn
-    // Drehe Motor 2: 1024 Schritte im Uhrzeigersinn (entgegengesetzt)
+    Serial.println("Motor 1: 1024 rückwärts, Motor 2: 1024 vorwärts");
     Motor.StepperRun(-1024);
-    Motor2.StepperRun(1024);
-    // Warte eine halbe Sekunde
-    delay(500);
+    zweiterMotor.StepperRun(1024);
+    delay(pausenDauer);
 }

@@ -43,6 +43,19 @@ Der LCD Bildschirm ist ein bisschen wie der Bildschirm dieses Laptops, nur *viel
     - Erkunde auch die weiteren Beispiele den Bildschirm: Zu finden unter `Datei - Beispiele - Grove LCD RGB Backlight - XXX`
 
 
+## Anschließen
+
+Beim **Arduino UNO R3** reicht es, das Display an einen der I2C Steckplätze auf dem Grove Shield zu stecken.
+
+Beim **Arduino UNO R4** bleibt das Display so leer: es fehlen sogenannte _Pull-up Widerstände_ an den beiden Datenleitungen `SDA` und `SCL`. Es gibt zwei Möglichkeiten:
+
+- stecke zusätzlich ein weiteres I2C Modul an, das selbst Pull-up Widerstände hat (getestet mit einem Adafruit STEMMA QT Levelshifter)
+- oder verbinde `SDA` und `SCL` jeweils über einen 4,7 kΩ Widerstand mit 5V (noch nicht getestet)
+
+![Schaltplan: Grove LCD am Arduino UNO R4 mit Pull-up Widerständen](./schaltplan-r4-pullup.svg)
+
+Der Schalter auf dem Grove Shield muss auf `5V` stehen.
+
 ## Codebeispiele
 
 !!!show-examples:./examples/

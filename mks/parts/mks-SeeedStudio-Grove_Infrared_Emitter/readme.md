@@ -1,44 +1,43 @@
 ---
 title: 'Infrarot-Emitter'
-date: "2018-10-01T13:29:36.000Z"
-tags: 
-  - "output"
-coverImage: "15_infrarot_emitter.avif"
-material_number: "15"
-material_type: "output"
-material_short_descr: "Seeed Studio Grove – Infrared Emitter"
-manufacture: "Seeed Studio"
-manufacture_url: "https://www.seeedstudio.com/"
-repo_name: "mks-SeeedStudio-Grove_Infrared_Emitter"
-repo_prefix: "mks"
-repo_manufacture: "SeeedStudio"
-repo_part: "Grove_Infrared_Emitter"
-product_url: "https://wiki.seeedstudio.com/Grove-Infrared_Emitter/"
-clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Infrared_Emitter.git"
-embedded_example_file: "examples/Grove_Infrared_Emitter_minimal/Grove_Infrared_Emitter_minimal.ino"
+date: '2018-10-01T13:29:36.000Z'
+tags:
+    - 'output'
+coverImage: '15_infrarot_emitter.avif'
+material_number: '15'
+material_type: 'output'
+material_short_descr: 'Seeed Studio Grove – Infrared Emitter'
+manufacture: 'Seeed Studio'
+manufacture_url: 'https://www.seeedstudio.com/'
+repo_name: 'mks-SeeedStudio-Grove_Infrared_Emitter'
+repo_prefix: 'mks'
+repo_manufacture: 'SeeedStudio'
+repo_part: 'Grove_Infrared_Emitter'
+product_url: 'https://wiki.seeedstudio.com/Grove-Infrared_Emitter/'
+clone_url: 'https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Infrared_Emitter.git'
+embedded_example_file: 'examples/Grove_Infrared_Emitter_minimal/Grove_Infrared_Emitter_minimal.ino'
 status: 'active'
 difficulty: 'expert'
 ---
-
 
 # Infrarot-Emitter
 
 ![Infrarot-Emitter](./15_infrarot_emitter.avif)
 
 ## Beschreibung
-Der Infrarot Emitter wird zur Übertragung von Signalen über infrarotes Licht eingesetzt. Als Partner kommt der Infrarot-Empfänger zum Einsatz, der die Signale empfängt. Die Leuchtdiode strahlt in einer Wellenlänge von 940nm und kann nicht nur zum Bestrahlen des entsprechenden Empfängers genutzt werden, sondern ebenfalls als Infrarot-Fernbedienung von anderen Geräten eingesetzt werden. Die maximale Reichweite beträgt ca. 10m. Der Emitter kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden. Er wird hierbei über einen digitalen Pin angesteuert.
 
-Infrarot-Emitter und Infrarot-Empfänger können kombiniert als Signalübertragung genutzt werden oder auch als Lichtschranke verwendet werden. Der Infrarot-Emitter kann ebenfalls eingesetzt werden, um Fernbedienungen zu simulieren.
+Der Infrarot Emitter wird zur Übertragung von Signalen über infrarotes Licht eingesetzt.
+Als Partner kommt der [Infrarot-Empfänger](/part/mks-SeeedStudio-Grove_Infrared_Receiver) zum Einsatz, der die Signale empfängt.
+Die Leuchtdiode strahlt in einer Wellenlänge von 940nm und kann nicht nur zum Bestrahlen des entsprechenden Empfängers genutzt werden, sondern ebenfalls als Infrarot-Fernbedienung von anderen Geräten eingesetzt werden.
+Die maximale Reichweite beträgt ca. 10m.
+Der Emitter kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden.
+Er wird hierbei über einen digitalen Pin angesteuert.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
-
-
+Infrarot-Emitter und Infrarot-Empfänger können kombiniert als Signalübertragung genutzt werden oder auch als Lichtschranke verwendet werden.
 
 ## Beispiele
 
 !!!show-examples:./examples/
-
-
 
 <!-- infolist -->
 
@@ -56,6 +55,3 @@ Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwend
 
 - [GPIO - Wikipedia Artikel](https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe)
 - [GitHub-Repository: Infrarot-Emitter und -Empfänger](https://github.com/MakeYourSchool/15-16-Infrarot-Emitter-und-Empfaenger)
-
-
-

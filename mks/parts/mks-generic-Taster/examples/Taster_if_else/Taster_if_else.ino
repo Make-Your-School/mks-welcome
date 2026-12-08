@@ -1,35 +1,33 @@
 // Beispiel um einen Taster mit if / else abzufragen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Der digitale Pin des Schalters
-const int pinTaster = 4;
-
-// Eine Variable um den Zustand des Tasters zu merken
-int zustandTaster = 0;
+// Pin, an dem der Taster angeschlossen ist
+const int tasterPin = 4;
+// Pause zwischen zwei Abfragen (in Millisekunden)
+const int wartezeit = 500;
 
 void setup() {
-    // Wir sagen dem Arduino, dass der Schalter ein Input ist
-    pinMode(pinTaster, INPUT_PULLUP);
-
-    // Starte die serielle Verbindung
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Taster_if_else.ino");
+
+    // schalte den eingebauten Pull-up Widerstand ein
+    pinMode(tasterPin, INPUT_PULLUP);
 }
 
-void loop(){
-
-  // Wir lesen den Schalterzustand aus und speichern ihn ab
-  zustandTaster = digitalRead(pinTaster);
-
-  // WENN der Schalter angeschalten ist, dann ...
-  if (zustandTaster == LOW) {
-      // Und wir schreiben es in die Console
-      Serial.println("Taster an!");
-  } else {
-      // wenn nicht,
-      // dann schreiben wir es auch in die Konsole
-      Serial.println("Taster aus!");
-  }
-
-  // Warte eine halbe Sekunde
-  delay(500);
+void loop() {
+    // lese den Pin: HIGH oder LOW. mit Pull-up bedeutet LOW: gedrückt
+    if (digitalRead(tasterPin) == LOW) {
+        Serial.println("Taster gedrückt");
+    } else {
+        Serial.println("Taster nicht gedrückt");
+    }
+    delay(wartezeit);
 }

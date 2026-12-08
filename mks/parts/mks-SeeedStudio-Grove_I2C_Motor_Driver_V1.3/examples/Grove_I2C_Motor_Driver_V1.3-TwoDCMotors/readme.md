@@ -1,5 +1,7 @@
 # Zwei Motortreiber - DC-Motoren
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Motortreiber getestet.
+
 Mit zwei Motortreibern werden vier DC-Motoren gesteuert.
 
 - verbinde zwei Motortreiber mit je einem I2C Steckplatz auf dem Grove Shield
@@ -17,3 +19,9 @@ Mit zwei Motortreibern werden vier DC-Motoren gesteuert.
 Die Adresse wird über die vier Lötjumper auf der Rückseite des Boards eingestellt.
 
 Die Geschwindigkeit kann von -255 bis 255 eingestellt werden. Bei Werten kleiner als 50 drehen sich die Motoren oft nicht.
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint `Abschnitt 1`, `Abschnitt 2` oder `Stopp`

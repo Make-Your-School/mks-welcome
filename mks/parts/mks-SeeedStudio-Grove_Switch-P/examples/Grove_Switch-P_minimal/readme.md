@@ -1,5 +1,7 @@
 # Schalter
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Schalter getestet.
+
 Mit dem Schalter wird eine LED ein- und ausgeschaltet.
 
 - schließe den Schalter an Pin D2 auf dem Grove Shield an
@@ -11,4 +13,4 @@ Mit dem Schalter wird eine LED ein- und ausgeschaltet.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `Schalter an!` oder `Schalter aus!`
+- bei jeder Änderung erscheint `Schalter an` oder `Schalter aus`

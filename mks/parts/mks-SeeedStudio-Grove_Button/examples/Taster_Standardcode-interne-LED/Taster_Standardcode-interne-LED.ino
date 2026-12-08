@@ -1,42 +1,46 @@
 // Beispiel um mit einem Taster die eingebaute LED zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Der digitale Pin des Tasters
-const int pinTaster = 2;
-// Der Pin der eingebauten LED des Arduinos
-const int pinLed =  LED_BUILTIN;
+// Pin, an dem der Taster angeschlossen ist
+const int tasterPin = 2;
+// die eingebaute LED des Arduino
+const int ledPin = LED_BUILTIN;
 
-
-// Eine Variable, um sich den Zustand des Tasters zu merken
-int zustandTaster = 0;
-
+// war der Taster beim letzten Mal gedrückt?
+bool warGedrueckt = false;
 
 void setup() {
-    // Wir sagen dem Arduino, dass der Taster ein Input ist
-    pinMode(pinTaster, INPUT);
-    // Wir sagen dem Arduino, dass die LED ein Output ist
-    pinMode(pinLed, OUTPUT);
-
-
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Taster_Standardcode-interne-LED.ino");
+
+    // der Taster ist ein Eingang, die LED ein Ausgang
+    pinMode(tasterPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
+void loop() {
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Taster gedrückt
+    bool istGedrueckt = digitalRead(tasterPin) == HIGH;
+    // die LED zeigt den Zustand an
+    digitalWrite(ledPin, istGedrueckt);
 
-void loop(){
-    // Wir lesen den Tasterzustand aus und speichern ihn ab
-    zustandTaster = digitalRead(pinTaster);
-
-
-    // WENN der Taster gedrückt ist, dann ...
-    if (zustandTaster == HIGH) {
-        // Mach die interne LED vom Arduino an
-        digitalWrite(pinLed, HIGH);
-        // Und wir schreiben es auch noch in die Console
-        Serial.println("1");
-    } else {
-        // wenn nicht, mach die interne LED aus
-        digitalWrite(pinLed, LOW);
-        // und schreib es auch in die Konsole
-        Serial.println("0");
+    // nur Änderungen im Seriellen Monitor anzeigen
+    if (istGedrueckt != warGedrueckt) {
+        if (istGedrueckt) {
+            Serial.println("Taster gedrückt");
+        } else {
+            Serial.println("Taster losgelassen");
+        }
+        warGedrueckt = istGedrueckt;
     }
+    // kurz warten, damit der Kontakt zur Ruhe kommt (entprellen)
+    delay(20);
 }

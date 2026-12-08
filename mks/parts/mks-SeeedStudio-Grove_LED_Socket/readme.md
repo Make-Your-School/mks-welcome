@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/Grove-LED_Socket_Kit/)"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_LED_Socket.git"
 repo_prefix: "mks"
 repo_part: "Grove_LED_Socket"
-embedded_example_file: "examples/Grove_LED_Socket_minimal/Grove_LED_Socket_minimal.ino"
+embedded_example_file: "examples/Grove_LED_minimal/Grove_LED_minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

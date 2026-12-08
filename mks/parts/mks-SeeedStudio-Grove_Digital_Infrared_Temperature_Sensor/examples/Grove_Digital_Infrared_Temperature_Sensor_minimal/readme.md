@@ -13,3 +13,8 @@ Der Sensor misst die Temperatur eines Objekts, ohne es zu berühren.
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
 - dort erscheinen die Temperatur des Objekts (`Objekt`) und der Umgebung (`Umgebung`)
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

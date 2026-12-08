@@ -1,22 +1,34 @@
 // minimal Beispiel für die Gabel-Lichtschranke TCST 2103.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// change this to the digital input pin you want to read
-int inputPin = 2;
+// Pin, an dem der Empfänger der Lichtschranke angeschlossen ist
+const int schrankePin = 2;
+// Pause zwischen zwei Abfragen (in Millisekunden)
+const int wartezeit = 500;
 
 void setup() {
-  Serial.begin(115200); 
-  // set the input pin as an input
-  pinMode(inputPin, INPUT);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("TCST_2103_minimal.ino");
+
+    // die Lichtschranke ist ein Eingang
+    pinMode(schrankePin, INPUT);
 }
 
 void loop() {
-  // read the state of the input pin
-  int inputState = digitalRead(inputPin);
-  if (inputState == HIGH) {
-    Serial.println("Input is HIGH");
-  } else {
-    Serial.println("Input is LOW");
-  }
-  delay(500); 
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: etwas ist in der Gabel
+    bool istUnterbrochen = digitalRead(schrankePin) == HIGH;
+    if (istUnterbrochen) {
+        Serial.println("Gabel ist unterbrochen");
+    } else {
+        Serial.println("Gabel ist frei");
+    }
+    delay(wartezeit);
 }
