@@ -23,6 +23,7 @@
                 class="MDAbbrDescriptionContent"
                 @pointerenter="onPointerEnter"
                 @pointerleave="onPointerLeave"
+                @click.capture="openLinkInNewTab"
                 @click.stop
             >
                 <slot name="abbrDescription"></slot></div
@@ -58,6 +59,15 @@ const onClick = (event) => {
     cancelHide()
     // a mouse click on an already hovered word must not close the popup again
     showing.value = event.pointerType === 'mouse' ? true : !showing.value
+}
+
+// the popup content comes from markdown, raw HTML and <router-link>, so we set the target
+// here. capture phase: this has to happen before the router handles the click.
+const openLinkInNewTab = (event) => {
+    const link = event.target.closest('a')
+    if (!link) return
+    link.target = '_blank'
+    link.rel = 'noopener'
 }
 
 onBeforeUnmount(cancelHide)
