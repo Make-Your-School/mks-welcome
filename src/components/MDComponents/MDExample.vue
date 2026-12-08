@@ -117,6 +117,19 @@ watchEffect(() => {
     files.value = Object.fromEntries(sortedEntries)
 })
 
+// images are not embedded in the page (their content is only the marker 'image'),
+// so we have to load the real file for the download.
+async function getFileData(file_obj) {
+    if (file_obj.content != 'image') {
+        return file_obj.content
+    }
+    const response = await fetch(file_obj.file_path_web)
+    if (!response.ok) {
+        throw new Error(`could not load '${file_obj.file_path_web}': ${response.status}`)
+    }
+    return response.blob()
+}
+
 async function handleDownload() {
     // build files:
     const zip_files = []
@@ -126,7 +139,7 @@ async function handleDownload() {
         const file = {
             name: `${props.example_name}/${file_name}`,
             lastModified: new Date(),
-            input: file_obj.content,
+            input: await getFileData(file_obj),
         }
         zip_files.push(file)
     }
