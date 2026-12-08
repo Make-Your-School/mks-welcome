@@ -30,7 +30,8 @@ them what they are allowed to add, or how to credit it.
 
 - [ ] `README.md`: short section near the top, linking to the details.
 - [ ] `docu/contributions.md`: full rules with examples.
-- [ ] `docu/neues_bauteil_hinzufuegen.md`: link to the rules.
+- [ ] `docu/neues_bauteil_hinzufuegen.md` and `docu/neues_thema_hinzufuegen.md`: link
+      to the rules.
 - [ ] `mks-BauteilTemplate` repo: same notice, so new parts get it.
 - [ ] Existing part repos: add a link to the rules.
 - [ ] Website: show the license on the About page and near the `edit source`

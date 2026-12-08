@@ -21,27 +21,7 @@ Der Inhalt der Tooltips ist dann der gerenderte Inhalt aus dem jeweils entsprech
 Im Ordner [`public/mks/topics/`](./public/mks/topics/) findest du kurze Erklär-Seiten zu allgemeinen Themen (Breadboard, serieller Monitor, ...).
 Jede Seite hat einen eigenen Unterordner mit einer `readme.md` und den dazugehörigen Bildern.
 Wie bei den Abkürzungen werden die Stichwörter automatisch mit einem Tool-Tip ergänzt, der auf die ganze Seite verlinkt.
-
-```markdown
----
-title: Serieller Monitor
-keywords: [Serieller Monitor, seriellen Monitor, Serial Monitor]
----
-
-# Serieller Monitor
-
-Dieser Text erscheint im Tool-Tip.
-
-<!-- more_details -->
-
-Dieser Text steht nur auf der ganzen Seite.
-```
-
-- Der Ordnername ist immer ein Stichwort, weitere stehen in `keywords`.
-- Groß-/Kleinschreibung zählt und gebeugte Formen müssen einzeln aufgeführt werden.
-- In SVG-Bildern sind Elemente mit `class="hover-show"` nur sichtbar, wenn man mit der Maus über das Bild fährt oder darauf tippt.
-- Nicht ersetzt wird in Überschriften, Links, `Code` und auf der Seite selbst.
-- Nach dem Anlegen oder Ändern von Stichwörtern oder Tool-Tip-Text muss `yarn dev` neu gestartet werden.
+Details: [docu/neues_thema_hinzufuegen.md](./docu/neues_thema_hinzufuegen.md)
 
 Im Ordner [`public/mks/tags/`](./public/mks/tags/) findest du die Erklärungen für alle _Funktions-Gruppen_ / tags
 (momentan noch ungenutzt.)
@@ -56,11 +36,15 @@ Im Ordner [`public/mks/tags/`](./public/mks/tags/) findest du die Erklärungen f
             - [`mks-generic-Taster`](./public/mks/parts/mks-generic-Taster/)
                 - [`readme.md`](./public/mks/parts/mks-generic-Taster/readme.md)
             - ...
+        - [`topics/`](./public/mks/topics/)
+            - [`Breadboard/`](./public/mks/topics/Breadboard)
+                - [`readme.md`](./public/mks/topics/Breadboard/readme.md)
+            - ...
         - [`tags/`](./public/mks/tags/)
             - [`Entfernung/`](./public/mks/tags/Entfernung)
                 - [`readme.md`](./public/mks/tags/Entfernung/readme.md)
-            - [`Schalter/`](./public/mks/tags/Schalter)
-                - [`readme.md`](./public/mks/tags/Schalter/readme.md)
+            - [`Taster_Schalter/`](./public/mks/tags/Taster_Schalter)
+                - [`readme.md`](./public/mks/tags/Taster_Schalter/readme.md)
             - ...
         - [`abbr/`](./public/mks/abbr/)
             - [`UART.md`](./public/mks/abbr/UART.md)
@@ -84,6 +68,10 @@ Mehr infos zu diesem Prozess findest du in [docu/contributions.md](./docu/contri
 ### Bauteil hinzufügen
 
 [docu/neues_bauteil_hinzufuegen.md](./docu/neues_bauteil_hinzufuegen.md)
+
+### Themen-Seite hinzufügen
+
+[docu/neues_thema_hinzufuegen.md](./docu/neues_thema_hinzufuegen.md)
 
 ## DEV
 
