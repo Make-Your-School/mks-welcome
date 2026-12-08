@@ -25,6 +25,14 @@ body {
     padding: 4rem;
 }
 
+// narrow phone screens: save reading space
+@media (max-width: 600px) {
+    body {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
 body,
 body.body--light {
     --text-primary: var(--mys-blue-950);
@@ -183,7 +191,6 @@ h6 {
     margin-top: 5rem;
 }
 
-
 table {
     // table-layout: fixed;
     // width: 90%;
@@ -203,6 +210,11 @@ table {
     tr:nth-child(even) {
         background-color: hsla(0, 0%, 50%, 0.2);
     }
+}
+
+// images from markdown must not be wider than their container
+img {
+    max-width: 100%;
 }
 
 // inline svgs from markdown (see markdown-it-plugin-svg-inline.js):

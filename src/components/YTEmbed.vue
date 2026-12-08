@@ -63,13 +63,18 @@ function handleAllow() {
 <style lang="sass" scoped>
 .video-embed
     display: block
-    width: 560px
-    height: 315px
+    width: 100%
+    max-width: 560px
     background: var(--card-fill)
-.question
+iframe
     display: block
     width: 100%
-    height: 100%
+    height: auto
+    aspect-ratio: 16 / 9
+.question
+    // grows beyond 16:9 if the text needs more height (narrow screens)
+    aspect-ratio: 16 / 9
+    width: 100%
     padding: 2em
     font-size: 0.7em
     display: flex
