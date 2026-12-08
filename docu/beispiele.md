@@ -105,7 +105,14 @@ void setup() {
 }
 ```
 
-- Ausgaben beschriften, z.B. `Sensor: 712 → Helligkeit: 15`.
+- Ausgaben beschriften.
+- Messwerte so ausgeben, dass sie auch der Serielle Plotter zeichnen kann:
+    - `Name:Wert`, ohne Leerzeichen, z.B. `Helligkeit:412`
+    - mehrere Werte in einer Zeile mit Komma trennen: `Sensor:712,Helligkeit:15`
+    - Einheiten gehören in den Namen, nicht hinter den Wert: `Abstand_cm:23`
+    - Umlaute sind in Ordnung.
+    - Im `readme.md` des Beispiels auf den Seriellen Plotter hinweisen.
+- Ereignisse und Zustände als Text ausgeben, z.B. `Magnet erkannt`.
 
 ## readme.md des Beispiels
 
