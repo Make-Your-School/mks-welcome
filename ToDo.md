@@ -64,3 +64,39 @@ Draft text (German, to be adjusted after the decisions above):
 - [ ] `public/mks/tags/`: SVG images. `led-lamp-green-on.svg` has no obvious
       license statement.
 - [ ] Fonts in `src/css/fonts/`: license files included?
+
+## Test examples with the hardware
+
+Only tested code belongs in the examples (see `docu/beispiele.md`). The ones
+below were only compiled (2026-12-08). After testing: tick the box and remove the
+`Hinweis` line from the example's `readme.md`.
+
+All paths are below `public/mks/parts/`.
+
+### Marked as untested in their readme
+
+- [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `Grove_GPS_v1.2_TinyGPSPlus` (new):
+      position, date, time, map link. Also unplug the module: does the wiring
+      hint appear?
+- [ ] `mks-SeeedStudio-Grove_Rotary_Angle_Sensor` - `minimal` (rewritten):
+      LED brightness and printed angle follow the sensor.
+- [ ] `mks-SpectraSymbol-Flex_Sensor_v1` - `minimal` (rewritten): wiring as in
+      the schematic, do `wertGerade` / `wertGebogen` fit?
+- [ ] `mks-SeeedStudio-Grove_Temperature_Sensor_V1.2` - `minimal` (rewritten):
+      plausible temperature.
+- [ ] `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `main_Taster` (rewritten):
+      together with `client_LED` on a second Arduino. Do the modules pair?
+- [ ] `mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3` - `minimal` (ported to the
+      current library).
+- [ ] `mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor` - `minimal`
+      (ported to the current library, now AVR boards only).
+- [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_MYS` (typo fixed).
+- [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_Text` (typo fixed).
+
+### Not marked
+
+- [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `LOW` with a
+      free fork, `HIGH` when blocked?
+- [ ] Serial speed changed to 115200: spot check, especially the pass-through
+      examples (GPS, RFID reader, Bluetooth), as both sides now differ in speed.
+
