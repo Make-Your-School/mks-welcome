@@ -53,6 +53,7 @@ import { nodePolyfills } from 'vite-plugin-node-polyfills'
 
 import Markdown from 'unplugin-vue-markdown/vite'
 import markdownItConfig from './markdown-it-config'
+import watchContent from './tools/vite-plugin-watch-content'
 
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 // try to silence assets in public directory warnings:
@@ -213,6 +214,7 @@ export default defineConfig(() => {
                     { server: false },
                 ],
                 Markdown(markdownItConfig),
+                watchContent(),
                 // Markdown(),
                 // [viteSingleFile()],
                 nodePolyfills(),
