@@ -2,6 +2,13 @@
 
 Gilt für die Beispiele der Bauteile und Themen.
 
+In die Beispiele gehört nur getesteter Code (mit der Hardware ausprobiert).
+Ausnahmen werden in der `readme.md` des Beispiels gekennzeichnet:
+
+```markdown
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem GPS Modul getestet.
+```
+
 Vorlagen:
 
 - [`mks-generic-Taster/examples/Taster_minimal`](../public/mks/parts/mks-generic-Taster/examples/Taster_minimal)
