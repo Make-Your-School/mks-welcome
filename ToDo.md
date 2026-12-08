@@ -153,8 +153,7 @@ on what to look for.
       correctly?
 - [ ] `mks-SeeedStudio-Grove_Piezo_Vibration_Sensor` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Touch_Sensor` - `minimal`
-- [ ] `mks-SeeedStudio-Grove_Tilt_Switch` - `minimal` (new wiring: D2, built-in
-      LED): which position is `an`?
+- [x] `mks-SeeedStudio-Grove_Tilt_Switch` - `minimal` (tested on the R4)
 - [ ] `mks-SeeedStudio-Grove_LED_Socket` - `minimal`, `blitzen`
 - [ ] `mks-SeeedStudio-Grove_Vibration_Motor_v1.2` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Relay` - `minimal`: one button switches on, the other
