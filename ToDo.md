@@ -99,8 +99,9 @@ on what to look for.
       current library).
 - [ ] `mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor` - `minimal`
       (ported to the current library, now AVR boards only).
-- [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_MYS` (typo fixed).
-- [ ] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_Text` (typo fixed).
+- [x] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_MYS` (tested)
+- [x] `mks-Arduino-UNO_R4_WiFi` - `UNO_R4_WiFi-LEDMatrix_Text` (tested)
+- [x] `mks-Arduino-UNO_R4_WiFi` - `LEDMatrix`, `Touch`, `RTC_Alarm` (tested)
 
 ### From the open check-issues (not changed in behaviour, apart from 115200)
 
