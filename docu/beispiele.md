@@ -27,6 +27,17 @@ markierten. Nach jedem Deploy aktualisiert die CI damit das Issue
 Damit ein Beispiel als ungetestet erkannt wird, muss die Zeile mit
 `**Hinweis:**` beginnen und `noch nicht ... getestet` enthalten.
 
+## Kompilieren prüfen
+
+```bash
+ARDUINO_CLI=/pfad/zu/arduino-cli yarn check:compile
+# nur einen Teil:
+yarn check:compile GPS
+```
+
+kompiliert alle angezeigten Sketche. `ARDUINO_CLI` ist nur nötig, wenn das
+`arduino-cli` nicht im `PATH` liegt. Das ersetzt nicht den Test mit der Hardware.
+
 ## Ordner
 
 ```text
