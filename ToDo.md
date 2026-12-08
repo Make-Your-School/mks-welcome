@@ -106,6 +106,19 @@ on what to look for.
 - [ ] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
       `UNO_R4_WiFi-RTC_NetworkTime`
 
+### Converted to the conventions (names, output and `setup()` changed)
+
+- [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `minimal`: raw data arrives.
+- [ ] `mks-SeeedStudio-Grove_UV_Sensor` - `minimal`: **the formula is probably
+      wrong** (unchanged from Seeed's demo sketch). It uses raw ADC counts, so 90
+      counts give a UV index of about 990. The text of the Seeed wiki says:
+      `UV index = 307 * volts / 200`.
+- [ ] `mks-SeeedStudio-Grove_Dust_Sensor` - `minimal`: values every 30s.
+- [ ] `mks-SeeedStudio-Grove_Electricity_Sensor` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Magnetic_Switch` - `minimal`: LED and messages
+      follow the magnet.
+- [ ] `mks-SeeedStudio-Grove_Slide_Potentiometer` - `minimal`: LED above 500.
+
 ### Not marked
 
 - [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `LOW` with a
