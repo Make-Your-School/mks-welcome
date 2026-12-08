@@ -73,6 +73,9 @@ below were only compiled (2026-12-08). After testing: tick the box and remove th
 
 All paths are below `public/mks/parts/`.
 
+`yarn check:examples` lists the examples marked as untested. Below are the notes
+on what to look for.
+
 ### Marked as untested in their readme
 
 - [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `Grove_GPS_v1.2_TinyGPSPlus` (new):

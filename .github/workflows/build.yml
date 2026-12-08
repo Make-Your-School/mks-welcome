@@ -95,3 +95,49 @@ jobs:
                       }
                       core.summary.addRaw(report || 'No broken links.')
                       await core.summary.write()
+
+            # same for the examples: one issue lists what is missing or still has to be tested.
+            - name: Check examples 🧪
+              continue-on-error: true
+              run: yarn check:examples --report "$RUNNER_TEMP/examples.md"
+
+            - name: Update examples issue 📝
+              continue-on-error: true
+              uses: actions/github-script@v8
+              with:
+                  script: |
+                      const fs = require('node:fs')
+                      const report = fs.readFileSync(`${process.env.RUNNER_TEMP}/examples.md`, 'utf8')
+
+                      const marker = '<!-- check-examples -->'
+                      const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`
+                      const body = [
+                          marker,
+                          report,
+                          'After testing an example, remove the `Hinweis` line from its `readme.md` (see `docu/beispiele.md`).',
+                          '',
+                          'This issue is maintained by the `Build and Deploy` workflow - manual changes here are overwritten.',
+                      ].join('\n')
+
+                      const open = await github.paginate(github.rest.issues.listForRepo, {
+                          ...context.repo,
+                          state: 'open',
+                          creator: 'github-actions[bot]',
+                      })
+                      const issue = open.find((item) => item.body?.startsWith(marker))
+
+                      if (report && !issue) {
+                          await github.rest.issues.create({ ...context.repo, title: 'Examples: missing or untested', body })
+                      } else if (report && issue.body !== body) {
+                          await github.rest.issues.update({ ...context.repo, issue_number: issue.number, body })
+                      } else if (!report && issue) {
+                          const issue_number = issue.number
+                          await github.rest.issues.createComment({
+                              ...context.repo,
+                              issue_number,
+                              body: `All examples are complete: ${runUrl}`,
+                          })
+                          await github.rest.issues.update({ ...context.repo, issue_number, state: 'closed' })
+                      }
+                      core.summary.addRaw(report || 'All examples are complete.')
+                      await core.summary.write()

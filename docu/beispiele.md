@@ -14,6 +14,19 @@ Vorlagen:
 - [`mks-generic-Taster/examples/Taster_minimal`](../public/mks/parts/mks-generic-Taster/examples/Taster_minimal)
 - [`mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal`](../public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal)
 
+## Übersicht: was fehlt noch?
+
+```bash
+yarn check:examples
+```
+
+listet fehlende Beispiele, Beispiele ohne `readme.md` und die als ungetestet
+markierten. Nach jedem Deploy aktualisiert die CI damit das Issue
+*Examples: missing or untested*. Sind alle erledigt, wird es geschlossen.
+
+Damit ein Beispiel als ungetestet erkannt wird, muss die Zeile mit
+`**Hinweis:**` beginnen und `noch nicht ... getestet` enthalten.
+
 ## Ordner
 
 ```text
