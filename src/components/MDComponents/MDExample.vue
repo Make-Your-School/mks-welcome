@@ -131,13 +131,16 @@ async function getFileData(file_obj) {
 }
 
 async function handleDownload() {
+    // examples in grouping folders have names like 'group/example'.
+    // the ZIP only contains the example folder - the Arduino IDE needs it to match the sketch name.
+    const name = props.example_name.split('/').pop()
     // build files:
     const zip_files = []
     for (const [file_name, file_obj] of Object.entries(files.value)) {
         console.log('file_name', file_name)
         console.log('file_obj', file_obj)
         const file = {
-            name: `${props.example_name}/${file_name}`,
+            name: `${name}/${file_name}`,
             lastModified: new Date(),
             input: await getFileData(file_obj),
         }
@@ -146,7 +149,7 @@ async function handleDownload() {
     // get the ZIP stream in a Blob
     const blob = await downloadZip(zip_files).blob()
     // console.log(blob);
-    const status = exportFile(`${props.example_name}.zip`, blob)
+    const status = exportFile(`${name}.zip`, blob)
     console.log('exportFile status:', status)
 }
 </script>

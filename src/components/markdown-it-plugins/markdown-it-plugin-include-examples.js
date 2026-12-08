@@ -37,7 +37,13 @@ function escapeThings(str) {
     return str.replace(HTML_ESCAPE_REPLACE_RE, replaceUnsafeChar)
 }
 
-export const loadExample = (example_path, dir_content, part_name) => {
+export const loadExample = (
+    example_path,
+    dir_content,
+    part_name,
+    // path inside of the examples folder. can contain grouping folders.
+    example_path_rel = path.basename(example_path),
+) => {
     // find all files belonging to one example folder.
     // return object with contents..
     // console.group('loadExample')
@@ -48,7 +54,7 @@ export const loadExample = (example_path, dir_content, part_name) => {
     const part_url = example_path.startsWith('public/mks/topics/')
         ? `https://github.com/Make-Your-School/mks-welcome/tree/main/public/mks/topics/${part_name}`
         : `https://github.com/Make-Your-School/${part_name}/tree/main`
-    const example_url = `${part_url}/examples/${path.basename(example_path)}`
+    const example_url = `${part_url}/examples/${example_path_rel}`
     const example_path_app = example_path.replace('public', '') + '/'
     // console.log('example_path_app', example_path_app)
     let example_files = {
@@ -148,15 +154,16 @@ function walk_directories(path_start, examples, base_path, part_name) {
             // console.log('******************************************')
             // console.log('  yeah! example found.')
             // console.log('******************************************')
-            examples[example_path_rel] = loadExample(current_path, dir_content, part_name)
+            examples[example_path_rel] = loadExample(
+                current_path,
+                dir_content,
+                part_name,
+                example_path_rel,
+            )
             // console.log('******************************************')
         } else {
-            // recursive for subfolders...
-            const sub_dirs = dir_content.filter((dirent) => dirent.isDirectory())
-            for (const sub_dir of sub_dirs) {
-                const sub_dir_path = path.join(sub_dir.parentPath, sub_dir.name)
-                walk_directories(sub_dir_path, examples, base_path, part_name)
-            }
+            // not an example itself: search in its subfolders.
+            walk_directories(current_path, examples, base_path, part_name)
         }
     }
 }

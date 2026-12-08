@@ -35,12 +35,7 @@ function checkFolder(folder, name, url, expectExample) {
     for (const [exampleName, example] of examples) {
         const files = Object.values(example.files)
         const dir = example.example_path
-        // parts have their own repository, topics are folders inside of mks-welcome
-        const exampleUrl = example.example_url.replace(
-            /\/examples\/[^/]*$/,
-            `/examples/${exampleName}`,
-        )
-        const entry = `[${name} - ${exampleName}](${exampleUrl})`
+        const entry = `[${name} - ${exampleName}](${example.example_url})`
 
         const isPlaceholder = files.some(
             (file) =>
