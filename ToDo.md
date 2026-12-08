@@ -168,7 +168,8 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Switch-P` - `minimal`
 - [ ] `mks-generic-Endschalter` - `minimal`
 - [ ] `mks-generic-Taster` - `if_else`
-- [ ] `mks-SeeedStudio-Grove_LCD_RGB_Backlight` - `minimal`, `vielText`
+- [x] `mks-SeeedStudio-Grove_LCD_RGB_Backlight` - `minimal` (tested on the R4)
+- [ ] `mks-SeeedStudio-Grove_LCD_RGB_Backlight` - `vielText`
 - [ ] `mks-SeeedStudio-Grove_OLED_Display_1.12inch` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Ultrasonic_Ranger` - `minimal` (only cm now)
 - [ ] `mks-SeeedStudio-Grove_Mouse_Encoder` - `minimal`
