@@ -41,6 +41,7 @@ Lizenz-, Autor\*innen- und Quellen-Angaben bleiben im Sketch (unter dem Kopf).
   `const int sensorPin = A0;`
 - Werte, die man anpassen soll, ebenfalls als Konstanten oben im Sketch.
 - Kurze Kommentare, die erklären was passiert.
+- Kommentare immer in einer eigenen Zeile.
 - Berechnete Werte auf den erlaubten Bereich begrenzen (`constrain`),
   `map` alleine tut das nicht.
 
@@ -86,7 +87,7 @@ Ein Satz: was passiert.
 ```
 
 - Mit `du` anreden.
-- Den Abschnitt *Serieller Monitor* weglassen, wenn nichts ausgegeben wird.
+- Den Abschnitt _Serieller Monitor_ weglassen, wenn nichts ausgegeben wird.
 - Libraries nennen, die installiert werden müssen. Von der aktuellen Version
   ausgehen - keine Hinweise zu alten Versionen.
 
