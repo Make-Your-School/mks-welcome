@@ -135,6 +135,17 @@ on what to look for.
       RGB LED shows the color.
 - [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `Gabel ist
       frei` / `Gabel ist unterbrochen` as expected?
+- [ ] `mks-SeeedStudio-Grove_Moisture_Sensor` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Light_Sensor_v1.2` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Loudness_Sensor` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Gas_Sensor-MQ2` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_GSR_Sensor_v1.2` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Water_Sensor` - `minimal`: dry and wet reported
+      correctly?
+- [ ] `mks-SeeedStudio-Grove_Piezo_Vibration_Sensor` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Touch_Sensor` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Tilt_Switch` - `minimal` (new wiring: D2, built-in
+      LED): which position is `an`?
 - (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
 
 ### Not marked
