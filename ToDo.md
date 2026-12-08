@@ -109,10 +109,9 @@ on what to look for.
 ### Converted to the conventions (names, output and `setup()` changed)
 
 - [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `minimal`: raw data arrives.
-- [ ] `mks-SeeedStudio-Grove_UV_Sensor` - `minimal`: **the formula is probably
-      wrong** (unchanged from Seeed's demo sketch). It uses raw ADC counts, so 90
-      counts give a UV index of about 990. The text of the Seeed wiki says:
-      `UV index = 307 * volts / 200`.
+- [ ] `mks-SeeedStudio-Grove_UV_Sensor` - `minimal`: now uses the formula from the
+      text of the Seeed wiki (`UV index = 307 * volts / 200`). Compare outdoors
+      with the UV index of the weather report.
 - [ ] `mks-SeeedStudio-Grove_Dust_Sensor` - `minimal`: values every 30s.
 - [ ] `mks-SeeedStudio-Grove_Electricity_Sensor` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Magnetic_Switch` - `minimal`: LED and messages
