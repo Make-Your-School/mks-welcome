@@ -1,12 +1,17 @@
 // check that all links to parts and topics in the content point to something that exists.
 // run with
 // mks-welcome $ yarn check:links
+// with `--report <file>` the result is also written as markdown (used by the CI).
+// the report is empty if nothing is broken.
 
 import fs from 'node:fs'
 import path from 'node:path'
+import { parseArgs } from 'node:util'
 import MarkdownIt from 'markdown-it'
 
 import { toInternalPath } from '../src/components/markdown-it-plugins/markdown-it-plugin-internal-links.js'
+
+const { values: args } = parseArgs({ options: { report: { type: 'string' } } })
 
 const md = new MarkdownIt({ html: true })
 
@@ -51,13 +56,23 @@ for (const file of fs.globSync('public/**/*.md').sort()) {
         if (!target) continue
         checked++
         if (!fs.existsSync(target)) {
-            broken.push(`${file}:${line}  ${href}  (missing: ${target})`)
+            broken.push({ file, line, href, target })
         }
     }
 }
 
 console.log(`checked ${checked} links to parts and topics: ${broken.length} broken`)
 if (broken.length) {
-    console.log(broken.join('\n'))
+    for (const { file, line, href, target } of broken) {
+        console.log(`${file}:${line}  ${href}  (missing: ${target})`)
+    }
     process.exitCode = 1
+}
+
+if (args.report) {
+    const items = broken.map(
+        ({ file, line, href, target }) =>
+            `- \`${file}\` line ${line}: \`${href}\` (missing: \`${target}\`)`,
+    )
+    fs.writeFileSync(args.report, items.map((item) => item + '\n').join(''))
 }
