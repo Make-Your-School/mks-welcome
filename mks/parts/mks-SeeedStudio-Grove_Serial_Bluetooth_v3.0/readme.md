@@ -32,7 +32,7 @@ So können beispielsweise zwei Arduinos untereinander oder auch ein Arduino mit 
 
 Damit das funktioniert, wird auf dem Smartphone eine App benötigt, über welche Befehle empfangen und gesendet werden können.
 Beispiel-Links zu solchen Apps findet ihr unter „Wichtige Links“.
-Das Bluetooth-Modul lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi über die serielle Schnittstelle UART anschließen und zusätzlich über bestimmte Befehle programmieren.
+Das Bluetooth-Modul lässt sich direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) über die serielle Schnittstelle UART anschließen und zusätzlich über bestimmte Befehle programmieren.
 So kann beispielsweise ein Bluetooth-Pin oder der angezeigte Bluetooth-Name eingestellt werden.
 
 ## Anschlüsse

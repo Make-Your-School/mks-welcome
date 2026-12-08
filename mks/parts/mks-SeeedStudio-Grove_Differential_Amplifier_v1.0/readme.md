@@ -27,7 +27,7 @@ difficulty: 'expert'
 ## Beschreibung
 Das Verstärker-Modul ermöglicht es, kleine Spannungen zu verstärken, um sie beispielweise für einen Mikrocontroller messbar zu machen. So können Spannungen erfasst werden, die in ihrer ursprünglichen Form zu klein für die direkte Erfassung mit einem Mikrocontroller sind.
 
-Das Board wird dafür ausgangsseitig direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi an einen analogen Pin angeschlossen. Eingangsseitig wird die zu messende Spannung angeschlossen.
+Das Board wird dafür ausgangsseitig direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) an einen analogen Pin angeschlossen. Eingangsseitig wird die zu messende Spannung angeschlossen.
 
 Auf der Platine können schließlich zwei verschiedene Verstärkungsfaktoren ausgewählt werden: 304 oder 971. Die Ausgangsspannung wird folgendermaßen berechnet:
 

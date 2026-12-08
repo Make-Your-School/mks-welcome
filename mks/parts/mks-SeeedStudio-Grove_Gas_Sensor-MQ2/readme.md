@@ -28,7 +28,7 @@ difficulty: 'advanced'
 ## Beschreibung
 Der Grove Gas Sensor MQ2 erfasst Leckströme von Verbrennungsgasen (beispielsweise Rauch). Er besitzt eine hohe Sensitivität und eine schnelle Reaktionszeit. Er benötigt allerdings in vielen Fällen eine längere Kalibrierungsphase vor der ersten Benutzung. Die Sensitivität kann direkt auf dem Sensor mithilfe des Potentiometers eingestellt werden.
 
-Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino angeschlossen werden. Er gibt dabei die Konzentration über den analogen Pin aus.
+Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino angeschlossen werden. Er gibt dabei die Konzentration über den analogen Pin aus.
 
 Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Hier wird man ebenfalls Schritt für Schritt durch die Kalibrierung geführt. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
 

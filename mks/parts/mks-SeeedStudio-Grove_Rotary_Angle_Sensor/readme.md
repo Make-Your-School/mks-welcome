@@ -25,7 +25,7 @@ difficulty: 'recommend'
 ![Drehwinkelsensor](./21_drehwinkelsensor.avif)
 
 ## Beschreibung
-Der Drehwinkelsensor kann den Drehwinkel seiner Drehachse bestimmen. Dafür besteht der Sensor aus einem Drehpotentiometer, das abhängig des Drehwinkels die Widerstandsverhältnisse zwischen seinen Anschlüssen verändert. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig vom Drehwinkel aus. Der Sensor kann direkt oder mithilfe des Grove Shields an einen analogen Pin am Arduino angeschlossen werden.
+Der Drehwinkelsensor kann den Drehwinkel seiner Drehachse bestimmen. Dafür besteht der Sensor aus einem Drehpotentiometer, das abhängig des Drehwinkels die Widerstandsverhältnisse zwischen seinen Anschlüssen verändert. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig vom Drehwinkel aus. Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen analogen Pin am Arduino angeschlossen werden.
 
 Eine der häufigsten Anwendungen eines Drehwinkelsensors (oder Drehpotentiometers) ist die Nutzung des Sensors als Drehknopf und damit als Eingabe. Mit einem solchen Drehknopf kann so beispielsweise die Helligkeit einer Leuchte oder die Geschwindigkeit eines Motors eingestellt werden.
 

@@ -27,13 +27,13 @@ difficulty: 'recommend'
 
 
 ## Beschreibung
-Schalter sind eine sehr einfache Eingabemöglichkeit in Elektronik-Projekten. Sie haben einen Schaltmechanismus, der einen elektrischen Kontakt zwischen den Anschlusspins herstellt, sobald der Schalthebel auf die andere Seite geschoben wird. Die vorliegenden Schalter sind bereits auf einer Platine vormontiert und lassen sich dadurch mit Standard-Grove-Verbindungskabeln und direkt mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Das Modul benötigt hierfür nur einen digitalen Pin.
+Schalter sind eine sehr einfache Eingabemöglichkeit in Elektronik-Projekten. Sie haben einen Schaltmechanismus, der einen elektrischen Kontakt zwischen den Anschlusspins herstellt, sobald der Schalthebel auf die andere Seite geschoben wird. Die vorliegenden Schalter sind bereits auf einer Platine vormontiert und lassen sich dadurch mit Standard-Grove-Verbindungskabeln und direkt mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) anschließen. Das Modul benötigt hierfür nur einen digitalen Pin.
 
 ### Aufbau
 
 ![Aufbau](./diagram.avif)
 
-Schließe den Schalter mit einem Grove-Kabel an einen digitalen Pin an. In diesem Beispiel nehmen wir den Pin `D2`. Damit wir irgendetwas schalten können, schließe außerdem eine LED (am schnellsten geht ein LED-Sockel) an `D6` an, so wie im Bild. Dann nehme den Beispielcode von unten und probiere den Schalter aus! Wenn du alles richtig angeschlossen hast, kannst du per Schalter dann die LED an- und ausschalten.
+Schließe den Schalter mit einem Grove-Kabel an einen digitalen Pin an. In diesem Beispiel nehmen wir den Pin `D2`. Damit wir irgendetwas schalten können, schließe außerdem eine LED (am schnellsten geht ein [LED-Sockel](/part/mks-SeeedStudio-Grove_LED_Socket/)) an `D6` an, so wie im Bild. Dann nehme den Beispielcode von unten und probiere den Schalter aus! Wenn du alles richtig angeschlossen hast, kannst du per Schalter dann die LED an- und ausschalten.
 
 ### Weitere Informationen
 

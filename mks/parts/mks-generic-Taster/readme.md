@@ -28,7 +28,7 @@ difficulty: 'advanced'
 
 Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.
 
-Diese Taster brauchen ein paar Kabel, damit sie benutzt werden können. Einen externen Widerstand brauchst du nicht: Der Arduino hat dafür einen eingebauten (siehe unten). Schneller geht es mit dem [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button), den man direkt per Grove-Kabel anschließen kann.
+Diese Taster brauchen ein paar Kabel, damit sie benutzt werden können. Einen externen Widerstand brauchst du nicht: Der Arduino hat dafür einen eingebauten (siehe unten). Schneller geht es mit dem [Taster/Knopf (Platine)](/part/mks-SeeedStudio-Grove_Button), den man direkt per Grove-Kabel anschließen kann.
 
 ![Taster/Knopf](./taster2jpg.avif)
 
@@ -103,7 +103,7 @@ Siehe auch die [Arduino Reference - pinMode](https://docs.arduino.cc/language-re
 
 ## Weitere Informationen
 
-- [Taster/Knopf (Platine)](/mks-welcome/part/mks-SeeedStudio-Grove_Button)
+- [Taster/Knopf (Platine)](/part/mks-SeeedStudio-Grove_Button)
 - [Adafruit Button-Sortiment](https://www.adafruit.com/product/1010)
 
 ## Projektbeispiele:

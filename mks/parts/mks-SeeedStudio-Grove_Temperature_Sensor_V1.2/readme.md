@@ -28,7 +28,7 @@ difficulty: 'recommend'
 ## Beschreibung
 Der Temperatursensors misst die Temperatur mit einem sogenannten Thermistor. Dies ist ein elektrischer Widerstand, der sich ändert, je nachdem welche Temperatur ihn umgibt.  Mit einer entsprechenden Schaltung wird diese Widerstandsänderung in eine analoge Spannung umgewandelt. Diese analoge Spannung kann von einem Mikrocontroller ausgelesen werden. Schließlich kann über mathematische Zusammenhänge die Temperatur ausgerechnet werden. Dieser Temperatursensor erfasst Temperaturen zwischen -40 °C und 125 °C und verfügt über eine Genauigkeit von  1,5 °C.
 
-Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino angeschlossen werden. Um den Sensor an einen Raspberry Pi anzuschließen, wird das Grove Shield benötigt. Der Sensor kommuniziert über einen analogen Pin.
+Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino angeschlossen werden. Um den Sensor an einen [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) anzuschließen, wird das Grove Shield benötigt. Der Sensor kommuniziert über einen analogen Pin.
 
 Das Modul wird beispielsweise in einer Messstation für Umweltdaten, wie Feinstaub, Lautstärke, Luftfeuchtigkeit, Temperatur und UV-Strahlung eingesetzt.
 

@@ -28,7 +28,7 @@ difficulty: 'recommend'
 ## Beschreibung
 Der Luftqualitätssensor erfasst unterschiedlich auftretende, toxische Gase, wie beispielsweise Kohlenmonoxid, Alkohol, Aceton und Thinner. Jedoch ermöglicht das Messprinzip keine exakten (quantitativen) Angaben über die vorhandenen Gaskonzentrationen. Allerdings reicht der Sensor aus, um deren Präsenz qualitativ in vier groben Konzentrationsstufen einzuteilen.
 
-Der Sensor wird direkt oder mithilfe des Grove Shields an einen Arduino angeschlossen. Der Sensor benötigt hierfür nur einen analogen Pin.
+Der Sensor wird direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino angeschlossen. Der Sensor benötigt hierfür nur einen analogen Pin.
 
 Der Luftqualitätssensor kann beispielsweise zur Realisierung eines Raumerfrischers eingesetzt werden.
 

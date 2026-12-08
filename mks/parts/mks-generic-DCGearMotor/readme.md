@@ -34,7 +34,7 @@ Eine genaue Positionierung ist nur mit Hilfe von zusätzlichen Sensoren möglich
 
 <!-- more_details -->
 
-Der **Unterschied** zum einfachen [Gleichstrommotor](/mks-welcome/part/mks-generic-DCMotor_130/):
+Der **Unterschied** zum einfachen [Gleichstrommotor](/part/mks-generic-DCMotor_130/):
 Der Getriebemotor besteht aus einem Gleichstrommotor mit aufgesetztem Getriebe.
 Ein Getriebe verändert das _Verhältnis_ von Drehgeschwindigkeit zu verfügbarer Kraft.
 Im Materialkoffer sind Motoren mit zwei Getriebevarianten enthalten.
@@ -43,8 +43,8 @@ Gleichzeitig steigt die Kraft der _Abgabe-Achse_.
 
 Die Steuerung erfolgt über ein einfaches Relais, einen Transistor, einen manuellen Schalter oder einen Motortreiber.
 
-Falls du den Motor vom Arduino nur ein- und ausschalten möchtest, nutze einfach das [Relay](/mks-welcome/part/mks-SeeedStudio-Grove_Relay/).
-Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
+Falls du den Motor vom Arduino nur ein- und ausschalten möchtest, nutze einfach das [Relay](/part/mks-SeeedStudio-Grove_Relay/).
+Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
 Schaue dort nach dem Beispiel für `DC-Motor`.
 
 ## Beispiele

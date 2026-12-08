@@ -123,14 +123,14 @@ var _sfc_main$19 = {
 	}
 };
 //#endregion
-//#region public/mks/abbr/Gleichstrommotoren .md
-var Gleichstrommotoren__exports = /* @__PURE__ */ __exportAll({
+//#region public/mks/abbr/Gleichstrommotoren.md
+var Gleichstrommotoren_exports = /* @__PURE__ */ __exportAll({
 	default: () => _sfc_main$18,
 	excerpt: () => ""
 });
 var _hoisted_1$17 = { class: "markdown-body" };
 var _sfc_main$18 = {
-	__name: "Gleichstrommotoren ",
+	__name: "Gleichstrommotoren",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {} });
 		return (_ctx, _cache) => {
@@ -896,7 +896,7 @@ var mksAbbrLoad = () => {
 		"../../public/mks/abbr/F-Droid.md": F_Droid_exports,
 		"../../public/mks/abbr/FOSS.md": FOSS_exports,
 		"../../public/mks/abbr/GND.md": GND_exports,
-		"../../public/mks/abbr/Gleichstrommotoren .md": Gleichstrommotoren__exports,
+		"../../public/mks/abbr/Gleichstrommotoren.md": Gleichstrommotoren_exports,
 		"../../public/mks/abbr/HID.md": HID_exports,
 		"../../public/mks/abbr/HIGH.md": HIGH_exports,
 		"../../public/mks/abbr/HTML.md": HTML_exports,
@@ -946,8 +946,8 @@ var _sfc_main = {
 		for (const abbr_name of Object.keys(mks_abbr)) expanded.value[abbr_name] = false;
 		function focusAbbrDescription(abbr_name) {
 			if (abbr_name.startsWith("#")) abbr_name = abbr_name.replace("#", "");
-			const selector = `#${abbr_name}`;
-			scrollToElement(document.querySelector(selector));
+			const abbr_el = document.getElementById(abbr_name);
+			if (abbr_el) scrollToElement(abbr_el);
 		}
 		const { getScrollTarget, setVerticalScrollPosition } = scroll_default;
 		function scrollToElement(el) {

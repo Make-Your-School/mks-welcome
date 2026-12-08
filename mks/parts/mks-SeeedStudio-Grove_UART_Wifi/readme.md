@@ -25,7 +25,7 @@ difficulty: 'expert'
 ![WiFi-Modul](./54_wifi-modul.avif)
 
 ## Beschreibung
-Das WiFi-Modul ermöglicht es Informationen, Befehle und Daten kabellos zwischen mehreren Endgeräten oder Mikrocontrollern innerhalb eines Netzwerkes zu übertragen. So lassen sich beispielsweise Sensordaten von einem Arduino in ein lokales Netzwerk stellen und damit an PCs oder Smartphones übertragen oder sogar über einen Router ins Internet stellen und von überall auf der Welt abrufen. Das Modul kann über bestimmte Befehle programmiert werden. So kann unter anderem das Modul selbst einen Zugangspunkt für andere Netzwerk-Clients darstellen oder sich in ein bestehendes WLAN einwählen. Das Modul kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi über die serielle Schnittstelle UART angeschlossen werden.
+Das WiFi-Modul ermöglicht es Informationen, Befehle und Daten kabellos zwischen mehreren Endgeräten oder Mikrocontrollern innerhalb eines Netzwerkes zu übertragen. So lassen sich beispielsweise Sensordaten von einem Arduino in ein lokales Netzwerk stellen und damit an PCs oder Smartphones übertragen oder sogar über einen Router ins Internet stellen und von überall auf der Welt abrufen. Das Modul kann über bestimmte Befehle programmiert werden. So kann unter anderem das Modul selbst einen Zugangspunkt für andere Netzwerk-Clients darstellen oder sich in ein bestehendes WLAN einwählen. Das Modul kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) über die serielle Schnittstelle UART angeschlossen werden.
 
 Das WiFi-Modul ist eines der Grundsteine für alle vernetzte Projekte und Internet-of-Things-Projekte.
 

@@ -33,7 +33,7 @@ Der Schalter besitzt einen elastischen Schaltarm, der einen elektrischen Kontakt
 
 <!-- more_details -->
 
-Der Schalter kann an einen Arduino oder Raspberry Pi angeschlossen werden und benötigt nur einen digitalen Pin.
+Der Schalter kann an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden und benötigt nur einen digitalen Pin.
 
 Um den Schaltvorgang mit einem Mikrocontroller zu erfassen, wird ein digitaler Pin des Controllers mit der einen Seite des Schalters verbunden.
 der zweite Anschluss mit Masse / GND.

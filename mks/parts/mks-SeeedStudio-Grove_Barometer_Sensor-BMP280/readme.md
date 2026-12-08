@@ -26,7 +26,7 @@ difficulty: 'recommend'
 ![Barometer und Temperatur Sensor](./7_barometer-und-temperatursensor.avif)
 
 ## Beschreibung
-Der Druck- und Temperatursensor besteht u.a. aus einem sogenannten Barometer. Dieses misst den statischen Luftdruck in der direkten Umgebung. Da der Luftdruck mit der Höhe zusammenhängt, kann dieser Sensor sowohl als Luftdruckmesser, als auch indirekt als Höhenmesser eingesetzt werden. Zusätzlich kann der Sensor die Umgebungstemperatur erfassen. Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Sensor kommuniziert über die seriellen Schnittstellen I2C und SPI.
+Der Druck- und Temperatursensor besteht u.a. aus einem sogenannten Barometer. Dieses misst den statischen Luftdruck in der direkten Umgebung. Da der Luftdruck mit der Höhe zusammenhängt, kann dieser Sensor sowohl als Luftdruckmesser, als auch indirekt als Höhenmesser eingesetzt werden. Zusätzlich kann der Sensor die Umgebungstemperatur erfassen. Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden. Der Sensor kommuniziert über die seriellen Schnittstellen I2C und SPI.
 
 Das Modul wird beispielsweise in einer Messstation für Umweltdaten, wie Feinstaub, Lautstärke, Luftfeuchtigkeit, Luftdruck, Temperatur und UV-Strahlung eingesetzt. Alternativ kann der Sensor auch als Höhenmesser während eines Ballonflug oder in einem Gebäude verwendet werden.
 

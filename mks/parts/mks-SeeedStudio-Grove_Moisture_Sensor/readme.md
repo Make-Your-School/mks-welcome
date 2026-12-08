@@ -25,7 +25,7 @@ difficulty: 'advanced'
 ![Bodenfeuchtigkeitssensor](./10_bodenfeuchtigkeitssensor.avif)
 
 ## Beschreibung
-Der Feuchtigkeitssensor kann die Bodenfeuchtigkeit messen oder erkennen, ob er sich in Wasser befindet. Mithilfe des Grove Shields oder auch direkt kann der Sensor an einen Arduino angeschlossen werden. Er gibt über den analogen Ausgang die Bodenfeuchtigkeit an. Die Skala reicht hier von 0 (trocken) bis 900 (komplett in Wasser stehend).
+Der Feuchtigkeitssensor kann die Bodenfeuchtigkeit messen oder erkennen, ob er sich in Wasser befindet. Mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) oder auch direkt kann der Sensor an einen Arduino angeschlossen werden. Er gibt über den analogen Ausgang die Bodenfeuchtigkeit an. Die Skala reicht hier von 0 (trocken) bis 900 (komplett in Wasser stehend).
 
 Hiermit können jegliche Projekte mit einer automatischen Bewässerungsanlage realisiert werden.
 

@@ -34,7 +34,7 @@ Der Schrittmotor ist dadurch sehr präzise, dafür relative langsam.
 
 Ein Schrittmotor kommt durch seine genaue und einfache Positionierbarkeit oft in der Bewegung von Maschinen oder Robotern zum Einsatz.
 
-Du findest zwei Anleitungen, wie man Schrittmotoren benutzt auf dieser Seite weiter unten. Weitere Informationen sind beim [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) Beispiel `Stepper-Motor` zusammengefasst.
+Du findest zwei Anleitungen, wie man Schrittmotoren benutzt auf dieser Seite weiter unten. Weitere Informationen sind beim [Motortreiber](/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) Beispiel `Stepper-Motor` zusammengefasst.
 
 ## Video
 
@@ -47,7 +47,7 @@ Hier ist eine Übersicht, welche Motoren es gibt und was sie machen:
 ## Anleitung für den großen Motortreiber
 1. Wie oben erwähnt, braucht dieser Motor einen Motortreiber. Überprüfe, ob dein Motortreiber so aussieht wie in diesem Bild. Falls ja, ist das die richtige Anleitung und gehe zu Schritt 2. Falls nein, dann gucke weiter unten weiter.  
 ![Das Bild des großen Motortreibers](./70_motortreiber.avif)
-1. Nimm den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) und schließe ihn mit einem Grove-Kabel an eine `I2C`-Schnittstelle des Arduinos an. 
+1. Nimm den [Motortreiber](/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/) und schließe ihn mit einem Grove-Kabel an eine `I2C`-Schnittstelle des Arduinos an. 
 1. Verbinde den Schrittmotor mit dem Motortreiber wie auf dem Bild dargestellt. 
     Es gibt fünf Kabel und nur vier Pins: Das rote Kabel bleibt ohne Kontakt. (*steckt neben* dem Stecker)  
     ![Verbindung](./verbindung.avif)

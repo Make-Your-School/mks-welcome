@@ -39,7 +39,7 @@ Dazu wird er an einem PC mit der entsprechenden vorinstallierten Software angesc
 Das final erstellte Programm wird schließlich auf den Mikrocontroller geladen.
 
 Ein simples Projektbeispiel ist eine Leuchte, die immer dann aufleuchtet, wenn die Umgebung zu dunkel wird.
-Hierfür wird ein Lichtsensor benötigt, um das Umgebungslicht zu messen.
+Hierfür wird ein [Lichtsensor](/part/mks-SeeedStudio-Grove_Light_Sensor_v1.2/) benötigt, um das Umgebungslicht zu messen.
 Der Arduino liest den Sensor aus und steuert schließlich die Leuchte, abhängig von der gemessenen Helligkeit.
 
 Durch die große Beliebtheit des Arduino in der wachsenden Community lässt sich fast jedes erdenkliche Projekt mithilfe von im Internet veröffentlichten Erfahrungsberichten umsetzen.

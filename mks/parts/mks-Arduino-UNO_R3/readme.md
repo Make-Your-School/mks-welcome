@@ -54,7 +54,7 @@ Hier sind ein paar Videos, die einen Überblick über den Arduino verschaffen
 
 Um den Arduino zu programmieren (also zu sagen, was er machen soll), muss man Code schreiben. Code ist eine Sprache, die Computer gut verstehen. Hierzu benutzen wir ein bestimmtes Programm. So wie man Text für Menschen in einem Programm wie `Word` schreibt, schreiben wir Text für Computer in einem anderen Programm. Das nennt sich `Arduino IDE`. Wenn es noch nicht offen ist, dann suche es auf deinem Laptop und öffne es.
 
-Ein simples Projektbeispiel ist eine Leuchte, die immer dann aufleuchtet, wenn die Umgebung zu dunkel wird. Hierfür wird ein Lichtsensor benötigt, um das Umgebungslicht zu messen. Der Arduino liest den Sensor aus und steuert schließlich die Leuchte, abhängig von der gemessenen Helligkeit.
+Ein simples Projektbeispiel ist eine Leuchte, die immer dann aufleuchtet, wenn die Umgebung zu dunkel wird. Hierfür wird ein [Lichtsensor](/part/mks-SeeedStudio-Grove_Light_Sensor_v1.2/) benötigt, um das Umgebungslicht zu messen. Der Arduino liest den Sensor aus und steuert schließlich die Leuchte, abhängig von der gemessenen Helligkeit.
 
 
 ## Beispiele

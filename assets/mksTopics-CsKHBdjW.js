@@ -171,85 +171,128 @@ var _sfc_main$1 = {
 			]
 		} });
 		return (_ctx, _cache) => {
+			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
 			return openBlock(), createElementBlock("div", _hoisted_1$1, [
-				_cache[23] || (_cache[23] = createStaticVNode("<h1 id=\"grove-system\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#grove-system\">Grove System</a></h1><p>Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.</p><h2 id=\"was-geh%C3%B6rt-dazu%3F\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#was-geh%C3%B6rt-dazu%3F\">Was gehört dazu?</a></h2><ul><li><strong>Module</strong>: Sensoren und Aktoren auf kleinen Platinen mit Grove-Buchse.</li><li><strong>Grove-Kabel</strong>: Kabel mit vier Adern. Der Stecker passt nur in einer Richtung.</li><li><strong>Grove Shield</strong>: eine Platine mit vielen Buchsen, die du auf den Arduino steckst. Mehr dazu auf der Seite zum <a href=\"/part/mks-SeeedStudio-Grove_Base_Shield_V2/\">Grove Shield</a>.</li></ul><h2 id=\"so-schlie%C3%9Ft-du-ein-modul-an\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#so-schlie%C3%9Ft-du-ein-modul-an\">So schließt du ein Modul an</a></h2><ol><li>Trenne den Arduino vom Strom.</li><li>Stecke das Grove Shield auf den Arduino.</li><li>Stelle den Spannungs-Schalter am Shield passend zu deinem Board ein. Beim Arduino UNO ist das <code>5V</code>.</li><li>Verbinde das Modul mit einem Grove-Kabel mit der passenden Buchse.</li><li>Verbinde den Arduino wieder mit dem Computer.</li></ol><h2 id=\"welche-buchse-ist-die-richtige%3F\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#welche-buchse-ist-die-richtige%3F\">Welche Buchse ist die richtige?</a></h2>", 7)),
-				createBaseVNode("table", null, [_cache[11] || (_cache[11] = createBaseVNode("thead", null, [createBaseVNode("tr", null, [createBaseVNode("th", null, "Beschriftung"), createBaseVNode("th", null, "Wofür?")])], -1)), createBaseVNode("tbody", null, [
-					_cache[9] || (_cache[9] = createBaseVNode("tr", null, [createBaseVNode("td", null, [
+				_cache[35] || (_cache[35] = createBaseVNode("h1", {
+					id: "grove-system",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#grove-system"
+				}, "Grove System")], -1)),
+				_cache[36] || (_cache[36] = createBaseVNode("p", null, "Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.", -1)),
+				_cache[37] || (_cache[37] = createBaseVNode("h2", {
+					id: "was-geh%C3%B6rt-dazu%3F",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#was-geh%C3%B6rt-dazu%3F"
+				}, "Was gehört dazu?")], -1)),
+				createBaseVNode("ul", null, [
+					_cache[4] || (_cache[4] = createBaseVNode("li", null, [createBaseVNode("strong", null, "Module"), createTextVNode(": Sensoren und Aktoren auf kleinen Platinen mit Grove-Buchse.")], -1)),
+					_cache[5] || (_cache[5] = createBaseVNode("li", null, [createBaseVNode("strong", null, "Grove-Kabel"), createTextVNode(": Kabel mit vier Adern. Der Stecker passt nur in einer Richtung.")], -1)),
+					createBaseVNode("li", null, [
+						_cache[1] || (_cache[1] = createBaseVNode("strong", null, "Grove Shield", -1)),
+						_cache[2] || (_cache[2] = createTextVNode(": eine Platine mit vielen Buchsen, die du auf den Arduino steckst. Mehr dazu auf der Seite zum ")),
+						createVNode(_component_router_link, { to: "/part/mks-SeeedStudio-Grove_Base_Shield_V2/" }, {
+							default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("Grove Shield")])),
+							_: 1
+						}),
+						_cache[3] || (_cache[3] = createTextVNode("."))
+					])
+				]),
+				_cache[38] || (_cache[38] = createStaticVNode("<h2 id=\"so-schlie%C3%9Ft-du-ein-modul-an\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#so-schlie%C3%9Ft-du-ein-modul-an\">So schließt du ein Modul an</a></h2><ol><li>Trenne den Arduino vom Strom.</li><li>Stecke das Grove Shield auf den Arduino.</li><li>Stelle den Spannungs-Schalter am Shield passend zu deinem Board ein. Beim Arduino UNO ist das <code>5V</code>.</li><li>Verbinde das Modul mit einem Grove-Kabel mit der passenden Buchse.</li><li>Verbinde den Arduino wieder mit dem Computer.</li></ol><h2 id=\"welche-buchse-ist-die-richtige%3F\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#welche-buchse-ist-die-richtige%3F\">Welche Buchse ist die richtige?</a></h2>", 3)),
+				createBaseVNode("table", null, [_cache[23] || (_cache[23] = createBaseVNode("thead", null, [createBaseVNode("tr", null, [createBaseVNode("th", null, "Beschriftung"), createBaseVNode("th", null, "Wofür?")])], -1)), createBaseVNode("tbody", null, [
+					createBaseVNode("tr", null, [_cache[9] || (_cache[9] = createBaseVNode("td", null, [
 						createBaseVNode("code", null, "D2"),
 						createTextVNode(", "),
 						createBaseVNode("code", null, "D3"),
 						createTextVNode(", …")
-					]), createBaseVNode("td", null, "digitale Signale (an / aus), z.B. Taster oder LED")], -1)),
-					_cache[10] || (_cache[10] = createBaseVNode("tr", null, [createBaseVNode("td", null, [
+					], -1)), createBaseVNode("td", null, [
+						_cache[7] || (_cache[7] = createTextVNode("digitale Signale (an / aus), z.B. ")),
+						createVNode(_component_router_link, { to: "/part/mks-SeeedStudio-Grove_Button/" }, {
+							default: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("Taster")])),
+							_: 1
+						}),
+						_cache[8] || (_cache[8] = createTextVNode(" oder LED"))
+					])]),
+					createBaseVNode("tr", null, [_cache[12] || (_cache[12] = createBaseVNode("td", null, [
 						createBaseVNode("code", null, "A0"),
 						createTextVNode(", "),
 						createBaseVNode("code", null, "A1"),
 						createTextVNode(", …")
-					]), createBaseVNode("td", null, "analoge Signale (viele Zwischenwerte), z.B. Drehregler")], -1)),
+					], -1)), createBaseVNode("td", null, [_cache[11] || (_cache[11] = createTextVNode("analoge Signale (viele Zwischenwerte), z.B. ")), createVNode(_component_router_link, { to: "/part/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/" }, {
+						default: withCtx(() => _cache[10] || (_cache[10] = [createTextVNode("Drehregler")])),
+						_: 1
+					})])]),
 					createBaseVNode("tr", null, [createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[0] || (_cache[0] = [createBaseVNode("code", null, "I2C", -1)])),
-						abbrDescription: withCtx(() => _cache[1] || (_cache[1] = [
+						default: withCtx(() => _cache[13] || (_cache[13] = [createBaseVNode("code", null, "I2C", -1)])),
+						abbrDescription: withCtx(() => _cache[14] || (_cache[14] = [
 							createBaseVNode("h1", null, "I²C", -1),
 							createBaseVNode("p", null, "I²C InterInterCircuit", -1),
 							createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden, an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise angegeben.", -1)
 						])),
 						_: 1
 					})]), createBaseVNode("td", null, [
-						_cache[4] || (_cache[4] = createTextVNode("Module, die über ")),
+						_cache[18] || (_cache[18] = createTextVNode("Module, die über ")),
 						createVNode(_component_MDAbbr, null, {
-							default: withCtx(() => _cache[2] || (_cache[2] = [createTextVNode("I2C")])),
-							abbrDescription: withCtx(() => _cache[3] || (_cache[3] = [
+							default: withCtx(() => _cache[15] || (_cache[15] = [createTextVNode("I2C")])),
+							abbrDescription: withCtx(() => _cache[16] || (_cache[16] = [
 								createBaseVNode("h1", null, "I²C", -1),
 								createBaseVNode("p", null, "I²C InterInterCircuit", -1),
 								createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden, an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise angegeben.", -1)
 							])),
 							_: 1
 						}),
-						_cache[5] || (_cache[5] = createTextVNode(" kommunizieren, z.B. manche Displays"))
+						_cache[19] || (_cache[19] = createTextVNode(" kommunizieren, z.B. manche ")),
+						createVNode(_component_router_link, { to: "/part/mks-SeeedStudio-Grove_LCD_RGB_Backlight/" }, {
+							default: withCtx(() => _cache[17] || (_cache[17] = [createTextVNode("Displays")])),
+							_: 1
+						})
 					])]),
 					createBaseVNode("tr", null, [createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[6] || (_cache[6] = [createBaseVNode("code", null, "UART", -1)])),
-						abbrDescription: withCtx(() => _cache[7] || (_cache[7] = [
+						default: withCtx(() => _cache[20] || (_cache[20] = [createBaseVNode("code", null, "UART", -1)])),
+						abbrDescription: withCtx(() => _cache[21] || (_cache[21] = [
 							createBaseVNode("h1", null, "Serielle Schnittstelle", -1),
 							createBaseVNode("p", null, "UART = Universal Asynchronous Receiver Transmitter", -1),
 							createBaseVNode("p", null, "Bei einer seriellen Datenübertragung werden die Bits (Informationen/Kommandos) nacheinander (seriell) über eine Leitung übertragen. Die wichtigsten seriellen Standards im Rahmen der Mikrocontroller sind I2C (Inter-Integrated Circuit), SPI (Serial Peripheral Interface) und UART (Universal Asynchronous Receiver Transmitter). Die genaue Funktionsweise ist für die reine Nutzung vorerst irrelevant. Es muss allerdings immer geprüft werden an welchen Pins oder an welchen Steckplätzen der jeweilige serielle Anschluss genutzt werden kann. Dies wird in den Datenblättern der Mikrocontroller normalerweise mit angegeben.", -1)
 						])),
 						_: 1
-					})]), _cache[8] || (_cache[8] = createBaseVNode("td", null, "Module mit serieller Schnittstelle, z.B. Bluetooth-Module", -1))])
+					})]), _cache[22] || (_cache[22] = createBaseVNode("td", null, "Module mit serieller Schnittstelle, z.B. Bluetooth-Module", -1))])
 				])]),
-				_cache[24] || (_cache[24] = createBaseVNode("p", null, "Welche Buchse ein Modul braucht, steht auf seiner Seite im Materialkoffer.", -1)),
-				_cache[25] || (_cache[25] = createBaseVNode("p", null, [
+				_cache[39] || (_cache[39] = createBaseVNode("p", null, "Welche Buchse ein Modul braucht, steht auf seiner Seite im Materialkoffer.", -1)),
+				_cache[40] || (_cache[40] = createBaseVNode("p", null, [
 					createTextVNode("Die Nummer an der Buchse ist die Nummer des Pins in deinem Programm: Steckt ein Taster in "),
 					createBaseVNode("code", null, "D4"),
 					createTextVNode(", liest du ihn mit "),
 					createBaseVNode("code", null, "digitalRead(4)"),
 					createTextVNode(".")
 				], -1)),
-				_cache[26] || (_cache[26] = createBaseVNode("h2", {
+				_cache[41] || (_cache[41] = createBaseVNode("h2", {
 					id: "die-farben-im-kabel",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#die-farben-im-kabel"
 				}, "Die Farben im Kabel")], -1)),
-				createBaseVNode("table", null, [_cache[22] || (_cache[22] = createBaseVNode("thead", null, [createBaseVNode("tr", null, [createBaseVNode("th", null, "Farbe"), createBaseVNode("th", null, "Bedeutung")])], -1)), createBaseVNode("tbody", null, [
-					createBaseVNode("tr", null, [_cache[15] || (_cache[15] = createBaseVNode("td", null, "Schwarz", -1)), createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[12] || (_cache[12] = [createTextVNode("GND")])),
-						abbrDescription: withCtx(() => _cache[13] || (_cache[13] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
+				createBaseVNode("table", null, [_cache[34] || (_cache[34] = createBaseVNode("thead", null, [createBaseVNode("tr", null, [createBaseVNode("th", null, "Farbe"), createBaseVNode("th", null, "Bedeutung")])], -1)), createBaseVNode("tbody", null, [
+					createBaseVNode("tr", null, [_cache[27] || (_cache[27] = createBaseVNode("td", null, "Schwarz", -1)), createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[24] || (_cache[24] = [createTextVNode("GND")])),
+						abbrDescription: withCtx(() => _cache[25] || (_cache[25] = [createBaseVNode("h1", null, "GND", -1), createBaseVNode("p", null, "Ground = 0V", -1)])),
 						_: 1
-					}), _cache[14] || (_cache[14] = createTextVNode(" (Minus)"))])]),
-					createBaseVNode("tr", null, [_cache[19] || (_cache[19] = createBaseVNode("td", null, "Rot", -1)), createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
-						default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("VCC")])),
-						abbrDescription: withCtx(() => _cache[17] || (_cache[17] = [
+					}), _cache[26] || (_cache[26] = createTextVNode(" (Minus)"))])]),
+					createBaseVNode("tr", null, [_cache[31] || (_cache[31] = createBaseVNode("td", null, "Rot", -1)), createBaseVNode("td", null, [createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[28] || (_cache[28] = [createTextVNode("VCC")])),
+						abbrDescription: withCtx(() => _cache[29] || (_cache[29] = [
 							createBaseVNode("h1", null, "VCC", -1),
 							createBaseVNode("p", null, "Betriebsspannung", -1),
 							createBaseVNode("ul", null, [createBaseVNode("li", null, "Arduino UNO 5V"), createBaseVNode("li", null, "RaspberryPi 3.3V")], -1)
 						])),
 						_: 1
-					}), _cache[18] || (_cache[18] = createTextVNode(" (Plus, Stromversorgung)"))])]),
-					_cache[20] || (_cache[20] = createBaseVNode("tr", null, [createBaseVNode("td", null, "Weiß"), createBaseVNode("td", null, "zweites Signal (oft nicht genutzt)")], -1)),
-					_cache[21] || (_cache[21] = createBaseVNode("tr", null, [createBaseVNode("td", null, "Gelb"), createBaseVNode("td", null, "erstes Signal")], -1))
+					}), _cache[30] || (_cache[30] = createTextVNode(" (Plus, Stromversorgung)"))])]),
+					_cache[32] || (_cache[32] = createBaseVNode("tr", null, [createBaseVNode("td", null, "Weiß"), createBaseVNode("td", null, "zweites Signal (oft nicht genutzt)")], -1)),
+					_cache[33] || (_cache[33] = createBaseVNode("tr", null, [createBaseVNode("td", null, "Gelb"), createBaseVNode("td", null, "erstes Signal")], -1))
 				])])
 			]);
 		};

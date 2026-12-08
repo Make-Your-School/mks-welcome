@@ -35,8 +35,8 @@ Wird ein DC-Motor belastet, dreht er sich deutlich langsamer oder bleibt sogar s
 
 Die Steuerung erfolgt über ein einfaches Relais, einen Transistor, einen manuellen Schalter oder einen Motortreiber.
 
-Falls du den Motor vom Arduino nur Ein und Aus Schalten möchtest, nutze einfach das [Relay](/mks-welcome/part/mks-SeeedStudio-Grove_Relay/).
-Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
+Falls du den Motor vom Arduino nur Ein und Aus Schalten möchtest, nutze einfach das [Relay](/part/mks-SeeedStudio-Grove_Relay/).
+Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
 Schaue dort nach dem Beispiel für `DC-Motor`.
 
 ## Beispiele

@@ -27,7 +27,7 @@ difficulty: 'recommend'
 ## Beschreibung
 Der Bewegungsmelder erkennt in seiner näheren Umgebung sich bewegende Objekte. Der Messbereich liegt zwischen 10cm und 6m. Der Sensor gibt solange ein digitales Signal aus, wie eine Bewegung in der Umgebung wahrgenommen wird.
 
-Der Sensor kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden. Der Sensor kommuniziert über einen digitalen Pin.
+Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden. Der Sensor kommuniziert über einen digitalen Pin.
 
 Eine häufige Anwendung ist die Erkennung von sich nähernden Menschen oder Tieren. Mit dem Bewegungsmelder können Leuchten angesteuertoder eine allgemeine Kamerafalle aktiviert werden.
 

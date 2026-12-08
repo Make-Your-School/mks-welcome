@@ -26,7 +26,7 @@ difficulty: 'expert'
 ![Grove-Shield (Raspberry Pi)](./67_grove_shield_raspberrypi.avif)
 
 ## Beschreibung
-Das Grove Base Shield ist eine Erweiterungsplatine für Raspberry Pi-ähnliche Einplatinencomputer. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet. Sie werden auf den entsprechenden Controller oder Einplatinencomputer gesteckt und vereinfachen so das Anschließen von speziellen Komponenten.
+Das Grove Base Shield ist eine Erweiterungsplatine für [Raspberry Pi](/part/mks-Raspberry_Pi-4B/)-ähnliche Einplatinencomputer. Diese Erweiterungsplatinen werden im Allgemeinen als „Shield“ bezeichnet. Sie werden auf den entsprechenden Controller oder Einplatinencomputer gesteckt und vereinfachen so das Anschließen von speziellen Komponenten.
 
 Das abgebildete Shield ist speziell für alle Raspberry Pi-ähnliche Einplatinencomputer entwickelt. Es stellt alle wichtigen Anschlüsse auf vereinfachten Steckplätzen zur Verfügung, sodass alle weiteren Komponenten, wie Sensoren oder Aktoren, über standardisierte Steckkabel angeschlossen werden können (ohne zu löten). Das Shield stellt so digitale, analoge und serielle Anschlüsse bereit.
 

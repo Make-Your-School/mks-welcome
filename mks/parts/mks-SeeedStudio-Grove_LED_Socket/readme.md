@@ -37,7 +37,7 @@ Normalerweise brauchen LEDs einen Widerstand, damit sie nicht durchbrennen. Prak
 
 1. Nehme eine LED und stecke sie in den LED-Sockel hinein. Du kannst verschiedenfarbige LEDs hierfür nehmen! ⚠️ Hierbei muss man beachten, wie herum man sie reinsteckt, da der Strom durch LEDs nur in einer Richtung durchfließen kann. Nehme folgendes Bild zur Hilfe:  
 ![Diagramm](./plus-minus.avif)
-1. Verbinde den LED-Sockel mit Grove-Kabel mit dem Grove-Shield auf dem Arduino. Für unser Beispiel nehmen wir den digitalen Pin `D2`. Siehe es hier im Bild:  
+1. Verbinde den LED-Sockel mit Grove-Kabel mit dem [Grove-Shield](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) auf dem Arduino. Für unser Beispiel nehmen wir den digitalen Pin `D2`. Siehe es hier im Bild:  
 ![Diagramm](./diagram.avif)
 1. Füge den Beispielcode von unten ein und lade ihn auf den Arduino. Du solltest die LED blinken sehen.
 

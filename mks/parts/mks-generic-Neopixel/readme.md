@@ -30,7 +30,7 @@ Dadurch ist es möglich, bunte und schöne Lichteffekte zu programmieren.
 
 <!-- more_details -->
 
-Der LED-Streifen kann direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi angeschlossen werden.
+Der LED-Streifen kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen werden.
 Der Streifen wird über ein kombiniertes Zeit & Daten-Signal gesteuert.
 Hierfür wird nur ein digitaler Pin am Mikrocontroller benötigt.
 

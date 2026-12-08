@@ -25,7 +25,7 @@ difficulty: 'recommend'
 ![Schiebepotentiometer](./23_schiebepotentiometer.avif)
 
 ## Beschreibung
-Der Schiebepotentiometer ist ein veränderbarer Widerstand. Durch Verschieben des Hebels verändert sich das Widerstandsverhältnis zwischen seinen drei Anschlüssen. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig von der Hebelposition aus. Der Sensor kann direkt oder mithilfe des Grove Shields an einen analogen Pinam Arduino angeschlossen werden.
+Der Schiebepotentiometer ist ein veränderbarer Widerstand. Durch Verschieben des Hebels verändert sich das Widerstandsverhältnis zwischen seinen drei Anschlüssen. Durch die bereits integrierte Verschaltung als Spannungsteiler gibt das Modul an seinem Anschluss eine analoge Spannung direkt abhängig von der Hebelposition aus. Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen analogen Pinam Arduino angeschlossen werden.
 
 Der Schiebepotentiometer kann vor allem als Eingabe (Schieberegler) für einen Mikrocontroller verwendet werden. Mit einem solchen Schieberegler kann beispielsweise die Helligkeit einer Leuchte oder die Geschwindigkeit eines Motors eingestellt werden.
 

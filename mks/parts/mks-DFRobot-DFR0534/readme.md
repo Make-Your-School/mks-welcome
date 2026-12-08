@@ -32,9 +32,9 @@ Das MP3-Modul ermöglicht das Abspielen von Audiodateien wie Musik oder anderen 
 <!-- more_details -->
 
 Es hat einen Speicherplatz von 8 MB, auf dem Musikdateien im mp3- oder wav-Format über einen Mikro-USB-Anschluss gespeichert werden können.
-Um die Musik auszugeben, lässt sich ein Lautsprecher an den dafür vorgesehenen Steckplatz anschließen.
+Um die Musik auszugeben, lässt sich ein [Lautsprecher](/part/mks-generic-speaker_4Ohm3W/) an den dafür vorgesehenen Steckplatz anschließen.
 
-Das Modul wird über die serielle Schnittstelle UART direkt oder mithilfe des Grove Shields an einen Mikrocontroller angeschlossen.
+Das Modul wird über die serielle Schnittstelle UART direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Mikrocontroller angeschlossen.
 
 ## Anschlüsse
 

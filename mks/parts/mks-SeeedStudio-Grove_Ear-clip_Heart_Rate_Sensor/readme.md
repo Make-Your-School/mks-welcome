@@ -27,7 +27,7 @@ difficulty: 'advanced'
 ## Beschreibung
 Der Pulssensor ermöglicht es, den menschlichen Puls am Finger oder Ohr mithilfe der beiliegenden Klammer zu messen. Die Messung erfolgt dabei optisch. Unterschiedliche Blutbewegungen reflektieren das vom Sensor ausgestrahlte grüne Licht unterschiedlich auf den Sensor zurück. Durch die integrierte Messverstärkung und Aufbereitung, wird der Puls direkt ermittelt und ein digitales Signal ausgegeben.
 
-Der Sensor kann direkt oder mithilfe eines Grove Shields an einen Arduino oder Raspberry angeschlossen werden.
+Der Sensor kann direkt oder mithilfe eines [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder Raspberry angeschlossen werden.
 
 Der Pulssensor kann beispielsweise als Teil eines digitalen Sport-Assistenten eingesetzt werden.
 

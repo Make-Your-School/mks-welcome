@@ -1,9 +1,9 @@
-import { $ as reactive, C as inject, E as nextTick, F as openBlock, G as withCtx, I as provide, K as withDirectives, L as renderList, M as onMounted, N as onUnmounted, U as watch, _ as createTextVNode, at as unref, b as getCurrentInstance, d as computed, et as ref, f as createBaseVNode, h as createElementBlock, k as onBeforeUnmount, lt as toDisplayString, p as createBlock, s as Fragment, t as Transition, v as createVNode, x as h, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
+import { $ as reactive, B as resolveDynamicComponent, C as inject, E as nextTick, F as openBlock, G as withCtx, I as provide, K as withDirectives, L as renderList, M as onMounted, N as onUnmounted, U as watch, _ as createTextVNode, at as unref, b as getCurrentInstance, d as computed, et as ref, f as createBaseVNode, h as createElementBlock, k as onBeforeUnmount, lt as toDisplayString, p as createBlock, s as Fragment, t as Transition, v as createVNode, x as h, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
 import { n as client, r as isRuntimeSsrPreHydration } from "./Platform-3_x3EUk-.js";
 import { i as hSlot, n as hMergeSlot, o as createComponent, s as createDirective, t as hDir } from "./render-Cg54Eti2.js";
 import { a as listenOpts, c as prevent, d as stopAndPrevent, i as leftClick, l as preventDraggable, n as cleanEvt, o as noop, s as position, t as addEvt, u as stop } from "./event-CZ3cWPqD.js";
 import { i as pageContainerKey, r as layoutKey, t as emptyRenderFn } from "./symbols-lKOm88Pp.js";
-import { t as childrenCommon } from "./routes-BV_PDPGC.js";
+import { t as childrenCommon } from "./routes-Db61hveX.js";
 import { t as QIcon_default } from "./QIcon-D-CDqjGS.js";
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as useQuasar } from "./use-quasar-D2ooHVNw.js";
@@ -1431,9 +1431,9 @@ var MainLayout_default = /* @__PURE__ */ _plugin_vue_export_helper_default(/* @_
 			"previewUrl": "https://materialkoffer.makeyourschool.de/"
 		};
 		const buildinfo = {
-			"buildDate": "2026-12-08T15:11:43.864Z",
-			"gitCommitHash": "4e71671",
-			"gitCommitDate": "2026-12-08T16:07:00+01:00",
+			"buildDate": "2026-12-08T16:35:23.558Z",
+			"gitCommitHash": "7c5aad6",
+			"gitCommitDate": "2026-12-08T17:27:25+01:00",
 			"gitBranch": "main",
 			"gitDirty": false
 		};
@@ -1517,7 +1517,10 @@ var MainLayout_default = /* @__PURE__ */ _plugin_vue_export_helper_default(/* @_
 						_: 1
 					}, 8, ["modelValue"]),
 					createVNode(QPageContainer_default, { class: "fit" }, {
-						default: withCtx(() => [createVNode(_component_router_view)]),
+						default: withCtx(() => [createVNode(_component_router_view, null, {
+							default: withCtx(({ Component, route }) => [(openBlock(), createBlock(resolveDynamicComponent(Component), { key: route.params.part_name }))]),
+							_: 1
+						})]),
 						_: 1
 					})
 				]),
@@ -1525,6 +1528,6 @@ var MainLayout_default = /* @__PURE__ */ _plugin_vue_export_helper_default(/* @_
 			});
 		};
 	}
-}), [["__scopeId", "data-v-e3435de0"]]);
+}), [["__scopeId", "data-v-5a92fcb0"]]);
 //#endregion
 export { MainLayout_default as default };

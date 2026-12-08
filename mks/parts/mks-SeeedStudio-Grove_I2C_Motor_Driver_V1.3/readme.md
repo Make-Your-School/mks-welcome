@@ -38,10 +38,10 @@ Gleichzeitig wird der Mikrocontroller von etwaigen Kurzschlüssen oder Überspan
 
 <!-- more_details -->
 
-Die vorliegende Ausführung kann einen vieradrigen Schrittmotor oder oder zwei Gleichstrommotoren ansteuern. 
+Die vorliegende Ausführung kann einen vieradrigen [Schrittmotor](/part/mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing/) oder oder zwei [Gleichstrommotoren](/part/mks-generic-DCGearMotor/) ansteuern. 
 Falls zwei Gleichstrommotoren angeschlossen werden, können diese unabhängig voneinander sowohl bezüglich der Richtung und Geschwindigkeit gesteuert werden.
 
-Der Motortreiber wird direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi über die serielle Schnittstelle I2C  angeschlossen. 
+Der Motortreiber wird direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) über die serielle Schnittstelle I2C  angeschlossen. 
 Der Treiber benötigt dabei eine separate Stromversorgung zwischen 6V und 15V.
 
 Ein Beispielprojekt könnte ein Roboter sein, der ein frei drehbares und zwei angetriebene Räder besitzt. Die zwei Räder können mithilfe des Motortreibers sowohl vorwärts als auch rückwärts gesteuert werden. 

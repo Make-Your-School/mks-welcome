@@ -4,7 +4,7 @@ import { i as onBeforeRouteUpdate, o as useRouter, r as onBeforeRouteLeave } fro
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-BplhZBOL.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-I6brPJNy.js";
+import { t as useMDContentStore } from "./mdContent-prBtzCBy.js";
 //#region src/pages/MKS_Part_Details.vue
 var _hoisted_1 = { class: "info" };
 var _hoisted_2 = { class: "material_number" };
@@ -24,6 +24,7 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 		const part = mdContent.mks.parts[props.part_name];
 		console.log("part", part);
 		const mysLink = location.href;
+		window.scrollTo(0, 0);
 		useMeta(() => ({ title: part.meta.title.replaceAll("­", "") }));
 		const coverImage = `/${part.path_base}/${part.meta.coverImage}`;
 		const part_description = computed(() => {
@@ -80,6 +81,6 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 			});
 		};
 	}
-}, [["__scopeId", "data-v-2f0fe504"]]);
+}, [["__scopeId", "data-v-ecb0841f"]]);
 //#endregion
 export { MKS_Part_Details_default as default };

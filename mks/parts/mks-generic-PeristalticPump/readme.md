@@ -29,12 +29,12 @@ difficulty: 'advanced'
 Die Peristaltikpumpe bringt durch Kneten eines Silikonschlauchs die darin befindliche Flüssigkeit in Bewegung und drückt diese so durch den Schlauch hindurch. 
 Dabei kommen die mechanischen Bauteile der Pumpe nicht mit der Flüssigkeit in Kontakt und so lässt sie sich auch für Getränke oder andere flüssige Nahrungsmittel oder sterile Flüssigkeiten nutzen. 
 
-Da die Pumpe durch einen [Gleichstrommotor](/mks-welcome/part/mks-generic-DCMotor_130/) angetrieben wird, wird sie auch wie dieser angeschlossen. 
+Da die Pumpe durch einen [Gleichstrommotor](/part/mks-generic-DCMotor_130/) angetrieben wird, wird sie auch wie dieser angeschlossen. 
 
 Die Steuerung erfolgt über ein einfaches Relais, einen Transistor, einen manuellen Schalter oder einen Motortreiber.
 
-Falls du den Motor vom Arduino nur Ein und Aus Schalten möchtest, nutze einfach das [Relay](/mks-welcome/part/mks-SeeedStudio-Grove_Relay/).
-Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/mks-welcome/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
+Falls du den Motor vom Arduino nur Ein und Aus Schalten möchtest, nutze einfach das [Relay](/part/mks-SeeedStudio-Grove_Relay/).
+Wenn eine Steuerung der Geschwindigkeit oder Drehrichtung nötig ist, verwendest du am besten den [Motortreiber](/part/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3/).
 Schaue dort nach dem Beispiel für `DC-Motor`.
 
 

@@ -7,7 +7,7 @@ Einer wird der `Sender`, der zweite der `Empfänger`.
 
 Es gibt jeweils einen passenden Beispiel-Sketch dafür.
 
-- Schließe einen Dreh-Regler an A0 (z. B. über das Grove-Shield) an.
+- Schließe einen Dreh-Regler an A0 (z. B. über das [Grove-Shield](/part/mks-SeeedStudio-Grove_Base_Shield_V2/)) an.
 - Lade den Sketch hoch.
 - Wenn du den Regler veränderst, sendet der Arduino diese Information an den anderen Arduino.
 
