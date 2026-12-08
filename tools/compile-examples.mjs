@@ -5,9 +5,8 @@
 //
 // needs the arduino-cli with the cores `arduino:avr` and `arduino:renesas_uno`
 // and the libraries used by the examples (see their readme.md).
+//
 // - ARDUINO_CLI: path to the arduino-cli, if it is not on your PATH.
-// - libraries that are not in the Library Manager (IRLib2) can be placed in
-//   `tools/temp/irlib2-libraries/` (ignored by git).
 //
 // the sketches are copied to a temporary folder, so nothing is written into the repositories.
 
@@ -22,7 +21,6 @@ import { loadExamplesFolder } from '../src/components/markdown-it-plugins/markdo
 
 const run = promisify(execFile)
 const cli = process.env.ARDUINO_CLI || 'arduino-cli'
-const extraLibraries = 'tools/temp/irlib2-libraries'
 const filter = process.argv[2] ?? ''
 
 function findSketches() {
@@ -52,7 +50,6 @@ async function compile(dir, tempDir) {
     const board = dir.includes('R4_WiFi') ? 'arduino:renesas_uno:unor4wifi' : 'arduino:avr:uno'
     const args = ['compile', '--fqbn', board, '--build-path', path.join(tempDir, 'build')]
     args.push('--export-binaries=false')
-    if (fs.existsSync(extraLibraries)) args.push('--libraries', path.resolve(extraLibraries))
     try {
         await run(cli, [...args, sketchDir], { maxBuffer: 16 * 1024 * 1024 })
         return null

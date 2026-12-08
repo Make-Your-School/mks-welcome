@@ -98,7 +98,8 @@ on what to look for.
 
 ### From the open check-issues (not changed in behaviour, apart from 115200)
 
-- [ ] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal`
+- [ ] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal` (converted to the
+      conventions)
 - [ ] #49 `mks-DFRobot-DFR0534` - `minimal`
 - [ ] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples
 - [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `config`,
@@ -120,15 +121,24 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Barometer_Sensor-BMP280` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_DHT11` - `minimal`: plausible values.
 - [ ] `mks-generic-Force_Sensitive_Resistor` - `minimal`: LED follows pressure.
-- [ ] `mks-SeeedStudio-Grove_Infrared_Emitter` - `minimal`: does a device react?
+- [ ] `mks-SeeedStudio-Grove_Infrared_Emitter` - `minimal` (ported to `IRremote`):
+      does a Sony device react?
+- [ ] `mks-SeeedStudio-Grove_Infrared_Receiver` - `minimal` (ported to `IRremote`):
+      protocol, address and command of a remote control. Can the emitter repeat
+      them?
+- [ ] `mks-SeeedStudio-Grove_Buzzer_v1.1` - all three examples: beep, volume,
+      melody.
+- [ ] `mks-SeeedStudio-Grove_Electromagnet` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_Gesture_v1.0` - `minimal` (pin D4 is now set as
+      `OUTPUT`): up switches the LED on, down off.
 - [ ] `mks-SeeedStudio-Grove_I2C_Color_Sensor` - `minimal`: plausible color code,
       RGB LED shows the color.
+- [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `Gabel ist
+      frei` / `Gabel ist unterbrochen` as expected?
 - (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
 
 ### Not marked
 
-- [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `LOW` with a
-      free fork, `HIGH` when blocked?
 - [ ] Serial speed changed to 115200: spot check, especially the pass-through
       examples (GPS, RFID reader, Bluetooth), as both sides now differ in speed.
 
