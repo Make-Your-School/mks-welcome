@@ -69,6 +69,9 @@ mdo.use(mdit_alert, {
 import mditPluginImgSrcAbsOnline from './markdown-it-plugin-img-src-abs-online'
 mdo.use(mditPluginImgSrcAbsOnline)
 
+import mditPluginInternalLinks from './markdown-it-plugin-internal-links.js'
+mdo.use(mditPluginInternalLinks)
+
 // https://github.com/valeriangalliat/markdown-it-anchor/tree/master
 // import mditPluginAnchor from "markdown-it-anchor";
 // mdo.use(mditPluginAnchor, {

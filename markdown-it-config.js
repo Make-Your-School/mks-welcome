@@ -8,6 +8,8 @@ import { mksAbbrLoadNodeJS, mksTopicsLoadNodeJS } from './src/components/markdow
 export const mksAbbrCollection = mksAbbrLoadNodeJS()
 const mksTopicsCollection = mksTopicsLoadNodeJS()
 
+import mditPluginInternalLinks from './src/components/markdown-it-plugins/markdown-it-plugin-internal-links.js'
+
 // import mditPluginRemoveTitleAndCoverImage from './src/components/markdown-it-plugins/markdown-it-plugin-remove-title-and-coverImage.js'
 
 import { full as mditPluginEmoji } from 'markdown-it-emoji'
@@ -67,6 +69,8 @@ const markdownItSetup = async (md) => {
             'info',
         ],
     })
+
+    md.use(mditPluginInternalLinks)
 
     md.use(mditPluginImgSrcAbs)
     // after ImgSrcAbs: replaces local svg <img> with inline <svg>

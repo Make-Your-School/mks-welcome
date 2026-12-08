@@ -69,7 +69,11 @@
 
         <!-- style="min-height: 0" -->
         <q-page-container class="fit">
-            <router-view />
+            <!-- key: the part pages read their content only once,
+                 so linking from one part to another needs a new instance -->
+            <router-view v-slot="{ Component, route }">
+                <component :is="Component" :key="route.params.part_name" />
+            </router-view>
         </q-page-container>
     </q-layout>
 </template>
