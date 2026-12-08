@@ -141,7 +141,11 @@ header
         .title
             margin: 0
             text-align: center
-            font-size: var(--display-large)
+            // scale down on narrow screens, so long german words fit
+            font-size: clamp(20px, 6vw, var(--display-large))
+            // fallback for words that are still too long
+            max-width: 100%
+            overflow-wrap: anywhere
         .material_short_descr
             // font-size: var(--display-extra-small)
 
