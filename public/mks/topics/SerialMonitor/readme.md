@@ -1,6 +1,14 @@
 ---
 title: Serieller Monitor
-keywords: [Serieller Monitor, serieller Monitor, Seriellen Monitor, seriellen Monitor, serielle Monitor, Serial Monitor]
+keywords:
+    [
+        Serieller Monitor,
+        serieller Monitor,
+        Seriellen Monitor,
+        seriellen Monitor,
+        serielle Monitor,
+        Serial Monitor,
+    ]
 ---
 
 # Serieller Monitor
@@ -16,18 +24,13 @@ Der serielle Monitor ist ein Fenster in der Arduino IDE. Darin siehst du Nachric
 3. Lade dein Programm auf das Board.
 4. Klicke unter `Werkzeuge` auf `Serieller Monitor`.
 
-## Nachrichten ausgeben
+oder oben rechts das _Lupen-Symbol_
 
-```cpp
-void setup() {
-    Serial.begin(115200);
-}
+![Arduino IDE mit dem Seriellen Monitor geöffnet](./ide-serial-monitor-opened.png)
 
-void loop() {
-    Serial.println("Hallo!");
-    delay(1000);
-}
-```
+## Beispiele
+
+!!!show-examples:./examples/
 
 ## Geschwindigkeit
 
