@@ -145,7 +145,7 @@ on what to look for.
 - [ ] `mks-VISHAY-TCST_2103`: build the circuit from the schematic. `Gabel ist
       frei` / `Gabel ist unterbrochen` as expected?
 - [ ] `mks-SeeedStudio-Grove_Moisture_Sensor` - `minimal`
-- [ ] `mks-SeeedStudio-Grove_Light_Sensor_v1.2` - `minimal`
+- [x] `mks-SeeedStudio-Grove_Light_Sensor_v1.2` - `minimal` (tested on the R4)
 - [ ] `mks-SeeedStudio-Grove_Loudness_Sensor` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Gas_Sensor-MQ2` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_GSR_Sensor_v1.2` - `minimal`
