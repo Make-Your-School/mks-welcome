@@ -37,9 +37,9 @@ Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit ei
 
 | Beschriftung  | Wofür?                                                    |
 | ------------- | --------------------------------------------------------- |
-| `D2`, `D3`, … | digitale Signale (an / aus), z.B. Taster oder LED         |
-| `A0`, `A1`, … | analoge Signale (viele Zwischenwerte), z.B. Drehregler    |
-| `I2C`         | Module, die über I2C kommunizieren, z.B. manche Displays  |
+| `D2`, `D3`, … | digitale Signale (an / aus), z.B. [Taster](/part/mks-SeeedStudio-Grove_Button/) oder LED         |
+| `A0`, `A1`, … | analoge Signale (viele Zwischenwerte), z.B. [Drehregler](/part/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/)    |
+| `I2C`         | Module, die über I2C kommunizieren, z.B. manche [Displays](/part/mks-SeeedStudio-Grove_LCD_RGB_Backlight/)  |
 | `UART`        | Module mit serieller Schnittstelle, z.B. Bluetooth-Module |
 
 Welche Buchse ein Modul braucht, steht auf seiner Seite im Materialkoffer.
