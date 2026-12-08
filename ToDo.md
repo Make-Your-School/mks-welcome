@@ -161,6 +161,9 @@ on what to look for.
       off.
 - [ ] `mks-SeeedStudio-Grove_Servo` - `minimal`, `HinUndHer`
 - [ ] `mks-generic-mico_linear_servo` - `minimal`, `HinUndHer`
+- [ ] `mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3` - all four examples
+- [ ] `mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing` - both examples
+- [ ] `mks-generic-Neopixel` - `minimal`
 - (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
 
 ### Not marked
