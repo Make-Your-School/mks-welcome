@@ -1,6 +1,5 @@
-// schließe den Summer an Pin D6 des Grove-Shields an.
-// lade den sketch hoch
-// der Summer sollte nun im 1-Sekunden Takt Piepen.
+// minimal Beispiel um den Summer piepen zu lassen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 void setup() {
     // Setze digitaler Pin 6 als Output für den Summer

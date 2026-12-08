@@ -1,3 +1,6 @@
+// Beispiel um einen Taster mit if / else abzufragen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Der digitale Pin des Schalters
 const int pinTaster = 4;
 
@@ -9,7 +12,7 @@ void setup() {
     pinMode(pinTaster, INPUT_PULLUP);
 
     // Starte die serielle Verbindung
-    Serial.begin(9600);
+    Serial.begin(115200);
 }
 
 void loop(){

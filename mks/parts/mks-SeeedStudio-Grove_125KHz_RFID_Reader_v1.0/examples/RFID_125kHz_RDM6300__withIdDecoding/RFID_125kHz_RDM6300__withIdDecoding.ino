@@ -1,3 +1,6 @@
+// Beispiel um die ID einer RFID Karte zu dekodieren.
+// für eine Anleitung schaue in die readme.md Datei.
+
 /*
   RDM6300-125KHz-RFID
 

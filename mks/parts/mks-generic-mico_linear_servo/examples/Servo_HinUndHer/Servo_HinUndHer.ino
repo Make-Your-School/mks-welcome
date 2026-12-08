@@ -1,10 +1,5 @@
-// schließe einen Servo an Pin D5 des Arduino / Grove Shield an
-// schließe einen Dreh-Regler an Pin A0 des Arduino / Grove Shield an
-// lade den code auf den Arduino
-// der Servo dreht sich nun:
-// - erst Linksrum
-// - dann Rechtsrum
-// - macht 1s Pause
+// Beispiel um einen Servo langsam hin und her zu bewegen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <Servo.h>
 

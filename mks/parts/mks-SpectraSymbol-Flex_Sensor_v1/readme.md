@@ -36,6 +36,20 @@ Man findet über alle gängigen Suchmaschinen meist nur mit der Eingabe der gena
 
 
 
+## Anschließen
+
+Der Sensor wird zusammen mit einem 10 kΩ Widerstand (R1) als Spannungsteiler angeschlossen:
+
+![Schaltplan: Biegesensor als Spannungsteiler am Arduino](./schaltplan.svg)
+
+- ein Anschluss des Sensors an GND
+- der andere Anschluss des Sensors an Pin A0
+- Pin A0 außerdem über den 10 kΩ Widerstand an 5V
+
+Die Richtung des Sensors ist egal. Beim Biegen wird der gemessene Wert größer.
+
+
+
 ## Beispiele
 
 !!!show-examples:./examples/

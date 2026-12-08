@@ -1,4 +1,5 @@
-// Minimal Beispiel für das MP3 Modul DFR0534
+// minimal Beispiel für das MP3 Modul DFR0534.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <DFR0534.h>
 #include <SoftwareSerial.h>

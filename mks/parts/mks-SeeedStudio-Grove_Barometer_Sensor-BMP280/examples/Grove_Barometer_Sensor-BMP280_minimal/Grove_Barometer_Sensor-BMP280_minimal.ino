@@ -1,3 +1,5 @@
+// minimal Beispiel für den Barometer Sensor BMP280.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /*
  * bmp280_example.ino
@@ -36,7 +38,7 @@ BMP280 bmp280;
 
 void setup()
 {
-  Serial.begin(9600);
+  Serial.begin(115200);
   if(!bmp280.init()){
     Serial.println("Device error!");
   }
@@ -49,7 +51,8 @@ void loop()
   //get and print temperatures
   Serial.print("Temp: ");
   Serial.print(bmp280.getTemperature());
-  Serial.println("C"); // The unit for  Celsius because original arduino don't support speical symbols
+  // The unit for  Celsius because original arduino don't support speical symbols
+  Serial.println("C");
 
   //get and print atmospheric pressure data
   Serial.print("Pressure: ");
@@ -61,7 +64,8 @@ void loop()
   Serial.print(bmp280.calcAltitude(pressure));
   Serial.println("m");
 
-  Serial.println("\n");//add a line between output of different times.
+  //add a line between output of different times.
+  Serial.println("\n");
 
   delay(1000);
 }

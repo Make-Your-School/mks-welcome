@@ -1,9 +1,5 @@
-// Schließe einen Taster an Pin D2 auf dem Grove Shield an.
-// lade den sketch hoch
-// öffne den *Serial-Monitor*
-// stelle die Geschwindigkeit des Serial-Monitor auf 115200
-// drücke den Taster 
-// der Monitor zeigt den aktuellen Status des Tasters durch 0 / 1 an
+// Beispiel um den Zustand eines Tasters anzuzeigen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int tasterPin = 2;
 

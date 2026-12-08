@@ -1,3 +1,5 @@
+// minimal Beispiel um mit einem Schalter eine LED zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 // Der digitale Pin des Schalters
 const int pinSchalter = 2;
@@ -13,7 +15,7 @@ void setup() {
     // Wir sagen dem Arduino, dass die LED ein Output ist 
     pinMode(pinLed, OUTPUT);
 
-    Serial.begin(9600);
+    Serial.begin(115200);
 }
 
 void loop(){

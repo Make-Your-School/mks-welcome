@@ -1,5 +1,10 @@
-#define SUMMER_PIN 6  // must be a PWM pin
-#define LAUTSTAERKE 8 // Wie laut es ist, von 0 - 255
+// Beispiel um den Summer leise piepen zu lassen.
+// für eine Anleitung schaue in die readme.md Datei.
+
+// must be a PWM pin
+#define SUMMER_PIN 6
+// Wie laut es ist, von 0 - 255
+#define LAUTSTAERKE 8
 
 void setup() {
   // Setze den Summer Pin auf Output

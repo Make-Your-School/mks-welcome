@@ -1,16 +1,5 @@
-// diese Beispile Zeigt wie du viel Text im Arduino Speichern kannst.
-// dies braucht etwas mehr aufwand,
-// da sonst der Arbeits-Speicher des Arduinos zu klein ist..
-//
-// Vorgehen:
-// installiere die library Grove_LCD_RGB_Backlight
-// schließe ein Grove LCD_RGB an einen der I2C ports des Grove-Shields an.
-// lade den Sketch hoch
-// nun sollten alle Zeilen nach einander auf dem
-// Display angezeigt werden.
-// öffne den Seriellen Monitor
-// stelle die Geschwindigkeit auf 115200
-// nun sollte die aktuelle Textzeile auch im Seriellen Monitor angezeigt werden.
+// Beispiel um viel Text auf dem Grove LCD anzuzeigen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include "rgb_lcd.h"
 

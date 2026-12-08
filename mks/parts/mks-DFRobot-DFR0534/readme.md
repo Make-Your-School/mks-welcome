@@ -38,8 +38,7 @@ Das Modul wird über die serielle Schnittstelle UART direkt oder mithilfe des [G
 
 ## Anschlüsse
 
-Als Eingang ist UART und ein Mikro-USB-Anschluss vorhanden und als Ausgang kann man einen Lautsprecher per zwei Kabel anschließen. 
-
+Als Eingang ist UART und ein Mikro-USB-Anschluss vorhanden und als Ausgang kann man einen Lautsprecher per zwei Kabel anschließen.
 
 ## Anleitung zum Benutzen
 
@@ -56,7 +55,7 @@ Hier eine Übersicht wie man es zusammenschaltet:
 <!-- Here is a HTML image tag, as otherwise the picture was way too huge -->
 <img src="./adapter/20240503_123257.avif" width="100%" />
 
-Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, findet hier eine 
+Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, findet hier eine
 [Anleitung](./AdapterLoeten.md).
 
 #### Benötigtes Material
@@ -66,13 +65,13 @@ Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, finde
 - 10K Widerstand
 - Drahtstücke oder _Pin-Header_, die gut in die Buchsen passen.
 
-
-| Grove   | Verbindung     | MP3-Modul |
-| :------ | :------------- | :-------- |
-| Rot     | Draht          | Rot       |
-| Schwarz | Draht          | Schwarz   |
-| Weiß    | 10K Widerstand | Blau      |
-| Gelb    | Draht          | Grün      |
+| Arduino | Grove   | Verbindung     | MP3-Modul |     |
+| ------- | :------ | :------------- | :-------- | --- |
+| VCC     | Rot     | Draht          | Rot       | +   |
+| GND     | Schwarz | Draht          | Schwarz   | -   |
+| A1      | Weiß    | 10K Widerstand | Blau      | R   |
+| A0      | Gelb    | Draht          | Grün      | T   |
+|         |         |                |           |     |
 
 - Grove Rot mit Modul Rot
 - Grove Schwarz mit Modul Schwarz
@@ -82,15 +81,12 @@ Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, finde
     - der Serienwiderstand limitiert den möglichen Strom und schützt so das Modul.
 - Grove Gelb mit Modul Grün
 
-
-
 ### 2 Musik aufspielen
 
 Das Modul wird über ein Micro-USB Kabel mit dem Laptop verbunden.
 Dann erscheint es wie ein USB-Stick (Massenspeicher) im Datei-Explorer.
 Über diesen können dann die Sounds im MP3 oder WAV Format auf das Modul kopiert werden.
 Es stehen maximal 8MB Speicherplatz zu Verfügung.
-
 
 Bei den Datei-Bezeichnungen bitte darauf achten, dass diese:
 
@@ -125,7 +121,6 @@ Bitte die Library `DFR0534` über den Library-Manager installieren. Das macht ma
 
 ## Weiterführende Hintergrundinformationen
 
-
 ### Kurz-Datenblatt
 
 - Signal Eingang: `3.3V`
@@ -134,6 +129,7 @@ Bitte die Library `DFR0534` über den Library-Manager installieren. Das macht ma
 - Main Chip `JQ8400`
 
 ### Links
+
 - [DFRobot Wiki](https://wiki.dfrobot.com/Voice_Module_SKU__DFR0534#target_0)
 - [library repository](https://github.com/codingABI/DFR0534)
   Hier findest du die Dokumentation zur Library

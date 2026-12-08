@@ -1,10 +1,5 @@
-// schließe einen Servo an Pin D5 des Arduino / Grove Shield an
-// schließe einen Dreh-Regler an Pin A0 des Arduino / Grove Shield an
-// lade den code auf den Arduino
-// nun kannst du die Position des Servos mit Hilfe des Dreh-Reglers einstellen
-// wenn du wissen willst welchen wert der Servo gerade hat:
-// öffne den Seriellen Monitor und stelle die Geschwindigkeit auf 115200 ein.
-// dann wird dort der wert des Servos angezeigt.
+// Beispiel um die Position eines Servos mit einem Dreh-Regler einzustellen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <Servo.h>
 

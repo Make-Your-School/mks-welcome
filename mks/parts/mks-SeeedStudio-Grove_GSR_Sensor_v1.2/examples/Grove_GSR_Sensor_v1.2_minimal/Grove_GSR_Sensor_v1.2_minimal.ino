@@ -1,15 +1,18 @@
+// minimal Beispiel um den Hautleitwert zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int GSR=A0;
 int sensorValue=0;
 int gsr_average=0;
 
 void setup(){
-  Serial.begin(9600);
+  Serial.begin(115200);
 }
 
 void loop(){
   long sum=0;
-  for(int i=0;i<10;i++)           //Average the 10 measurements to remove the glitch
+  //Average the 10 measurements to remove the glitch
+  for(int i=0;i<10;i++)
       {
       sensorValue=analogRead(GSR);
       sum += sensorValue;

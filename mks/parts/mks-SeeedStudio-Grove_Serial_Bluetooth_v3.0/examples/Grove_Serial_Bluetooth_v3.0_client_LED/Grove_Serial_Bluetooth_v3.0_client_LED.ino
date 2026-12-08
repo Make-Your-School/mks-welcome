@@ -1,10 +1,5 @@
-/*
-Mit diesem Programm kann man eine LED über Bluetooth an-/ausschalten.
-Bevor man dieses Programm nutzt, sollte das Bluetooth-Modul (einmalig)
-konfiguriert werden. Wie das funktioniert steht in "Anleitungen -
-Bluetooth-Modul konfigurieren". Für einen einfachen Einstieg reicht es aus, das
-Modul auf Werkseinstellungen zu setzen.
-*/
+// Beispiel um eine LED über Bluetooth zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
 // Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
@@ -23,7 +18,7 @@ void setup() {
     pinMode(RxD, INPUT);
     pinMode(TxD, OUTPUT);
     pinMode(LED_Pin, OUTPUT);
-    Serial.begin(9600);
+    Serial.begin(115200);
     Bluetooth.begin(9600);
     Serial.println("Grove_Serial_Bluetooth_v3.0_client_LED.ino");
 }

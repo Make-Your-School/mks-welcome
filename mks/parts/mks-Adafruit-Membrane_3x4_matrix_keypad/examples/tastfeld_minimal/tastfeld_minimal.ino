@@ -1,3 +1,6 @@
+// minimal Beispiel um ein Tastfeld auszulesen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen
 #include <Keypad.h>
 
@@ -21,7 +24,7 @@ Keypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);
 
 void setup() {
   // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(9600);
+  Serial.begin(115200);
 }
 
 void loop() {

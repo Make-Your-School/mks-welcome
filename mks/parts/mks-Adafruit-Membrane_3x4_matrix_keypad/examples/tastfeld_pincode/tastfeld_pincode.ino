@@ -1,3 +1,6 @@
+// Beispiel für eine PIN-Eingabe mit dem Tastfeld.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen
 #include <Keypad.h>
 
@@ -26,7 +29,7 @@ String eingegebenerPin = "";
 
 void setup() {
   // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(9600);
+  Serial.begin(115200);
   Serial.println("Bitte geben Sie den 4-stelligen Pin ein:");
 }
 

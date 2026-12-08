@@ -1,3 +1,5 @@
+// minimal Beispiel um ein Infrarot Signal zu senden.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /* send.ino Example sketch for IRLib2
  *  Illustrates how to send a code.
@@ -23,10 +25,11 @@ IRsend mySender;
 #define IR_SEND_PWM_PIN D3
 
 void setup() {
-    Serial.begin(9600);
+    Serial.begin(115200);
     delay(2000);
+    // delay for Leonardo
     while (!Serial)
-        ; // delay for Leonardo
+        ;
     Serial.println(
         F("Every time you press a key is a serial monitor we will send."));
 }
@@ -38,7 +41,8 @@ void loop() {
         //  push a button connected to an digital input pin.
         // Substitute values and protocols in the following statement
         //  for device you have available.
-        mySender.send(SONY, 0xa8bca, 20); // Sony DVD power A8BCA, 20 bits
+        // Sony DVD power A8BCA, 20 bits
+        mySender.send(SONY, 0xa8bca, 20);
         // mySender.send(NEC,0x61a0f00f,0);//NEC TV power button=0x61a0f00f
         Serial.println(F("Sent signal."));
     }

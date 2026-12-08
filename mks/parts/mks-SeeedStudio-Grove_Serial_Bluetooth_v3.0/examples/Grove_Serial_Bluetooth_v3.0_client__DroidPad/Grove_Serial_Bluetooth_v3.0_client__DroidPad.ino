@@ -20,7 +20,7 @@ void setup() {
     pinMode(RxD, INPUT);
     pinMode(TxD, OUTPUT);
     pinMode(LED_Pin, OUTPUT);
-    Serial.begin(9600);
+    Serial.begin(115200);
     Bluetooth.begin(9600);
     Serial.println("Grove_Serial_Bluetooth_v3.0__DroidPad.ino");
 }

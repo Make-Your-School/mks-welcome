@@ -1,0 +1,12 @@
+# Motortreiber - DC-Motoren
+
+Zwei DC-Motoren drehen sich in verschiedene Richtungen.
+
+- schließe den Motortreiber an einen der I2C Steckplätze auf dem Grove Shield an
+- schließe je einen DC-Motor an die beiden Ausgänge an
+- installiere die `Grove_I2C_Motor_Driver` Library mit dem Library-Manager
+- lade den Beispiel-Code auf den Arduino
+- drücke den Reset Knopf auf dem Motortreiber und dem Arduino
+- die Motoren drehen sich 2s, wechseln für 2s die Richtung und stoppen dann für 2s
+
+Die Geschwindigkeit kann von -255 bis 255 eingestellt werden. Bei Werten kleiner als 50 drehen sich die Motoren oft nicht.

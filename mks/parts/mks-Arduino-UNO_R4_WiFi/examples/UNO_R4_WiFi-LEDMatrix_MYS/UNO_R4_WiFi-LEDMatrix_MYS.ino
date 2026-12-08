@@ -8,7 +8,7 @@ void setup() {
     Serial.begin(115200);
     matrix.begin();
 
-    matrix.loadSequence(mys);
+    matrix.loadSequence(animation);
     matrix.begin();
     matrix.play(true);
 }

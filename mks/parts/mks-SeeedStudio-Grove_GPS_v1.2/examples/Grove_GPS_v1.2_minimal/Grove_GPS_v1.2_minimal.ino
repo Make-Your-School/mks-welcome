@@ -1,36 +1,52 @@
+// minimal Beispiel um Daten vom GPS Modul zu empfangen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
 SoftwareSerial SoftSerial(2, 3);
-unsigned char buffer[64];                   // buffer array for data receive over serial port
-int count=0;                                // counter for buffer array
+// buffer array for data receive over serial port
+unsigned char buffer[64];
+// counter for buffer array
+int count=0;
 void setup()
 {
-    SoftSerial.begin(9600);                 // the SoftSerial baud rate
-    Serial.begin(9600);                     // the Serial port of Arduino baud rate.
+    // the SoftSerial baud rate
+    SoftSerial.begin(9600);
+    // the Serial port of Arduino baud rate.
+    Serial.begin(115200);
 }
 
 void loop()
 {
-    if (SoftSerial.available())                     // if date is coming from software serial port ==> data is coming from SoftSerial shield
+    // if date is coming from software serial port ==> data is coming from SoftSerial shield
+    if (SoftSerial.available())
     {
-        while(SoftSerial.available())               // reading data into char array
+        // reading data into char array
+        while(SoftSerial.available())
         {
-            buffer[count++]=SoftSerial.read();      // writing data into array
+            // writing data into array
+            buffer[count++]=SoftSerial.read();
             if(count == 64)break;
         }
-        Serial.write(buffer,count);                 // if no data transmission ends, write buffer to hardware serial port
-        clearBufferArray();                         // call clearBufferArray function to clear the stored data from the array
-        count = 0;                                  // set counter of while loop to zero 
+        // if no data transmission ends, write buffer to hardware serial port
+        Serial.write(buffer,count);
+        // call clearBufferArray function to clear the stored data from the array
+        clearBufferArray();
+        // set counter of while loop to zero
+        count = 0;
     }
-    if (Serial.available())                 // if data is available on hardware serial port ==> data is coming from PC or notebook
-    SoftSerial.write(Serial.read());        // write it to the SoftSerial shield
+    // if data is available on hardware serial port ==> data is coming from PC or notebook
+    if (Serial.available())
+    // write it to the SoftSerial shield
+    SoftSerial.write(Serial.read());
 }
 
-void clearBufferArray()                     // function to clear buffer array
+// function to clear buffer array
+void clearBufferArray()
 {
+    // clear all index of array with command NULL
     for (int i=0; i<count;i++)
     {
         buffer[i]=NULL;
-    }                      // clear all index of array with command NULL
+    }
 }
 

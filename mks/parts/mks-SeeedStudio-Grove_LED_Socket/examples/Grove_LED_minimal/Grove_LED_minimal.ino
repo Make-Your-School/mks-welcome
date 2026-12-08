@@ -1,6 +1,5 @@
-// Schließe eine *LED Platine* an Pin D2 auf dem Grove Shield an.
-// lade den sketch hoch
-// die LED Blinkt nun.
+// minimal Beispiel um eine LED blinken zu lassen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int meineLED_PIN =  2;
 

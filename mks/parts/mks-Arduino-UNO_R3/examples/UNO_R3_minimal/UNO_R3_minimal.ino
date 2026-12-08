@@ -1,5 +1,5 @@
-// *Hallo Welt* in Hardware.
-// Lasse die eingebaute LED Blinken.
+// *Hallo Welt* in Hardware: lasse die eingebaute LED blinken.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int led_pin = LED_BUILTIN;
 

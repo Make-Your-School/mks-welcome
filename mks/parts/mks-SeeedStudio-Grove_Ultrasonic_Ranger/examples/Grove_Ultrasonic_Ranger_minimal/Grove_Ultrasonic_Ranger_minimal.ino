@@ -1,10 +1,12 @@
+// minimal Beispiel für den Ultraschall Entfernungsmesser.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include "Ultrasonic.h"
 
 Ultrasonic ultrasonic(7);
 void setup()
 {
- Serial.begin(9600);
+ Serial.begin(115200);
 }
 void loop()
 {
@@ -13,12 +15,15 @@ void loop()
 
  Serial.println("The distance to obstacles in front is: ");
  RangeInInches = ultrasonic.MeasureInInches();
- Serial.print(RangeInInches);//0~157 inches
+ //0~157 inches
+ Serial.print(RangeInInches);
  Serial.println(" inch");
  delay(250);
 
- RangeInCentimeters = ultrasonic.MeasureInCentimeters(); // two measurements should keep an interval
- Serial.print(RangeInCentimeters);//0~400cm
+ // two measurements should keep an interval
+ RangeInCentimeters = ultrasonic.MeasureInCentimeters();
+ //0~400cm
+ Serial.print(RangeInCentimeters);
  Serial.println(" cm");
  delay(250);
 }

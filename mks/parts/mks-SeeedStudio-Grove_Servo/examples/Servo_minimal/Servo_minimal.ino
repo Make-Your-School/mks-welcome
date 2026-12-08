@@ -1,8 +1,5 @@
-// schließe einen Servo an Pin D5 des Arduino / Grove Shield an
-// lade den code auf den Arduino
-// der Servo wird verschiedene Positionen anfahren.
-// Danach passiert nichts mehr bis du den Arduino neustartest.
-// dies geht z.B. mit der Reset-Taste.
+// minimal Beispiel um einen Servo an verschiedene Positionen zu fahren.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <Servo.h>
 

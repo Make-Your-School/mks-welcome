@@ -1,59 +1,65 @@
-/*
-Dieser Sketch Sendet jeden Tastendruck per Bluetooth an ein anderes Bluetooth
-Gerät. passt zu dem Sketch GroveSerialBluetoothV3.0_client_LED
-den Taster an PIN A0 anschließen.
-*/
+// Beispiel um den Zustand eines Tasters per Bluetooth zu senden.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
-// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
-#define RxD 6
-// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
-#define TxD 7
 
-#define TASTER_PIN A0
+// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
+const int rxPin = 6;
+// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
+const int txPin = 7;
+// Pin, an dem der Taster angeschlossen ist
+const int tasterPin = A0;
 
-// Bluetoothmodul an D6 auf dem Grove Shield anschließen
-SoftwareSerial Bluetooth(RxD, TxD);
+SoftwareSerial bluetooth(rxPin, txPin);
 
-char command = '0';
+// hier merken wir uns den letzten Zustand des Tasters
+int tasterZustandAlt = LOW;
 
 void setup() {
-    pinMode(TASTER_PIN, INPUT);
-    pinMode(LED_Pin, OUTPUT);
-
-    Serial.begin(115200);
-
-    Bluetooth.begin(9600);
-
     delay(500);
-    Serial.println("GroveSerialBluetoothV3.0_main_Taster.ino");
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Serial_Bluetooth_v3.0_main_Taster.ino");
 
-    // Konfiguriere das Bluetooth Modul as main
-    Bluetooth.print("AT+DEFAULT");
+    pinMode(tasterPin, INPUT);
+    pinMode(rxPin, INPUT);
+    pinMode(txPin, OUTPUT);
+
+    // die Geschwindigkeit des Bluetooth-Moduls
+    bluetooth.begin(9600);
+    delay(500);
+
+    // konfiguriere das Bluetooth-Modul als *main*
+    bluetooth.print("AT+DEFAULT");
     delay(100);
-    Bluetooth.print("AT+ROLEM");
+    bluetooth.print("AT+ROLEM");
     delay(100);
 }
 
 void loop() {
-    // wenn neue Daten angekommen sind...
-    if (Bluetooth.available()) {
-        // Daten lesen und in "command" abspeichern
-        command = Bluetooth.read();
-        Serial.print("command: '");
-        Serial.print(command);
-        Serial.println("'");
+    // Antworten des Bluetooth-Moduls im Seriellen Monitor anzeigen
+    if (bluetooth.available()) {
+        Serial.write(bluetooth.read());
+    }
 
-        if (command == '1') {
-            // wenn eine "1" empfangen wurde: LED anschalten
-            digitalWrite(LED_Pin, HIGH);
-            Serial.println("led an.");
-        } else if (command == '\n' || command == '\r') {
-            // zeilen ende empfangen - dieses ignorieren wir einfach..
+    int tasterZustand = digitalRead(tasterPin);
+    // nur senden wenn sich der Zustand verändert hat
+    if (tasterZustand != tasterZustandAlt) {
+        tasterZustandAlt = tasterZustand;
+        if (tasterZustand == HIGH) {
+            bluetooth.print('1');
+            Serial.println("Taster gedrückt → sende 1");
         } else {
-            // bei jedem anderen empfangenen Zeichen: LED ausschalten
-            digitalWrite(LED_Pin, LOW);
-            Serial.println("led aus.");
+            bluetooth.print('0');
+            Serial.println("Taster losgelassen → sende 0");
         }
+        // kurz warten um den Taster zu *entprellen*
+        delay(30);
     }
 }

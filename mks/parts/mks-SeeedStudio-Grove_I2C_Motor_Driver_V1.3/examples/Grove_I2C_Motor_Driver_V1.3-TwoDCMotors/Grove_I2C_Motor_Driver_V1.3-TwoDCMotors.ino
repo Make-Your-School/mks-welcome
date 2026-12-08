@@ -1,21 +1,14 @@
-// Verbinde zwei Motortreiber mit je einem I2C Steckplatz auf dem Grove shield.
-// Schließe an jeden Motortreiber je einen DC-Motor an die beiden Ausgänge an.
-//
-// I2C-Adressen einstellen:
-//   Motortreiber 1: Jumper auf Adresse 0x0f (Standard, alle Jumper offen)
-//   Motortreiber 2: Jumper auf Adresse 0x0e (A0 gebrückt)
-// Die Adresse wird über die vier Lötjumper auf der Rückseite des Boards eingestellt.
-//
-// Installiere die Grove_I2C_Motor_Driver library mithilfe des Library-Managers.
-// Lade den Sketch auf den Arduino.
-// Drücke den Reset-Knopf auf beiden Motortreibern und dem Arduino.
+// Beispiel um vier DC-Motoren mit zwei Motortreibern zu steuern.
+// für eine Anleitung schaue in die readme.md Datei.
 
 // einbinden der Motortreiber-Bibliothek
 #include "Grove_I2C_Motor_Driver.h"
 
 // I2C-Adressen der beiden Motortreiber
-#define I2C_ADDRESS_1 0x0f  // Standard-Adresse (alle Jumper offen)
-#define I2C_ADDRESS_2 0x0e  // zweite Adresse (A0 gebrückt)
+// Standard-Adresse (alle Jumper offen)
+#define I2C_ADDRESS_1 0x0f
+// zweite Adresse (A0 gebrückt)
+#define I2C_ADDRESS_2 0x0e
 
 // Die Bibliothek stellt eine globale Instanz "Motor" bereit.
 // Für den zweiten Motortreiber legen wir eine eigene Instanz an.

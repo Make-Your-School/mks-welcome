@@ -1,3 +1,6 @@
+// Beispiel für den Stepper-Motor 28BYJ-48.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Die Bibliothek, die wir brauchen, damit es funktioniert
 #include <Stepper.h>
 

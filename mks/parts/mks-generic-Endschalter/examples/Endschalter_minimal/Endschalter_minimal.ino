@@ -1,6 +1,5 @@
-// ein einfaches Beispiel für einen Endschalter
-// verbinde den Anschluss `C` des Schalters mit dem GND Anschluss des Arduino
-// verbinde den Anschluss `NO` des Schalters mit dem PIN 2 des Arduino
+// ein einfaches Beispiel für einen Endschalter.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int endschalterPin = 2;
 bool endschalterStatus = HIGH;

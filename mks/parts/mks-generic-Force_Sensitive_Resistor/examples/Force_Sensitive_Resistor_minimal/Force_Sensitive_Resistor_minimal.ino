@@ -1,3 +1,5 @@
+// minimal Beispiel für den Druck Sensor (FSR).
+// für eine Anleitung schaue in die readme.md Datei.
 
 /* FSR testing sketch. 
  
@@ -7,13 +9,17 @@ Connect LED from pin 11 through a resistor to ground
  
 For more information see www.ladyada.net/learn/sensors/fsr.html */
  
-int fsrAnalogPin = 0; // FSR is connected to analog 0
-int LEDpin = 11;      // connect Red LED to pin 11 (PWM pin)
-int fsrReading;      // the analog reading from the FSR resistor divider
+// FSR is connected to analog 0
+int fsrAnalogPin = 0;
+// connect Red LED to pin 11 (PWM pin)
+int LEDpin = 11;
+// the analog reading from the FSR resistor divider
+int fsrReading;
 int LEDbrightness;
  
 void setup(void) {
-  Serial.begin(9600);   // We'll send debugging information via the Serial monitor
+  // We'll send debugging information via the Serial monitor
+  Serial.begin(115200);
   pinMode(LEDpin, OUTPUT);
 }
  

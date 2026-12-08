@@ -1,7 +1,5 @@
-
-/*
-  Turns on an Electromagnet on for one second, then off for one second, repeatedly.
-*/
+// minimal Beispiel um einen Elektromagneten zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int Electromagnet = 2;
 int LED = 13;
@@ -15,10 +13,16 @@ void setup() {
 
 // the loop routine runs over and over again forever:
 void loop() {
-    digitalWrite(Electromagnet, HIGH);  // turn the Electromagnet on (HIGH is the voltage level)
-    digitalWrite(LED, HIGH);            // turn the LED on (HIGH is the voltage level)
-    delay(1000);                        // wait for a second
-    digitalWrite(Electromagnet, LOW);   // turn the Electromagnet off by making the voltage LOW
-    digitalWrite(LED, LOW);             // turn the LED off by making the voltage LOW
-    delay(1000);                        // wait for a second
+    // turn the Electromagnet on (HIGH is the voltage level)
+    digitalWrite(Electromagnet, HIGH);
+    // turn the LED on (HIGH is the voltage level)
+    digitalWrite(LED, HIGH);
+    // wait for a second
+    delay(1000);
+    // turn the Electromagnet off by making the voltage LOW
+    digitalWrite(Electromagnet, LOW);
+    // turn the LED off by making the voltage LOW
+    digitalWrite(LED, LOW);
+    // wait for a second
+    delay(1000);
 }

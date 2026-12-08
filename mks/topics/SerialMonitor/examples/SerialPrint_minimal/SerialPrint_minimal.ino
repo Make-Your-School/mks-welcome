@@ -1,5 +1,5 @@
-// *Hallo Welt* in Hardware.
-// Lasse die eingebaute LED Blinken und zeige einen Text im Seriellen Monitor.
+// *Hallo Welt* in Hardware: LED blinken und Text im Seriellen Monitor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 const int led_pin = LED_BUILTIN;
 

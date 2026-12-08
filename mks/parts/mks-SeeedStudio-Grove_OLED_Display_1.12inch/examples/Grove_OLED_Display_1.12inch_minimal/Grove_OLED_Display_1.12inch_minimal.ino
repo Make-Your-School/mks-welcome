@@ -1,3 +1,5 @@
+// minimal Beispiel für das OLED Display.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <Arduino.h>
 #include <U8g2lib.h>

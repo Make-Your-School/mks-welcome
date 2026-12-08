@@ -1,9 +1,5 @@
-// verbinde den Motortreiber mit einem der I2C Steckplätze auf dem Grove shield.
-// schließe je einen DC-Motor an die beiden Ausgänge an.
-// installiere die Grove_I2C_Motor_Driver library mithilfe des Library-Managers.
-// lade den Sketch auf den Arduino
-// drücke den Reset Knopf auf dem Motortreiber und dem Arduino
-// nun sollten sich beide Motoren wie unten beschrieben Drehen
+// Beispiel um zwei DC-Motoren mit dem Motortreiber zu steuern.
+// für eine Anleitung schaue in die readme.md Datei.
 
 // einbinden der Motortreiber-Bibliothek
 #include "Grove_I2C_Motor_Driver.h"

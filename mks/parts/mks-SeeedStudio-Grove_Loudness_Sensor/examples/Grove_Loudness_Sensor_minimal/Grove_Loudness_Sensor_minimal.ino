@@ -1,9 +1,11 @@
+// minimal Beispiel für den Lautstärke Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int loudness;
 
 void setup()
 {
-    Serial.begin(9600);
+    Serial.begin(115200);
 }
 
 void loop()

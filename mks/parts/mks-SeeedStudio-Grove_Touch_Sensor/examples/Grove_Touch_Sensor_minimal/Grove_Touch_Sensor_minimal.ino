@@ -1,3 +1,6 @@
+// minimal Beispiel für den Touch Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Pinnummer wo der Touchsensor angeschlossen wird
 const int TouchPin = 2;
 // Pinnummer, wo die LED angeschlossen wird

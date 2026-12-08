@@ -1,3 +1,5 @@
+// minimal Beispiel um einen Maus Encoder auszulesen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /* Read Quadrature Encoder
 * Connect Encoder to Pins encoder0PinA, encoder0PinB, and +5V.

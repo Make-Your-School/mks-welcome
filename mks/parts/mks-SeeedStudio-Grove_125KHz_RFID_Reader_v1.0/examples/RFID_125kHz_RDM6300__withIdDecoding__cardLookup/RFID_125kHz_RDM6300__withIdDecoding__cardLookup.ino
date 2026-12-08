@@ -1,3 +1,6 @@
+// Beispiel um RFID Karten Personen zuzuordnen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 /*
   RDM6300-125KHz-RFID
 
@@ -20,9 +23,11 @@ struct person_t {
 };
 
 const person_t person_list[] = {
-    {230583729, // tag
+    // tag
+    {230583729,
      "Bob", 17},
-    {272930485, // tag
+    // tag
+    {272930485,
      "Orange", 35},
 };
 

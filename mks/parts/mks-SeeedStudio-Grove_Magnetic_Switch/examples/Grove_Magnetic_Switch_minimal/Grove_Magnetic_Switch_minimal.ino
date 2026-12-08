@@ -1,9 +1,12 @@
+// minimal Beispiel für den Magnet Schalter.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /*******************************************************************************/
 
 /*macro definitions of magnetic pin and LED pin*/
 #define MAGNECTIC_SWITCH 2
-#define LED 13//the on board LED of the Arduino or Seeeduino
+//the on board LED of the Arduino or Seeeduino
+#define LED 13
 
 void setup()
 {
@@ -12,7 +15,8 @@ void setup()
 
 void loop() 
 {
-    if(isNearMagnet())//if the magnetic switch is near the magnet?
+    //if the magnetic switch is near the magnet?
+    if(isNearMagnet())
     {
         turnOnLED();
     }
@@ -32,13 +36,16 @@ void pinsInit()
 boolean isNearMagnet()
 {
     int sensorValue = digitalRead(MAGNECTIC_SWITCH);
-    if(sensorValue == HIGH)//if the sensor value is HIGH?
+    //if the sensor value is HIGH?
+    if(sensorValue == HIGH)
     {
-        return true;//yes,return ture
+        //yes,return ture
+        return true;
     }
     else
     {
-        return false;//no,return false
+        //no,return false
+        return false;
     }
 }
 void turnOnLED()

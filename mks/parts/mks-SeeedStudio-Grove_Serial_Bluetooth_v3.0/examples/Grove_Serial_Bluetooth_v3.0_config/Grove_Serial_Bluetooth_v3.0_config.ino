@@ -1,4 +1,5 @@
-// Einfacher Test: Sende Daten des Seriellen-Ports an das Bluetooth module
+// Beispiel um das Bluetooth Modul zu konfigurieren.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
 
@@ -13,7 +14,7 @@ SoftwareSerial Bluetooth(RxD, TxD);
 char command = '0';
 
 void setup() {
-    Serial.begin(9600);
+    Serial.begin(115200);
 
     pinMode(RxD, INPUT);
     pinMode(TxD, OUTPUT);

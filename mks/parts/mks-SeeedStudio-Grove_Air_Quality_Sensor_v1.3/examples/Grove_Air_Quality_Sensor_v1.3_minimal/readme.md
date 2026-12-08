@@ -1,0 +1,14 @@
+# Luftqualität
+
+Der Sensor bewertet die Luftqualität in Stufen.
+
+- schließe den Luftqualitäts-Sensor an Pin A0 auf dem Grove Shield an
+- installiere die Library `Grove - Air quality sensor` mit dem Library-Manager
+- lade den Beispiel-Code auf den Arduino
+- warte 20s, bis der Sensor bereit ist
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheinen der Messwert und die Bewertung, z.B. `frische Luft` oder `starke Verschmutzung`

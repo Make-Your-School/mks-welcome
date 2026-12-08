@@ -1,32 +1,44 @@
+// minimal Beispiel um mit dem Drehwinkelsensor die Helligkeit einer LED einzustellen.
+// für eine Anleitung schaue in die readme.md Datei.
 
-// In diesem Beispielcode verstellt der Grove Drehwinkelsensor je nach Drehwinkel die Helligkeit der Grove LED
-/*macro definitions of Rotary angle sensor and LED pin*/
+// Analog Pin, an dem der Drehwinkelsensor angeschlossen ist
+const int sensorPin = A0;
+// PWM Pin, an dem die LED angeschlossen ist
+const int ledPin = 3;
+// der Sensor lässt sich von 0 bis 300 Grad drehen
+const int winkelMaximal = 300;
 
-#define ROTARY_ANGLE_SENSOR A0
-#define LED 3  //the Grove - LED is connected to PWM pin D3 of Arduino
-#define ADC_REF 5 //reference voltage of ADC is 5v.If the Vcc switch on the seeeduino
-                    //board switches to 3V3, the ADC_REF should be 3.3
-#define GROVE_VCC 5 //VCC of the grove interface is normally 5v
-#define FULL_ANGLE 300 //full value of the rotary angle is 300 degrees
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Rotary_Angle_Sensor_minimal.ino");
 
-void setup()
-{
-    Serial.begin(9600);
-    pinMode(ROTARY_ANGLE_SENSOR, INPUT);
-    pinMode(LED,OUTPUT);   
+    pinMode(sensorPin, INPUT);
+    pinMode(ledPin, OUTPUT);
 }
 
-void loop()
-{   
-    float voltage;
-    int sensor_value = analogRead(ROTARY_ANGLE_SENSOR);
-    voltage = (float)sensor_value*ADC_REF/1023;
-    float degrees = (voltage*FULL_ANGLE)/GROVE_VCC;
-    Serial.println("The angle between the mark and the starting position:");
-    Serial.println(degrees);
+void loop() {
+    // lese den Sensor aus (Wert zwischen 0 und 1023)
+    int valRoh = analogRead(sensorPin);
+    // rechne den Wert in den Drehwinkel um
+    int winkel = map(valRoh, 0, 1023, 0, winkelMaximal);
+    // rechne den Wert in die Helligkeit der LED um (0 bis 255)
+    int helligkeit = map(valRoh, 0, 1023, 0, 255);
 
-    int brightness;
-    brightness = map(degrees, 0, FULL_ANGLE, 0, 255);
-    analogWrite(LED,brightness);
-    delay(500);
+    analogWrite(ledPin, helligkeit);
+
+    // gib die Werte im Seriellen Monitor aus
+    Serial.print("Winkel: ");
+    Serial.print(winkel);
+    Serial.print("° → Helligkeit: ");
+    Serial.println(helligkeit);
+
+    delay(100);
 }

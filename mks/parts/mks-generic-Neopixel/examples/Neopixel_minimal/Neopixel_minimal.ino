@@ -1,3 +1,6 @@
+// minimal Beispiel für einen Neopixel LED Streifen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 #include <Adafruit_NeoPixel.h>
 
 // An welchem digitalem Pin der LED Streifen angeschlossen ist

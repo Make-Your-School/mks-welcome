@@ -1,33 +1,46 @@
-// Beispiel sketch für den Grove Temperature Sensor V1.1/1.2
+// minimal Beispiel um mit dem Grove Temperatur Sensor V1.1/1.2 zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <math.h>
 
-const int tempSensor_PIN = A0;
+// Analog Pin, an dem der Temperatur Sensor angeschlossen ist
+const int sensorPin = A0;
+
+// Werte des Temperatur-Widerstands (Thermistor) aus dem Datenblatt
+const float bWert = 4275.0;
+// Widerstand bei 25°C: 100kΩ
+const float r0 = 100000.0;
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
-    Serial.println("Grove Temperature Sensor Beispiel");
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Temperature_Sensor_V1.2_minimal.ino");
+
+    pinMode(sensorPin, INPUT);
 }
 
 void loop() {
-    float temperature = readTemperature(tempSensor_PIN);
-    Serial.print("temperature = ");
-    Serial.println(temperature);
+    float temperatur = leseTemperatur();
 
-    delay(100);
+    Serial.print("Temperatur: ");
+    Serial.print(temperatur);
+    Serial.println(" °C");
+
+    delay(500);
 }
 
-
-float readTemperature(byte sensorPIN) {
-    // B value of the thermistor
-    const int B = 4275;
-    // R0 = 100k
-    const int R0 = 100000;
-    
-    int rawValue = analogRead(sensorPIN);
-    float R = 1023.0 / a - 1.0;
-    R = R0 * R;
-    // convert to temperature via datasheet
-    float temperature = 1.0 / (log(R / R0) / B + 1 / 298.15) - 273.15;
-    return temperature;
+float leseTemperatur() {
+    // lese den Sensor aus (Wert zwischen 0 und 1023)
+    int valRoh = analogRead(sensorPin);
+    // berechne den Widerstand des Thermistors
+    float widerstand = r0 * (1023.0 / valRoh - 1.0);
+    // rechne den Widerstand in eine Temperatur um (Formel aus dem Datenblatt)
+    return 1.0 / (log(widerstand / r0) / bWert + 1.0 / 298.15) - 273.15;
 }

@@ -1,0 +1,10 @@
+# Grove LCD - minimal
+
+Das Display zeigt einen Text und zählt die Sekunden.
+
+- schließe das Grove LCD an einen der I2C Steckplätze auf dem Grove Shield an
+- installiere die Library `Grove_LCD_RGB_Backlight`
+- lade den Beispiel-Code auf den Arduino
+- in der ersten Zeile steht `Hallo, Welt!`, in der zweiten die Sekunden seit dem Start
+
+Die Hintergrundfarbe kannst du im Sketch mit `farbeRot`, `farbeGruen` und `farbeBlau` (0 bis 255) mischen.

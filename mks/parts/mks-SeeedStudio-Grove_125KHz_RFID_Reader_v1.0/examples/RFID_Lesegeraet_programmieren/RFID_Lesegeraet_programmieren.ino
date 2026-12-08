@@ -1,3 +1,6 @@
+// Beispiel für eine Zugangskontrolle mit RFID Karten.
+// für eine Anleitung schaue in die readme.md Datei.
+
 /*
   RFID_Lesegeraet_programmieren
 
@@ -24,7 +27,7 @@ char Zugangskarte[12] = "020077115F3B";
 void setup()
 {
   SoftSerial.begin(9600);
-  Serial.begin(9600);
+  Serial.begin(115200);
 }
 
 void loop()

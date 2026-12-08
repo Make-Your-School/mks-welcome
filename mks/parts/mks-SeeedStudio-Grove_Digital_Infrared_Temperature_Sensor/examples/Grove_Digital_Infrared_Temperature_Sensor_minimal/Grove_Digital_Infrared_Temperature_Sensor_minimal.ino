@@ -1,48 +1,36 @@
+// minimal Beispiel um Temperaturen berührungslos zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
+
+#include <I2cMaster.h>
 
 #include "MLX90615.h"
 
-#define MLX MLX90615_DefaultAddr
-
-/*
-    Uncomment the following line to use included I2C library
-
-    Avoid (keep commented) if your I2C bus is being shared with
-    other devices: they may be using Wire as its basis,
-    incompatible with the included I2C library
-*/
-// #define INCLUDED_I2C
-
-#ifdef INCLUDED_I2C
-    #define SDA_PIN 3   //define the SDA pin
-    #define SCL_PIN 2   //define the SCL pin
-    SoftI2cMaster i2c(SDA_PIN, SCL_PIN);
-    MLX90615 mlx90615(MLX, &i2c);
-#else // Using Wire
-    MLX90615 mlx90615(MLX, &Wire);
-#endif // INCLUDED_I2C not defined
+// die I2C Schnittstelle des Arduino (mit eingeschalteten PullUp Widerständen)
+TwiMaster i2c(true);
+MLX90615 sensor(DEVICE_ADDR, &i2c);
 
 void setup() {
-    Serial.begin(9600);
-    while (!Serial); // Only for native USB serial
-    delay(2000); // Additional delay to allow open the terminal to see setup() messages
-    Serial.println("Setup...");
-
-    #ifndef INCLUDED_I2C // If using Wire:
-    Wire.begin();
-    #endif // INCLUDED_I2C not defined
-
-    // // write data into EEPROM when you need to adjust emissivity.
-    // Serial.println(mlx90615.writeReg(MLX90615_EEPROM_EMISSIVITY,0x0000)); // Erase! (and see result)
-    // delay(10); // EEPROM Write/Erase time
-    // Serial.println(mlx90615.writeReg(MLX90615_EEPROM_EMISSIVITY,Default_Emissivity)); // Desired
-    // delay(10); // EEPROM Write/Erase time
-    // mlx90615.readEEPROM(); //read EEPROM data to check whether it's a default one.
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Digital_Infrared_Temperature_Sensor_minimal.ino");
 }
 
 void loop() {
-    Serial.print("Object temperature: ");
-    Serial.println(mlx90615.getTemperature(MLX90615_OBJECT_TEMPERATURE));
-    Serial.print("Ambient temperature: ");
-    Serial.println(mlx90615.getTemperature(MLX90615_AMBIENT_TEMPERATURE));
+    float objekt = sensor.getTemperature(MLX90615_OBJECT_TEMPERATURE);
+    float umgebung = sensor.getTemperature(MLX90615_AMBIENT_TEMPERATURE);
+
+    Serial.print("Objekt: ");
+    Serial.print(objekt);
+    Serial.print(" °C → Umgebung: ");
+    Serial.print(umgebung);
+    Serial.println(" °C");
+
     delay(1000);
 }

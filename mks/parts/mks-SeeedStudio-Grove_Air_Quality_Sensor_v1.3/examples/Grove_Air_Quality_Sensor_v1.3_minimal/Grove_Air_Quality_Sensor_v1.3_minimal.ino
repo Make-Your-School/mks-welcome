@@ -1,40 +1,52 @@
+// minimal Beispiel um die Luftqualität zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
-#include"AirQuality.h"
-#include"Arduino.h"
-AirQuality airqualitysensor;
-int current_quality =-1;
-void setup()
-{
-    Serial.begin(9600);
-    airqualitysensor.init(A0);
-}
-void loop()
-{
-    current_quality=airqualitysensor.slope();
-    if (current_quality >= 0)// if a valid data returned.
-    {
-        if (current_quality==0)
-            Serial.println("High pollution! Force signal active");
-        else if (current_quality==1)
-            Serial.println("High pollution!");
-        else if (current_quality==2)
-            Serial.println("Low pollution!");
-        else if (current_quality ==3)
-            Serial.println("Fresh air");
+#include "Air_Quality_Sensor.h"
+
+// Analog Pin, an dem der Luftqualitäts Sensor angeschlossen ist
+const int sensorPin = A0;
+
+AirQualitySensor sensor(sensorPin);
+
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Air_Quality_Sensor_v1.3_minimal.ino");
+
+    // der Sensor muss erst warm werden
+    Serial.println("warte 20s auf den Sensor..");
+    delay(20000);
+
+    if (sensor.init()) {
+        Serial.println("Sensor bereit.");
+    } else {
+        Serial.println("Sensor Fehler!");
     }
 }
-ISR(TIMER2_OVF_vect)
-{
-    if(airqualitysensor.counter==122)//set 2 seconds as a detected duty
-    {
-        airqualitysensor.last_vol=airqualitysensor.first_vol;
-        airqualitysensor.first_vol=analogRead(A0);
-        airqualitysensor.counter=0;
-        airqualitysensor.timer_index=1;
-        PORTB=PORTB^0x20;
+
+void loop() {
+    int qualitaet = sensor.slope();
+
+    Serial.print("Sensor: ");
+    Serial.print(sensor.getValue());
+    Serial.print(" → ");
+
+    if (qualitaet == AirQualitySensor::FORCE_SIGNAL) {
+        Serial.println("sehr starke Verschmutzung!");
+    } else if (qualitaet == AirQualitySensor::HIGH_POLLUTION) {
+        Serial.println("starke Verschmutzung");
+    } else if (qualitaet == AirQualitySensor::LOW_POLLUTION) {
+        Serial.println("leichte Verschmutzung");
+    } else {
+        Serial.println("frische Luft");
     }
-    else
-    {
-        airqualitysensor.counter++;
-    }
+
+    delay(1000);
 }

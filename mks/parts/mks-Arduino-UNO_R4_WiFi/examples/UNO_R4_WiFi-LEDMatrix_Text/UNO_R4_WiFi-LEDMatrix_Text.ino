@@ -16,7 +16,7 @@ void setup() {
     matrix.stroke(0xFFFFFFFF);
     const char text[] = "MYS";
     matrix.textFont(Font_4x6);
-    matrix.beginText(0, 1, 0xFFFFFF);h
+    matrix.beginText(0, 1, 0xFFFFFF);
     matrix.println(text);
     matrix.endText();
     matrix.endDraw();

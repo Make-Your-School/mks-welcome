@@ -1,3 +1,6 @@
+// Beispiel um mit dem Summer eine Melodie zu spielen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 /*
  Buzzer
  Das ist ein Beispiel damit der Summer Melodien spielen kann.
@@ -20,7 +23,8 @@
 /* Macro Define */
 #define BUZZER_PIN 6 
 
-int length = 15;         /* the number of notes */
+/* the number of notes */
+int length = 15;
 char notes[] = "ccggaagffeeddc ";
 int beats[] = { 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 4 };
 int tempo = 300;
@@ -39,7 +43,8 @@ void loop()
         } else {
             playNote(notes[i], beats[i] * tempo);
         }
-        delay(tempo / 2);    /* delay between notes */
+        /* delay between notes */
+        delay(tempo / 2);
     }
 
 }

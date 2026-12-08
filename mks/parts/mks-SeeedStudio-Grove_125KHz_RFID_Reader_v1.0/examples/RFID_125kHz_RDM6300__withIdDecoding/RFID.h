@@ -93,7 +93,8 @@ uint32_t RFID_update(bool detailed_output = false) {
     if (swSerialRFID.available() > 0) {
         bool call_extract_tag = false;
 
-        int ssvalue = swSerialRFID.read(); // read
+        // read
+        int ssvalue = swSerialRFID.read();
         // Serial.print("ssvalue : ");
         // Serial.print(ssvalue, DEC);
         // Serial.print(" - 0x");
@@ -150,7 +151,8 @@ uint32_t extract_tag(bool detailed_output = false) {
         char byteStr[3];
         byteStr[0] = buffer.data.raw[i];
         byteStr[1] = buffer.data.raw[i + 1];
-        byteStr[2] = '\0'; // null-terminate the string
+        // null-terminate the string
+        byteStr[2] = '\0';
         uint8_t byteValue = (uint8_t)strtol(byteStr, NULL, 16);
 
         // Serial.print("  ");
