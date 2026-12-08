@@ -76,6 +76,12 @@ All paths are below `public/mks/parts/`.
 `yarn check:examples` lists the examples marked as untested. Below are the notes
 on what to look for.
 
+### LCD with the UNO R4
+
+- [ ] `mks-SeeedStudio-Grove_LCD_RGB_Backlight`: does the display work with two
+      4.7 kΩ pull-ups (see the part readme)? Which module from the material case
+      could be used instead? Do other I2C parts need pull-ups on the R4 too?
+
 ### Marked as untested in their readme
 
 - [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `Grove_GPS_v1.2_TinyGPSPlus` (new):
