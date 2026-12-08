@@ -163,7 +163,12 @@ const mks_items_sorted = (mks_parts_raw, settings = {}) => {
     // return sortedEntries
 }
 
+// soft hyphens only hint at line breaks - they must not affect the search
+const removeSoftHyphens = (text) => text?.replace(/\u00AD|&shy;/g, '')
+
 const includesText = (a, b, caseSensitive = false) => {
+    a = removeSoftHyphens(a)
+    b = removeSoftHyphens(b)
     if (caseSensitive == false) {
         a = a?.toLowerCase()
         b = b?.toLowerCase()
