@@ -110,8 +110,8 @@ on what to look for.
 - [x] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples (tested on the R4)
 - [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `config`,
       `client_LED`, `client__DroidPad`
-- [ ] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
-      `UNO_R4_WiFi-RTC_NetworkTime`
+- [x] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
+      `UNO_R4_WiFi-RTC_NetworkTime` (tested)
 
 ### Converted to the conventions (names, output and `setup()` changed)
 
