@@ -39,6 +39,7 @@ Dieser Text steht nur auf der ganzen Seite.
 
 - Der Ordnername ist immer ein Stichwort, weitere stehen in `keywords`.
 - Groß-/Kleinschreibung zählt und gebeugte Formen müssen einzeln aufgeführt werden.
+- In SVG-Bildern sind Elemente mit `class="hover-show"` nur sichtbar, wenn man mit der Maus über das Bild fährt oder darauf tippt.
 - Nicht ersetzt wird in Überschriften, Links, `Code` und auf der Seite selbst.
 - Nach dem Anlegen oder Ändern von Stichwörtern oder Tool-Tip-Text muss `yarn dev` neu gestartet werden.
 

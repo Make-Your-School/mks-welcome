@@ -234,4 +234,18 @@ img {
     svg:not([width]) {
         width: min(100%, 30rem);
     }
+
+    // parts of a svg with `class="hover-show"` are only visible on hover / tap
+    &:has(.hover-show) {
+        cursor: pointer;
+    }
+
+    .hover-show {
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    &:hover .hover-show {
+        opacity: 1;
+    }
 }
