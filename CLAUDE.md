@@ -24,3 +24,8 @@
   no background.
 - Read `docu/schaltplaene.md` before creating or changing one.
 - This also applies to SVGs in the submodules under `public/mks/parts/`.
+
+## Examples (sketches and their readme)
+
+- Read `docu/beispiele.md` before creating or changing an example, also in the
+  submodules under `public/mks/parts/`.

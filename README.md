@@ -73,6 +73,10 @@ Mehr infos zu diesem Prozess findest du in [docu/contributions.md](./docu/contri
 
 [docu/neues_thema_hinzufuegen.md](./docu/neues_thema_hinzufuegen.md)
 
+### Beispiele schreiben
+
+[docu/beispiele.md](./docu/beispiele.md)
+
 ### Schaltpläne zeichnen
 
 [docu/schaltplaene.md](./docu/schaltplaene.md)

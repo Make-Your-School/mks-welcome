@@ -1,0 +1,97 @@
+# Konventionen für Beispiele
+
+Gilt für die Beispiele der Bauteile und Themen.
+
+Vorlagen:
+
+- [`mks-generic-Taster/examples/Taster_minimal`](../public/mks/parts/mks-generic-Taster/examples/Taster_minimal)
+- [`mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal`](../public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal)
+
+## Ordner
+
+```text
+examples/
+    Name_minimal/
+        Name_minimal.ino
+        readme.md
+```
+
+Jedes Beispiel hat einen eigenen Ordner mit gleichnamigem Sketch und einer
+`readme.md`. Ordner mit `dev` oder `old` im Namen werden nicht angezeigt.
+
+## Sketch
+
+### Kopf
+
+Zwei Zeilen: was macht das Beispiel, und der Verweis auf die Anleitung.
+
+```cpp
+// minimal Beispiel um einen Taster abzufragen.
+// für eine Anleitung schaue in die readme.md Datei.
+```
+
+Keine Anleitung im Sketch - die steht in der `readme.md`.
+Lizenz-, Autor\*innen- und Quellen-Angaben bleiben im Sketch (unter dem Kopf).
+
+### Stil
+
+- Namen und Kommentare auf Deutsch.
+- Einrückung mit 4 Leerzeichen, `{` am Ende der Zeile.
+- Pins als Konstanten mit sprechendem Namen in `camelCase`:
+  `const int sensorPin = A0;`
+- Werte, die man anpassen soll, ebenfalls als Konstanten oben im Sketch.
+- Kurze Kommentare, die erklären was passiert.
+- Berechnete Werte auf den erlaubten Bereich begrenzen (`constrain`),
+  `map` alleine tut das nicht.
+
+### Serieller Monitor
+
+- Immer `115200`. Ausnahme: die Verbindung zu einem Modul (z.B. GPS, RFID,
+  Bluetooth) nutzt die Geschwindigkeit des Moduls.
+- `setup()` beginnt so (mit dem Namen des Sketches):
+
+```cpp
+void setup() {
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Name_minimal.ino");
+}
+```
+
+- Ausgaben beschriften, z.B. `Sensor: 712 → Helligkeit: 15`.
+
+## readme.md des Beispiels
+
+```markdown
+# Titel
+
+Ein Satz: was passiert.
+
+- schließe ... an Pin D2 auf dem Grove Shield an
+- lade den Beispiel-Code auf den Arduino
+- ...
+
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint ...
+```
+
+- Mit `du` anreden.
+- Den Abschnitt *Serieller Monitor* weglassen, wenn nichts ausgegeben wird.
+- Libraries nennen, die installiert werden müssen. Von der aktuellen Version
+  ausgehen - keine Hinweise zu alten Versionen.
+
+## Anschließen
+
+Ist eine Schaltung nötig, um das Bauteil überhaupt benutzen zu können, gehört
+sie in die `readme.md` des Bauteils (Abschnitt `## Anschließen`), mit
+[Schaltplan](./schaltplaene.md). Das Beispiel verweist nur darauf.
