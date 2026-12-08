@@ -170,7 +170,7 @@ on what to look for.
 - [x] `mks-SeeedStudio-Grove_LCD_RGB_Backlight` - `minimal` (tested on the R4)
 - [x] `mks-SeeedStudio-Grove_LCD_RGB_Backlight` - `vielText` (tested on the R4)
 - [ ] `mks-SeeedStudio-Grove_OLED_Display_1.12inch` - `minimal`
-- [ ] `mks-SeeedStudio-Grove_Ultrasonic_Ranger` - `minimal` (only cm now)
+- [x] `mks-SeeedStudio-Grove_Ultrasonic_Ranger` - `minimal` (tested on the R4)
 - [ ] `mks-SeeedStudio-Grove_Mouse_Encoder` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_IR_Distance_Interrupter_v1.2` - `minimal`
 - (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
