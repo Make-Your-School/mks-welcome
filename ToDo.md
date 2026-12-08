@@ -126,9 +126,9 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Infrared_Receiver` - `minimal` (ported to `IRremote`):
       protocol, address and command of a remote control. Can the emitter repeat
       them?
-- [ ] `mks-SeeedStudio-Grove_Infrared_Receiver` - `Lichtschranke` (new): emitter
-      on D9, receiver on D2. Is every interruption reported, not only the first?
-      No false alarms with a free beam? Range?
+- [ ] `mks-SeeedStudio-Grove_Infrared_Receiver` - `Lichtschranke` (new, sends RC5
+      codes with `IRremote`): emitter on D3, receiver on D2. Every interruption
+      reported? No false alarms with a free beam? Range?
 - [ ] `mks-SeeedStudio-Grove_Buzzer_v1.1` - all three examples: beep, volume,
       melody.
 - [ ] `mks-SeeedStudio-Grove_Electromagnet` - `minimal`
