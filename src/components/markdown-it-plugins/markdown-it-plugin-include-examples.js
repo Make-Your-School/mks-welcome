@@ -69,6 +69,8 @@ export const loadExample = (
     // const files = fs.readdirSync(examplePath, { recursive: false })
     // console.log('dir_content', dir_content)
     for (const file_dir of dir_content) {
+        // only files are shown - skip sub folders like the `build` folder of the Arduino IDE
+        if (file_dir.isDirectory()) continue
         // console.log('file_dir', file_dir)
         const file_path = path.join(file_dir.parentPath, file_dir.name)
         // console.log('file_path', file_path)
@@ -144,6 +146,8 @@ function walk_directories(path_start, examples, base_path, part_name) {
         .filter((dirent) => dirent.isDirectory())
         .filter((dirent) => !dirent.name.includes('dev'))
         .filter((dirent) => !dirent.name.includes('old'))
+        // compiled binaries
+        .filter((dirent) => dirent.name !== 'build')
 
     for (const dir of dirs_filtered) {
         const current_path = path.join(dir.parentPath, dir.name)
