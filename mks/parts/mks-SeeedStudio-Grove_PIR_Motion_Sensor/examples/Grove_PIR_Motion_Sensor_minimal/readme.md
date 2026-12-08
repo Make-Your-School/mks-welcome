@@ -1,5 +1,7 @@
 # Bewegungs Sensor (PIR)
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Bewegungsmelder getestet.
+
 Der Sensor erkennt Bewegungen von Personen.
 
 - schließe den Bewegungs Sensor an Pin D2 auf dem Grove Shield an

@@ -1,5 +1,7 @@
 # RFID Reader - minimal
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem RFID Leser getestet.
+
 Alles was der RFID Reader empfängt wird an den Computer weitergeleitet.
 
 - schließe den RFID Reader an Pin D2 auf dem Grove Shield an (nutzt D2 und D3)

@@ -1,5 +1,7 @@
 # Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit den Bluetooth Modulen getestet.
+
 DroidPad * Arduino
 
 Dieses Beispiel zeigt wie man mit der [kostenfreien OpenSource App **DroidPad**](https://github.com/UmerCodez/DroidPad/) befehle auf einem Arduino empfängt und verwertet.

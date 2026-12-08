@@ -1,5 +1,7 @@
 # RTC NTP (Network Time Protokoll)
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
+
 Dieses Beispiel ist etwas komplexer.
 Der Arduino verbindet sich mit dem in `arduino_secrets.h` definierten WLAN.
 Anschließend bezieht er über das Internet die aktuelle Uhrzeit und setzt die RTC entsprechend.

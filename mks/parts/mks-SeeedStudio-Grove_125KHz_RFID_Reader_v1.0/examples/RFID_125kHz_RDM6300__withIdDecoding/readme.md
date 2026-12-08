@@ -1,5 +1,7 @@
 # RFID - ID dekodieren
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem RFID Leser getestet.
+
 Die ID einer RFID Karte wird als Zahl angezeigt.
 
 - schließe den RFID Reader an die Pins D2 und D3 an

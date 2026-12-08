@@ -1,5 +1,7 @@
 # RFID - Karten erkennen
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem RFID Leser getestet.
+
 Bekannte RFID Karten werden einer Person zugeordnet.
 
 - schließe den RFID Reader an die Pins D2 und D3 an

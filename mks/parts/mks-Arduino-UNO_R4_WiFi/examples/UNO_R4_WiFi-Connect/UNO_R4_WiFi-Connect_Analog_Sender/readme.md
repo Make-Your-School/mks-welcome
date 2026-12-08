@@ -1,5 +1,7 @@
 # UDP Connect Analog Sender
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
+
 ![](<../UNO_R4_WiFi_Connect_Analog_Empfaenger/demo_connect_analog.avif>)
 
 Für dieses Beispiel brauchst du zwei Arduino UNO R4 WiFi.

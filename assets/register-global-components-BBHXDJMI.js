@@ -3354,19 +3354,20 @@ var _sfc_main$2 = {
 			return response.blob();
 		}
 		async function handleDownload() {
+			const name = props.example_name.split("/").pop();
 			const zip_files = [];
 			for (const [file_name, file_obj] of Object.entries(files.value)) {
 				console.log("file_name", file_name);
 				console.log("file_obj", file_obj);
 				const file = {
-					name: `${props.example_name}/${file_name}`,
+					name: `${name}/${file_name}`,
 					lastModified: /* @__PURE__ */ new Date(),
 					input: await getFileData(file_obj)
 				};
 				zip_files.push(file);
 			}
 			const blob = await A(zip_files).blob();
-			const status = exportFile(`${props.example_name}.zip`, blob);
+			const status = exportFile(`${name}.zip`, blob);
 			console.log("exportFile status:", status);
 		}
 		return (_ctx, _cache) => {

@@ -10,4 +10,6 @@ Der Sensor erkennt, ob er nass ist.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint `0` oder `1` - beobachte, wie sich der Wert bei Wasser ändert
+- dort erscheint:
+    - `1`: der Sensor ist trocken
+    - `0`: der Sensor ist nass

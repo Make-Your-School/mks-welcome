@@ -1,5 +1,7 @@
 # RFID - Zugangskontrolle
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem RFID Leser getestet.
+
 Nur deine Zugangskarte bekommt Zugang.
 
 - schließe den RFID Reader an die Pins D2 und D3 an

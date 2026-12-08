@@ -1,5 +1,7 @@
 # MP3 Modul DFR0534
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem MP3 Modul getestet.
+
 Das Modul spielt nacheinander drei Sound-Dateien ab.
 
 - verbinde die serielle Schnittstelle des Moduls mit den Pins A0 (Arduino empfängt) und A1 (Arduino sendet)

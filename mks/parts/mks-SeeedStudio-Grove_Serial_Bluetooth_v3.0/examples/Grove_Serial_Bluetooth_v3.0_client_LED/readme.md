@@ -1,5 +1,7 @@
 # Bluetooth - LED schalten
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit den Bluetooth Modulen getestet.
+
 Schalte die eingebaute LED über Bluetooth an und aus.
 
 - schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)
