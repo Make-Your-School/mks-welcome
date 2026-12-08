@@ -21,6 +21,12 @@ export const childrenCommon = [
         component: () => import('pages/MKS_Abbr.vue'),
         props: true,
     },
+    {
+        title: 'Grundlagen',
+        icon: 'school',
+        path: '/topics',
+        component: () => import('pages/MKS_Topics.vue'),
+    },
     // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     // app orga
     {
@@ -132,6 +138,11 @@ const routes = [
             {
                 path: 'part/',
                 redirect: '/',
+            },
+            {
+                path: 'topics/:topic_name',
+                component: () => import('pages/MKS_Topic_Details.vue'),
+                props: true,
             },
             {
                 path: 'tag/:tag_name?',

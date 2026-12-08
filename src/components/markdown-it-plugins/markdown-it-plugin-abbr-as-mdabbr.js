@@ -12,6 +12,31 @@ import md2html from "./markdown-rendering.js";
 // import { glob } from 'node:fs/promises'
 import fs from "node:fs";
 import path from "node:path";
+import matter from "gray-matter";
+
+// topics are short pages in `public/mks/topics/<name>/readme.md`.
+// every keyword gets a popup with the excerpt and a link to the full page.
+// keywords: the folder name and the optional frontmatter list `keywords`.
+export const mksTopicsLoadNodeJS = () => {
+    const mksTopics = {};
+    for (const filePath of fs.globSync(`public/mks/topics/*/readme.md`)) {
+        const name = path.basename(path.dirname(filePath));
+        const { data, excerpt } = matter(fs.readFileSync(filePath, "utf8"), {
+            eval: false,
+            excerpt: true,
+            excerpt_separator: "<!-- more_details -->",
+        });
+        const preview = excerpt
+            ? md2html(excerpt, `/mks/topics/${name}/readme.md`)
+            : `<p>${data.title ?? name}</p>`;
+        const description = `${preview}<p><router-link to="/topics/${encodeURIComponent(name)}">Mehr dazu &rarr;</router-link></p>`;
+        for (const keyword of [name, ...(data.keywords ?? [])]) {
+            mksTopics[keyword] = { name, description };
+        }
+    }
+    console.log("mksTopics:", Object.keys(mksTopics));
+    return mksTopics;
+};
 
 export const mksAbbrLoadNodeJS = () => {
     // console.group('mksAbbrLoadNodeJS')
@@ -92,6 +117,7 @@ export default function abbr_plugin(md, opts) {
     // console.log(`MarkdownItPluginAbbrAsMDAbbr.abbr_plugin`);
     const opts_defaults = {
         abbreviations: {},
+        topics: {},
     };
 
     opts = Object.assign({}, opts_defaults, opts);
@@ -102,6 +128,11 @@ export default function abbr_plugin(md, opts) {
         Object.entries(opts.abbreviations).map(([key, value]) => [`:${key}`, value]),
     );
     // console.log('opts.abbreviations', opts.abbreviations)
+    const topics = new Map(Object.entries(opts.topics));
+    // topics win over abbreviations with the same keyword
+    for (const [keyword, topic] of topics) {
+        opts.abbreviations[`:${keyword}`] = topic.description;
+    }
 
     const escapeRE = md.utils.escapeRE;
     const arrayReplaceAt = md.utils.arrayReplaceAt;
@@ -244,10 +275,16 @@ export default function abbr_plugin(md, opts) {
                 continue;
             }
             let tokens = blockTokens[j].children;
+            // a changed heading text would also change its anchor id
+            const inHeading = blockTokens[j - 1]?.type === "heading_open";
+            // we scan backwards, so `link_close` comes first
+            let linkDepth = 0;
 
             // We scan from the end, to keep position when new tags added.
             for (let i = tokens.length - 1; i >= 0; i--) {
                 const currentToken = tokens[i];
+                if (currentToken.type === "link_close") linkDepth++;
+                if (currentToken.type === "link_open") linkDepth--;
                 if (currentToken.type !== "text") {
                     continue;
                 }
@@ -267,6 +304,13 @@ export default function abbr_plugin(md, opts) {
 
                 while ((m = reg.exec(text))) {
                     // console.log("m", m);
+                    const topic = topics.get(m[2]);
+                    const ownPage = topic && state.env?.id?.includes(`/mks/topics/${topic.name}/`);
+                    if (topic && (inHeading || linkDepth > 0 || ownPage)) {
+                        // keep as plain text
+                        reg.lastIndex -= m[3].length;
+                        continue;
+                    }
                     if (m.index > 0 || m[1].length > 0) {
                         const token = new state.Token("text", "", 0);
                         token.content = text.slice(pos, m.index + m[1].length);

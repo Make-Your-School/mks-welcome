@@ -18,6 +18,30 @@ Im Ordner [`public/mks/abbr/`](./public/mks/abbr/) findest du die Tool-Tip-Wört
 Alle diese hier verfügbaren Abkürzungen werden automatisch auf der gerenderten Seite mit den Tool-Tips ergänzt.
 Der Inhalt der Tooltips ist dann der gerenderte Inhalt aus dem jeweils entsprechenden File.
 
+Im Ordner [`public/mks/topics/`](./public/mks/topics/) findest du kurze Erklär-Seiten zu allgemeinen Themen (Breadboard, serieller Monitor, ...).
+Jede Seite hat einen eigenen Unterordner mit einer `readme.md` und den dazugehörigen Bildern.
+Wie bei den Abkürzungen werden die Stichwörter automatisch mit einem Tool-Tip ergänzt, der auf die ganze Seite verlinkt.
+
+```markdown
+---
+title: Serieller Monitor
+keywords: [Serieller Monitor, seriellen Monitor, Serial Monitor]
+---
+
+# Serieller Monitor
+
+Dieser Text erscheint im Tool-Tip.
+
+<!-- more_details -->
+
+Dieser Text steht nur auf der ganzen Seite.
+```
+
+- Der Ordnername ist immer ein Stichwort, weitere stehen in `keywords`.
+- Groß-/Kleinschreibung zählt und gebeugte Formen müssen einzeln aufgeführt werden.
+- Nicht ersetzt wird in Überschriften, Links, `Code` und auf der Seite selbst.
+- Nach dem Anlegen oder Ändern von Stichwörtern oder Tool-Tip-Text muss `yarn dev` neu gestartet werden.
+
 Im Ordner [`public/mks/tags/`](./public/mks/tags/) findest du die Erklärungen für alle _Funktions-Gruppen_ / tags
 (momentan noch ungenutzt.)
 

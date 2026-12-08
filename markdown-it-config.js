@@ -4,8 +4,9 @@ import MarkdownItPluginIncludeExamples from './src/components/markdown-it-plugin
 import MarkdownItPluginYoutubeAsYTEmbed from './src/components/markdown-it-plugins/markdown-it-plugin-youtube-as-YTEmbed.js'
 
 import MarkdownItPluginAbbrAsMDAbbr from './src/components/markdown-it-plugins/markdown-it-plugin-abbr-as-mdabbr.js'
-import { mksAbbrLoadNodeJS } from './src/components/markdown-it-plugins/markdown-it-plugin-abbr-as-mdabbr.js'
+import { mksAbbrLoadNodeJS, mksTopicsLoadNodeJS } from './src/components/markdown-it-plugins/markdown-it-plugin-abbr-as-mdabbr.js'
 export const mksAbbrCollection = mksAbbrLoadNodeJS()
+const mksTopicsCollection = mksTopicsLoadNodeJS()
 
 // import mditPluginRemoveTitleAndCoverImage from './src/components/markdown-it-plugins/markdown-it-plugin-remove-title-and-coverImage.js'
 
@@ -31,6 +32,7 @@ const markdownItSetup = async (md) => {
 
     md.use(MarkdownItPluginAbbrAsMDAbbr, {
         abbreviations: mksAbbrCollection,
+        topics: mksTopicsCollection,
     })
 
     md.use(mditPluginEmoji)
