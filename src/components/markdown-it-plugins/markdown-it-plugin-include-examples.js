@@ -44,8 +44,11 @@ export const loadExample = (example_path, dir_content, part_name) => {
     // console.log('example_path', example_path)
     // console.log('part_name', part_name)
     // https://github.com/Make-Your-School/part_name/tree/main/examples/Grove_125KHz_RFID_Reader_v1.0_minimal
-    const part_url = `https://github.com/Make-Your-School/${part_name}`
-    const example_url = `${part_url}/tree/main/examples/${path.basename(example_path)}`
+    // parts have their own repository, topics are folders inside of mks-welcome
+    const part_url = example_path.startsWith('public/mks/topics/')
+        ? `https://github.com/Make-Your-School/mks-welcome/tree/main/public/mks/topics/${part_name}`
+        : `https://github.com/Make-Your-School/${part_name}/tree/main`
+    const example_url = `${part_url}/examples/${path.basename(example_path)}`
     const example_path_app = example_path.replace('public', '') + '/'
     // console.log('example_path_app', example_path_app)
     let example_files = {
