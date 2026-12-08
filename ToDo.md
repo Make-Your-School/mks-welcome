@@ -164,7 +164,7 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3` - all four examples
 - [ ] `mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing` - both examples
 - [ ] `mks-generic-Neopixel` - `minimal`
-- [ ] `mks-SeeedStudio-Grove_Button` - all three examples
+- [x] `mks-SeeedStudio-Grove_Button` - all three examples (tested on the R4)
 - [ ] `mks-SeeedStudio-Grove_Switch-P` - `minimal`
 - [ ] `mks-generic-Endschalter` - `minimal`
 - [ ] `mks-generic-Taster` - `if_else`
