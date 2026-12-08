@@ -87,7 +87,7 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `Grove_GPS_v1.2_TinyGPSPlus` (new):
       position, date, time, map link. Also unplug the module: does the wiring
       hint appear?
-- [ ] `mks-SeeedStudio-Grove_Rotary_Angle_Sensor` - `minimal` (rewritten):
+- [x] `mks-SeeedStudio-Grove_Rotary_Angle_Sensor` - `minimal` (tested on the R4):
       LED brightness and printed angle follow the sensor.
 - [ ] `mks-SpectraSymbol-Flex_Sensor_v1` - `minimal` (rewritten): wiring as in
       the schematic, do `wertGerade` / `wertGebogen` fit?
