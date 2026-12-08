@@ -46,6 +46,28 @@ in diesem Repository
 - have a look at the circuit python library guide (its very consistent and beginner friendly too!)
 - ....
 
+#### Links auf andere Bauteile und Themen
+
+Wenn du im Text ein anderes Bauteil erwähnst, verlinke es:
+
+```markdown
+[Relais](/part/mks-SeeedStudio-Grove_Relay/)
+[Breadboard](/topics/Breadboard)
+```
+
+- Der Link beginnt mit `/part/` oder `/topics/` – ohne `https://...` und ohne `/mks-welcome`.
+  So bleibt man beim Klicken in der App.
+- Nach `/part/` kommt der Name des Repositories, **genau mit dieser Groß- und Kleinschreibung**.
+- Verlinke dort, wo es beim Weiterbauen hilft, und schreibe dazu warum:
+  _„Wenn du die Geschwindigkeit steuern möchtest, nimm den [Motortreiber](...).“_
+- Meist reicht ein Link bei der ersten Erwähnung.
+- Auf GitHub selbst funktionieren diese Links nicht, nur auf der Material-Webseite.
+
+Prüfen kannst du die Links im Ordner von `mks-welcome` mit `yarn check:links`.
+Nach jedem Build werden kaputte Links auch automatisch in einem GitHub-Issue gesammelt.
+
+#### Repository merken
+
 - merke dir die git addresse des neu erstellten repository
     - zb `https://github.com/dgreiser/kidslab-Adafruit-APDS9960-v1`
 
