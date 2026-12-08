@@ -1,5 +1,7 @@
 # Temperatur Sensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Temperatur Sensor getestet.
+
 Die gemessene Temperatur wird angezeigt.
 
 - schließe den Temperatur Sensor an Pin A0 auf dem Grove Shield an

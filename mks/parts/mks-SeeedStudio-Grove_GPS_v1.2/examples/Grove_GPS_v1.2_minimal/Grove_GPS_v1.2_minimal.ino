@@ -3,50 +3,43 @@
 
 #include <SoftwareSerial.h>
 SoftwareSerial SoftSerial(2, 3);
-// buffer array for data receive over serial port
+// Zwischenspeicher für die empfangenen Daten
 unsigned char buffer[64];
-// counter for buffer array
-int count=0;
-void setup()
-{
-    // the SoftSerial baud rate
+// Anzahl der Zeichen im Zwischenspeicher
+int count = 0;
+void setup() {
+    // Verbindung zum GPS Modul (Geschwindigkeit des Moduls)
     SoftSerial.begin(9600);
-    // the Serial port of Arduino baud rate.
+    // Verbindung zum Computer
     Serial.begin(115200);
 }
 
-void loop()
-{
-    // if date is coming from software serial port ==> data is coming from SoftSerial shield
-    if (SoftSerial.available())
-    {
-        // reading data into char array
-        while(SoftSerial.available())
-        {
-            // writing data into array
-            buffer[count++]=SoftSerial.read();
-            if(count == 64)break;
+void loop() {
+    // wenn Daten vom GPS Modul ankommen..
+    if (SoftSerial.available()) {
+        // lese alle Daten in den Zwischenspeicher
+        while (SoftSerial.available()) {
+            buffer[count++] = SoftSerial.read();
+            if (count == 64)
+                break;
         }
-        // if no data transmission ends, write buffer to hardware serial port
-        Serial.write(buffer,count);
-        // call clearBufferArray function to clear the stored data from the array
+        // sende den Zwischenspeicher an den Computer
+        Serial.write(buffer, count);
+        // leere den Zwischenspeicher
         clearBufferArray();
-        // set counter of while loop to zero
+        // und beginne wieder von vorne zu zählen
         count = 0;
     }
-    // if data is available on hardware serial port ==> data is coming from PC or notebook
+    // wenn Daten vom Computer ankommen..
     if (Serial.available())
-    // write it to the SoftSerial shield
-    SoftSerial.write(Serial.read());
+        // ..sende sie an das GPS Modul
+        SoftSerial.write(Serial.read());
 }
 
-// function to clear buffer array
-void clearBufferArray()
-{
-    // clear all index of array with command NULL
-    for (int i=0; i<count;i++)
-    {
-        buffer[i]=NULL;
+// leert den Zwischenspeicher
+void clearBufferArray() {
+    // setze jede Stelle auf NULL
+    for (int i = 0; i < count; i++) {
+        buffer[i] = NULL;
     }
 }
-

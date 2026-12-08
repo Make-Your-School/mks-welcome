@@ -3,56 +3,42 @@
 
 /*******************************************************************************/
 
-/*macro definitions of magnetic pin and LED pin*/
+// Pins des Magnet Schalters und der LED
 #define MAGNECTIC_SWITCH 2
-//the on board LED of the Arduino or Seeeduino
+// die eingebaute LED des Arduino
 #define LED 13
 
-void setup()
-{
+void setup() {
     pinsInit();
 }
 
-void loop() 
-{
-    //if the magnetic switch is near the magnet?
-    if(isNearMagnet())
-    {
+void loop() {
+    // ist ein Magnet in der Nähe?
+    if (isNearMagnet()) {
         turnOnLED();
-    }
-    else
-    {
+    } else {
         turnOffLED();
     }
 }
-void pinsInit()
-{
+void pinsInit() {
     pinMode(MAGNECTIC_SWITCH, INPUT);
-    pinMode(LED,OUTPUT);
+    pinMode(LED, OUTPUT);
 }
 
-/*If the magnetic switch is near the magnet, it will return ture, */
-/*otherwise it will return false                                */
-boolean isNearMagnet()
-{
+// gibt true zurück, wenn ein Magnet in der Nähe ist,
+// sonst false
+boolean isNearMagnet() {
     int sensorValue = digitalRead(MAGNECTIC_SWITCH);
-    //if the sensor value is HIGH?
-    if(sensorValue == HIGH)
-    {
-        //yes,return ture
+    // HIGH bedeutet: Magnet erkannt
+    if (sensorValue == HIGH) {
         return true;
-    }
-    else
-    {
-        //no,return false
+    } else {
         return false;
     }
 }
-void turnOnLED()
-{
-    digitalWrite(LED,HIGH);
+void turnOnLED() {
+    digitalWrite(LED, HIGH);
 }
-void turnOffLED()
-{
-    digitalWrite(LED,LOW);
+void turnOffLED() {
+    digitalWrite(LED, LOW);
 }

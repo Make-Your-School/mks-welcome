@@ -15,7 +15,7 @@ var readme_exports$163 = /* @__PURE__ */ __exportAll({
 var _hoisted_1$81 = { class: "markdown-body" };
 var titel$1 = "Entfernung";
 var tags$81 = ["entfernung", "input"];
-var excerpt$81 = "<h1 id=\"entfernung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#entfernung\">Entfernung</a></h1>\n<p><span class=\"md-svg-inline\"><svg xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" viewBox=\"0 0 500 351.33\" id=\"mks-svg-6-svg390\" sodipodi:docname=\"tape_measure_04.svg\" inkscape:version=\"0.92.4 (5da689c313, 2019-01-14)\">\n  <title id=\"mks-svg-6-title1014\">Yellow Tape Measure</title>\n  \n  <defs id=\"mks-svg-6-defs113\">\n    <linearGradient id=\"mks-svg-6-c\">\n      <stop stop-color=\"#fff\" offset=\"0\" id=\"mks-svg-6-stop4\"/>\n      <stop stop-color=\"#fff\" stop-opacity=\"0\" offset=\"1\" id=\"mks-svg-6-stop6\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-6-b\">\n      <stop offset=\"0\" id=\"mks-svg-6-stop9\"/>\n      <stop stop-color=\"#272727\" offset=\"1\" id=\"mks-svg-6-stop11\"/>\n      <stop stop-color=\"#626262\" offset=\"1\" id=\"mks-svg-6-stop13\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-6-a\">\n      <stop stop-color=\"#ccc\" offset=\"0\" id=\"mks-svg-6-stop16\"/>\n      <stop stop-color=\"#989898\" offset=\".72581\" id=\"mks-svg-6-stop18\"/>\n      <stop stop-color=\"#a9a9a9\" offset=\"1\" id=\"mks-svg-6-stop20\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-6-d\">\n      <stop offset=\"0\" id=\"mks-svg-6-stop23\"/>\n      <stop stop-color=\"#fff\" offset=\".93641\" id=\"mks-svg-6-stop25\"/>\n      <stop stop-color=\"#929292\" offset=\".9682\" id=\"mks-svg-6-stop27\"/>\n      <stop stop-color=\"#838383\" offset=\".9841\" id=\"mks-svg-6-stop29\"/>\n      <stop stop-color=\"#404040\" offset=\"1\" id=\"mks-svg-6-stop31\"/>\n    </linearGradient>\n    <filter id=\"mks-svg-6-f\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.50562442\" id=\"mks-svg-6-feGaussianBlur34\"/>\n    </filter>\n    <filter id=\"mks-svg-6-ac\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.98198579\" id=\"mks-svg-6-feGaussianBlur37\"/>\n    </filter>\n    <filter id=\"mks-svg-6-ab\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.32402324\" id=\"mks-svg-6-feGaussianBlur40\"/>\n    </filter>\n    <filter id=\"mks-svg-6-aa\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.2621564\" id=\"mks-svg-6-feGaussianBlur43\"/>\n    </filter>\n    <filter id=\"mks-svg-6-af\" x=\"-.049205\" y=\"-.10225\" width=\"1.0984\" height=\"1.2045\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.84900784\" id=\"mks-svg-6-feGaussianBlur46\"/>\n    </filter>\n    <filter id=\"mks-svg-6-ae\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"1.2617957\" id=\"mks-svg-6-feGaussianBlur49\"/>\n    </filter>\n    <filter id=\"mks-svg-6-ad\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"1.1842736\" id=\"mks-svg-6-feGaussianBlur52\"/>\n    </filter>\n    <linearGradient id=\"mks-svg-6-z\" x1=\"86.029\" x2=\"86.029\" y1=\"372.45\" y2=\"408.53\" gradientTransform=\"matrix(0.45346,-0.1215,0.57496,0.33196,-173.2,126.21)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#dec800\" offset=\"0\" id=\"mks-svg-6-stop55\"/>\n      <stop stop-color=\"#b5a10a\" offset=\".38554\" id=\"mks-svg-6-stop57\"/>\n      <stop stop-color=\"#a49a00\" offset=\".70268\" id=\"mks-svg-6-stop59\"/>\n      <stop stop-color=\"#e7cd00\" offset=\"1\" id=\"mks-svg-6-stop61\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-6-y\" x1=\"180.29\" x2=\"65.686\" y1=\"242.81\" y2=\"250.54\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-d\" spreadMethod=\"reflect\"/>\n    <radialGradient id=\"mks-svg-6-p\" cx=\"-56.265\" cy=\"871.33\" r=\"28.986\" gradientTransform=\"matrix(0.92913,-0.25159,0.20297,0.74959,-39.356,-433.32)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-d\"/>\n    <radialGradient id=\"mks-svg-6-o\" cx=\"-55.662\" cy=\"904.6\" r=\"4.836\" gradientTransform=\"matrix(0.46946,0,0,0.22668,105.76,40.5)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <radialGradient id=\"mks-svg-6-n\" cx=\"-63.44\" cy=\"906.61\" r=\"4.836\" gradientTransform=\"matrix(0.46946,0,0,0.22668,105.76,40.988)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <linearGradient id=\"mks-svg-6-x\" x1=\"-60.498\" x2=\"-50.826\" y1=\"903.97\" y2=\"903.97\" gradientTransform=\"matrix(0.46946,0,0,0.46946,105.76,-179.12)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <linearGradient id=\"mks-svg-6-w\" x1=\"-68.276\" x2=\"-58.604\" y1=\"906.03\" y2=\"906.03\" gradientTransform=\"matrix(0.46946,0,0,0.46946,105.76,-179.12)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <radialGradient id=\"mks-svg-6-m\" cx=\"447.29\" cy=\"121.69\" r=\"44.789\" gradientTransform=\"matrix(1.7447,0.54702,-0.45573,1.4535,-288.6,-306.83)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#dec800\" offset=\"0\" id=\"mks-svg-6-stop70\"/>\n      <stop stop-color=\"#b5a10a\" offset=\".57023\" id=\"mks-svg-6-stop72\"/>\n      <stop stop-color=\"#a49a00\" offset=\".69979\" id=\"mks-svg-6-stop74\"/>\n      <stop stop-color=\"#e7cd00\" offset=\"1\" id=\"mks-svg-6-stop76\"/>\n    </radialGradient>\n    <radialGradient id=\"mks-svg-6-l\" cx=\"512.92\" cy=\"92.354\" r=\"24.127\" gradientTransform=\"matrix(1,0,0,1.7504,0,-69.303)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-b\"/>\n    <linearGradient id=\"mks-svg-6-v\" x1=\"991.68\" x2=\"1078.3\" y1=\"487.27\" y2=\"611.02\" gradientTransform=\"matrix(0.43617,0,0,0.4316,154.91,-141.89)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-b\" spreadMethod=\"reflect\"/>\n    <linearGradient id=\"mks-svg-6-u\" x1=\"964.84\" x2=\"1036.7\" y1=\"305.49\" y2=\"466.42\" gradientTransform=\"matrix(0.43617,0,0,0.4316,154.91,-141.89)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-opacity=\"0\" offset=\"0\" id=\"mks-svg-6-stop81\"/>\n      <stop stop-opacity=\"0\" offset=\"1\" id=\"mks-svg-6-stop83\"/>\n    </linearGradient>\n    <radialGradient id=\"mks-svg-6-k\" cx=\"905.31\" cy=\"574.71\" r=\"46.652\" gradientTransform=\"matrix(0.8061,0.48137,-0.62643,1.049,535.56,-463.96)\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" id=\"mks-svg-6-stop86\"/>\n      <stop offset=\".82408\" id=\"mks-svg-6-stop88\"/>\n      <stop stop-color=\"#272727\" offset=\".92907\" id=\"mks-svg-6-stop90\"/>\n      <stop offset=\"1\" id=\"mks-svg-6-stop92\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-6-t\" x1=\"788.83\" x2=\"802.36\" y1=\"597.5\" y2=\"569.43\" gradientTransform=\"matrix(0.44032,0,0,0.42536,140.21,-148.59)\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" id=\"mks-svg-6-stop95\"/>\n      <stop stop-color=\"#272727\" offset=\".18027\" id=\"mks-svg-6-stop97\"/>\n      <stop stop-color=\"#333\" offset=\"1\" id=\"mks-svg-6-stop99\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-6-s\" x1=\"823.94\" x2=\"813.47\" y1=\"605.56\" y2=\"598.14\" gradientTransform=\"matrix(1.3027,0,0,1.3027,-247.31,-183.87)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-b\"/>\n    <radialGradient id=\"mks-svg-6-j\" cx=\"592.4\" cy=\"657.92\" r=\"9.2321\" gradientTransform=\"translate(0,1.5204e-6)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <linearGradient id=\"mks-svg-6-e\" x1=\"523.93\" x2=\"557.83\" y1=\"91.697\" y2=\"91.697\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-a\"/>\n    <radialGradient id=\"mks-svg-6-i\" cx=\"544.3\" cy=\"87.041\" r=\"30.547\" gradientTransform=\"matrix(1,0,0,1.1676,0,-14.591)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-opacity=\".74783\" offset=\"0\" id=\"mks-svg-6-stop105\"/>\n      <stop stop-opacity=\".36522\" offset=\"1\" id=\"mks-svg-6-stop107\"/>\n    </radialGradient>\n    <radialGradient id=\"mks-svg-6-h\" cx=\"499.13\" cy=\"128.22\" r=\"8.851\" gradientTransform=\"matrix(1,0,0,2.7887,0,-229.35)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-c\"/>\n    <radialGradient id=\"mks-svg-6-g\" cx=\"468.46\" cy=\"39.494\" r=\"39.411\" gradientTransform=\"matrix(0.063944,-0.12941,0.58385,0.26728,446.4,120.58)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-b\" spreadMethod=\"reflect\"/>\n    <linearGradient id=\"mks-svg-6-r\" x1=\"53.569\" x2=\"60.657\" y1=\"253.14\" y2=\"249.15\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-6-c\" spreadMethod=\"reflect\"/>\n  </defs>\n  \n  <g id=\"mks-svg-6-g386\" transform=\"matrix(2.4755,0,0,2.4755,-148.662,-315.105)\">\n    <path style=\"color:#000000;fill:url(#mks-svg-6-z);stroke:#000000;stroke-width:0.34884\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path125\" d=\"m 210.43,204.65 c -57.848,15.388 -111.64,29.673 -147.97,39.406 0,0 20.245,11.776 20.344,11.75 37.652,-10.895 81.278,-22.909 127.62,-35.375 V 204.65 Z\"/>\n    <path style=\"color:#000000;opacity:0.18140001;fill:url(#mks-svg-6-y)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path127\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.3125,11.281 a 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.53125,0.1875 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.0625,0.0625 c 0.36269,0.42024 0.74165,0.81383 1.0938,1.1562 0.35215,0.34237 0.6875,0.63289 1.0312,0.90625 0.3437,0.27336 0.66233,0.50568 1,0.71875 0.68243,0.43279 1.36,0.76006 2.0312,1 0.33225,0.11876 0.63582,0.19651 0.96875,0.28125 0.67539,0.17369 1.3393,0.28774 2.0312,0.375 a 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0312 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0.53125,0.4375 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.09375,0.25 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 -0.03125,0.375 1.0001,1.0001 0 0 1 -0.0625,0.1875 1.0001,1.0001 0 0 1 -0.03125,0.0937 1.0001,1.0001 0 0 1 -0.0625,0.0937 1.0001,1.0001 0 0 1 -0.125,0.15625 1.0001,1.0001 0 0 1 -0.1875,0.0937 1.0001,1.0001 0 0 1 -0.15625,0.0937 1.0001,1.0001 0 0 1 -0.28125,0.0625 1.0001,1.0001 0 0 1 -0.03125,0 1.0001,1.0001 0 0 1 -0.0625,0 1.0001,1.0001 0 0 1 -0.21875,-0.0312 c -0.67594,-0.0852 -1.3575,-0.19856 -2.0625,-0.375 -0.06395,-0.0159 -0.12335,-0.0456 -0.1875,-0.0625 -0.0094,-0.002 -0.02186,0.003 -0.03125,0 -0.38642,-0.10242 -0.7636,-0.20127 -1.1562,-0.34375 -1.5706,-0.56993 -3.1726,-1.4964 -4.7812,-3.0312 -0.40216,-0.38372 -0.81806,-0.81697 -1.2188,-1.2812 a 1.0001,1.0001 0 0 1 -0.0625,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0937 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.15625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0937 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0312 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.1875,-0.0625 z\"/>\n    <g style=\"fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round\" id=\"mks-svg-6-g305\">\n      <g id=\"mks-svg-6-g149\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,495.27,299.65)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path129\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path131\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path133\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path135\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path137\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path139\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path141\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path143\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path145\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path147\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g171\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,510.79,295.49)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path151\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path153\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path155\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path157\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path159\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path161\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path163\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path165\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path167\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path169\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g193\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,541.84,287.17)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path173\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path175\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path177\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path179\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path181\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path183\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path185\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path187\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path189\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path191\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g215\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,526.32,291.33)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path195\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path197\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path199\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path201\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path203\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path205\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path207\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path209\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path211\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path213\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g237\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,464.22,307.97)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path217\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path219\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path221\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path223\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path225\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path227\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path229\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path231\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path233\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path235\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g259\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,448.7,312.13)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path239\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path241\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path243\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path245\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path247\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path249\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path251\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path253\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path255\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path257\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g281\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,479.75,303.81)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path261\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path263\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path265\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path267\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path269\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path271\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path273\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path275\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path277\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path279\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-6-g303\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,432.99,316.3)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path283\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path285\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path287\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path289\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path291\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path293\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path295\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path297\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path299\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path301\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n    </g>\n    <path style=\"color:#000000;fill:url(#mks-svg-6-p)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path307\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path309\" d=\"m 93.764,247.64 -1.0041,0.26904 -1.9173,-1.1069 c -0.19304,0.19864 -0.49686,0.3887 -0.91145,0.57019 l -0.46166,-0.26654 c 0.21857,-0.0953 0.42118,-0.21896 0.60778,-0.37099 0.18539,-0.15272 0.25439,-0.29108 0.207,-0.4151 l 0.81468,-0.2183 2.665,1.5386\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path311\" d=\"m 108.22,243.36 0.47252,0.27281 -3.5196,0.94308 c -0.14054,-0.11334 -0.19515,-0.24154 -0.1639,-0.38459 0.0301,-0.14374 0.194,-0.36724 0.49186,-0.67048 0.23897,-0.24462 0.37165,-0.4026 0.39805,-0.47395 0.0331,-0.0976 -0.002,-0.17608 -0.10415,-0.23531 -0.11346,-0.0655 -0.26111,-0.0994 -0.44294,-0.1017 -0.18066,-0.004 -0.377,0.023 -0.589,0.0798 -0.20963,0.0562 -0.34442,0.11931 -0.4043,0.18944 -0.0599,0.0701 -0.0251,0.1506 0.10425,0.24142 l -1.0512,0.2388 c -0.22047,-0.17762 -0.23442,-0.34375 -0.0419,-0.49839 0.19254,-0.15464 0.52463,-0.29514 0.9963,-0.42153 0.51692,-0.13851 0.99369,-0.20657 1.4303,-0.20419 0.4366,0.002 0.7599,0.0642 0.96992,0.18545 0.11948,0.069 0.19065,0.14634 0.21353,0.23202 0.0241,0.0844 0.004,0.18527 -0.0616,0.3027 -0.043,0.0779 -0.14935,0.20173 -0.31892,0.37164 -0.16958,0.1699 -0.27311,0.28028 -0.31058,0.33114 -0.0351,0.0502 -0.0559,0.0956 -0.0625,0.1361 l 1.9938,-0.53425\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path313\" d=\"m 120.9,239.77 0.91217,-0.29491 c 0.15649,0.0642 0.33582,0.0972 0.53798,0.0992 0.20216,0.002 0.39972,-0.0229 0.59268,-0.0746 0.20724,-0.0555 0.34129,-0.12513 0.4022,-0.20878 0.0633,-0.0843 0.0273,-0.16545 -0.10787,-0.2435 -0.12794,-0.0739 -0.29725,-0.11419 -0.50782,-0.12102 -0.21063,-0.007 -0.41359,0.0159 -0.60893,0.0683 -0.12863,0.0345 -0.26958,0.083 -0.42294,0.14545 l -0.30381,-0.26904 c 0.275,-0.0708 0.45287,-0.14327 0.53302,-0.21782 0.0789,-0.0752 0.0659,-0.14315 -0.0391,-0.20378 -0.0893,-0.0516 -0.21296,-0.0786 -0.37085,-0.0812 -0.15795,-0.003 -0.32383,0.0194 -0.49773,0.066 -0.1715,0.046 -0.28782,0.10264 -0.34898,0.17003 -0.0611,0.0674 -0.0469,0.13805 0.0428,0.21196 l -1.0051,0.20199 c -0.0962,-0.10992 -0.12767,-0.20963 -0.0944,-0.29915 0.0345,-0.0908 0.14007,-0.18292 0.31682,-0.27619 0.1779,-0.0946 0.41101,-0.18053 0.69925,-0.25776 0.4931,-0.13213 0.96819,-0.19209 1.4253,-0.17989 0.37571,0.01 0.64564,0.0617 0.80978,0.15642 0.23295,0.1345 0.16751,0.30915 -0.19632,0.52397 0.33274,-0.0616 0.64516,-0.0836 0.93727,-0.066 0.2945,0.017 0.522,0.0718 0.68254,0.16451 0.23293,0.13449 0.26355,0.29412 0.0918,0.47889 -0.17174,0.18477 -0.50773,0.34417 -1.008,0.47821 -0.47404,0.12702 -0.93589,0.19262 -1.3855,0.1968 -0.45086,0.003 -0.81295,-0.0525 -1.0863,-0.16805\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path315\" d=\"m 138.37,235.68 -0.53408,-0.30835 -2.1439,0.57446 -0.44537,-0.25714 0.58704,-1.5821 0.84327,-0.22595 1.6837,0.97209 0.65033,-0.17425 0.44718,0.25818 -0.65033,0.17425 0.53408,0.30836 -0.97191,0.26042 m -0.98126,-0.56653 -0.90703,-0.52368 -0.29714,0.84633 1.2042,-0.32265\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path317\" d=\"m 151.97,231.46 0.948,-0.29839 c 0.14323,0.0585 0.31893,0.0885 0.52707,0.0899 0.20693,6.7e-4 0.40211,-0.0236 0.58553,-0.0727 0.20962,-0.0562 0.34426,-0.12845 0.40387,-0.21687 0.0584,-0.0891 7e-4,-0.18384 -0.17309,-0.28418 -0.16295,-0.0941 -0.3575,-0.14499 -0.58367,-0.15274 -0.22501,-0.009 -0.45304,0.0173 -0.68411,0.0792 -0.28824,0.0772 -0.48213,0.18377 -0.58166,0.31961 l -0.87444,0.1838 -0.86682,-0.93541 2.6549,-0.71137 0.47614,0.2749 -1.8938,0.50744 0.29358,0.3024 c 0.16717,-0.0928 0.36751,-0.1704 0.60096,-0.23296 0.44546,-0.11935 0.9051,-0.17314 1.3789,-0.16135 0.47382,0.0118 0.84169,0.0933 1.1036,0.24451 0.21845,0.12613 0.28832,0.27218 0.20959,0.43815 -0.1065,0.22647 -0.46228,0.42076 -1.0673,0.58289 -0.48357,0.12957 -0.94359,0.19723 -1.3801,0.20298 -0.43647,0.006 -0.79552,-0.0475 -1.0772,-0.15978\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path319\" d=\"m 169.57,225.63 -0.91758,0.29179 c -0.12519,-0.0521 -0.26197,-0.0788 -0.4103,-0.0798 -0.14835,-0.001 -0.3023,0.0198 -0.4619,0.0625 -0.21201,0.0568 -0.34356,0.13288 -0.39472,0.22819 -0.0488,0.0947 0.0605,0.23529 0.32774,0.4218 0.10046,-0.15343 0.3365,-0.27993 0.70811,-0.37951 0.41925,-0.11233 0.85863,-0.16171 1.3181,-0.14812 0.46187,0.0129 0.82076,0.0933 1.0766,0.24103 0.27157,0.15678 0.33221,0.32469 0.18191,0.50371 -0.1503,0.17903 -0.472,0.33461 -0.9651,0.46673 -0.52883,0.14171 -1.0674,0.19826 -1.6156,0.16968 -0.54945,-0.0293 -1.0613,-0.18084 -1.5357,-0.4547 -0.4864,-0.28083 -0.65956,-0.53082 -0.51946,-0.74996 0.1401,-0.21914 0.49363,-0.40467 1.0606,-0.55658 0.39782,-0.1066 0.7833,-0.16192 1.1564,-0.166 0.37428,-0.005 0.70457,0.0443 0.99088,0.14922 m -1.1663,1.2506 c 0.16535,0.0955 0.36832,0.14922 0.60892,0.16127 0.23939,0.0114 0.45556,-0.009 0.64852,-0.0605 0.18579,-0.0498 0.30383,-0.11252 0.35408,-0.18822 0.0502,-0.0757 -0.009,-0.16198 -0.17628,-0.25885 -0.17261,-0.0996 -0.36544,-0.15459 -0.57849,-0.16484 -0.21426,-0.0109 -0.42145,0.0104 -0.62155,0.064 -0.19294,0.0517 -0.3175,0.11773 -0.37366,0.19807 -0.0574,0.0796 -0.0112,0.16267 0.13846,0.24908\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path321\" d=\"m 181.56,222.3 -0.47252,-0.27282 3.4338,-0.92009 0.36933,0.21323 c -0.14227,0.15749 -0.22774,0.35179 -0.25641,0.58291 -0.0287,0.23112 0.0286,0.45348 0.1719,0.66709 0.14445,0.21227 0.33495,0.38569 0.57148,0.52023 l -0.96834,0.25947 c -0.35027,-0.2163 -0.57551,-0.47222 -0.67581,-0.76774 -0.0979,-0.29616 -0.0613,-0.59419 0.1098,-0.89409 l -2.2833,0.61181\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path323\" d=\"m 198.67,218.32 c -0.3152,0.0375 -0.58059,0.0444 -0.79626,0.0205 -0.21448,-0.0252 -0.37966,-0.0712 -0.49553,-0.13809 -0.19794,-0.11428 -0.2257,-0.24509 -0.0833,-0.39242 0.1448,-0.14796 0.46851,-0.28929 0.97114,-0.42397 0.49787,-0.1334 0.94834,-0.19952 1.3514,-0.19836 0.40547,5.2e-4 0.70718,0.0579 0.90512,0.1722 0.1231,0.0711 0.16981,0.15141 0.14012,0.24098 -0.0309,0.0889 -0.13535,0.1786 -0.31334,0.26914 0.34976,-0.0437 0.6564,-0.0529 0.91993,-0.0277 0.26591,0.0247 0.47309,0.0798 0.62155,0.16555 0.24501,0.14146 0.28932,0.29793 0.13292,0.46941 -0.154,0.17084 -0.48709,0.32487 -0.99924,0.4621 -0.47644,0.12766 -0.93642,0.19735 -1.38,0.20908 -0.52367,0.0138 -0.91585,-0.0546 -1.1765,-0.20508 -0.14364,-0.0829 -0.20489,-0.17771 -0.18387,-0.28435 0.0198,-0.10735 0.14846,-0.22036 0.38581,-0.33906 m -0.30511,-0.35134 c 0.10139,0.0585 0.23639,0.0892 0.40512,0.0919 0.17108,0.002 0.35069,-0.022 0.53888,-0.0725 0.19056,-0.0511 0.31468,-0.10828 0.37228,-0.17168 0.0564,-0.0641 0.0339,-0.1254 -0.0675,-0.18394 -0.0953,-0.055 -0.22855,-0.0836 -0.39963,-0.0857 -0.16989,-0.003 -0.34775,0.0197 -0.53354,0.0695 -0.19296,0.0517 -0.31763,0.1096 -0.37405,0.17368 -0.0564,0.0641 -0.0369,0.12365 0.0584,0.1787 m 1.044,0.68132 c 0.14001,0.0808 0.31954,0.12507 0.53851,0.13271 0.22138,0.007 0.43807,-0.0179 0.65009,-0.0747 0.20724,-0.0555 0.34132,-0.1231 0.4023,-0.20268 0.0597,-0.0803 0.0184,-0.16154 -0.12403,-0.24376 -0.12431,-0.0718 -0.29297,-0.11076 -0.50596,-0.11694 -0.21421,-0.007 -0.42731,0.0181 -0.63932,0.0749 -0.24536,0.0658 -0.38595,0.13963 -0.42173,0.22166 -0.0334,0.0814 -4e-5,0.15101 0.10014,0.20884\"/>\n    <g style=\"fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round\" id=\"mks-svg-6-g345\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,557.37,283.01)\">\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path325\" d=\"m 184.81,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path327\" d=\"m 181.14,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path329\" d=\"m 192.13,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path331\" d=\"m 195.79,338.35 v 14.189\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path333\" d=\"m 190.3,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path335\" d=\"m 193.96,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path337\" d=\"m 182.98,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path339\" d=\"m 188.47,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path341\" d=\"m 179.31,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path343\" d=\"m 186.64,343.8 v 8.7337\"/>\n    </g>\n    <path style=\"color:#000000;fill:url(#mks-svg-6-o)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path347\" d=\"m 81.039,245.18 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20804 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-6-n)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path349\" d=\"m 77.387,246.12 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77641,-0.208 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-6-x)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path351\" d=\"m 81.039,244.88 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20805 -2.2039,-0.0841 -3.1884,-0.65246 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4059 0.77641,-0.2081 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-6-w)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path353\" d=\"m 77.387,245.85 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <g id=\"mks-svg-6-g382\" transform=\"translate(-311.44,81.262)\">\n      <path style=\"color:#000000;fill:url(#mks-svg-6-m)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path355\" d=\"m 531.56,58.156 c -7.1771,0.16579 -14.711,2.2242 -21.406,8.0312 -10.903,13.836 -17.307,22.393 -15.844,42.406 v 21.125 c 0,2.94 -2.5679,6.9465 -0.4375,9.0938 5.3524,5.3947 20.743,14.988 30.969,17.75 7.4801,2.0201 13.814,-7.9732 20.844,-12.219 0.009,-0.006 0.0222,0.006 0.0312,0 7.8126,-0.44295 16.041,-4.4615 22.781,-11.812 0.0213,-0.0203 0.0413,-0.0422 0.0625,-0.0625 0.84943,-0.81328 1.6943,-1.685 2.5,-2.5938 7.9171,-8.9301 11.723,-20.416 11.188,-30.844 0.26623,-2.4378 0.40159,-4.8701 0.34375,-7.2812 -0.14301,-5.9619 -3.1067,-11.947 -7,-16.438 -0.51564,-0.59476 -1.075,-1.1568 -1.6562,-1.7188 -7.127,-4.1241 -12.002,-5.2866 -19.311,-9.5258 -6.46,-2.3909 -11.854,-4.983 -16.033,-5.5367 -2.2653,-0.30012 -4.6389,-0.43026 -7.0312,-0.375 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;opacity:0.50431004;fill:url(#mks-svg-6-l);filter:url(#mks-svg-6-ab)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path357\" d=\"m 535.56,50.903 c -9.9662,0.47008 -20.474,4.46 -28.844,11.719 -10.903,13.836 -17.307,22.424 -15.844,42.437 v 21.125 c 0,2.3554 -1.6589,5.405 -1.2188,7.625 h 0.71875 c -0.44014,-2.22 1.2188,-5.2696 1.2188,-7.625 v -21.125 c -1.463,-20.013 4.9412,-28.601 15.844,-42.437 8.3693,-7.2588 18.878,-11.249 28.844,-11.719 -0.23806,0.0072 -0.48003,-0.01126 -0.71875,0 z\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-v);stroke:url(#mks-svg-6-u);stroke-width:0.38433999\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path359\" d=\"m 508.28,67.094 c -3.4428,3.7994 -6.4668,7.9839 -8.9375,12.469 -1.9116,2.855 -1.2951,3.3532 1.3125,4.8438 6.9511,3.9733 14.007,8.0104 21.844,9.875 1.2538,0.32395 2.2535,0.11486 3.0938,-0.375 1.6266,-3.0161 3.6129,-5.9052 5.9688,-8.5625 13.213,-14.904 32.751,-17.02 43.656,-4.7188 10.906,12.301 9.0571,34.346 -4.1562,49.25 -10.629,11.989 -25.374,15.691 -36.406,10.281 -0.14503,-0.0139 -0.32991,-0.0173 -0.46875,-0.0312 -8.114,3.4314 -8.8699,9.8719 -17.875,9.4375 -7.8622,-1.7003 -15.828,-5.4952 -20.406,-11.906 -1.6019,-2.2431 -1.2716,-7.8314 -1.625,-8.125 -1.4547,-1.2083 -2.4947,5.705 -2.1562,8.3125 0.63754,2.0561 3.0702,3.4456 4.6875,4.7812 8.5991,6.1569 17.858,11.605 28.062,14.656 5.9691,1.3931 10.689,-3.626 14.781,-7.0938 2.7264,-1.9744 5.036,-5.4621 8.6875,-5.4688 15.316,-2.1152 27.126,-14.915 31.875,-28.906 2.8239,-9.5917 6.0153,-19.915 3.4062,-29.906 -1.4519,-4.7079 -4.7165,-8.2854 -8.1875,-11.438 -7.7534,-7.0411 -17.344,-12.174 -27.188,-15.75 -4.0035,-1.4543 -5.5863,-2.4053 -12.59,-2.1846 -7.0038,0.22067 -18.721,1.9497 -27.379,10.56 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-k);filter:url(#mks-svg-6-f)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path361\" d=\"m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z\" transform=\"matrix(0.42851,0,0,0.41395,150.9,-142.04)\"/>\n      <path style=\"color:#000000;fill:none;filter:url(#mks-svg-6-f)\" inkscape:connector-curvature=\"0\" d=\"m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z\" transform=\"matrix(0.38127,0,0,0.36832,193.66,-115.82)\" id=\"mks-svg-6-q\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-t)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path364\" d=\"m 484.68,92.45 c -0.25936,0.0177 -0.50619,0.15126 -0.64671,0.38548 -1.34,2.2291 -1.7699,4.4458 -3.1098,6.6728 -0.0562,0.09368 -0.0963,0.19204 -0.11007,0.29243 -4.4e-4,0.0043 4.4e-4,0.0091 0,0.01327 -0.0915,0.12725 -0.0906,0.38388 0.0413,0.73108 1.3398,3.5212 1.7698,3.8405 3.1097,7.364 0.14053,0.36997 0.38737,0.74199 0.64672,1.0102 0.15561,0.16092 0.32209,0.28577 0.46784,0.3456 l 15.466,8.6666 c 0.38869,0.15954 0.52756,-0.1923 0.30272,-0.78425 -1.3366,-3.51 -2.6747,-5.3191 -4.0041,-8.8262 -0.0167,-0.0439 -0.0356,-0.0892 -0.0551,-0.13293 0.0459,-0.0454 0.0892,-0.10168 0.12385,-0.1595 1.3295,-2.2228 2.6675,-4.4408 4.0041,-6.6595 0.22484,-0.37474 0.0859,-0.86075 -0.30271,-1.0767 l -15.466,-7.7362 c -0.14576,-0.08097 -0.31223,-0.11694 -0.46784,-0.10634 z\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-s);filter:url(#mks-svg-6-aa)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path366\" d=\"m 817.61,585.23 c 0,0 -6.5328,11.225 -9.7817,16.848 -0.10265,0.1771 -0.23068,0.34944 -0.36639,0.48852 0.0575,0.13394 0.11347,0.27258 0.16284,0.40709 3.3932,9.266 10.217,22.871 10.217,22.871 l 1.7795,-0.48879 0.13904,-38.982 z\" transform=\"matrix(0.44032,0,0,0.42536,140.21,-148.59)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-j)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path368\" d=\"m 600.15,665.67 c -2.6226,2.6226 -1.8999,-3.5684 -5.4007,-2.3434 -3.5008,1.225 0.92427,5.6147 -2.7614,5.1994 -3.68567,-0.4153 1.6053,-3.7103 -1.5351,-5.6835 -3.1404,-1.9733 -3.8135,4.2233 -5.7868,1.0829 -1.9733,-3.1404 3.9017,-1.0582 3.4864,-4.7438 -0.41527,-3.6856 -5.6796,-0.34828 -4.4546,-3.8491 1.225,-3.5008 3.26,2.3907 5.8826,-0.23193 2.6226,-2.62263 -3.2689,-4.6577 0.23193,-5.8826 3.5008,-1.225 0.16347,4.0394 3.8491,4.4546 3.68563,0.4152 1.6034,-5.4597 4.7438,-3.4864 3.1404,1.9733 -3.0562,2.6463 -1.0829,5.7868 1.9733,3.1404 5.2683,-2.1505 5.6835,1.5351 0.41527,3.6856 -3.9745,-0.73946 -5.1994,2.7614 -1.2249,3.50086 4.966,2.7781 2.3434,5.4007 z\" transform=\"matrix(0.867,0.48355,-0.55783,0.93336,392.27,-805.8)\"/>\n      <text id=\"mks-svg-6-text372\" xml:space=\"preserve\" style=\"font-weight:500;font-size:40px;line-height:125%;font-family:'URW Palladio L';letter-spacing:0px;word-spacing:0px;fill:url(#mks-svg-6-e)\" word-spacing=\"0px\" letter-spacing=\"0px\" font-weight=\"500\" font-size=\"40px\" transform=\"translate(1.7739)\"><textPath style=\"font-size:4px;fill:url(#mks-svg-6-e)\" id=\"mks-svg-6-textPath370\" xlink:href=\"#mks-svg-6-q\" font-size=\"4px\">                                                                                        METRAS  7.7M</textPath></text>\n      <path style=\"color:#000000;opacity:0.41964004;fill:url(#mks-svg-6-i);filter:url(#mks-svg-6-ac)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path374\" d=\"m 563.75,109.74 c -13.011,15.192 -32.263,17.343 -43.002,4.8044 -10.738,-12.539 -8.8962,-35.018 4.1146,-50.21 13.011,-15.192 32.263,-17.343 43.002,-4.8044 10.738,12.539 8.8963,35.018 -4.1146,50.21 z\" transform=\"matrix(1.0526,0,0,1.0168,-34.078,7.3565)\"/>\n      <path inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path376\" style=\"color:#000000;text-indent:0;text-transform:none;fill:url(#mks-svg-6-h);filter:url(#mks-svg-6-af)\" d=\"m 497.7,105.5 -3.1562,5.4375 c -4.143,12.627 -2.5957,26.123 5.2188,34.938 1.8456,2.0818 3.9331,3.7537 6.1875,5.0625 -0.86187,-0.89281 -1.6769,-1.8186 -2.4375,-2.8125 -1.0602,-0.85349 -2.0867,-1.7783 -3.0312,-2.8438 -8.7246,-9.8409 -9.4435,-25.921 -2.7812,-39.781 z\" transform=\"matrix(0.4096,-0.75784,0.70945,0.43754,202.57,447.06)\"/>\n      <path style=\"color:#000000;fill:#ececec;filter:url(#mks-svg-6-ae)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path378\" d=\"m 555.44,67.875 c -9.0965,-4.28e-4 -18.859,4.4985 -26.562,13.188 -11.983,13.516 -14.982,32.716 -7.9688,45.844 -5.9063,-13.475 -2.529,-32.057 9.25,-45.344 7.9033,-8.9146 17.905,-13.544 27.25,-13.625 -0.64454,-0.0464 -1.3161,-0.06247 -1.9688,-0.0625 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-6-g);filter:url(#mks-svg-6-ad)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path380\" d=\"m 519.55,49.384 c -11.136,0.12934 -16.12,1.7333 -24.013,9.5833 -3.139,3.4641 -5.8784,7.2693 -8.131,11.358 -1.7429,2.603 -1.2075,3.0487 1.1699,4.4077 6.3376,3.6227 12.802,7.3132 19.947,9.0132 0.32841,0.08485 0.64494,0.12889 0.93595,0.14127 1.7829,-3.6368 4.0721,-7.1249 6.8734,-10.285 7.8767,-8.8846 17.968,-13.267 27.201,-12.856 2.1315,-1.2985 4.0355,-1.1205 2.5656,-2.3219 -6.242,-4.6788 -18.517,-8.865 -26.549,-9.0415 z\"/>\n    </g>\n    <path style=\"color:#000000;opacity:0.42326002;fill:url(#mks-svg-6-r)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-6-path384\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z\"/>\n  </g>\n</svg></span></p>\n<h2 id=\"funktionen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktionen\">Funktionen</a></h2>\n<p>Sensoren die Entfernungen Messen können.</p>\n";
+var excerpt$81 = "<h1 id=\"entfernung\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#entfernung\">Entfernung</a></h1>\n<p><span class=\"md-svg-inline\"><svg xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" viewBox=\"0 0 500 351.33\" id=\"mks-svg-7-svg390\" sodipodi:docname=\"tape_measure_04.svg\" inkscape:version=\"0.92.4 (5da689c313, 2019-01-14)\">\n  <title id=\"mks-svg-7-title1014\">Yellow Tape Measure</title>\n  \n  <defs id=\"mks-svg-7-defs113\">\n    <linearGradient id=\"mks-svg-7-c\">\n      <stop stop-color=\"#fff\" offset=\"0\" id=\"mks-svg-7-stop4\"/>\n      <stop stop-color=\"#fff\" stop-opacity=\"0\" offset=\"1\" id=\"mks-svg-7-stop6\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-7-b\">\n      <stop offset=\"0\" id=\"mks-svg-7-stop9\"/>\n      <stop stop-color=\"#272727\" offset=\"1\" id=\"mks-svg-7-stop11\"/>\n      <stop stop-color=\"#626262\" offset=\"1\" id=\"mks-svg-7-stop13\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-7-a\">\n      <stop stop-color=\"#ccc\" offset=\"0\" id=\"mks-svg-7-stop16\"/>\n      <stop stop-color=\"#989898\" offset=\".72581\" id=\"mks-svg-7-stop18\"/>\n      <stop stop-color=\"#a9a9a9\" offset=\"1\" id=\"mks-svg-7-stop20\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-7-d\">\n      <stop offset=\"0\" id=\"mks-svg-7-stop23\"/>\n      <stop stop-color=\"#fff\" offset=\".93641\" id=\"mks-svg-7-stop25\"/>\n      <stop stop-color=\"#929292\" offset=\".9682\" id=\"mks-svg-7-stop27\"/>\n      <stop stop-color=\"#838383\" offset=\".9841\" id=\"mks-svg-7-stop29\"/>\n      <stop stop-color=\"#404040\" offset=\"1\" id=\"mks-svg-7-stop31\"/>\n    </linearGradient>\n    <filter id=\"mks-svg-7-f\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.50562442\" id=\"mks-svg-7-feGaussianBlur34\"/>\n    </filter>\n    <filter id=\"mks-svg-7-ac\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.98198579\" id=\"mks-svg-7-feGaussianBlur37\"/>\n    </filter>\n    <filter id=\"mks-svg-7-ab\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.32402324\" id=\"mks-svg-7-feGaussianBlur40\"/>\n    </filter>\n    <filter id=\"mks-svg-7-aa\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.2621564\" id=\"mks-svg-7-feGaussianBlur43\"/>\n    </filter>\n    <filter id=\"mks-svg-7-af\" x=\"-.049205\" y=\"-.10225\" width=\"1.0984\" height=\"1.2045\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"0.84900784\" id=\"mks-svg-7-feGaussianBlur46\"/>\n    </filter>\n    <filter id=\"mks-svg-7-ae\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"1.2617957\" id=\"mks-svg-7-feGaussianBlur49\"/>\n    </filter>\n    <filter id=\"mks-svg-7-ad\" color-interpolation-filters=\"sRGB\">\n      <feGaussianBlur stdDeviation=\"1.1842736\" id=\"mks-svg-7-feGaussianBlur52\"/>\n    </filter>\n    <linearGradient id=\"mks-svg-7-z\" x1=\"86.029\" x2=\"86.029\" y1=\"372.45\" y2=\"408.53\" gradientTransform=\"matrix(0.45346,-0.1215,0.57496,0.33196,-173.2,126.21)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#dec800\" offset=\"0\" id=\"mks-svg-7-stop55\"/>\n      <stop stop-color=\"#b5a10a\" offset=\".38554\" id=\"mks-svg-7-stop57\"/>\n      <stop stop-color=\"#a49a00\" offset=\".70268\" id=\"mks-svg-7-stop59\"/>\n      <stop stop-color=\"#e7cd00\" offset=\"1\" id=\"mks-svg-7-stop61\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-7-y\" x1=\"180.29\" x2=\"65.686\" y1=\"242.81\" y2=\"250.54\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-d\" spreadMethod=\"reflect\"/>\n    <radialGradient id=\"mks-svg-7-p\" cx=\"-56.265\" cy=\"871.33\" r=\"28.986\" gradientTransform=\"matrix(0.92913,-0.25159,0.20297,0.74959,-39.356,-433.32)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-d\"/>\n    <radialGradient id=\"mks-svg-7-o\" cx=\"-55.662\" cy=\"904.6\" r=\"4.836\" gradientTransform=\"matrix(0.46946,0,0,0.22668,105.76,40.5)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <radialGradient id=\"mks-svg-7-n\" cx=\"-63.44\" cy=\"906.61\" r=\"4.836\" gradientTransform=\"matrix(0.46946,0,0,0.22668,105.76,40.988)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <linearGradient id=\"mks-svg-7-x\" x1=\"-60.498\" x2=\"-50.826\" y1=\"903.97\" y2=\"903.97\" gradientTransform=\"matrix(0.46946,0,0,0.46946,105.76,-179.12)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <linearGradient id=\"mks-svg-7-w\" x1=\"-68.276\" x2=\"-58.604\" y1=\"906.03\" y2=\"906.03\" gradientTransform=\"matrix(0.46946,0,0,0.46946,105.76,-179.12)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <radialGradient id=\"mks-svg-7-m\" cx=\"447.29\" cy=\"121.69\" r=\"44.789\" gradientTransform=\"matrix(1.7447,0.54702,-0.45573,1.4535,-288.6,-306.83)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-color=\"#dec800\" offset=\"0\" id=\"mks-svg-7-stop70\"/>\n      <stop stop-color=\"#b5a10a\" offset=\".57023\" id=\"mks-svg-7-stop72\"/>\n      <stop stop-color=\"#a49a00\" offset=\".69979\" id=\"mks-svg-7-stop74\"/>\n      <stop stop-color=\"#e7cd00\" offset=\"1\" id=\"mks-svg-7-stop76\"/>\n    </radialGradient>\n    <radialGradient id=\"mks-svg-7-l\" cx=\"512.92\" cy=\"92.354\" r=\"24.127\" gradientTransform=\"matrix(1,0,0,1.7504,0,-69.303)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-b\"/>\n    <linearGradient id=\"mks-svg-7-v\" x1=\"991.68\" x2=\"1078.3\" y1=\"487.27\" y2=\"611.02\" gradientTransform=\"matrix(0.43617,0,0,0.4316,154.91,-141.89)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-b\" spreadMethod=\"reflect\"/>\n    <linearGradient id=\"mks-svg-7-u\" x1=\"964.84\" x2=\"1036.7\" y1=\"305.49\" y2=\"466.42\" gradientTransform=\"matrix(0.43617,0,0,0.4316,154.91,-141.89)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-opacity=\"0\" offset=\"0\" id=\"mks-svg-7-stop81\"/>\n      <stop stop-opacity=\"0\" offset=\"1\" id=\"mks-svg-7-stop83\"/>\n    </linearGradient>\n    <radialGradient id=\"mks-svg-7-k\" cx=\"905.31\" cy=\"574.71\" r=\"46.652\" gradientTransform=\"matrix(0.8061,0.48137,-0.62643,1.049,535.56,-463.96)\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" id=\"mks-svg-7-stop86\"/>\n      <stop offset=\".82408\" id=\"mks-svg-7-stop88\"/>\n      <stop stop-color=\"#272727\" offset=\".92907\" id=\"mks-svg-7-stop90\"/>\n      <stop offset=\"1\" id=\"mks-svg-7-stop92\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-7-t\" x1=\"788.83\" x2=\"802.36\" y1=\"597.5\" y2=\"569.43\" gradientTransform=\"matrix(0.44032,0,0,0.42536,140.21,-148.59)\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" id=\"mks-svg-7-stop95\"/>\n      <stop stop-color=\"#272727\" offset=\".18027\" id=\"mks-svg-7-stop97\"/>\n      <stop stop-color=\"#333\" offset=\"1\" id=\"mks-svg-7-stop99\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-7-s\" x1=\"823.94\" x2=\"813.47\" y1=\"605.56\" y2=\"598.14\" gradientTransform=\"matrix(1.3027,0,0,1.3027,-247.31,-183.87)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-b\"/>\n    <radialGradient id=\"mks-svg-7-j\" cx=\"592.4\" cy=\"657.92\" r=\"9.2321\" gradientTransform=\"translate(0,1.5204e-6)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <linearGradient id=\"mks-svg-7-e\" x1=\"523.93\" x2=\"557.83\" y1=\"91.697\" y2=\"91.697\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-a\"/>\n    <radialGradient id=\"mks-svg-7-i\" cx=\"544.3\" cy=\"87.041\" r=\"30.547\" gradientTransform=\"matrix(1,0,0,1.1676,0,-14.591)\" gradientUnits=\"userSpaceOnUse\">\n      <stop stop-opacity=\".74783\" offset=\"0\" id=\"mks-svg-7-stop105\"/>\n      <stop stop-opacity=\".36522\" offset=\"1\" id=\"mks-svg-7-stop107\"/>\n    </radialGradient>\n    <radialGradient id=\"mks-svg-7-h\" cx=\"499.13\" cy=\"128.22\" r=\"8.851\" gradientTransform=\"matrix(1,0,0,2.7887,0,-229.35)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-c\"/>\n    <radialGradient id=\"mks-svg-7-g\" cx=\"468.46\" cy=\"39.494\" r=\"39.411\" gradientTransform=\"matrix(0.063944,-0.12941,0.58385,0.26728,446.4,120.58)\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-b\" spreadMethod=\"reflect\"/>\n    <linearGradient id=\"mks-svg-7-r\" x1=\"53.569\" x2=\"60.657\" y1=\"253.14\" y2=\"249.15\" gradientUnits=\"userSpaceOnUse\" xlink:href=\"#mks-svg-7-c\" spreadMethod=\"reflect\"/>\n  </defs>\n  \n  <g id=\"mks-svg-7-g386\" transform=\"matrix(2.4755,0,0,2.4755,-148.662,-315.105)\">\n    <path style=\"color:#000000;fill:url(#mks-svg-7-z);stroke:#000000;stroke-width:0.34884\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path125\" d=\"m 210.43,204.65 c -57.848,15.388 -111.64,29.673 -147.97,39.406 0,0 20.245,11.776 20.344,11.75 37.652,-10.895 81.278,-22.909 127.62,-35.375 V 204.65 Z\"/>\n    <path style=\"color:#000000;opacity:0.18140001;fill:url(#mks-svg-7-y)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path127\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.3125,11.281 a 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.53125,0.1875 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.0625,0.0625 c 0.36269,0.42024 0.74165,0.81383 1.0938,1.1562 0.35215,0.34237 0.6875,0.63289 1.0312,0.90625 0.3437,0.27336 0.66233,0.50568 1,0.71875 0.68243,0.43279 1.36,0.76006 2.0312,1 0.33225,0.11876 0.63582,0.19651 0.96875,0.28125 0.67539,0.17369 1.3393,0.28774 2.0312,0.375 a 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0312 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0.53125,0.4375 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.09375,0.25 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 -0.03125,0.375 1.0001,1.0001 0 0 1 -0.0625,0.1875 1.0001,1.0001 0 0 1 -0.03125,0.0937 1.0001,1.0001 0 0 1 -0.0625,0.0937 1.0001,1.0001 0 0 1 -0.125,0.15625 1.0001,1.0001 0 0 1 -0.1875,0.0937 1.0001,1.0001 0 0 1 -0.15625,0.0937 1.0001,1.0001 0 0 1 -0.28125,0.0625 1.0001,1.0001 0 0 1 -0.03125,0 1.0001,1.0001 0 0 1 -0.0625,0 1.0001,1.0001 0 0 1 -0.21875,-0.0312 c -0.67594,-0.0852 -1.3575,-0.19856 -2.0625,-0.375 -0.06395,-0.0159 -0.12335,-0.0456 -0.1875,-0.0625 -0.0094,-0.002 -0.02186,0.003 -0.03125,0 -0.38642,-0.10242 -0.7636,-0.20127 -1.1562,-0.34375 -1.5706,-0.56993 -3.1726,-1.4964 -4.7812,-3.0312 -0.40216,-0.38372 -0.81806,-0.81697 -1.2188,-1.2812 a 1.0001,1.0001 0 0 1 -0.0625,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0937 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.15625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0937 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0312 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.1875,-0.0625 z\"/>\n    <g style=\"fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round\" id=\"mks-svg-7-g305\">\n      <g id=\"mks-svg-7-g149\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,495.27,299.65)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path129\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path131\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path133\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path135\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path137\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path139\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path141\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path143\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path145\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path147\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g171\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,510.79,295.49)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path151\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path153\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path155\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path157\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path159\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path161\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path163\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path165\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path167\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path169\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g193\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,541.84,287.17)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path173\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path175\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path177\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path179\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path181\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path183\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path185\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path187\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path189\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path191\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g215\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,526.32,291.33)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path195\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path197\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path199\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path201\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path203\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path205\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path207\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path209\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path211\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path213\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g237\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,464.22,307.97)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path217\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path219\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path221\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path223\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path225\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path227\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path229\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path231\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path233\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path235\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g259\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,448.7,312.13)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path239\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path241\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path243\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path245\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path247\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path249\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path251\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path253\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path255\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path257\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g281\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,479.75,303.81)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path261\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path263\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path265\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path267\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path269\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path271\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path273\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path275\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path277\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path279\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n      <g id=\"mks-svg-7-g303\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,432.99,316.3)\">\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path283\" d=\"m 184.81,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path285\" d=\"m 181.14,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path287\" d=\"m 192.13,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path289\" d=\"m 195.79,338.35 v 14.189\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path291\" d=\"m 190.3,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path293\" d=\"m 193.96,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path295\" d=\"m 182.98,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path297\" d=\"m 188.47,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path299\" d=\"m 179.31,347.36 v 5.1767\"/>\n        <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path301\" d=\"m 186.64,343.8 v 8.7337\"/>\n      </g>\n    </g>\n    <path style=\"color:#000000;fill:url(#mks-svg-7-p)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path307\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path309\" d=\"m 93.764,247.64 -1.0041,0.26904 -1.9173,-1.1069 c -0.19304,0.19864 -0.49686,0.3887 -0.91145,0.57019 l -0.46166,-0.26654 c 0.21857,-0.0953 0.42118,-0.21896 0.60778,-0.37099 0.18539,-0.15272 0.25439,-0.29108 0.207,-0.4151 l 0.81468,-0.2183 2.665,1.5386\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path311\" d=\"m 108.22,243.36 0.47252,0.27281 -3.5196,0.94308 c -0.14054,-0.11334 -0.19515,-0.24154 -0.1639,-0.38459 0.0301,-0.14374 0.194,-0.36724 0.49186,-0.67048 0.23897,-0.24462 0.37165,-0.4026 0.39805,-0.47395 0.0331,-0.0976 -0.002,-0.17608 -0.10415,-0.23531 -0.11346,-0.0655 -0.26111,-0.0994 -0.44294,-0.1017 -0.18066,-0.004 -0.377,0.023 -0.589,0.0798 -0.20963,0.0562 -0.34442,0.11931 -0.4043,0.18944 -0.0599,0.0701 -0.0251,0.1506 0.10425,0.24142 l -1.0512,0.2388 c -0.22047,-0.17762 -0.23442,-0.34375 -0.0419,-0.49839 0.19254,-0.15464 0.52463,-0.29514 0.9963,-0.42153 0.51692,-0.13851 0.99369,-0.20657 1.4303,-0.20419 0.4366,0.002 0.7599,0.0642 0.96992,0.18545 0.11948,0.069 0.19065,0.14634 0.21353,0.23202 0.0241,0.0844 0.004,0.18527 -0.0616,0.3027 -0.043,0.0779 -0.14935,0.20173 -0.31892,0.37164 -0.16958,0.1699 -0.27311,0.28028 -0.31058,0.33114 -0.0351,0.0502 -0.0559,0.0956 -0.0625,0.1361 l 1.9938,-0.53425\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path313\" d=\"m 120.9,239.77 0.91217,-0.29491 c 0.15649,0.0642 0.33582,0.0972 0.53798,0.0992 0.20216,0.002 0.39972,-0.0229 0.59268,-0.0746 0.20724,-0.0555 0.34129,-0.12513 0.4022,-0.20878 0.0633,-0.0843 0.0273,-0.16545 -0.10787,-0.2435 -0.12794,-0.0739 -0.29725,-0.11419 -0.50782,-0.12102 -0.21063,-0.007 -0.41359,0.0159 -0.60893,0.0683 -0.12863,0.0345 -0.26958,0.083 -0.42294,0.14545 l -0.30381,-0.26904 c 0.275,-0.0708 0.45287,-0.14327 0.53302,-0.21782 0.0789,-0.0752 0.0659,-0.14315 -0.0391,-0.20378 -0.0893,-0.0516 -0.21296,-0.0786 -0.37085,-0.0812 -0.15795,-0.003 -0.32383,0.0194 -0.49773,0.066 -0.1715,0.046 -0.28782,0.10264 -0.34898,0.17003 -0.0611,0.0674 -0.0469,0.13805 0.0428,0.21196 l -1.0051,0.20199 c -0.0962,-0.10992 -0.12767,-0.20963 -0.0944,-0.29915 0.0345,-0.0908 0.14007,-0.18292 0.31682,-0.27619 0.1779,-0.0946 0.41101,-0.18053 0.69925,-0.25776 0.4931,-0.13213 0.96819,-0.19209 1.4253,-0.17989 0.37571,0.01 0.64564,0.0617 0.80978,0.15642 0.23295,0.1345 0.16751,0.30915 -0.19632,0.52397 0.33274,-0.0616 0.64516,-0.0836 0.93727,-0.066 0.2945,0.017 0.522,0.0718 0.68254,0.16451 0.23293,0.13449 0.26355,0.29412 0.0918,0.47889 -0.17174,0.18477 -0.50773,0.34417 -1.008,0.47821 -0.47404,0.12702 -0.93589,0.19262 -1.3855,0.1968 -0.45086,0.003 -0.81295,-0.0525 -1.0863,-0.16805\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path315\" d=\"m 138.37,235.68 -0.53408,-0.30835 -2.1439,0.57446 -0.44537,-0.25714 0.58704,-1.5821 0.84327,-0.22595 1.6837,0.97209 0.65033,-0.17425 0.44718,0.25818 -0.65033,0.17425 0.53408,0.30836 -0.97191,0.26042 m -0.98126,-0.56653 -0.90703,-0.52368 -0.29714,0.84633 1.2042,-0.32265\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path317\" d=\"m 151.97,231.46 0.948,-0.29839 c 0.14323,0.0585 0.31893,0.0885 0.52707,0.0899 0.20693,6.7e-4 0.40211,-0.0236 0.58553,-0.0727 0.20962,-0.0562 0.34426,-0.12845 0.40387,-0.21687 0.0584,-0.0891 7e-4,-0.18384 -0.17309,-0.28418 -0.16295,-0.0941 -0.3575,-0.14499 -0.58367,-0.15274 -0.22501,-0.009 -0.45304,0.0173 -0.68411,0.0792 -0.28824,0.0772 -0.48213,0.18377 -0.58166,0.31961 l -0.87444,0.1838 -0.86682,-0.93541 2.6549,-0.71137 0.47614,0.2749 -1.8938,0.50744 0.29358,0.3024 c 0.16717,-0.0928 0.36751,-0.1704 0.60096,-0.23296 0.44546,-0.11935 0.9051,-0.17314 1.3789,-0.16135 0.47382,0.0118 0.84169,0.0933 1.1036,0.24451 0.21845,0.12613 0.28832,0.27218 0.20959,0.43815 -0.1065,0.22647 -0.46228,0.42076 -1.0673,0.58289 -0.48357,0.12957 -0.94359,0.19723 -1.3801,0.20298 -0.43647,0.006 -0.79552,-0.0475 -1.0772,-0.15978\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path319\" d=\"m 169.57,225.63 -0.91758,0.29179 c -0.12519,-0.0521 -0.26197,-0.0788 -0.4103,-0.0798 -0.14835,-0.001 -0.3023,0.0198 -0.4619,0.0625 -0.21201,0.0568 -0.34356,0.13288 -0.39472,0.22819 -0.0488,0.0947 0.0605,0.23529 0.32774,0.4218 0.10046,-0.15343 0.3365,-0.27993 0.70811,-0.37951 0.41925,-0.11233 0.85863,-0.16171 1.3181,-0.14812 0.46187,0.0129 0.82076,0.0933 1.0766,0.24103 0.27157,0.15678 0.33221,0.32469 0.18191,0.50371 -0.1503,0.17903 -0.472,0.33461 -0.9651,0.46673 -0.52883,0.14171 -1.0674,0.19826 -1.6156,0.16968 -0.54945,-0.0293 -1.0613,-0.18084 -1.5357,-0.4547 -0.4864,-0.28083 -0.65956,-0.53082 -0.51946,-0.74996 0.1401,-0.21914 0.49363,-0.40467 1.0606,-0.55658 0.39782,-0.1066 0.7833,-0.16192 1.1564,-0.166 0.37428,-0.005 0.70457,0.0443 0.99088,0.14922 m -1.1663,1.2506 c 0.16535,0.0955 0.36832,0.14922 0.60892,0.16127 0.23939,0.0114 0.45556,-0.009 0.64852,-0.0605 0.18579,-0.0498 0.30383,-0.11252 0.35408,-0.18822 0.0502,-0.0757 -0.009,-0.16198 -0.17628,-0.25885 -0.17261,-0.0996 -0.36544,-0.15459 -0.57849,-0.16484 -0.21426,-0.0109 -0.42145,0.0104 -0.62155,0.064 -0.19294,0.0517 -0.3175,0.11773 -0.37366,0.19807 -0.0574,0.0796 -0.0112,0.16267 0.13846,0.24908\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path321\" d=\"m 181.56,222.3 -0.47252,-0.27282 3.4338,-0.92009 0.36933,0.21323 c -0.14227,0.15749 -0.22774,0.35179 -0.25641,0.58291 -0.0287,0.23112 0.0286,0.45348 0.1719,0.66709 0.14445,0.21227 0.33495,0.38569 0.57148,0.52023 l -0.96834,0.25947 c -0.35027,-0.2163 -0.57551,-0.47222 -0.67581,-0.76774 -0.0979,-0.29616 -0.0613,-0.59419 0.1098,-0.89409 l -2.2833,0.61181\"/>\n    <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path323\" d=\"m 198.67,218.32 c -0.3152,0.0375 -0.58059,0.0444 -0.79626,0.0205 -0.21448,-0.0252 -0.37966,-0.0712 -0.49553,-0.13809 -0.19794,-0.11428 -0.2257,-0.24509 -0.0833,-0.39242 0.1448,-0.14796 0.46851,-0.28929 0.97114,-0.42397 0.49787,-0.1334 0.94834,-0.19952 1.3514,-0.19836 0.40547,5.2e-4 0.70718,0.0579 0.90512,0.1722 0.1231,0.0711 0.16981,0.15141 0.14012,0.24098 -0.0309,0.0889 -0.13535,0.1786 -0.31334,0.26914 0.34976,-0.0437 0.6564,-0.0529 0.91993,-0.0277 0.26591,0.0247 0.47309,0.0798 0.62155,0.16555 0.24501,0.14146 0.28932,0.29793 0.13292,0.46941 -0.154,0.17084 -0.48709,0.32487 -0.99924,0.4621 -0.47644,0.12766 -0.93642,0.19735 -1.38,0.20908 -0.52367,0.0138 -0.91585,-0.0546 -1.1765,-0.20508 -0.14364,-0.0829 -0.20489,-0.17771 -0.18387,-0.28435 0.0198,-0.10735 0.14846,-0.22036 0.38581,-0.33906 m -0.30511,-0.35134 c 0.10139,0.0585 0.23639,0.0892 0.40512,0.0919 0.17108,0.002 0.35069,-0.022 0.53888,-0.0725 0.19056,-0.0511 0.31468,-0.10828 0.37228,-0.17168 0.0564,-0.0641 0.0339,-0.1254 -0.0675,-0.18394 -0.0953,-0.055 -0.22855,-0.0836 -0.39963,-0.0857 -0.16989,-0.003 -0.34775,0.0197 -0.53354,0.0695 -0.19296,0.0517 -0.31763,0.1096 -0.37405,0.17368 -0.0564,0.0641 -0.0369,0.12365 0.0584,0.1787 m 1.044,0.68132 c 0.14001,0.0808 0.31954,0.12507 0.53851,0.13271 0.22138,0.007 0.43807,-0.0179 0.65009,-0.0747 0.20724,-0.0555 0.34132,-0.1231 0.4023,-0.20268 0.0597,-0.0803 0.0184,-0.16154 -0.12403,-0.24376 -0.12431,-0.0718 -0.29297,-0.11076 -0.50596,-0.11694 -0.21421,-0.007 -0.42731,0.0181 -0.63932,0.0749 -0.24536,0.0658 -0.38595,0.13963 -0.42173,0.22166 -0.0334,0.0814 -4e-5,0.15101 0.10014,0.20884\"/>\n    <g style=\"fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round\" id=\"mks-svg-7-g345\" transform=\"matrix(-0.85817,0.22995,-0.57496,-0.33196,557.37,283.01)\">\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path325\" d=\"m 184.81,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path327\" d=\"m 181.14,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path329\" d=\"m 192.13,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.76018\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path331\" d=\"m 195.79,338.35 v 14.189\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path333\" d=\"m 190.3,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path335\" d=\"m 193.96,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path337\" d=\"m 182.98,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path339\" d=\"m 188.47,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.45917001\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path341\" d=\"m 179.31,347.36 v 5.1767\"/>\n      <path style=\"stroke-width:0.59640998\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path343\" d=\"m 186.64,343.8 v 8.7337\"/>\n    </g>\n    <path style=\"color:#000000;fill:url(#mks-svg-7-o)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path347\" d=\"m 81.039,245.18 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20804 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-7-n)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path349\" d=\"m 77.387,246.12 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77641,-0.208 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-7-x)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path351\" d=\"m 81.039,244.88 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20805 -2.2039,-0.0841 -3.1884,-0.65246 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4059 0.77641,-0.2081 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <path style=\"color:#000000;fill:url(#mks-svg-7-w)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path353\" d=\"m 77.387,245.85 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z\"/>\n    <g id=\"mks-svg-7-g382\" transform=\"translate(-311.44,81.262)\">\n      <path style=\"color:#000000;fill:url(#mks-svg-7-m)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path355\" d=\"m 531.56,58.156 c -7.1771,0.16579 -14.711,2.2242 -21.406,8.0312 -10.903,13.836 -17.307,22.393 -15.844,42.406 v 21.125 c 0,2.94 -2.5679,6.9465 -0.4375,9.0938 5.3524,5.3947 20.743,14.988 30.969,17.75 7.4801,2.0201 13.814,-7.9732 20.844,-12.219 0.009,-0.006 0.0222,0.006 0.0312,0 7.8126,-0.44295 16.041,-4.4615 22.781,-11.812 0.0213,-0.0203 0.0413,-0.0422 0.0625,-0.0625 0.84943,-0.81328 1.6943,-1.685 2.5,-2.5938 7.9171,-8.9301 11.723,-20.416 11.188,-30.844 0.26623,-2.4378 0.40159,-4.8701 0.34375,-7.2812 -0.14301,-5.9619 -3.1067,-11.947 -7,-16.438 -0.51564,-0.59476 -1.075,-1.1568 -1.6562,-1.7188 -7.127,-4.1241 -12.002,-5.2866 -19.311,-9.5258 -6.46,-2.3909 -11.854,-4.983 -16.033,-5.5367 -2.2653,-0.30012 -4.6389,-0.43026 -7.0312,-0.375 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;opacity:0.50431004;fill:url(#mks-svg-7-l);filter:url(#mks-svg-7-ab)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path357\" d=\"m 535.56,50.903 c -9.9662,0.47008 -20.474,4.46 -28.844,11.719 -10.903,13.836 -17.307,22.424 -15.844,42.437 v 21.125 c 0,2.3554 -1.6589,5.405 -1.2188,7.625 h 0.71875 c -0.44014,-2.22 1.2188,-5.2696 1.2188,-7.625 v -21.125 c -1.463,-20.013 4.9412,-28.601 15.844,-42.437 8.3693,-7.2588 18.878,-11.249 28.844,-11.719 -0.23806,0.0072 -0.48003,-0.01126 -0.71875,0 z\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-v);stroke:url(#mks-svg-7-u);stroke-width:0.38433999\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path359\" d=\"m 508.28,67.094 c -3.4428,3.7994 -6.4668,7.9839 -8.9375,12.469 -1.9116,2.855 -1.2951,3.3532 1.3125,4.8438 6.9511,3.9733 14.007,8.0104 21.844,9.875 1.2538,0.32395 2.2535,0.11486 3.0938,-0.375 1.6266,-3.0161 3.6129,-5.9052 5.9688,-8.5625 13.213,-14.904 32.751,-17.02 43.656,-4.7188 10.906,12.301 9.0571,34.346 -4.1562,49.25 -10.629,11.989 -25.374,15.691 -36.406,10.281 -0.14503,-0.0139 -0.32991,-0.0173 -0.46875,-0.0312 -8.114,3.4314 -8.8699,9.8719 -17.875,9.4375 -7.8622,-1.7003 -15.828,-5.4952 -20.406,-11.906 -1.6019,-2.2431 -1.2716,-7.8314 -1.625,-8.125 -1.4547,-1.2083 -2.4947,5.705 -2.1562,8.3125 0.63754,2.0561 3.0702,3.4456 4.6875,4.7812 8.5991,6.1569 17.858,11.605 28.062,14.656 5.9691,1.3931 10.689,-3.626 14.781,-7.0938 2.7264,-1.9744 5.036,-5.4621 8.6875,-5.4688 15.316,-2.1152 27.126,-14.915 31.875,-28.906 2.8239,-9.5917 6.0153,-19.915 3.4062,-29.906 -1.4519,-4.7079 -4.7165,-8.2854 -8.1875,-11.438 -7.7534,-7.0411 -17.344,-12.174 -27.188,-15.75 -4.0035,-1.4543 -5.5863,-2.4053 -12.59,-2.1846 -7.0038,0.22067 -18.721,1.9497 -27.379,10.56 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-k);filter:url(#mks-svg-7-f)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path361\" d=\"m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z\" transform=\"matrix(0.42851,0,0,0.41395,150.9,-142.04)\"/>\n      <path style=\"color:#000000;fill:none;filter:url(#mks-svg-7-f)\" inkscape:connector-curvature=\"0\" d=\"m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z\" transform=\"matrix(0.38127,0,0,0.36832,193.66,-115.82)\" id=\"mks-svg-7-q\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-t)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path364\" d=\"m 484.68,92.45 c -0.25936,0.0177 -0.50619,0.15126 -0.64671,0.38548 -1.34,2.2291 -1.7699,4.4458 -3.1098,6.6728 -0.0562,0.09368 -0.0963,0.19204 -0.11007,0.29243 -4.4e-4,0.0043 4.4e-4,0.0091 0,0.01327 -0.0915,0.12725 -0.0906,0.38388 0.0413,0.73108 1.3398,3.5212 1.7698,3.8405 3.1097,7.364 0.14053,0.36997 0.38737,0.74199 0.64672,1.0102 0.15561,0.16092 0.32209,0.28577 0.46784,0.3456 l 15.466,8.6666 c 0.38869,0.15954 0.52756,-0.1923 0.30272,-0.78425 -1.3366,-3.51 -2.6747,-5.3191 -4.0041,-8.8262 -0.0167,-0.0439 -0.0356,-0.0892 -0.0551,-0.13293 0.0459,-0.0454 0.0892,-0.10168 0.12385,-0.1595 1.3295,-2.2228 2.6675,-4.4408 4.0041,-6.6595 0.22484,-0.37474 0.0859,-0.86075 -0.30271,-1.0767 l -15.466,-7.7362 c -0.14576,-0.08097 -0.31223,-0.11694 -0.46784,-0.10634 z\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-s);filter:url(#mks-svg-7-aa)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path366\" d=\"m 817.61,585.23 c 0,0 -6.5328,11.225 -9.7817,16.848 -0.10265,0.1771 -0.23068,0.34944 -0.36639,0.48852 0.0575,0.13394 0.11347,0.27258 0.16284,0.40709 3.3932,9.266 10.217,22.871 10.217,22.871 l 1.7795,-0.48879 0.13904,-38.982 z\" transform=\"matrix(0.44032,0,0,0.42536,140.21,-148.59)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-j)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path368\" d=\"m 600.15,665.67 c -2.6226,2.6226 -1.8999,-3.5684 -5.4007,-2.3434 -3.5008,1.225 0.92427,5.6147 -2.7614,5.1994 -3.68567,-0.4153 1.6053,-3.7103 -1.5351,-5.6835 -3.1404,-1.9733 -3.8135,4.2233 -5.7868,1.0829 -1.9733,-3.1404 3.9017,-1.0582 3.4864,-4.7438 -0.41527,-3.6856 -5.6796,-0.34828 -4.4546,-3.8491 1.225,-3.5008 3.26,2.3907 5.8826,-0.23193 2.6226,-2.62263 -3.2689,-4.6577 0.23193,-5.8826 3.5008,-1.225 0.16347,4.0394 3.8491,4.4546 3.68563,0.4152 1.6034,-5.4597 4.7438,-3.4864 3.1404,1.9733 -3.0562,2.6463 -1.0829,5.7868 1.9733,3.1404 5.2683,-2.1505 5.6835,1.5351 0.41527,3.6856 -3.9745,-0.73946 -5.1994,2.7614 -1.2249,3.50086 4.966,2.7781 2.3434,5.4007 z\" transform=\"matrix(0.867,0.48355,-0.55783,0.93336,392.27,-805.8)\"/>\n      <text id=\"mks-svg-7-text372\" xml:space=\"preserve\" style=\"font-weight:500;font-size:40px;line-height:125%;font-family:'URW Palladio L';letter-spacing:0px;word-spacing:0px;fill:url(#mks-svg-7-e)\" word-spacing=\"0px\" letter-spacing=\"0px\" font-weight=\"500\" font-size=\"40px\" transform=\"translate(1.7739)\"><textPath style=\"font-size:4px;fill:url(#mks-svg-7-e)\" id=\"mks-svg-7-textPath370\" xlink:href=\"#mks-svg-7-q\" font-size=\"4px\">                                                                                        METRAS  7.7M</textPath></text>\n      <path style=\"color:#000000;opacity:0.41964004;fill:url(#mks-svg-7-i);filter:url(#mks-svg-7-ac)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path374\" d=\"m 563.75,109.74 c -13.011,15.192 -32.263,17.343 -43.002,4.8044 -10.738,-12.539 -8.8962,-35.018 4.1146,-50.21 13.011,-15.192 32.263,-17.343 43.002,-4.8044 10.738,12.539 8.8963,35.018 -4.1146,50.21 z\" transform=\"matrix(1.0526,0,0,1.0168,-34.078,7.3565)\"/>\n      <path inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path376\" style=\"color:#000000;text-indent:0;text-transform:none;fill:url(#mks-svg-7-h);filter:url(#mks-svg-7-af)\" d=\"m 497.7,105.5 -3.1562,5.4375 c -4.143,12.627 -2.5957,26.123 5.2188,34.938 1.8456,2.0818 3.9331,3.7537 6.1875,5.0625 -0.86187,-0.89281 -1.6769,-1.8186 -2.4375,-2.8125 -1.0602,-0.85349 -2.0867,-1.7783 -3.0312,-2.8438 -8.7246,-9.8409 -9.4435,-25.921 -2.7812,-39.781 z\" transform=\"matrix(0.4096,-0.75784,0.70945,0.43754,202.57,447.06)\"/>\n      <path style=\"color:#000000;fill:#ececec;filter:url(#mks-svg-7-ae)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path378\" d=\"m 555.44,67.875 c -9.0965,-4.28e-4 -18.859,4.4985 -26.562,13.188 -11.983,13.516 -14.982,32.716 -7.9688,45.844 -5.9063,-13.475 -2.529,-32.057 9.25,-45.344 7.9033,-8.9146 17.905,-13.544 27.25,-13.625 -0.64454,-0.0464 -1.3161,-0.06247 -1.9688,-0.0625 z\" transform=\"translate(-12.5,-10.285)\"/>\n      <path style=\"color:#000000;fill:url(#mks-svg-7-g);filter:url(#mks-svg-7-ad)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path380\" d=\"m 519.55,49.384 c -11.136,0.12934 -16.12,1.7333 -24.013,9.5833 -3.139,3.4641 -5.8784,7.2693 -8.131,11.358 -1.7429,2.603 -1.2075,3.0487 1.1699,4.4077 6.3376,3.6227 12.802,7.3132 19.947,9.0132 0.32841,0.08485 0.64494,0.12889 0.93595,0.14127 1.7829,-3.6368 4.0721,-7.1249 6.8734,-10.285 7.8767,-8.8846 17.968,-13.267 27.201,-12.856 2.1315,-1.2985 4.0355,-1.1205 2.5656,-2.3219 -6.242,-4.6788 -18.517,-8.865 -26.549,-9.0415 z\"/>\n    </g>\n    <path style=\"color:#000000;opacity:0.42326002;fill:url(#mks-svg-7-r)\" inkscape:connector-curvature=\"0\" id=\"mks-svg-7-path384\" d=\"m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z\"/>\n  </g>\n</svg></span></p>\n<h2 id=\"funktionen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktionen\">Funktionen</a></h2>\n<p>Sensoren die Entfernungen Messen können.</p>\n";
 var _sfc_main$81 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
@@ -44,111 +44,111 @@ var _sfc_main$81 = {
 					"xmlns:inkscape": "http://www.inkscape.org/namespaces/inkscape",
 					version: "1.1",
 					viewBox: "0 0 500 351.33",
-					id: "mks-svg-7-svg390",
+					id: "mks-svg-8-svg390",
 					"sodipodi:docname": "tape_measure_04.svg",
 					"inkscape:version": "0.92.4 (5da689c313, 2019-01-14)"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-7-title1014" }, "Yellow Tape Measure"),
-					createBaseVNode("defs", { id: "mks-svg-7-defs113" }, [
-						createBaseVNode("linearGradient", { id: "mks-svg-7-c" }, [createBaseVNode("stop", {
+					createBaseVNode("title", { id: "mks-svg-8-title1014" }, "Yellow Tape Measure"),
+					createBaseVNode("defs", { id: "mks-svg-8-defs113" }, [
+						createBaseVNode("linearGradient", { id: "mks-svg-8-c" }, [createBaseVNode("stop", {
 							"stop-color": "#fff",
 							offset: "0",
-							id: "mks-svg-7-stop4"
+							id: "mks-svg-8-stop4"
 						}), createBaseVNode("stop", {
 							"stop-color": "#fff",
 							"stop-opacity": "0",
 							offset: "1",
-							id: "mks-svg-7-stop6"
+							id: "mks-svg-8-stop6"
 						})]),
-						createBaseVNode("linearGradient", { id: "mks-svg-7-b" }, [
+						createBaseVNode("linearGradient", { id: "mks-svg-8-b" }, [
 							createBaseVNode("stop", {
 								offset: "0",
-								id: "mks-svg-7-stop9"
+								id: "mks-svg-8-stop9"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#272727",
 								offset: "1",
-								id: "mks-svg-7-stop11"
+								id: "mks-svg-8-stop11"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#626262",
 								offset: "1",
-								id: "mks-svg-7-stop13"
+								id: "mks-svg-8-stop13"
 							})
 						]),
-						createBaseVNode("linearGradient", { id: "mks-svg-7-a" }, [
+						createBaseVNode("linearGradient", { id: "mks-svg-8-a" }, [
 							createBaseVNode("stop", {
 								"stop-color": "#ccc",
 								offset: "0",
-								id: "mks-svg-7-stop16"
+								id: "mks-svg-8-stop16"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#989898",
 								offset: ".72581",
-								id: "mks-svg-7-stop18"
+								id: "mks-svg-8-stop18"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#a9a9a9",
 								offset: "1",
-								id: "mks-svg-7-stop20"
+								id: "mks-svg-8-stop20"
 							})
 						]),
-						createBaseVNode("linearGradient", { id: "mks-svg-7-d" }, [
+						createBaseVNode("linearGradient", { id: "mks-svg-8-d" }, [
 							createBaseVNode("stop", {
 								offset: "0",
-								id: "mks-svg-7-stop23"
+								id: "mks-svg-8-stop23"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#fff",
 								offset: ".93641",
-								id: "mks-svg-7-stop25"
+								id: "mks-svg-8-stop25"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#929292",
 								offset: ".9682",
-								id: "mks-svg-7-stop27"
+								id: "mks-svg-8-stop27"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#838383",
 								offset: ".9841",
-								id: "mks-svg-7-stop29"
+								id: "mks-svg-8-stop29"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#404040",
 								offset: "1",
-								id: "mks-svg-7-stop31"
+								id: "mks-svg-8-stop31"
 							})
 						]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-f",
+							id: "mks-svg-8-f",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "0.50562442",
-							id: "mks-svg-7-feGaussianBlur34"
+							id: "mks-svg-8-feGaussianBlur34"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-ac",
+							id: "mks-svg-8-ac",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "0.98198579",
-							id: "mks-svg-7-feGaussianBlur37"
+							id: "mks-svg-8-feGaussianBlur37"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-ab",
+							id: "mks-svg-8-ab",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "0.32402324",
-							id: "mks-svg-7-feGaussianBlur40"
+							id: "mks-svg-8-feGaussianBlur40"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-aa",
+							id: "mks-svg-8-aa",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "0.2621564",
-							id: "mks-svg-7-feGaussianBlur43"
+							id: "mks-svg-8-feGaussianBlur43"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-af",
+							id: "mks-svg-8-af",
 							x: "-.049205",
 							y: "-.10225",
 							width: "1.0984",
@@ -156,24 +156,24 @@ var _sfc_main$81 = {
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "0.84900784",
-							id: "mks-svg-7-feGaussianBlur46"
+							id: "mks-svg-8-feGaussianBlur46"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-ae",
+							id: "mks-svg-8-ae",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "1.2617957",
-							id: "mks-svg-7-feGaussianBlur49"
+							id: "mks-svg-8-feGaussianBlur49"
 						})]),
 						createBaseVNode("filter", {
-							id: "mks-svg-7-ad",
+							id: "mks-svg-8-ad",
 							"color-interpolation-filters": "sRGB"
 						}, [createBaseVNode("feGaussianBlur", {
 							stdDeviation: "1.1842736",
-							id: "mks-svg-7-feGaussianBlur52"
+							id: "mks-svg-8-feGaussianBlur52"
 						})]),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-z",
+							id: "mks-svg-8-z",
 							x1: "86.029",
 							x2: "86.029",
 							y1: "372.45",
@@ -184,83 +184,83 @@ var _sfc_main$81 = {
 							createBaseVNode("stop", {
 								"stop-color": "#dec800",
 								offset: "0",
-								id: "mks-svg-7-stop55"
+								id: "mks-svg-8-stop55"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#b5a10a",
 								offset: ".38554",
-								id: "mks-svg-7-stop57"
+								id: "mks-svg-8-stop57"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#a49a00",
 								offset: ".70268",
-								id: "mks-svg-7-stop59"
+								id: "mks-svg-8-stop59"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#e7cd00",
 								offset: "1",
-								id: "mks-svg-7-stop61"
+								id: "mks-svg-8-stop61"
 							})
 						]),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-y",
+							id: "mks-svg-8-y",
 							x1: "180.29",
 							x2: "65.686",
 							y1: "242.81",
 							y2: "250.54",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-d",
+							"xlink:href": "#mks-svg-8-d",
 							spreadMethod: "reflect"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-p",
+							id: "mks-svg-8-p",
 							cx: "-56.265",
 							cy: "871.33",
 							r: "28.986",
 							gradientTransform: "matrix(0.92913,-0.25159,0.20297,0.74959,-39.356,-433.32)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-d"
+							"xlink:href": "#mks-svg-8-d"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-o",
+							id: "mks-svg-8-o",
 							cx: "-55.662",
 							cy: "904.6",
 							r: "4.836",
 							gradientTransform: "matrix(0.46946,0,0,0.22668,105.76,40.5)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-n",
+							id: "mks-svg-8-n",
 							cx: "-63.44",
 							cy: "906.61",
 							r: "4.836",
 							gradientTransform: "matrix(0.46946,0,0,0.22668,105.76,40.988)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-x",
+							id: "mks-svg-8-x",
 							x1: "-60.498",
 							x2: "-50.826",
 							y1: "903.97",
 							y2: "903.97",
 							gradientTransform: "matrix(0.46946,0,0,0.46946,105.76,-179.12)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-w",
+							id: "mks-svg-8-w",
 							x1: "-68.276",
 							x2: "-58.604",
 							y1: "906.03",
 							y2: "906.03",
 							gradientTransform: "matrix(0.46946,0,0,0.46946,105.76,-179.12)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-m",
+							id: "mks-svg-8-m",
 							cx: "447.29",
 							cy: "121.69",
 							r: "44.789",
@@ -270,46 +270,46 @@ var _sfc_main$81 = {
 							createBaseVNode("stop", {
 								"stop-color": "#dec800",
 								offset: "0",
-								id: "mks-svg-7-stop70"
+								id: "mks-svg-8-stop70"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#b5a10a",
 								offset: ".57023",
-								id: "mks-svg-7-stop72"
+								id: "mks-svg-8-stop72"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#a49a00",
 								offset: ".69979",
-								id: "mks-svg-7-stop74"
+								id: "mks-svg-8-stop74"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#e7cd00",
 								offset: "1",
-								id: "mks-svg-7-stop76"
+								id: "mks-svg-8-stop76"
 							})
 						]),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-l",
+							id: "mks-svg-8-l",
 							cx: "512.92",
 							cy: "92.354",
 							r: "24.127",
 							gradientTransform: "matrix(1,0,0,1.7504,0,-69.303)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-b"
+							"xlink:href": "#mks-svg-8-b"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-v",
+							id: "mks-svg-8-v",
 							x1: "991.68",
 							x2: "1078.3",
 							y1: "487.27",
 							y2: "611.02",
 							gradientTransform: "matrix(0.43617,0,0,0.4316,154.91,-141.89)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-b",
+							"xlink:href": "#mks-svg-8-b",
 							spreadMethod: "reflect"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-u",
+							id: "mks-svg-8-u",
 							x1: "964.84",
 							x2: "1036.7",
 							y1: "305.49",
@@ -319,14 +319,14 @@ var _sfc_main$81 = {
 						}, [createBaseVNode("stop", {
 							"stop-opacity": "0",
 							offset: "0",
-							id: "mks-svg-7-stop81"
+							id: "mks-svg-8-stop81"
 						}), createBaseVNode("stop", {
 							"stop-opacity": "0",
 							offset: "1",
-							id: "mks-svg-7-stop83"
+							id: "mks-svg-8-stop83"
 						})]),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-k",
+							id: "mks-svg-8-k",
 							cx: "905.31",
 							cy: "574.71",
 							r: "46.652",
@@ -335,24 +335,24 @@ var _sfc_main$81 = {
 						}, [
 							createBaseVNode("stop", {
 								offset: "0",
-								id: "mks-svg-7-stop86"
+								id: "mks-svg-8-stop86"
 							}),
 							createBaseVNode("stop", {
 								offset: ".82408",
-								id: "mks-svg-7-stop88"
+								id: "mks-svg-8-stop88"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#272727",
 								offset: ".92907",
-								id: "mks-svg-7-stop90"
+								id: "mks-svg-8-stop90"
 							}),
 							createBaseVNode("stop", {
 								offset: "1",
-								id: "mks-svg-7-stop92"
+								id: "mks-svg-8-stop92"
 							})
 						]),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-t",
+							id: "mks-svg-8-t",
 							x1: "788.83",
 							x2: "802.36",
 							y1: "597.5",
@@ -362,49 +362,49 @@ var _sfc_main$81 = {
 						}, [
 							createBaseVNode("stop", {
 								offset: "0",
-								id: "mks-svg-7-stop95"
+								id: "mks-svg-8-stop95"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#272727",
 								offset: ".18027",
-								id: "mks-svg-7-stop97"
+								id: "mks-svg-8-stop97"
 							}),
 							createBaseVNode("stop", {
 								"stop-color": "#333",
 								offset: "1",
-								id: "mks-svg-7-stop99"
+								id: "mks-svg-8-stop99"
 							})
 						]),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-s",
+							id: "mks-svg-8-s",
 							x1: "823.94",
 							x2: "813.47",
 							y1: "605.56",
 							y2: "598.14",
 							gradientTransform: "matrix(1.3027,0,0,1.3027,-247.31,-183.87)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-b"
+							"xlink:href": "#mks-svg-8-b"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-j",
+							id: "mks-svg-8-j",
 							cx: "592.4",
 							cy: "657.92",
 							r: "9.2321",
 							gradientTransform: "translate(0,1.5204e-6)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-e",
+							id: "mks-svg-8-e",
 							x1: "523.93",
 							x2: "557.83",
 							y1: "91.697",
 							y2: "91.697",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-a"
+							"xlink:href": "#mks-svg-8-a"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-i",
+							id: "mks-svg-8-i",
 							cx: "544.3",
 							cy: "87.041",
 							r: "30.547",
@@ -413,65 +413,65 @@ var _sfc_main$81 = {
 						}, [createBaseVNode("stop", {
 							"stop-opacity": ".74783",
 							offset: "0",
-							id: "mks-svg-7-stop105"
+							id: "mks-svg-8-stop105"
 						}), createBaseVNode("stop", {
 							"stop-opacity": ".36522",
 							offset: "1",
-							id: "mks-svg-7-stop107"
+							id: "mks-svg-8-stop107"
 						})]),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-h",
+							id: "mks-svg-8-h",
 							cx: "499.13",
 							cy: "128.22",
 							r: "8.851",
 							gradientTransform: "matrix(1,0,0,2.7887,0,-229.35)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-c"
+							"xlink:href": "#mks-svg-8-c"
 						}),
 						createBaseVNode("radialGradient", {
-							id: "mks-svg-7-g",
+							id: "mks-svg-8-g",
 							cx: "468.46",
 							cy: "39.494",
 							r: "39.411",
 							gradientTransform: "matrix(0.063944,-0.12941,0.58385,0.26728,446.4,120.58)",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-b",
+							"xlink:href": "#mks-svg-8-b",
 							spreadMethod: "reflect"
 						}),
 						createBaseVNode("linearGradient", {
-							id: "mks-svg-7-r",
+							id: "mks-svg-8-r",
 							x1: "53.569",
 							x2: "60.657",
 							y1: "253.14",
 							y2: "249.15",
 							gradientUnits: "userSpaceOnUse",
-							"xlink:href": "#mks-svg-7-c",
+							"xlink:href": "#mks-svg-8-c",
 							spreadMethod: "reflect"
 						})
 					]),
 					createBaseVNode("g", {
-						id: "mks-svg-7-g386",
+						id: "mks-svg-8-g386",
 						transform: "matrix(2.4755,0,0,2.4755,-148.662,-315.105)"
 					}, [
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-z)",
+								"fill": "url(#mks-svg-8-z)",
 								"stroke": "#000000",
 								"stroke-width": "0.34884"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path125",
+							id: "mks-svg-8-path125",
 							d: "m 210.43,204.65 c -57.848,15.388 -111.64,29.673 -147.97,39.406 0,0 20.245,11.776 20.344,11.75 37.652,-10.895 81.278,-22.909 127.62,-35.375 V 204.65 Z"
 						}),
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
 								"opacity": "0.18140001",
-								"fill": "url(#mks-svg-7-y)"
+								"fill": "url(#mks-svg-8-y)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path127",
+							id: "mks-svg-8-path127",
 							d: "m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.3125,11.281 a 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.0625,0 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.53125,0.1875 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.0625,0.0625 c 0.36269,0.42024 0.74165,0.81383 1.0938,1.1562 0.35215,0.34237 0.6875,0.63289 1.0312,0.90625 0.3437,0.27336 0.66233,0.50568 1,0.71875 0.68243,0.43279 1.36,0.76006 2.0312,1 0.33225,0.11876 0.63582,0.19651 0.96875,0.28125 0.67539,0.17369 1.3393,0.28774 2.0312,0.375 a 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0312 1.0001,1.0001 0 0 1 0.09375,0 1.0001,1.0001 0 0 1 0.09375,0.0625 1.0001,1.0001 0 0 1 0.53125,0.4375 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 0.09375,0.25 1.0001,1.0001 0 0 1 0,0.0312 1.0001,1.0001 0 0 1 -0.03125,0.375 1.0001,1.0001 0 0 1 -0.0625,0.1875 1.0001,1.0001 0 0 1 -0.03125,0.0937 1.0001,1.0001 0 0 1 -0.0625,0.0937 1.0001,1.0001 0 0 1 -0.125,0.15625 1.0001,1.0001 0 0 1 -0.1875,0.0937 1.0001,1.0001 0 0 1 -0.15625,0.0937 1.0001,1.0001 0 0 1 -0.28125,0.0625 1.0001,1.0001 0 0 1 -0.03125,0 1.0001,1.0001 0 0 1 -0.0625,0 1.0001,1.0001 0 0 1 -0.21875,-0.0312 c -0.67594,-0.0852 -1.3575,-0.19856 -2.0625,-0.375 -0.06395,-0.0159 -0.12335,-0.0456 -0.1875,-0.0625 -0.0094,-0.002 -0.02186,0.003 -0.03125,0 -0.38642,-0.10242 -0.7636,-0.20127 -1.1562,-0.34375 -1.5706,-0.56993 -3.1726,-1.4964 -4.7812,-3.0312 -0.40216,-0.38372 -0.81806,-0.81697 -1.2188,-1.2812 a 1.0001,1.0001 0 0 1 -0.0625,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 -0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 -0.03125,-0.0312 1.0001,1.0001 0 0 1 0,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0,-0.0937 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.15625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.03125,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0625 1.0001,1.0001 0 0 1 0,-0.0312 1.0001,1.0001 0 0 1 0.0625,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0937 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.09375,-0.0312 1.0001,1.0001 0 0 1 0.03125,0 1.0001,1.0001 0 0 1 0.03125,-0.0312 1.0001,1.0001 0 0 1 0.1875,-0.0625 z"
 						}),
 						createBaseVNode("g", {
@@ -481,525 +481,525 @@ var _sfc_main$81 = {
 								"stroke-linecap": "round",
 								"stroke-linejoin": "round"
 							},
-							id: "mks-svg-7-g305"
+							id: "mks-svg-8-g305"
 						}, [
 							createBaseVNode("g", {
-								id: "mks-svg-7-g149",
+								id: "mks-svg-8-g149",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,495.27,299.65)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path129",
+									id: "mks-svg-8-path129",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path131",
+									id: "mks-svg-8-path131",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path133",
+									id: "mks-svg-8-path133",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path135",
+									id: "mks-svg-8-path135",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path137",
+									id: "mks-svg-8-path137",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path139",
+									id: "mks-svg-8-path139",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path141",
+									id: "mks-svg-8-path141",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path143",
+									id: "mks-svg-8-path143",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path145",
+									id: "mks-svg-8-path145",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path147",
+									id: "mks-svg-8-path147",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g171",
+								id: "mks-svg-8-g171",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,510.79,295.49)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path151",
+									id: "mks-svg-8-path151",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path153",
+									id: "mks-svg-8-path153",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path155",
+									id: "mks-svg-8-path155",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path157",
+									id: "mks-svg-8-path157",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path159",
+									id: "mks-svg-8-path159",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path161",
+									id: "mks-svg-8-path161",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path163",
+									id: "mks-svg-8-path163",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path165",
+									id: "mks-svg-8-path165",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path167",
+									id: "mks-svg-8-path167",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path169",
+									id: "mks-svg-8-path169",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g193",
+								id: "mks-svg-8-g193",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,541.84,287.17)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path173",
+									id: "mks-svg-8-path173",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path175",
+									id: "mks-svg-8-path175",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path177",
+									id: "mks-svg-8-path177",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path179",
+									id: "mks-svg-8-path179",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path181",
+									id: "mks-svg-8-path181",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path183",
+									id: "mks-svg-8-path183",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path185",
+									id: "mks-svg-8-path185",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path187",
+									id: "mks-svg-8-path187",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path189",
+									id: "mks-svg-8-path189",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path191",
+									id: "mks-svg-8-path191",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g215",
+								id: "mks-svg-8-g215",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,526.32,291.33)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path195",
+									id: "mks-svg-8-path195",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path197",
+									id: "mks-svg-8-path197",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path199",
+									id: "mks-svg-8-path199",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path201",
+									id: "mks-svg-8-path201",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path203",
+									id: "mks-svg-8-path203",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path205",
+									id: "mks-svg-8-path205",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path207",
+									id: "mks-svg-8-path207",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path209",
+									id: "mks-svg-8-path209",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path211",
+									id: "mks-svg-8-path211",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path213",
+									id: "mks-svg-8-path213",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g237",
+								id: "mks-svg-8-g237",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,464.22,307.97)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path217",
+									id: "mks-svg-8-path217",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path219",
+									id: "mks-svg-8-path219",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path221",
+									id: "mks-svg-8-path221",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path223",
+									id: "mks-svg-8-path223",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path225",
+									id: "mks-svg-8-path225",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path227",
+									id: "mks-svg-8-path227",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path229",
+									id: "mks-svg-8-path229",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path231",
+									id: "mks-svg-8-path231",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path233",
+									id: "mks-svg-8-path233",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path235",
+									id: "mks-svg-8-path235",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g259",
+								id: "mks-svg-8-g259",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,448.7,312.13)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path239",
+									id: "mks-svg-8-path239",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path241",
+									id: "mks-svg-8-path241",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path243",
+									id: "mks-svg-8-path243",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path245",
+									id: "mks-svg-8-path245",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path247",
+									id: "mks-svg-8-path247",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path249",
+									id: "mks-svg-8-path249",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path251",
+									id: "mks-svg-8-path251",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path253",
+									id: "mks-svg-8-path253",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path255",
+									id: "mks-svg-8-path255",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path257",
+									id: "mks-svg-8-path257",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g281",
+								id: "mks-svg-8-g281",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,479.75,303.81)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path261",
+									id: "mks-svg-8-path261",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path263",
+									id: "mks-svg-8-path263",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path265",
+									id: "mks-svg-8-path265",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path267",
+									id: "mks-svg-8-path267",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path269",
+									id: "mks-svg-8-path269",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path271",
+									id: "mks-svg-8-path271",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path273",
+									id: "mks-svg-8-path273",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path275",
+									id: "mks-svg-8-path275",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path277",
+									id: "mks-svg-8-path277",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path279",
+									id: "mks-svg-8-path279",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							]),
 							createBaseVNode("g", {
-								id: "mks-svg-7-g303",
+								id: "mks-svg-8-g303",
 								transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,432.99,316.3)"
 							}, [
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path283",
+									id: "mks-svg-8-path283",
 									d: "m 184.81,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path285",
+									id: "mks-svg-8-path285",
 									d: "m 181.14,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path287",
+									id: "mks-svg-8-path287",
 									d: "m 192.13,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.76018" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path289",
+									id: "mks-svg-8-path289",
 									d: "m 195.79,338.35 v 14.189"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path291",
+									id: "mks-svg-8-path291",
 									d: "m 190.3,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path293",
+									id: "mks-svg-8-path293",
 									d: "m 193.96,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path295",
+									id: "mks-svg-8-path295",
 									d: "m 182.98,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path297",
+									id: "mks-svg-8-path297",
 									d: "m 188.47,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.45917001" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path299",
+									id: "mks-svg-8-path299",
 									d: "m 179.31,347.36 v 5.1767"
 								}),
 								createBaseVNode("path", {
 									style: { "stroke-width": "0.59640998" },
 									"inkscape:connector-curvature": "0",
-									id: "mks-svg-7-path301",
+									id: "mks-svg-8-path301",
 									d: "m 186.64,343.8 v 8.7337"
 								})
 							])
@@ -1007,50 +1007,50 @@ var _sfc_main$81 = {
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-p)"
+								"fill": "url(#mks-svg-8-p)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path307",
+							id: "mks-svg-8-path307",
 							d: "m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path309",
+							id: "mks-svg-8-path309",
 							d: "m 93.764,247.64 -1.0041,0.26904 -1.9173,-1.1069 c -0.19304,0.19864 -0.49686,0.3887 -0.91145,0.57019 l -0.46166,-0.26654 c 0.21857,-0.0953 0.42118,-0.21896 0.60778,-0.37099 0.18539,-0.15272 0.25439,-0.29108 0.207,-0.4151 l 0.81468,-0.2183 2.665,1.5386"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path311",
+							id: "mks-svg-8-path311",
 							d: "m 108.22,243.36 0.47252,0.27281 -3.5196,0.94308 c -0.14054,-0.11334 -0.19515,-0.24154 -0.1639,-0.38459 0.0301,-0.14374 0.194,-0.36724 0.49186,-0.67048 0.23897,-0.24462 0.37165,-0.4026 0.39805,-0.47395 0.0331,-0.0976 -0.002,-0.17608 -0.10415,-0.23531 -0.11346,-0.0655 -0.26111,-0.0994 -0.44294,-0.1017 -0.18066,-0.004 -0.377,0.023 -0.589,0.0798 -0.20963,0.0562 -0.34442,0.11931 -0.4043,0.18944 -0.0599,0.0701 -0.0251,0.1506 0.10425,0.24142 l -1.0512,0.2388 c -0.22047,-0.17762 -0.23442,-0.34375 -0.0419,-0.49839 0.19254,-0.15464 0.52463,-0.29514 0.9963,-0.42153 0.51692,-0.13851 0.99369,-0.20657 1.4303,-0.20419 0.4366,0.002 0.7599,0.0642 0.96992,0.18545 0.11948,0.069 0.19065,0.14634 0.21353,0.23202 0.0241,0.0844 0.004,0.18527 -0.0616,0.3027 -0.043,0.0779 -0.14935,0.20173 -0.31892,0.37164 -0.16958,0.1699 -0.27311,0.28028 -0.31058,0.33114 -0.0351,0.0502 -0.0559,0.0956 -0.0625,0.1361 l 1.9938,-0.53425"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path313",
+							id: "mks-svg-8-path313",
 							d: "m 120.9,239.77 0.91217,-0.29491 c 0.15649,0.0642 0.33582,0.0972 0.53798,0.0992 0.20216,0.002 0.39972,-0.0229 0.59268,-0.0746 0.20724,-0.0555 0.34129,-0.12513 0.4022,-0.20878 0.0633,-0.0843 0.0273,-0.16545 -0.10787,-0.2435 -0.12794,-0.0739 -0.29725,-0.11419 -0.50782,-0.12102 -0.21063,-0.007 -0.41359,0.0159 -0.60893,0.0683 -0.12863,0.0345 -0.26958,0.083 -0.42294,0.14545 l -0.30381,-0.26904 c 0.275,-0.0708 0.45287,-0.14327 0.53302,-0.21782 0.0789,-0.0752 0.0659,-0.14315 -0.0391,-0.20378 -0.0893,-0.0516 -0.21296,-0.0786 -0.37085,-0.0812 -0.15795,-0.003 -0.32383,0.0194 -0.49773,0.066 -0.1715,0.046 -0.28782,0.10264 -0.34898,0.17003 -0.0611,0.0674 -0.0469,0.13805 0.0428,0.21196 l -1.0051,0.20199 c -0.0962,-0.10992 -0.12767,-0.20963 -0.0944,-0.29915 0.0345,-0.0908 0.14007,-0.18292 0.31682,-0.27619 0.1779,-0.0946 0.41101,-0.18053 0.69925,-0.25776 0.4931,-0.13213 0.96819,-0.19209 1.4253,-0.17989 0.37571,0.01 0.64564,0.0617 0.80978,0.15642 0.23295,0.1345 0.16751,0.30915 -0.19632,0.52397 0.33274,-0.0616 0.64516,-0.0836 0.93727,-0.066 0.2945,0.017 0.522,0.0718 0.68254,0.16451 0.23293,0.13449 0.26355,0.29412 0.0918,0.47889 -0.17174,0.18477 -0.50773,0.34417 -1.008,0.47821 -0.47404,0.12702 -0.93589,0.19262 -1.3855,0.1968 -0.45086,0.003 -0.81295,-0.0525 -1.0863,-0.16805"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path315",
+							id: "mks-svg-8-path315",
 							d: "m 138.37,235.68 -0.53408,-0.30835 -2.1439,0.57446 -0.44537,-0.25714 0.58704,-1.5821 0.84327,-0.22595 1.6837,0.97209 0.65033,-0.17425 0.44718,0.25818 -0.65033,0.17425 0.53408,0.30836 -0.97191,0.26042 m -0.98126,-0.56653 -0.90703,-0.52368 -0.29714,0.84633 1.2042,-0.32265"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path317",
+							id: "mks-svg-8-path317",
 							d: "m 151.97,231.46 0.948,-0.29839 c 0.14323,0.0585 0.31893,0.0885 0.52707,0.0899 0.20693,6.7e-4 0.40211,-0.0236 0.58553,-0.0727 0.20962,-0.0562 0.34426,-0.12845 0.40387,-0.21687 0.0584,-0.0891 7e-4,-0.18384 -0.17309,-0.28418 -0.16295,-0.0941 -0.3575,-0.14499 -0.58367,-0.15274 -0.22501,-0.009 -0.45304,0.0173 -0.68411,0.0792 -0.28824,0.0772 -0.48213,0.18377 -0.58166,0.31961 l -0.87444,0.1838 -0.86682,-0.93541 2.6549,-0.71137 0.47614,0.2749 -1.8938,0.50744 0.29358,0.3024 c 0.16717,-0.0928 0.36751,-0.1704 0.60096,-0.23296 0.44546,-0.11935 0.9051,-0.17314 1.3789,-0.16135 0.47382,0.0118 0.84169,0.0933 1.1036,0.24451 0.21845,0.12613 0.28832,0.27218 0.20959,0.43815 -0.1065,0.22647 -0.46228,0.42076 -1.0673,0.58289 -0.48357,0.12957 -0.94359,0.19723 -1.3801,0.20298 -0.43647,0.006 -0.79552,-0.0475 -1.0772,-0.15978"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path319",
+							id: "mks-svg-8-path319",
 							d: "m 169.57,225.63 -0.91758,0.29179 c -0.12519,-0.0521 -0.26197,-0.0788 -0.4103,-0.0798 -0.14835,-0.001 -0.3023,0.0198 -0.4619,0.0625 -0.21201,0.0568 -0.34356,0.13288 -0.39472,0.22819 -0.0488,0.0947 0.0605,0.23529 0.32774,0.4218 0.10046,-0.15343 0.3365,-0.27993 0.70811,-0.37951 0.41925,-0.11233 0.85863,-0.16171 1.3181,-0.14812 0.46187,0.0129 0.82076,0.0933 1.0766,0.24103 0.27157,0.15678 0.33221,0.32469 0.18191,0.50371 -0.1503,0.17903 -0.472,0.33461 -0.9651,0.46673 -0.52883,0.14171 -1.0674,0.19826 -1.6156,0.16968 -0.54945,-0.0293 -1.0613,-0.18084 -1.5357,-0.4547 -0.4864,-0.28083 -0.65956,-0.53082 -0.51946,-0.74996 0.1401,-0.21914 0.49363,-0.40467 1.0606,-0.55658 0.39782,-0.1066 0.7833,-0.16192 1.1564,-0.166 0.37428,-0.005 0.70457,0.0443 0.99088,0.14922 m -1.1663,1.2506 c 0.16535,0.0955 0.36832,0.14922 0.60892,0.16127 0.23939,0.0114 0.45556,-0.009 0.64852,-0.0605 0.18579,-0.0498 0.30383,-0.11252 0.35408,-0.18822 0.0502,-0.0757 -0.009,-0.16198 -0.17628,-0.25885 -0.17261,-0.0996 -0.36544,-0.15459 -0.57849,-0.16484 -0.21426,-0.0109 -0.42145,0.0104 -0.62155,0.064 -0.19294,0.0517 -0.3175,0.11773 -0.37366,0.19807 -0.0574,0.0796 -0.0112,0.16267 0.13846,0.24908"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path321",
+							id: "mks-svg-8-path321",
 							d: "m 181.56,222.3 -0.47252,-0.27282 3.4338,-0.92009 0.36933,0.21323 c -0.14227,0.15749 -0.22774,0.35179 -0.25641,0.58291 -0.0287,0.23112 0.0286,0.45348 0.1719,0.66709 0.14445,0.21227 0.33495,0.38569 0.57148,0.52023 l -0.96834,0.25947 c -0.35027,-0.2163 -0.57551,-0.47222 -0.67581,-0.76774 -0.0979,-0.29616 -0.0613,-0.59419 0.1098,-0.89409 l -2.2833,0.61181"
 						}),
 						createBaseVNode("path", {
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path323",
+							id: "mks-svg-8-path323",
 							d: "m 198.67,218.32 c -0.3152,0.0375 -0.58059,0.0444 -0.79626,0.0205 -0.21448,-0.0252 -0.37966,-0.0712 -0.49553,-0.13809 -0.19794,-0.11428 -0.2257,-0.24509 -0.0833,-0.39242 0.1448,-0.14796 0.46851,-0.28929 0.97114,-0.42397 0.49787,-0.1334 0.94834,-0.19952 1.3514,-0.19836 0.40547,5.2e-4 0.70718,0.0579 0.90512,0.1722 0.1231,0.0711 0.16981,0.15141 0.14012,0.24098 -0.0309,0.0889 -0.13535,0.1786 -0.31334,0.26914 0.34976,-0.0437 0.6564,-0.0529 0.91993,-0.0277 0.26591,0.0247 0.47309,0.0798 0.62155,0.16555 0.24501,0.14146 0.28932,0.29793 0.13292,0.46941 -0.154,0.17084 -0.48709,0.32487 -0.99924,0.4621 -0.47644,0.12766 -0.93642,0.19735 -1.38,0.20908 -0.52367,0.0138 -0.91585,-0.0546 -1.1765,-0.20508 -0.14364,-0.0829 -0.20489,-0.17771 -0.18387,-0.28435 0.0198,-0.10735 0.14846,-0.22036 0.38581,-0.33906 m -0.30511,-0.35134 c 0.10139,0.0585 0.23639,0.0892 0.40512,0.0919 0.17108,0.002 0.35069,-0.022 0.53888,-0.0725 0.19056,-0.0511 0.31468,-0.10828 0.37228,-0.17168 0.0564,-0.0641 0.0339,-0.1254 -0.0675,-0.18394 -0.0953,-0.055 -0.22855,-0.0836 -0.39963,-0.0857 -0.16989,-0.003 -0.34775,0.0197 -0.53354,0.0695 -0.19296,0.0517 -0.31763,0.1096 -0.37405,0.17368 -0.0564,0.0641 -0.0369,0.12365 0.0584,0.1787 m 1.044,0.68132 c 0.14001,0.0808 0.31954,0.12507 0.53851,0.13271 0.22138,0.007 0.43807,-0.0179 0.65009,-0.0747 0.20724,-0.0555 0.34132,-0.1231 0.4023,-0.20268 0.0597,-0.0803 0.0184,-0.16154 -0.12403,-0.24376 -0.12431,-0.0718 -0.29297,-0.11076 -0.50596,-0.11694 -0.21421,-0.007 -0.42731,0.0181 -0.63932,0.0749 -0.24536,0.0658 -0.38595,0.13963 -0.42173,0.22166 -0.0334,0.0814 -4e-5,0.15101 0.10014,0.20884"
 						}),
 						createBaseVNode("g", {
@@ -1060,117 +1060,117 @@ var _sfc_main$81 = {
 								"stroke-linecap": "round",
 								"stroke-linejoin": "round"
 							},
-							id: "mks-svg-7-g345",
+							id: "mks-svg-8-g345",
 							transform: "matrix(-0.85817,0.22995,-0.57496,-0.33196,557.37,283.01)"
 						}, [
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path325",
+								id: "mks-svg-8-path325",
 								d: "m 184.81,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path327",
+								id: "mks-svg-8-path327",
 								d: "m 181.14,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path329",
+								id: "mks-svg-8-path329",
 								d: "m 192.13,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.76018" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path331",
+								id: "mks-svg-8-path331",
 								d: "m 195.79,338.35 v 14.189"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path333",
+								id: "mks-svg-8-path333",
 								d: "m 190.3,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path335",
+								id: "mks-svg-8-path335",
 								d: "m 193.96,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path337",
+								id: "mks-svg-8-path337",
 								d: "m 182.98,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path339",
+								id: "mks-svg-8-path339",
 								d: "m 188.47,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.45917001" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path341",
+								id: "mks-svg-8-path341",
 								d: "m 179.31,347.36 v 5.1767"
 							}),
 							createBaseVNode("path", {
 								style: { "stroke-width": "0.59640998" },
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path343",
+								id: "mks-svg-8-path343",
 								d: "m 186.64,343.8 v 8.7337"
 							})
 						]),
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-o)"
+								"fill": "url(#mks-svg-8-o)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path347",
+							id: "mks-svg-8-path347",
 							d: "m 81.039,245.18 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20804 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z"
 						}),
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-n)"
+								"fill": "url(#mks-svg-8-n)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path349",
+							id: "mks-svg-8-path349",
 							d: "m 77.387,246.12 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77641,-0.208 2.2039,0.0841 3.1884,0.65246 z"
 						}),
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-x)"
+								"fill": "url(#mks-svg-8-x)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path351",
+							id: "mks-svg-8-path351",
 							d: "m 81.039,244.88 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77643,0.20805 -2.2039,-0.0841 -3.1884,-0.65246 -0.98447,-0.56839 -1.1531,-1.1978 -0.37669,-1.4059 0.77641,-0.2081 2.2039,0.0841 3.1884,0.65246 z"
 						}),
 						createBaseVNode("path", {
 							style: {
 								"color": "#000000",
-								"fill": "url(#mks-svg-7-w)"
+								"fill": "url(#mks-svg-8-w)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path353",
+							id: "mks-svg-8-path353",
 							d: "m 77.387,245.85 c 0.98447,0.56839 1.1531,1.1978 0.37669,1.4059 -0.77641,0.2081 -2.2039,-0.0841 -3.1884,-0.65247 -0.98447,-0.56838 -1.1531,-1.1978 -0.37669,-1.4058 0.77643,-0.20805 2.2039,0.0841 3.1884,0.65246 z"
 						}),
 						createBaseVNode("g", {
-							id: "mks-svg-7-g382",
+							id: "mks-svg-8-g382",
 							transform: "translate(-311.44,81.262)"
 						}, [
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-m)"
+									"fill": "url(#mks-svg-8-m)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path355",
+								id: "mks-svg-8-path355",
 								d: "m 531.56,58.156 c -7.1771,0.16579 -14.711,2.2242 -21.406,8.0312 -10.903,13.836 -17.307,22.393 -15.844,42.406 v 21.125 c 0,2.94 -2.5679,6.9465 -0.4375,9.0938 5.3524,5.3947 20.743,14.988 30.969,17.75 7.4801,2.0201 13.814,-7.9732 20.844,-12.219 0.009,-0.006 0.0222,0.006 0.0312,0 7.8126,-0.44295 16.041,-4.4615 22.781,-11.812 0.0213,-0.0203 0.0413,-0.0422 0.0625,-0.0625 0.84943,-0.81328 1.6943,-1.685 2.5,-2.5938 7.9171,-8.9301 11.723,-20.416 11.188,-30.844 0.26623,-2.4378 0.40159,-4.8701 0.34375,-7.2812 -0.14301,-5.9619 -3.1067,-11.947 -7,-16.438 -0.51564,-0.59476 -1.075,-1.1568 -1.6562,-1.7188 -7.127,-4.1241 -12.002,-5.2866 -19.311,-9.5258 -6.46,-2.3909 -11.854,-4.983 -16.033,-5.5367 -2.2653,-0.30012 -4.6389,-0.43026 -7.0312,-0.375 z",
 								transform: "translate(-12.5,-10.285)"
 							}),
@@ -1178,33 +1178,33 @@ var _sfc_main$81 = {
 								style: {
 									"color": "#000000",
 									"opacity": "0.50431004",
-									"fill": "url(#mks-svg-7-l)",
-									"filter": "url(#mks-svg-7-ab)"
+									"fill": "url(#mks-svg-8-l)",
+									"filter": "url(#mks-svg-8-ab)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path357",
+								id: "mks-svg-8-path357",
 								d: "m 535.56,50.903 c -9.9662,0.47008 -20.474,4.46 -28.844,11.719 -10.903,13.836 -17.307,22.424 -15.844,42.437 v 21.125 c 0,2.3554 -1.6589,5.405 -1.2188,7.625 h 0.71875 c -0.44014,-2.22 1.2188,-5.2696 1.2188,-7.625 v -21.125 c -1.463,-20.013 4.9412,-28.601 15.844,-42.437 8.3693,-7.2588 18.878,-11.249 28.844,-11.719 -0.23806,0.0072 -0.48003,-0.01126 -0.71875,0 z"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-v)",
-									"stroke": "url(#mks-svg-7-u)",
+									"fill": "url(#mks-svg-8-v)",
+									"stroke": "url(#mks-svg-8-u)",
 									"stroke-width": "0.38433999"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path359",
+								id: "mks-svg-8-path359",
 								d: "m 508.28,67.094 c -3.4428,3.7994 -6.4668,7.9839 -8.9375,12.469 -1.9116,2.855 -1.2951,3.3532 1.3125,4.8438 6.9511,3.9733 14.007,8.0104 21.844,9.875 1.2538,0.32395 2.2535,0.11486 3.0938,-0.375 1.6266,-3.0161 3.6129,-5.9052 5.9688,-8.5625 13.213,-14.904 32.751,-17.02 43.656,-4.7188 10.906,12.301 9.0571,34.346 -4.1562,49.25 -10.629,11.989 -25.374,15.691 -36.406,10.281 -0.14503,-0.0139 -0.32991,-0.0173 -0.46875,-0.0312 -8.114,3.4314 -8.8699,9.8719 -17.875,9.4375 -7.8622,-1.7003 -15.828,-5.4952 -20.406,-11.906 -1.6019,-2.2431 -1.2716,-7.8314 -1.625,-8.125 -1.4547,-1.2083 -2.4947,5.705 -2.1562,8.3125 0.63754,2.0561 3.0702,3.4456 4.6875,4.7812 8.5991,6.1569 17.858,11.605 28.062,14.656 5.9691,1.3931 10.689,-3.626 14.781,-7.0938 2.7264,-1.9744 5.036,-5.4621 8.6875,-5.4688 15.316,-2.1152 27.126,-14.915 31.875,-28.906 2.8239,-9.5917 6.0153,-19.915 3.4062,-29.906 -1.4519,-4.7079 -4.7165,-8.2854 -8.1875,-11.438 -7.7534,-7.0411 -17.344,-12.174 -27.188,-15.75 -4.0035,-1.4543 -5.5863,-2.4053 -12.59,-2.1846 -7.0038,0.22067 -18.721,1.9497 -27.379,10.56 z",
 								transform: "translate(-12.5,-10.285)"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-k)",
-									"filter": "url(#mks-svg-7-f)"
+									"fill": "url(#mks-svg-8-k)",
+									"filter": "url(#mks-svg-8-f)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path361",
+								id: "mks-svg-8-path361",
 								d: "m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z",
 								transform: "matrix(0.42851,0,0,0.41395,150.9,-142.04)"
 							}),
@@ -1212,45 +1212,45 @@ var _sfc_main$81 = {
 								style: {
 									"color": "#000000",
 									"fill": "none",
-									"filter": "url(#mks-svg-7-f)"
+									"filter": "url(#mks-svg-8-f)"
 								},
 								"inkscape:connector-curvature": "0",
 								d: "m 935.01,609.38 c 19.871,-23.202 22.684,-57.534 6.284,-76.684 -16.4,-19.149 -45.804,-15.864 -65.674,7.3375 -19.871,23.202 -22.684,57.534 -6.2841,76.684 16.4,19.149 45.804,15.864 65.675,-7.3374 z",
 								transform: "matrix(0.38127,0,0,0.36832,193.66,-115.82)",
-								id: "mks-svg-7-q"
+								id: "mks-svg-8-q"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-t)"
+									"fill": "url(#mks-svg-8-t)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path364",
+								id: "mks-svg-8-path364",
 								d: "m 484.68,92.45 c -0.25936,0.0177 -0.50619,0.15126 -0.64671,0.38548 -1.34,2.2291 -1.7699,4.4458 -3.1098,6.6728 -0.0562,0.09368 -0.0963,0.19204 -0.11007,0.29243 -4.4e-4,0.0043 4.4e-4,0.0091 0,0.01327 -0.0915,0.12725 -0.0906,0.38388 0.0413,0.73108 1.3398,3.5212 1.7698,3.8405 3.1097,7.364 0.14053,0.36997 0.38737,0.74199 0.64672,1.0102 0.15561,0.16092 0.32209,0.28577 0.46784,0.3456 l 15.466,8.6666 c 0.38869,0.15954 0.52756,-0.1923 0.30272,-0.78425 -1.3366,-3.51 -2.6747,-5.3191 -4.0041,-8.8262 -0.0167,-0.0439 -0.0356,-0.0892 -0.0551,-0.13293 0.0459,-0.0454 0.0892,-0.10168 0.12385,-0.1595 1.3295,-2.2228 2.6675,-4.4408 4.0041,-6.6595 0.22484,-0.37474 0.0859,-0.86075 -0.30271,-1.0767 l -15.466,-7.7362 c -0.14576,-0.08097 -0.31223,-0.11694 -0.46784,-0.10634 z"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-s)",
-									"filter": "url(#mks-svg-7-aa)"
+									"fill": "url(#mks-svg-8-s)",
+									"filter": "url(#mks-svg-8-aa)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path366",
+								id: "mks-svg-8-path366",
 								d: "m 817.61,585.23 c 0,0 -6.5328,11.225 -9.7817,16.848 -0.10265,0.1771 -0.23068,0.34944 -0.36639,0.48852 0.0575,0.13394 0.11347,0.27258 0.16284,0.40709 3.3932,9.266 10.217,22.871 10.217,22.871 l 1.7795,-0.48879 0.13904,-38.982 z",
 								transform: "matrix(0.44032,0,0,0.42536,140.21,-148.59)"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-j)"
+									"fill": "url(#mks-svg-8-j)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path368",
+								id: "mks-svg-8-path368",
 								d: "m 600.15,665.67 c -2.6226,2.6226 -1.8999,-3.5684 -5.4007,-2.3434 -3.5008,1.225 0.92427,5.6147 -2.7614,5.1994 -3.68567,-0.4153 1.6053,-3.7103 -1.5351,-5.6835 -3.1404,-1.9733 -3.8135,4.2233 -5.7868,1.0829 -1.9733,-3.1404 3.9017,-1.0582 3.4864,-4.7438 -0.41527,-3.6856 -5.6796,-0.34828 -4.4546,-3.8491 1.225,-3.5008 3.26,2.3907 5.8826,-0.23193 2.6226,-2.62263 -3.2689,-4.6577 0.23193,-5.8826 3.5008,-1.225 0.16347,4.0394 3.8491,4.4546 3.68563,0.4152 1.6034,-5.4597 4.7438,-3.4864 3.1404,1.9733 -3.0562,2.6463 -1.0829,5.7868 1.9733,3.1404 5.2683,-2.1505 5.6835,1.5351 0.41527,3.6856 -3.9745,-0.73946 -5.1994,2.7614 -1.2249,3.50086 4.966,2.7781 2.3434,5.4007 z",
 								transform: "matrix(0.867,0.48355,-0.55783,0.93336,392.27,-805.8)"
 							}),
 							createBaseVNode("text", {
-								id: "mks-svg-7-text372",
+								id: "mks-svg-8-text372",
 								"xml:space": "preserve",
 								style: {
 									"font-weight": "500",
@@ -1259,7 +1259,7 @@ var _sfc_main$81 = {
 									"font-family": "'URW Palladio L'",
 									"letter-spacing": "0px",
 									"word-spacing": "0px",
-									"fill": "url(#mks-svg-7-e)"
+									"fill": "url(#mks-svg-8-e)"
 								},
 								"word-spacing": "0px",
 								"letter-spacing": "0px",
@@ -1269,33 +1269,33 @@ var _sfc_main$81 = {
 							}, [createBaseVNode("textPath", {
 								style: {
 									"font-size": "4px",
-									"fill": "url(#mks-svg-7-e)"
+									"fill": "url(#mks-svg-8-e)"
 								},
-								id: "mks-svg-7-textPath370",
-								"xlink:href": "#mks-svg-7-q",
+								id: "mks-svg-8-textPath370",
+								"xlink:href": "#mks-svg-8-q",
 								"font-size": "4px"
 							}, " METRAS 7.7M")]),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
 									"opacity": "0.41964004",
-									"fill": "url(#mks-svg-7-i)",
-									"filter": "url(#mks-svg-7-ac)"
+									"fill": "url(#mks-svg-8-i)",
+									"filter": "url(#mks-svg-8-ac)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path374",
+								id: "mks-svg-8-path374",
 								d: "m 563.75,109.74 c -13.011,15.192 -32.263,17.343 -43.002,4.8044 -10.738,-12.539 -8.8962,-35.018 4.1146,-50.21 13.011,-15.192 32.263,-17.343 43.002,-4.8044 10.738,12.539 8.8963,35.018 -4.1146,50.21 z",
 								transform: "matrix(1.0526,0,0,1.0168,-34.078,7.3565)"
 							}),
 							createBaseVNode("path", {
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path376",
+								id: "mks-svg-8-path376",
 								style: {
 									"color": "#000000",
 									"text-indent": "0",
 									"text-transform": "none",
-									"fill": "url(#mks-svg-7-h)",
-									"filter": "url(#mks-svg-7-af)"
+									"fill": "url(#mks-svg-8-h)",
+									"filter": "url(#mks-svg-8-af)"
 								},
 								d: "m 497.7,105.5 -3.1562,5.4375 c -4.143,12.627 -2.5957,26.123 5.2188,34.938 1.8456,2.0818 3.9331,3.7537 6.1875,5.0625 -0.86187,-0.89281 -1.6769,-1.8186 -2.4375,-2.8125 -1.0602,-0.85349 -2.0867,-1.7783 -3.0312,-2.8438 -8.7246,-9.8409 -9.4435,-25.921 -2.7812,-39.781 z",
 								transform: "matrix(0.4096,-0.75784,0.70945,0.43754,202.57,447.06)"
@@ -1304,21 +1304,21 @@ var _sfc_main$81 = {
 								style: {
 									"color": "#000000",
 									"fill": "#ececec",
-									"filter": "url(#mks-svg-7-ae)"
+									"filter": "url(#mks-svg-8-ae)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path378",
+								id: "mks-svg-8-path378",
 								d: "m 555.44,67.875 c -9.0965,-4.28e-4 -18.859,4.4985 -26.562,13.188 -11.983,13.516 -14.982,32.716 -7.9688,45.844 -5.9063,-13.475 -2.529,-32.057 9.25,-45.344 7.9033,-8.9146 17.905,-13.544 27.25,-13.625 -0.64454,-0.0464 -1.3161,-0.06247 -1.9688,-0.0625 z",
 								transform: "translate(-12.5,-10.285)"
 							}),
 							createBaseVNode("path", {
 								style: {
 									"color": "#000000",
-									"fill": "url(#mks-svg-7-g)",
-									"filter": "url(#mks-svg-7-ad)"
+									"fill": "url(#mks-svg-8-g)",
+									"filter": "url(#mks-svg-8-ad)"
 								},
 								"inkscape:connector-curvature": "0",
-								id: "mks-svg-7-path380",
+								id: "mks-svg-8-path380",
 								d: "m 519.55,49.384 c -11.136,0.12934 -16.12,1.7333 -24.013,9.5833 -3.139,3.4641 -5.8784,7.2693 -8.131,11.358 -1.7429,2.603 -1.2075,3.0487 1.1699,4.4077 6.3376,3.6227 12.802,7.3132 19.947,9.0132 0.32841,0.08485 0.64494,0.12889 0.93595,0.14127 1.7829,-3.6368 4.0721,-7.1249 6.8734,-10.285 7.8767,-8.8846 17.968,-13.267 27.201,-12.856 2.1315,-1.2985 4.0355,-1.1205 2.5656,-2.3219 -6.242,-4.6788 -18.517,-8.865 -26.549,-9.0415 z"
 							})
 						]),
@@ -1326,10 +1326,10 @@ var _sfc_main$81 = {
 							style: {
 								"color": "#000000",
 								"opacity": "0.42326002",
-								"fill": "url(#mks-svg-7-r)"
+								"fill": "url(#mks-svg-8-r)"
 							},
 							"inkscape:connector-curvature": "0",
-							id: "mks-svg-7-path384",
+							id: "mks-svg-8-path384",
 							d: "m 66.397,242.12 c -0.51532,-0.0142 -0.98618,0.0208 -1.375,0.125 l -0.0625,0.0312 c -0.0057,-0.004 0.0054,-0.0273 0,-0.0312 l -3.9375,1.0625 c -0.09721,0.026 -0.16749,0.0616 -0.25,0.0937 h -0.03125 c -0.69637,0.28741 -0.68948,0.60437 -0.6875,0.9375 v 11.312 c 0,1.6196 2.6741,4.872 5.0625,5.8438 0.91618,0.37277 2.0647,-0.65125 2.9688,-0.25 1.3393,0.59445 1.5554,2.533 2.6562,3.5 1.627,1.4292 5.6562,3.25 5.6562,3.25 2.8067,1.6198 5.0312,1.6196 5.0312,0 v -10.906 c 0,0 -0.04011,-0.56187 0.0625,-0.8125 0.06978,-0.17053 0.34375,-0.40625 0.34375,-0.40625 l 4.4375,-1.3125 c 0.0972,-0.026 0.19874,-0.0616 0.28125,-0.0937 0.0114,-0.004 0.02035,-0.0273 0.03125,-0.0312 1.1971,-0.49264 0.76965,-1.6297 -1.0625,-2.6875 l -5.2188,-3.0313 c 0.04079,-0.003 0.0872,0.006 0.125,0 h 0.03125 l 5.5,-1.4688 c 0.0394,-0.01 0.06125,-0.0178 0.09375,-0.0312 0.42005,-0.17329 0.27005,-0.56507 -0.375,-0.9375 l -5,-2.875 c -0.64895,-0.37467 -1.5599,-0.594 -2.125,-0.5 h -0.03125 l -5.5,1.4688 c -0.03937,0.01 -0.06135,0.018 -0.09375,0.0312 -0.01833,0.007 -0.01504,0.0229 -0.03125,0.0312 l -1.5312,-0.875 c -1.479,-0.85394 -3.4228,-1.3964 -4.9688,-1.4375 z m -2.25,11.281 a 1.0001,1.0001 0 0 1 0.90625,0.34375 c 2.9015,3.362 5.4279,4.0934 8.1562,4.4375 a 1.0001,1.0001 0 1 1 -0.25,1.9688 c -2.9548,-0.37261 -6.2319,-1.3795 -9.4375,-5.0938 a 1.0001,1.0001 0 0 1 0.625,-1.6562 z"
 						})
 					])
@@ -1355,7 +1355,7 @@ var tags$80 = [
 	"licht",
 	"Farbe"
 ];
-var excerpt$80 = "<h1 id=\"leds\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#leds\">LEDs</a></h1>\n<p><span class=\"md-svg-inline\"><svg version=\"1.1\" id=\"mks-svg-2-svg2\" xmlns:osb=\"http://www.openswatchbook.org/uri/2009/osb\" xmlns:ns1=\"http://sozi.baierouge.fr\" inkscape:version=\"0.48.0 r9654\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" sodipodi:docname=\"tekniklogga.svg\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" width=\"800px\" height=\"600px\" viewBox=\"0 0 800 600\" enable-background=\"new 0 0 800 600\" xml:space=\"preserve\">\n\n<g id=\"mks-svg-2-layer1\" inkscape:groupmode=\"layer\" inkscape:label=\"Layer 1\">\n	\n		<path id=\"mks-svg-2-path2472\" sodipodi:nodetypes=\"ccccccccccccccccc\" inkscape:connector-curvature=\"0\" fill=\"#4D4D4D\" stroke=\"#000000\" stroke-width=\"1.8332\" d=\"   M387.037,327.387l12.802-20.578l4.822-31.805l17.528-3.783l-43.57-40.405l3.564-28.553l-18.266-3.985l-5.03,40.31l17.219,19.207   l-5.141,13.856l-25.505,13.022l-9.127,25.3l28.239,12.904l1.313,3.148l-24.785,211.713l16.206,1.881L387.037,327.387z\"/>\n	\n		<path id=\"mks-svg-2-path2474\" sodipodi:nodetypes=\"ccccccccccccccc\" inkscape:connector-curvature=\"0\" fill=\"#4D4D4D\" stroke=\"#000000\" stroke-width=\"1.8332\" d=\"   M417.027,550.15l27.328-224.142l0.523-11.023l-15.014-2.725l5.554-51.333l-44.514-32.847l1.781-21.099l97.624,10.477l-7.97,43.354   l-13.538,12.809l22.473,45.447l-1.781,14.275l-22.253,0.635l-32.473,217.531L417.027,550.15z\"/>\n	\n		<path id=\"mks-svg-2-path2470\" sodipodi:nodetypes=\"cccccscccc\" inkscape:connector-curvature=\"0\" opacity=\"0.7897\" fill=\"#00FF00\" stroke=\"#FFFFFF\" stroke-width=\"1.8332\" enable-background=\"new    \" d=\"   M499.896,352.773c0,0-55.796,16.064-190.795-22.958c-0.632-8.607,4.579-37.014,4.579-37.014l13.104-2.489   c0,0,24.939-171.614,29.426-185.724c0.812-18.831,43.806-57.212,84.072-51.768c53.662,7.259,72.667,61.629,71.286,64.332   c3.662,16.978-17.456,196.138-17.456,196.138l10.275,4.594l-4.49,34.884V352.773z\"/>\n	\n		<radialGradient id=\"mks-svg-2-path2991_1_\" cx=\"346.6953\" cy=\"481.9639\" r=\"91.1443\" gradientTransform=\"matrix(-0.1457 1.2263 -2.1905 -0.2603 1545.5074 -235.5972)\" gradientUnits=\"userSpaceOnUse\">\n		<stop offset=\"0\" style=\"stop-color:#FFFFFF\"/>\n		<stop offset=\"1\" style=\"stop-color:#FFFFFF;stop-opacity:0\"/>\n	</radialGradient>\n	<path id=\"mks-svg-2-path2991\" sodipodi:nodetypes=\"cccccscccc\" inkscape:connector-curvature=\"0\" fill=\"url(#mks-svg-2-path2991_1_)\" d=\"   M498.809,351.931c0,0-54.791,16.007-187.262-22.523c-0.608-8.538,4.543-36.722,4.543-36.722l12.866-2.486   c0,0,24.705-170.259,29.127-184.258c0.821-18.68,43.077-56.811,82.594-51.459c52.668,7.13,71.252,61.037,69.893,63.718   c3.573,16.836-17.392,194.58-17.392,194.58l10.08,4.543l-4.453,34.608L498.809,351.931z\"/>\n	\n		<path id=\"mks-svg-2-path2480\" sodipodi:nodetypes=\"cscczcc\" inkscape:connector-curvature=\"0\" opacity=\"0.5952\" fill=\"#CCCCCC\" fill-opacity=\"0.6224\" stroke=\"#CCCCCC\" stroke-width=\"1.8332\" stroke-linecap=\"round\" stroke-linejoin=\"round\" enable-background=\"new    \" d=\"   M325.227,293.083c0,0-3.496-0.058-5.143,0.251l-5.248,0.985c0,0,91.101,28.101,189.558,25.037l-1.426-0.739   c-1.633-0.847-5.382-2.401-6.516-2.995l-171.228-22.54L325.227,293.083L325.227,293.083z\"/>\n	\n		<radialGradient id=\"mks-svg-2-path3796_1_\" cx=\"682.0957\" cy=\"441.8242\" r=\"96.0469\" gradientTransform=\"matrix(-1.5833 1.1136 -0.9305 -1.4567 1901.184 54.5908)\" gradientUnits=\"userSpaceOnUse\">\n		<stop offset=\"0\" style=\"stop-color:#00FF00\"/>\n		<stop offset=\"1\" style=\"stop-color:#00FF00;stop-opacity:0\"/>\n	</radialGradient>\n	\n		<path id=\"mks-svg-2-path3796\" sodipodi:cx=\"675.97021\" sodipodi:cy=\"446.93576\" sodipodi:type=\"arc\" sodipodi:ry=\"73.222664\" sodipodi:rx=\"95.546646\" opacity=\"0.5952\" fill=\"url(#mks-svg-2-path3796_1_)\" enable-background=\"new    \" d=\"   M605.363,200.872C594.567,293.04,499.04,357.419,391.995,344.668c-107.043-12.753-185.067-97.806-174.271-189.975   c0.085-0.722,0.175-1.444,0.271-2.165C228.791,60.361,324.32-4.019,431.364,8.734c107.044,12.751,185.066,97.805,174.271,189.973   C605.55,199.429,605.459,200.151,605.363,200.872z\"/>\n</g>\n</svg></span></p>\n<h2 id=\"funktionen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktionen\">Funktionen</a></h2>\n<p>Eine LED kann verwendet werden um zustände zu signalisieren oder auch um Licht im sinne von Beleuchtung zu erzeugen.</p>\n<p>es gibt sehr viele verschiedene formen und ausführungen von LEDs.</p>\n";
+var excerpt$80 = "<h1 id=\"leds\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#leds\">LEDs</a></h1>\n<p><span class=\"md-svg-inline\"><svg version=\"1.1\" id=\"mks-svg-11-svg2\" xmlns:osb=\"http://www.openswatchbook.org/uri/2009/osb\" xmlns:ns1=\"http://sozi.baierouge.fr\" inkscape:version=\"0.48.0 r9654\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" sodipodi:docname=\"tekniklogga.svg\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" width=\"800px\" height=\"600px\" viewBox=\"0 0 800 600\" enable-background=\"new 0 0 800 600\" xml:space=\"preserve\">\n\n<g id=\"mks-svg-11-layer1\" inkscape:groupmode=\"layer\" inkscape:label=\"Layer 1\">\n	\n		<path id=\"mks-svg-11-path2472\" sodipodi:nodetypes=\"ccccccccccccccccc\" inkscape:connector-curvature=\"0\" fill=\"#4D4D4D\" stroke=\"#000000\" stroke-width=\"1.8332\" d=\"   M387.037,327.387l12.802-20.578l4.822-31.805l17.528-3.783l-43.57-40.405l3.564-28.553l-18.266-3.985l-5.03,40.31l17.219,19.207   l-5.141,13.856l-25.505,13.022l-9.127,25.3l28.239,12.904l1.313,3.148l-24.785,211.713l16.206,1.881L387.037,327.387z\"/>\n	\n		<path id=\"mks-svg-11-path2474\" sodipodi:nodetypes=\"ccccccccccccccc\" inkscape:connector-curvature=\"0\" fill=\"#4D4D4D\" stroke=\"#000000\" stroke-width=\"1.8332\" d=\"   M417.027,550.15l27.328-224.142l0.523-11.023l-15.014-2.725l5.554-51.333l-44.514-32.847l1.781-21.099l97.624,10.477l-7.97,43.354   l-13.538,12.809l22.473,45.447l-1.781,14.275l-22.253,0.635l-32.473,217.531L417.027,550.15z\"/>\n	\n		<path id=\"mks-svg-11-path2470\" sodipodi:nodetypes=\"cccccscccc\" inkscape:connector-curvature=\"0\" opacity=\"0.7897\" fill=\"#00FF00\" stroke=\"#FFFFFF\" stroke-width=\"1.8332\" enable-background=\"new    \" d=\"   M499.896,352.773c0,0-55.796,16.064-190.795-22.958c-0.632-8.607,4.579-37.014,4.579-37.014l13.104-2.489   c0,0,24.939-171.614,29.426-185.724c0.812-18.831,43.806-57.212,84.072-51.768c53.662,7.259,72.667,61.629,71.286,64.332   c3.662,16.978-17.456,196.138-17.456,196.138l10.275,4.594l-4.49,34.884V352.773z\"/>\n	\n		<radialGradient id=\"mks-svg-11-path2991_1_\" cx=\"346.6953\" cy=\"481.9639\" r=\"91.1443\" gradientTransform=\"matrix(-0.1457 1.2263 -2.1905 -0.2603 1545.5074 -235.5972)\" gradientUnits=\"userSpaceOnUse\">\n		<stop offset=\"0\" style=\"stop-color:#FFFFFF\"/>\n		<stop offset=\"1\" style=\"stop-color:#FFFFFF;stop-opacity:0\"/>\n	</radialGradient>\n	<path id=\"mks-svg-11-path2991\" sodipodi:nodetypes=\"cccccscccc\" inkscape:connector-curvature=\"0\" fill=\"url(#mks-svg-11-path2991_1_)\" d=\"   M498.809,351.931c0,0-54.791,16.007-187.262-22.523c-0.608-8.538,4.543-36.722,4.543-36.722l12.866-2.486   c0,0,24.705-170.259,29.127-184.258c0.821-18.68,43.077-56.811,82.594-51.459c52.668,7.13,71.252,61.037,69.893,63.718   c3.573,16.836-17.392,194.58-17.392,194.58l10.08,4.543l-4.453,34.608L498.809,351.931z\"/>\n	\n		<path id=\"mks-svg-11-path2480\" sodipodi:nodetypes=\"cscczcc\" inkscape:connector-curvature=\"0\" opacity=\"0.5952\" fill=\"#CCCCCC\" fill-opacity=\"0.6224\" stroke=\"#CCCCCC\" stroke-width=\"1.8332\" stroke-linecap=\"round\" stroke-linejoin=\"round\" enable-background=\"new    \" d=\"   M325.227,293.083c0,0-3.496-0.058-5.143,0.251l-5.248,0.985c0,0,91.101,28.101,189.558,25.037l-1.426-0.739   c-1.633-0.847-5.382-2.401-6.516-2.995l-171.228-22.54L325.227,293.083L325.227,293.083z\"/>\n	\n		<radialGradient id=\"mks-svg-11-path3796_1_\" cx=\"682.0957\" cy=\"441.8242\" r=\"96.0469\" gradientTransform=\"matrix(-1.5833 1.1136 -0.9305 -1.4567 1901.184 54.5908)\" gradientUnits=\"userSpaceOnUse\">\n		<stop offset=\"0\" style=\"stop-color:#00FF00\"/>\n		<stop offset=\"1\" style=\"stop-color:#00FF00;stop-opacity:0\"/>\n	</radialGradient>\n	\n		<path id=\"mks-svg-11-path3796\" sodipodi:cx=\"675.97021\" sodipodi:cy=\"446.93576\" sodipodi:type=\"arc\" sodipodi:ry=\"73.222664\" sodipodi:rx=\"95.546646\" opacity=\"0.5952\" fill=\"url(#mks-svg-11-path3796_1_)\" enable-background=\"new    \" d=\"   M605.363,200.872C594.567,293.04,499.04,357.419,391.995,344.668c-107.043-12.753-185.067-97.806-174.271-189.975   c0.085-0.722,0.175-1.444,0.271-2.165C228.791,60.361,324.32-4.019,431.364,8.734c107.044,12.751,185.066,97.805,174.271,189.973   C605.55,199.429,605.459,200.151,605.363,200.872z\"/>\n</g>\n</svg></span></p>\n<h2 id=\"funktionen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktionen\">Funktionen</a></h2>\n<p>Eine LED kann verwendet werden um zustände zu signalisieren oder auch um Licht im sinne von Beleuchtung zu erzeugen.</p>\n<p>es gibt sehr viele verschiedene formen und ausführungen von LEDs.</p>\n";
 var _sfc_main$80 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
@@ -1379,7 +1379,7 @@ var _sfc_main$80 = {
 				}, "LEDs")], -1),
 				createBaseVNode("p", null, [createBaseVNode("span", { class: "md-svg-inline" }, [createBaseVNode("svg", {
 					version: "1.1",
-					id: "mks-svg-3-svg2",
+					id: "mks-svg-12-svg2",
 					"xmlns:osb": "http://www.openswatchbook.org/uri/2009/osb",
 					"xmlns:ns1": "http://sozi.baierouge.fr",
 					"inkscape:version": "0.48.0 r9654",
@@ -1400,12 +1400,12 @@ var _sfc_main$80 = {
 					"enable-background": "new 0 0 800 600",
 					"xml:space": "preserve"
 				}, [createBaseVNode("g", {
-					id: "mks-svg-3-layer1",
+					id: "mks-svg-12-layer1",
 					"inkscape:groupmode": "layer",
 					"inkscape:label": "Layer 1"
 				}, [
 					createBaseVNode("path", {
-						id: "mks-svg-3-path2472",
+						id: "mks-svg-12-path2472",
 						"sodipodi:nodetypes": "ccccccccccccccccc",
 						"inkscape:connector-curvature": "0",
 						fill: "#4D4D4D",
@@ -1414,7 +1414,7 @@ var _sfc_main$80 = {
 						d: "   M387.037,327.387l12.802-20.578l4.822-31.805l17.528-3.783l-43.57-40.405l3.564-28.553l-18.266-3.985l-5.03,40.31l17.219,19.207   l-5.141,13.856l-25.505,13.022l-9.127,25.3l28.239,12.904l1.313,3.148l-24.785,211.713l16.206,1.881L387.037,327.387z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-3-path2474",
+						id: "mks-svg-12-path2474",
 						"sodipodi:nodetypes": "ccccccccccccccc",
 						"inkscape:connector-curvature": "0",
 						fill: "#4D4D4D",
@@ -1423,7 +1423,7 @@ var _sfc_main$80 = {
 						d: "   M417.027,550.15l27.328-224.142l0.523-11.023l-15.014-2.725l5.554-51.333l-44.514-32.847l1.781-21.099l97.624,10.477l-7.97,43.354   l-13.538,12.809l22.473,45.447l-1.781,14.275l-22.253,0.635l-32.473,217.531L417.027,550.15z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-3-path2470",
+						id: "mks-svg-12-path2470",
 						"sodipodi:nodetypes": "cccccscccc",
 						"inkscape:connector-curvature": "0",
 						opacity: "0.7897",
@@ -1434,7 +1434,7 @@ var _sfc_main$80 = {
 						d: "   M499.896,352.773c0,0-55.796,16.064-190.795-22.958c-0.632-8.607,4.579-37.014,4.579-37.014l13.104-2.489   c0,0,24.939-171.614,29.426-185.724c0.812-18.831,43.806-57.212,84.072-51.768c53.662,7.259,72.667,61.629,71.286,64.332   c3.662,16.978-17.456,196.138-17.456,196.138l10.275,4.594l-4.49,34.884V352.773z"
 					}),
 					createBaseVNode("radialGradient", {
-						id: "mks-svg-3-path2991_1_",
+						id: "mks-svg-12-path2991_1_",
 						cx: "346.6953",
 						cy: "481.9639",
 						r: "91.1443",
@@ -1451,14 +1451,14 @@ var _sfc_main$80 = {
 						}
 					})]),
 					createBaseVNode("path", {
-						id: "mks-svg-3-path2991",
+						id: "mks-svg-12-path2991",
 						"sodipodi:nodetypes": "cccccscccc",
 						"inkscape:connector-curvature": "0",
-						fill: "url(#mks-svg-3-path2991_1_)",
+						fill: "url(#mks-svg-12-path2991_1_)",
 						d: "   M498.809,351.931c0,0-54.791,16.007-187.262-22.523c-0.608-8.538,4.543-36.722,4.543-36.722l12.866-2.486   c0,0,24.705-170.259,29.127-184.258c0.821-18.68,43.077-56.811,82.594-51.459c52.668,7.13,71.252,61.037,69.893,63.718   c3.573,16.836-17.392,194.58-17.392,194.58l10.08,4.543l-4.453,34.608L498.809,351.931z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-3-path2480",
+						id: "mks-svg-12-path2480",
 						"sodipodi:nodetypes": "cscczcc",
 						"inkscape:connector-curvature": "0",
 						opacity: "0.5952",
@@ -1472,7 +1472,7 @@ var _sfc_main$80 = {
 						d: "   M325.227,293.083c0,0-3.496-0.058-5.143,0.251l-5.248,0.985c0,0,91.101,28.101,189.558,25.037l-1.426-0.739   c-1.633-0.847-5.382-2.401-6.516-2.995l-171.228-22.54L325.227,293.083L325.227,293.083z"
 					}),
 					createBaseVNode("radialGradient", {
-						id: "mks-svg-3-path3796_1_",
+						id: "mks-svg-12-path3796_1_",
 						cx: "682.0957",
 						cy: "441.8242",
 						r: "96.0469",
@@ -1489,14 +1489,14 @@ var _sfc_main$80 = {
 						}
 					})]),
 					createBaseVNode("path", {
-						id: "mks-svg-3-path3796",
+						id: "mks-svg-12-path3796",
 						"sodipodi:cx": "675.97021",
 						"sodipodi:cy": "446.93576",
 						"sodipodi:type": "arc",
 						"sodipodi:ry": "73.222664",
 						"sodipodi:rx": "95.546646",
 						opacity: "0.5952",
-						fill: "url(#mks-svg-3-path3796_1_)",
+						fill: "url(#mks-svg-12-path3796_1_)",
 						"enable-background": "new    ",
 						d: "   M605.363,200.872C594.567,293.04,499.04,357.419,391.995,344.668c-107.043-12.753-185.067-97.806-174.271-189.975   c0.085-0.722,0.175-1.444,0.271-2.165C228.791,60.361,324.32-4.019,431.364,8.734c107.044,12.751,185.066,97.805,174.271,189.973   C605.55,199.429,605.459,200.151,605.363,200.872z"
 					})
@@ -1531,7 +1531,7 @@ var readme_exports$161 = /* @__PURE__ */ __exportAll({
 });
 var _hoisted_1$79 = { class: "markdown-body" };
 var tags$79 = ["motor", "output"];
-var excerpt$79 = "<h1 id=\"motoren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#motoren\">Motoren</a></h1>\n<p><span class=\"md-svg-inline\"><svg xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:ns1=\"http://sozi.baierouge.fr\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" id=\"mks-svg-4-svg2\" sodipodi:docname=\"encours-moteur.svg\" viewBox=\"0 0 277.41 242.26\" version=\"1.1\" inkscape:version=\"0.48.4 r9939\">\n  <defs id=\"mks-svg-4-defs4\">\n    <linearGradient id=\"mks-svg-4-linearGradient3926\">\n      <stop id=\"mks-svg-4-stop3928\" style=\"stop-color:#b4bab0\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3936\" style=\"stop-color:#7a807e\" offset=\".35106\"/>\n      <stop id=\"mks-svg-4-stop3938\" style=\"stop-color:#adbbb9\" offset=\".50036\"/>\n      <stop id=\"mks-svg-4-stop3934\" style=\"stop-color:#797f7d\" offset=\".80727\"/>\n      <stop id=\"mks-svg-4-stop3930\" style=\"stop-color:#b4bab0\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3892\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3894\" style=\"stop-color:#1d528b\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3896\" style=\"stop-color:#5dadde\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3850\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3852\" style=\"stop-color:#b2a955\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3866\" style=\"stop-color:#d6d874\" offset=\".49423\"/>\n      <stop id=\"mks-svg-4-stop3854\" style=\"stop-color:#b0b362\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3825\" y2=\"512.36\" gradientUnits=\"userSpaceOnUse\" x2=\"728.57\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"561.65\" x1=\"850.71\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3821\" style=\"stop-color:#b1bfbf\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3823\" style=\"stop-color:#909994\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3833\" y2=\"448.08\" gradientUnits=\"userSpaceOnUse\" x2=\"718.57\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"502.36\" x1=\"890.71\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3813\" style=\"stop-color:#d5e2db\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3815\" style=\"stop-color:#cbd7d4\" offset=\"1\"/>\n    </linearGradient>\n    <radialGradient id=\"mks-svg-4-radialGradient3842\" gradientUnits=\"userSpaceOnUse\" cy=\"466.53\" cx=\"870.89\" gradientTransform=\"matrix(.92031 .095620 -.088393 .85075 254.26 -78.331)\" r=\"32.359\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3838\" style=\"stop-color:#c9cdb8\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3844\" style=\"stop-color:#cad4cd\" offset=\"0.809\"/>\n      <stop id=\"mks-svg-4-stop3846\" style=\"stop-color:#a8b4ab\" offset=\".82788\"/>\n      <stop id=\"mks-svg-4-stop3848\" style=\"stop-color:#afb9ae\" offset=\".87924\"/>\n      <stop id=\"mks-svg-4-stop3840\" style=\"stop-color:#c9ceba\" offset=\"1\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3856\" y2=\"472.02\" xlink:href=\"#mks-svg-4-linearGradient3850\" gradientUnits=\"userSpaceOnUse\" x2=\"879.28\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"462.57\" x1=\"856.3\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3864\" y2=\"453.68\" xlink:href=\"#mks-svg-4-linearGradient3850\" gradientUnits=\"userSpaceOnUse\" x2=\"885.02\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"443.15\" x1=\"863.37\" inkscape:collect=\"always\"/>\n    <radialGradient id=\"mks-svg-4-radialGradient3882\" gradientUnits=\"userSpaceOnUse\" cy=\"430.09\" cx=\"887.01\" gradientTransform=\"matrix(1.5307 .0027333 -.0028349 1.5875 -325.98 -320.82)\" r=\"16.835\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3886\" style=\"stop-color:#8f8741\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3888\" style=\"stop-color:#c8cb45\" offset=\".22993\"/>\n      <stop id=\"mks-svg-4-stop3890\" style=\"stop-color:#f6f6f3\" offset=\"1\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3898\" y2=\"518.22\" xlink:href=\"#mks-svg-4-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"702.92\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"524.15\" x1=\"720\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3906\" y2=\"494.66\" xlink:href=\"#mks-svg-4-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"684.79\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"502.24\" x1=\"712.73\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3914\" y2=\"485.06\" xlink:href=\"#mks-svg-4-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"704.14\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"498.69\" x1=\"727.74\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3916\" y2=\"402.01\" gradientUnits=\"userSpaceOnUse\" x2=\"725.71\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"462.01\" x1=\"707.86\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-4-stop3920\" style=\"stop-color:#64b0df\" offset=\"0\"/>\n      <stop id=\"mks-svg-4-stop3922\" style=\"stop-color:#539fd1\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-4-linearGradient3932\" y2=\"375.4\" xlink:href=\"#mks-svg-4-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"538.39\" gradientTransform=\"matrix(1 -.031008 0 1 401.75 -33.559)\" y1=\"380.93\" x1=\"501.61\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3948\" y2=\"453.83\" xlink:href=\"#mks-svg-4-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"642.18\" gradientTransform=\"translate(409.12 -63.708)\" y1=\"402.06\" x1=\"598.92\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3962\" y2=\"510.54\" xlink:href=\"#mks-svg-4-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"889.71\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"526.7\" x1=\"839\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-4-linearGradient3974\" y2=\"501.16\" xlink:href=\"#mks-svg-4-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"760.15\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"512.02\" x1=\"748.78\" inkscape:collect=\"always\"/>\n  </defs>\n  \n  <g id=\"mks-svg-4-layer1\" inkscape:label=\"Calque 1\" inkscape:groupmode=\"layer\" transform=\"translate(-155.88 -294.88)\">\n    <g id=\"mks-svg-4-g4038\" transform=\"translate(-515.36 -50)\">\n      <rect id=\"mks-svg-4-rect4023\" style=\"fill:#e7e700\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"679.49\" x=\"-226.5\"/>\n      <rect id=\"mks-svg-4-rect4025\" style=\"fill:#e45b00\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-220.38\"/>\n      <rect id=\"mks-svg-4-rect4027\" style=\"fill:#d90000\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-213.34\"/>\n      <rect id=\"mks-svg-4-rect4029\" style=\"fill:#fcf1df\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-206.85\"/>\n      <rect id=\"mks-svg-4-rect4031\" style=\"fill:#2c43b4\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-199.95\"/>\n    </g>\n    <g id=\"mks-svg-4-g3976\" transform=\"translate(-618.21)\">\n      <path id=\"mks-svg-4-path3008\" d=\"m859.13 485.67c25.927 62.101 109.2 65.424 145.94 23.832l35.892-67.853-169.66-34.269-4.8063 19.443z\" sodipodi:nodetypes=\"cccccc\" style=\"fill:url(#mks-svg-4-linearGradient3825)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3002\" d=\"m870.16 411.73-3.6607 15.089-14.643-5.3571-9.2857 46.25-7.5-3.0357c-5.5895-2.2624-5.8568-8.2162-4.4643-16.071l9.0841-51.246z\" sodipodi:nodetypes=\"ccccsscc\" style=\"fill:url(#mks-svg-4-linearGradient3906)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3000\" d=\"m888.65 342.97c0.88659-0.63112 2.9383-2.856 2.2452-4.5929l-20.742-5.499c-8.4714-2.2459-11.107 3.3632-12.403 7.33l-16.871 51.615c-1.465 4.482-2.7296 9.9826 3.6607 11.964l25.625 7.9464 1.1456-4.354z\" sodipodi:nodetypes=\"ccssssccc\" style=\"fill:url(#mks-svg-4-linearGradient3916)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3940\" d=\"m1002.3 344.68 0.1262-6.0609c0.048-2.314 2.2345-1.9382 3.1567-1.389 17.36 10.338 37.269 23.738 45.836 51.518 0.4726 1.5326-2.2126 2.518-2.7779 3.5355l-3.1567 5.6821z\" sodipodi:nodetypes=\"csssscc\" style=\"fill:url(#mks-svg-4-linearGradient3948)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path2998\" d=\"m973.97 294.88c-8.6552-0.17007-16.733 3.8557-18.625 13.75l-3.2812 17.188c-31.962-0.87953-47.954 7.1137-62 16.188-1.1924 0.77027-2.0067 1.6783-3.4062 1.2188l-16.906-5.5312-18.688 60.594 15.125 3.7812c3.4366 0.85915 4.842 4.4657 5.6875 6.8125 8.1662 22.666 27.113 33.581 48.875 51.281l-5.5625 17.688c-9.2012 29.277 43.79 44.925 48.5 15.406l3.7812-23.75c51.853-1.854 82.844-16.458 82.844-64.906 0-30.603-26.058-56.978-55.313-67.938l3.2812-19.188c2.2428-13.112-11.663-22.345-24.312-22.594zm0.75 5.5625c1.526-0.006 3.0972 0.13385 4.625 0.40625 7.5274 1.3421 12.273 8.7623 10.781 13.344-2.0803 6.3909-11.058 8.1446-17.375 5.4688-5.6873-2.4092-10.018-6.7164-7.9375-13.75 1.1777-3.9817 5.3284-5.4497 9.9062-5.4688zm-38.906 174.53c1.8191-0.008 3.6787 0.20517 5.5 0.5625 8.9737 1.7606 14.653 11.49 12.875 17.5-2.4799 8.3835-13.188 10.666-20.719 7.1562-6.78-3.1604-11.949-8.8359-9.4688-18.062 1.404-5.2231 6.3551-7.1312 11.812-7.1562z\" style=\"fill:url(#mks-svg-4-linearGradient3833)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3006\" d=\"m870.7 436.02-11.561 49.651-13.132-10.985c-2.8203-2.3593-2.975-4.5599-3.4316-6.9688l9.2857-46.25z\" sodipodi:nodetypes=\"ccsccc\" style=\"fill:url(#mks-svg-4-linearGradient3898)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3004\" d=\"m851.86 421.46 14.643 5.3571c1.3235 0.48419 2.9915 1.0906 3.2143 2.5893l0.98214 6.6071-11.786-3.5714c-2.3867-0.72323-3.1078-2.1308-3.75-3.5714z\" sodipodi:nodetypes=\"csscssc\" style=\"fill:url(#mks-svg-4-linearGradient3914)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path2989\" d=\"m1045.9 405.14c0.5889 14.46-12.098 27.045-30.292 27.045s-33.239-16.994-33.239-33.232 13.911-26.851 32.06-25.571c16.721 1.1786 30.81 15.524 31.471 31.759z\" sodipodi:nodetypes=\"sssss\" style=\"fill:url(#mks-svg-4-radialGradient3842)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3760\" sodipodi:nodetypes=\"sssss\" style=\"fill:url(#mks-svg-4-linearGradient3856)\" inkscape:connector-curvature=\"0\" d=\"m1031.6 402.82c0.3056 6.5487-6.2784 12.248-15.721 12.248-9.4425 0-17.25-7.6966-17.25-15.051 0-7.3542 7.2193-12.161 16.638-11.581 8.6779 0.53378 15.989 7.0306 16.333 14.384z\"/>\n      <path id=\"mks-svg-4-path3762\" d=\"m1025.3 401.3-3.094 5.3036c-8.9591 0.0378-20.784-3.6534-21.038-15.935l12.811-29.923 19.106 14.933c2.7018 1.7652 2.1506 4.0726 0.595 6.5474z\" sodipodi:nodetypes=\"ccccccc\" style=\"fill:url(#mks-svg-4-linearGradient3864)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3764\" d=\"m1014 360.75 1.1943-3.2435 10.136-5.2375 3.8393 1.5178 16.429 11.875 1.0714 4.4643c-3.4848 7.0111-7.382 10.055-12.969 12.104 0.5751-2.5051 0.1355-4.6655-0.595-6.5474z\" sodipodi:nodetypes=\"ccccccccc\" style=\"fill:url(#mks-svg-4-radialGradient3882)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3766\" d=\"m1022.2 406.6 12.413-9.2 12.03-27.281c-3.584 4.4376-5.6757 6.8998-12.716 9.4522z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:#cecd6d\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3768\" d=\"m935.79 474.98c-5.4574 0.025-10.377 1.9331-11.781 7.1562-0.58961 2.1935-0.75599 4.1963-0.5625 6 0.0946-0.94404 0.28509-1.9367 0.5625-2.9688 1.872-6.9642 10.027-8.0231 17.312-6.5938 7.1747 1.4076 12.232 7.9094 13.062 13.531 0.97937-6.0346-4.5452-14.891-13.062-16.562-1.8213-0.35733-3.7121-0.57084-5.5312-0.5625z\" style=\"fill:#eaedec\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3790\" d=\"m974.7 300.44c-4.5778 0.0191-8.6973 1.487-9.875 5.4688-0.52753 1.7835-0.65212 3.3662-0.4375 4.8125 0.0863-0.6175 0.24061-1.2406 0.4375-1.9062 1.5703-5.309 8.4202-6.1521 14.531-5.0625 5.8666 1.046 10.023 5.7923 10.875 10 1.0701-4.6015-3.5828-11.606-10.875-12.906-1.5278-0.2724-3.1303-0.41261-4.6562-0.40625z\" style=\"fill:#b8c2bf\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3793\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 285.4 23.952)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-4-path3795\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2192 0 0 .94994 323.97 -47.56)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-4-path3797\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 308.88 46.933)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-4-path3799\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 348.03 55.52)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-4-path3803\" d=\"m937.04 463.06 0.88388-4.0406 13.385 3.5355-1.1364 4.9245z\" style=\"fill:#b0bfb9\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3805\" d=\"m937.04 463.06 2.3991-1.7678 8.902 2.5885 1.8309 3.5987 1.1364-4.9245-13.385-3.5355z\" sodipodi:nodetypes=\"ccccccc\" style=\"fill:#767d7a\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3807\" sodipodi:nodetypes=\"ccccc\" inkscape:connector-curvature=\"0\" style=\"fill:#b0bfb9\" d=\"m965.86 333.09 1.0326-3.359 11.688 1.7433 0.84109 4.4559z\"/>\n      <path id=\"mks-svg-4-path3809\" sodipodi:nodetypes=\"ccccccc\" inkscape:connector-curvature=\"0\" style=\"fill:#767d7a\" d=\"m965.86 333.09 2.0828-1.8876 9.2363 1.3702 2.2424 3.3577 0.42158-4.4559-13.329-2.1221z\"/>\n      <path id=\"mks-svg-4-path3924\" d=\"m897.64 334.05c5.1258-5.3432 12.063-7.4825 19.554-8.642l0.625 5.0699c3.6828 0.51607 6.6129 0.11467 8.3928-1.6888l-0.35714-5.3461c5.9524-0.92671 11.905-1.4714 17.857-1.4466l-0.35714 5.1896c-4.5238-0.0978-9.0476 0.0424-13.571 0.42082l0.35714 4.0961c-3.0038 2.8937-7.177 4.2644-13.036 3.4399l-2.5-3.3153c-5.0764 0.70206-9.6724 2.8305-14.286 4.9072l-1.25 0.21733z\" sodipodi:nodetypes=\"cccccccccccccc\" style=\"fill:url(#mks-svg-4-linearGradient3932)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3954\" d=\"m980.42 468.73 1.0987-3.5347c24.14-2.7467 40.035-6.7854 53.547-20.934l3.1451 1.1554c-15.454 20.43-50.998 22.741-57.791 23.313z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:url(#mks-svg-4-linearGradient3962)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3964\" d=\"m875.6 417.17c5.8675 11.36 22.697 28.413 40.445 39.22-0.5746 2.7571-2.3033 6.2835-1.6 8.1886 0.33667 0.35088 1.2537 0.12783 1.5904 0.008-0.95664-1.7551 0.81595-5.0321 1.4538-7.8502-17.404-11.562-30.322-23.29-41.889-39.567z\" sodipodi:nodetypes=\"cccccc\" style=\"fill:#4c5450\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-4-path3966\" d=\"m890.46 440.68c1.8688-3.123 3.3712-6.5209 7.8287-7.7024l6.9448 6.1872c-3.3604 2.448-5.8563 5.7604-7.1973 10.228z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:url(#mks-svg-4-linearGradient3974)\" inkscape:connector-curvature=\"0\"/>\n    </g>\n  </g>\n  \n</svg></span></p>\n<p>TODO: CONTENT change image to general</p>\n<h2 id=\"funktion\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktion\">Funktion</a></h2>\n<p>Der Motortreiber übersetzt die schwachen Signale &amp; Spannungen des micro-controllers (Arduino / RaspberryPi)\nin Starke Spannungen &amp; Ströme um die verschiedenen <a href=\"#motor\">Motoren</a> anzusteuern (zu <em>treiben</em>).</p>\n";
+var excerpt$79 = "<h1 id=\"motoren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#motoren\">Motoren</a></h1>\n<p><span class=\"md-svg-inline\"><svg xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:sodipodi=\"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd\" xmlns:ns1=\"http://sozi.baierouge.fr\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" id=\"mks-svg-9-svg2\" sodipodi:docname=\"encours-moteur.svg\" viewBox=\"0 0 277.41 242.26\" version=\"1.1\" inkscape:version=\"0.48.4 r9939\">\n  <defs id=\"mks-svg-9-defs4\">\n    <linearGradient id=\"mks-svg-9-linearGradient3926\">\n      <stop id=\"mks-svg-9-stop3928\" style=\"stop-color:#b4bab0\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3936\" style=\"stop-color:#7a807e\" offset=\".35106\"/>\n      <stop id=\"mks-svg-9-stop3938\" style=\"stop-color:#adbbb9\" offset=\".50036\"/>\n      <stop id=\"mks-svg-9-stop3934\" style=\"stop-color:#797f7d\" offset=\".80727\"/>\n      <stop id=\"mks-svg-9-stop3930\" style=\"stop-color:#b4bab0\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3892\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3894\" style=\"stop-color:#1d528b\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3896\" style=\"stop-color:#5dadde\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3850\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3852\" style=\"stop-color:#b2a955\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3866\" style=\"stop-color:#d6d874\" offset=\".49423\"/>\n      <stop id=\"mks-svg-9-stop3854\" style=\"stop-color:#b0b362\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3825\" y2=\"512.36\" gradientUnits=\"userSpaceOnUse\" x2=\"728.57\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"561.65\" x1=\"850.71\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3821\" style=\"stop-color:#b1bfbf\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3823\" style=\"stop-color:#909994\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3833\" y2=\"448.08\" gradientUnits=\"userSpaceOnUse\" x2=\"718.57\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"502.36\" x1=\"890.71\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3813\" style=\"stop-color:#d5e2db\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3815\" style=\"stop-color:#cbd7d4\" offset=\"1\"/>\n    </linearGradient>\n    <radialGradient id=\"mks-svg-9-radialGradient3842\" gradientUnits=\"userSpaceOnUse\" cy=\"466.53\" cx=\"870.89\" gradientTransform=\"matrix(.92031 .095620 -.088393 .85075 254.26 -78.331)\" r=\"32.359\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3838\" style=\"stop-color:#c9cdb8\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3844\" style=\"stop-color:#cad4cd\" offset=\"0.809\"/>\n      <stop id=\"mks-svg-9-stop3846\" style=\"stop-color:#a8b4ab\" offset=\".82788\"/>\n      <stop id=\"mks-svg-9-stop3848\" style=\"stop-color:#afb9ae\" offset=\".87924\"/>\n      <stop id=\"mks-svg-9-stop3840\" style=\"stop-color:#c9ceba\" offset=\"1\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3856\" y2=\"472.02\" xlink:href=\"#mks-svg-9-linearGradient3850\" gradientUnits=\"userSpaceOnUse\" x2=\"879.28\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"462.57\" x1=\"856.3\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3864\" y2=\"453.68\" xlink:href=\"#mks-svg-9-linearGradient3850\" gradientUnits=\"userSpaceOnUse\" x2=\"885.02\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"443.15\" x1=\"863.37\" inkscape:collect=\"always\"/>\n    <radialGradient id=\"mks-svg-9-radialGradient3882\" gradientUnits=\"userSpaceOnUse\" cy=\"430.09\" cx=\"887.01\" gradientTransform=\"matrix(1.5307 .0027333 -.0028349 1.5875 -325.98 -320.82)\" r=\"16.835\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3886\" style=\"stop-color:#8f8741\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3888\" style=\"stop-color:#c8cb45\" offset=\".22993\"/>\n      <stop id=\"mks-svg-9-stop3890\" style=\"stop-color:#f6f6f3\" offset=\"1\"/>\n    </radialGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3898\" y2=\"518.22\" xlink:href=\"#mks-svg-9-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"702.92\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"524.15\" x1=\"720\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3906\" y2=\"494.66\" xlink:href=\"#mks-svg-9-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"684.79\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"502.24\" x1=\"712.73\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3914\" y2=\"485.06\" xlink:href=\"#mks-svg-9-linearGradient3892\" gradientUnits=\"userSpaceOnUse\" x2=\"704.14\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"498.69\" x1=\"727.74\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3916\" y2=\"402.01\" gradientUnits=\"userSpaceOnUse\" x2=\"725.71\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"462.01\" x1=\"707.86\" inkscape:collect=\"always\">\n      <stop id=\"mks-svg-9-stop3920\" style=\"stop-color:#64b0df\" offset=\"0\"/>\n      <stop id=\"mks-svg-9-stop3922\" style=\"stop-color:#539fd1\" offset=\"1\"/>\n    </linearGradient>\n    <linearGradient id=\"mks-svg-9-linearGradient3932\" y2=\"375.4\" xlink:href=\"#mks-svg-9-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"538.39\" gradientTransform=\"matrix(1 -.031008 0 1 401.75 -33.559)\" y1=\"380.93\" x1=\"501.61\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3948\" y2=\"453.83\" xlink:href=\"#mks-svg-9-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"642.18\" gradientTransform=\"translate(409.12 -63.708)\" y1=\"402.06\" x1=\"598.92\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3962\" y2=\"510.54\" xlink:href=\"#mks-svg-9-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"889.71\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"526.7\" x1=\"839\" inkscape:collect=\"always\"/>\n    <linearGradient id=\"mks-svg-9-linearGradient3974\" y2=\"501.16\" xlink:href=\"#mks-svg-9-linearGradient3926\" gradientUnits=\"userSpaceOnUse\" x2=\"760.15\" gradientTransform=\"translate(143.44 -64.65)\" y1=\"512.02\" x1=\"748.78\" inkscape:collect=\"always\"/>\n  </defs>\n  \n  <g id=\"mks-svg-9-layer1\" inkscape:label=\"Calque 1\" inkscape:groupmode=\"layer\" transform=\"translate(-155.88 -294.88)\">\n    <g id=\"mks-svg-9-g4038\" transform=\"translate(-515.36 -50)\">\n      <rect id=\"mks-svg-9-rect4023\" style=\"fill:#e7e700\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"679.49\" x=\"-226.5\"/>\n      <rect id=\"mks-svg-9-rect4025\" style=\"fill:#e45b00\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-220.38\"/>\n      <rect id=\"mks-svg-9-rect4027\" style=\"fill:#d90000\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-213.34\"/>\n      <rect id=\"mks-svg-9-rect4029\" style=\"fill:#fcf1df\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-206.85\"/>\n      <rect id=\"mks-svg-9-rect4031\" style=\"fill:#2c43b4\" transform=\"matrix(-.10722 -.99424 .95818 .28618 0 0)\" ry=\"1.6263\" height=\"182.14\" width=\"6.1232\" y=\"678.68\" x=\"-199.95\"/>\n    </g>\n    <g id=\"mks-svg-9-g3976\" transform=\"translate(-618.21)\">\n      <path id=\"mks-svg-9-path3008\" d=\"m859.13 485.67c25.927 62.101 109.2 65.424 145.94 23.832l35.892-67.853-169.66-34.269-4.8063 19.443z\" sodipodi:nodetypes=\"cccccc\" style=\"fill:url(#mks-svg-9-linearGradient3825)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3002\" d=\"m870.16 411.73-3.6607 15.089-14.643-5.3571-9.2857 46.25-7.5-3.0357c-5.5895-2.2624-5.8568-8.2162-4.4643-16.071l9.0841-51.246z\" sodipodi:nodetypes=\"ccccsscc\" style=\"fill:url(#mks-svg-9-linearGradient3906)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3000\" d=\"m888.65 342.97c0.88659-0.63112 2.9383-2.856 2.2452-4.5929l-20.742-5.499c-8.4714-2.2459-11.107 3.3632-12.403 7.33l-16.871 51.615c-1.465 4.482-2.7296 9.9826 3.6607 11.964l25.625 7.9464 1.1456-4.354z\" sodipodi:nodetypes=\"ccssssccc\" style=\"fill:url(#mks-svg-9-linearGradient3916)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3940\" d=\"m1002.3 344.68 0.1262-6.0609c0.048-2.314 2.2345-1.9382 3.1567-1.389 17.36 10.338 37.269 23.738 45.836 51.518 0.4726 1.5326-2.2126 2.518-2.7779 3.5355l-3.1567 5.6821z\" sodipodi:nodetypes=\"csssscc\" style=\"fill:url(#mks-svg-9-linearGradient3948)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path2998\" d=\"m973.97 294.88c-8.6552-0.17007-16.733 3.8557-18.625 13.75l-3.2812 17.188c-31.962-0.87953-47.954 7.1137-62 16.188-1.1924 0.77027-2.0067 1.6783-3.4062 1.2188l-16.906-5.5312-18.688 60.594 15.125 3.7812c3.4366 0.85915 4.842 4.4657 5.6875 6.8125 8.1662 22.666 27.113 33.581 48.875 51.281l-5.5625 17.688c-9.2012 29.277 43.79 44.925 48.5 15.406l3.7812-23.75c51.853-1.854 82.844-16.458 82.844-64.906 0-30.603-26.058-56.978-55.313-67.938l3.2812-19.188c2.2428-13.112-11.663-22.345-24.312-22.594zm0.75 5.5625c1.526-0.006 3.0972 0.13385 4.625 0.40625 7.5274 1.3421 12.273 8.7623 10.781 13.344-2.0803 6.3909-11.058 8.1446-17.375 5.4688-5.6873-2.4092-10.018-6.7164-7.9375-13.75 1.1777-3.9817 5.3284-5.4497 9.9062-5.4688zm-38.906 174.53c1.8191-0.008 3.6787 0.20517 5.5 0.5625 8.9737 1.7606 14.653 11.49 12.875 17.5-2.4799 8.3835-13.188 10.666-20.719 7.1562-6.78-3.1604-11.949-8.8359-9.4688-18.062 1.404-5.2231 6.3551-7.1312 11.812-7.1562z\" style=\"fill:url(#mks-svg-9-linearGradient3833)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3006\" d=\"m870.7 436.02-11.561 49.651-13.132-10.985c-2.8203-2.3593-2.975-4.5599-3.4316-6.9688l9.2857-46.25z\" sodipodi:nodetypes=\"ccsccc\" style=\"fill:url(#mks-svg-9-linearGradient3898)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3004\" d=\"m851.86 421.46 14.643 5.3571c1.3235 0.48419 2.9915 1.0906 3.2143 2.5893l0.98214 6.6071-11.786-3.5714c-2.3867-0.72323-3.1078-2.1308-3.75-3.5714z\" sodipodi:nodetypes=\"csscssc\" style=\"fill:url(#mks-svg-9-linearGradient3914)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path2989\" d=\"m1045.9 405.14c0.5889 14.46-12.098 27.045-30.292 27.045s-33.239-16.994-33.239-33.232 13.911-26.851 32.06-25.571c16.721 1.1786 30.81 15.524 31.471 31.759z\" sodipodi:nodetypes=\"sssss\" style=\"fill:url(#mks-svg-9-radialGradient3842)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3760\" sodipodi:nodetypes=\"sssss\" style=\"fill:url(#mks-svg-9-linearGradient3856)\" inkscape:connector-curvature=\"0\" d=\"m1031.6 402.82c0.3056 6.5487-6.2784 12.248-15.721 12.248-9.4425 0-17.25-7.6966-17.25-15.051 0-7.3542 7.2193-12.161 16.638-11.581 8.6779 0.53378 15.989 7.0306 16.333 14.384z\"/>\n      <path id=\"mks-svg-9-path3762\" d=\"m1025.3 401.3-3.094 5.3036c-8.9591 0.0378-20.784-3.6534-21.038-15.935l12.811-29.923 19.106 14.933c2.7018 1.7652 2.1506 4.0726 0.595 6.5474z\" sodipodi:nodetypes=\"ccccccc\" style=\"fill:url(#mks-svg-9-linearGradient3864)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3764\" d=\"m1014 360.75 1.1943-3.2435 10.136-5.2375 3.8393 1.5178 16.429 11.875 1.0714 4.4643c-3.4848 7.0111-7.382 10.055-12.969 12.104 0.5751-2.5051 0.1355-4.6655-0.595-6.5474z\" sodipodi:nodetypes=\"ccccccccc\" style=\"fill:url(#mks-svg-9-radialGradient3882)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3766\" d=\"m1022.2 406.6 12.413-9.2 12.03-27.281c-3.584 4.4376-5.6757 6.8998-12.716 9.4522z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:#cecd6d\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3768\" d=\"m935.79 474.98c-5.4574 0.025-10.377 1.9331-11.781 7.1562-0.58961 2.1935-0.75599 4.1963-0.5625 6 0.0946-0.94404 0.28509-1.9367 0.5625-2.9688 1.872-6.9642 10.027-8.0231 17.312-6.5938 7.1747 1.4076 12.232 7.9094 13.062 13.531 0.97937-6.0346-4.5452-14.891-13.062-16.562-1.8213-0.35733-3.7121-0.57084-5.5312-0.5625z\" style=\"fill:#eaedec\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3790\" d=\"m974.7 300.44c-4.5778 0.0191-8.6973 1.487-9.875 5.4688-0.52753 1.7835-0.65212 3.3662-0.4375 4.8125 0.0863-0.6175 0.24061-1.2406 0.4375-1.9062 1.5703-5.309 8.4202-6.1521 14.531-5.0625 5.8666 1.046 10.023 5.7923 10.875 10 1.0701-4.6015-3.5828-11.606-10.875-12.906-1.5278-0.2724-3.1303-0.41261-4.6562-0.40625z\" style=\"fill:#b8c2bf\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3793\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 285.4 23.952)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-9-path3795\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2192 0 0 .94994 323.97 -47.56)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-9-path3797\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 308.88 46.933)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-9-path3799\" sodipodi:rx=\"3.2829957\" sodipodi:ry=\"3.2829957\" style=\"fill:#969f9c\" sodipodi:type=\"arc\" d=\"m524.27 464.96c0 1.8131-1.4698 3.283-3.283 3.283s-3.283-1.4698-3.283-3.283 1.4698-3.283 3.283-3.283c1.8131 0 3.283 1.4698 3.283 3.283z\" transform=\"matrix(1.2312 0 0 .80808 348.03 55.52)\" sodipodi:cy=\"464.9585\" sodipodi:cx=\"520.98615\"/>\n      <path id=\"mks-svg-9-path3803\" d=\"m937.04 463.06 0.88388-4.0406 13.385 3.5355-1.1364 4.9245z\" style=\"fill:#b0bfb9\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3805\" d=\"m937.04 463.06 2.3991-1.7678 8.902 2.5885 1.8309 3.5987 1.1364-4.9245-13.385-3.5355z\" sodipodi:nodetypes=\"ccccccc\" style=\"fill:#767d7a\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3807\" sodipodi:nodetypes=\"ccccc\" inkscape:connector-curvature=\"0\" style=\"fill:#b0bfb9\" d=\"m965.86 333.09 1.0326-3.359 11.688 1.7433 0.84109 4.4559z\"/>\n      <path id=\"mks-svg-9-path3809\" sodipodi:nodetypes=\"ccccccc\" inkscape:connector-curvature=\"0\" style=\"fill:#767d7a\" d=\"m965.86 333.09 2.0828-1.8876 9.2363 1.3702 2.2424 3.3577 0.42158-4.4559-13.329-2.1221z\"/>\n      <path id=\"mks-svg-9-path3924\" d=\"m897.64 334.05c5.1258-5.3432 12.063-7.4825 19.554-8.642l0.625 5.0699c3.6828 0.51607 6.6129 0.11467 8.3928-1.6888l-0.35714-5.3461c5.9524-0.92671 11.905-1.4714 17.857-1.4466l-0.35714 5.1896c-4.5238-0.0978-9.0476 0.0424-13.571 0.42082l0.35714 4.0961c-3.0038 2.8937-7.177 4.2644-13.036 3.4399l-2.5-3.3153c-5.0764 0.70206-9.6724 2.8305-14.286 4.9072l-1.25 0.21733z\" sodipodi:nodetypes=\"cccccccccccccc\" style=\"fill:url(#mks-svg-9-linearGradient3932)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3954\" d=\"m980.42 468.73 1.0987-3.5347c24.14-2.7467 40.035-6.7854 53.547-20.934l3.1451 1.1554c-15.454 20.43-50.998 22.741-57.791 23.313z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:url(#mks-svg-9-linearGradient3962)\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3964\" d=\"m875.6 417.17c5.8675 11.36 22.697 28.413 40.445 39.22-0.5746 2.7571-2.3033 6.2835-1.6 8.1886 0.33667 0.35088 1.2537 0.12783 1.5904 0.008-0.95664-1.7551 0.81595-5.0321 1.4538-7.8502-17.404-11.562-30.322-23.29-41.889-39.567z\" sodipodi:nodetypes=\"cccccc\" style=\"fill:#4c5450\" inkscape:connector-curvature=\"0\"/>\n      <path id=\"mks-svg-9-path3966\" d=\"m890.46 440.68c1.8688-3.123 3.3712-6.5209 7.8287-7.7024l6.9448 6.1872c-3.3604 2.448-5.8563 5.7604-7.1973 10.228z\" sodipodi:nodetypes=\"ccccc\" style=\"fill:url(#mks-svg-9-linearGradient3974)\" inkscape:connector-curvature=\"0\"/>\n    </g>\n  </g>\n  \n</svg></span></p>\n<p>TODO: CONTENT change image to general</p>\n<h2 id=\"funktion\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#funktion\">Funktion</a></h2>\n<p>Der Motortreiber übersetzt die schwachen Signale &amp; Spannungen des micro-controllers (Arduino / RaspberryPi)\nin Starke Spannungen &amp; Ströme um die verschiedenen <a href=\"#motor\">Motoren</a> anzusteuern (zu <em>treiben</em>).</p>\n";
 var _sfc_main$79 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
@@ -1554,73 +1554,73 @@ var _sfc_main$79 = {
 					"xmlns:cc": "http://creativecommons.org/ns#",
 					"xmlns:xlink": "http://www.w3.org/1999/xlink",
 					"xmlns:dc": "http://purl.org/dc/elements/1.1/",
-					id: "mks-svg-5-svg2",
+					id: "mks-svg-10-svg2",
 					"sodipodi:docname": "encours-moteur.svg",
 					viewBox: "0 0 277.41 242.26",
 					version: "1.1",
 					"inkscape:version": "0.48.4 r9939"
-				}, [createBaseVNode("defs", { id: "mks-svg-5-defs4" }, [
-					createBaseVNode("linearGradient", { id: "mks-svg-5-linearGradient3926" }, [
+				}, [createBaseVNode("defs", { id: "mks-svg-10-defs4" }, [
+					createBaseVNode("linearGradient", { id: "mks-svg-10-linearGradient3926" }, [
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3928",
+							id: "mks-svg-10-stop3928",
 							style: { "stop-color": "#b4bab0" },
 							offset: "0"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3936",
+							id: "mks-svg-10-stop3936",
 							style: { "stop-color": "#7a807e" },
 							offset: ".35106"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3938",
+							id: "mks-svg-10-stop3938",
 							style: { "stop-color": "#adbbb9" },
 							offset: ".50036"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3934",
+							id: "mks-svg-10-stop3934",
 							style: { "stop-color": "#797f7d" },
 							offset: ".80727"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3930",
+							id: "mks-svg-10-stop3930",
 							style: { "stop-color": "#b4bab0" },
 							offset: "1"
 						})
 					]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3892",
+						id: "mks-svg-10-linearGradient3892",
 						"inkscape:collect": "always"
 					}, [createBaseVNode("stop", {
-						id: "mks-svg-5-stop3894",
+						id: "mks-svg-10-stop3894",
 						style: { "stop-color": "#1d528b" },
 						offset: "0"
 					}), createBaseVNode("stop", {
-						id: "mks-svg-5-stop3896",
+						id: "mks-svg-10-stop3896",
 						style: { "stop-color": "#5dadde" },
 						offset: "1"
 					})]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3850",
+						id: "mks-svg-10-linearGradient3850",
 						"inkscape:collect": "always"
 					}, [
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3852",
+							id: "mks-svg-10-stop3852",
 							style: { "stop-color": "#b2a955" },
 							offset: "0"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3866",
+							id: "mks-svg-10-stop3866",
 							style: { "stop-color": "#d6d874" },
 							offset: ".49423"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3854",
+							id: "mks-svg-10-stop3854",
 							style: { "stop-color": "#b0b362" },
 							offset: "1"
 						})
 					]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3825",
+						id: "mks-svg-10-linearGradient3825",
 						y2: "512.36",
 						gradientUnits: "userSpaceOnUse",
 						x2: "728.57",
@@ -1629,16 +1629,16 @@ var _sfc_main$79 = {
 						x1: "850.71",
 						"inkscape:collect": "always"
 					}, [createBaseVNode("stop", {
-						id: "mks-svg-5-stop3821",
+						id: "mks-svg-10-stop3821",
 						style: { "stop-color": "#b1bfbf" },
 						offset: "0"
 					}), createBaseVNode("stop", {
-						id: "mks-svg-5-stop3823",
+						id: "mks-svg-10-stop3823",
 						style: { "stop-color": "#909994" },
 						offset: "1"
 					})]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3833",
+						id: "mks-svg-10-linearGradient3833",
 						y2: "448.08",
 						gradientUnits: "userSpaceOnUse",
 						x2: "718.57",
@@ -1647,16 +1647,16 @@ var _sfc_main$79 = {
 						x1: "890.71",
 						"inkscape:collect": "always"
 					}, [createBaseVNode("stop", {
-						id: "mks-svg-5-stop3813",
+						id: "mks-svg-10-stop3813",
 						style: { "stop-color": "#d5e2db" },
 						offset: "0"
 					}), createBaseVNode("stop", {
-						id: "mks-svg-5-stop3815",
+						id: "mks-svg-10-stop3815",
 						style: { "stop-color": "#cbd7d4" },
 						offset: "1"
 					})]),
 					createBaseVNode("radialGradient", {
-						id: "mks-svg-5-radialGradient3842",
+						id: "mks-svg-10-radialGradient3842",
 						gradientUnits: "userSpaceOnUse",
 						cy: "466.53",
 						cx: "870.89",
@@ -1665,35 +1665,35 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}, [
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3838",
+							id: "mks-svg-10-stop3838",
 							style: { "stop-color": "#c9cdb8" },
 							offset: "0"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3844",
+							id: "mks-svg-10-stop3844",
 							style: { "stop-color": "#cad4cd" },
 							offset: "0.809"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3846",
+							id: "mks-svg-10-stop3846",
 							style: { "stop-color": "#a8b4ab" },
 							offset: ".82788"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3848",
+							id: "mks-svg-10-stop3848",
 							style: { "stop-color": "#afb9ae" },
 							offset: ".87924"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3840",
+							id: "mks-svg-10-stop3840",
 							style: { "stop-color": "#c9ceba" },
 							offset: "1"
 						})
 					]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3856",
+						id: "mks-svg-10-linearGradient3856",
 						y2: "472.02",
-						"xlink:href": "#mks-svg-5-linearGradient3850",
+						"xlink:href": "#mks-svg-10-linearGradient3850",
 						gradientUnits: "userSpaceOnUse",
 						x2: "879.28",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1702,9 +1702,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3864",
+						id: "mks-svg-10-linearGradient3864",
 						y2: "453.68",
-						"xlink:href": "#mks-svg-5-linearGradient3850",
+						"xlink:href": "#mks-svg-10-linearGradient3850",
 						gradientUnits: "userSpaceOnUse",
 						x2: "885.02",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1713,7 +1713,7 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("radialGradient", {
-						id: "mks-svg-5-radialGradient3882",
+						id: "mks-svg-10-radialGradient3882",
 						gradientUnits: "userSpaceOnUse",
 						cy: "430.09",
 						cx: "887.01",
@@ -1722,25 +1722,25 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}, [
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3886",
+							id: "mks-svg-10-stop3886",
 							style: { "stop-color": "#8f8741" },
 							offset: "0"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3888",
+							id: "mks-svg-10-stop3888",
 							style: { "stop-color": "#c8cb45" },
 							offset: ".22993"
 						}),
 						createBaseVNode("stop", {
-							id: "mks-svg-5-stop3890",
+							id: "mks-svg-10-stop3890",
 							style: { "stop-color": "#f6f6f3" },
 							offset: "1"
 						})
 					]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3898",
+						id: "mks-svg-10-linearGradient3898",
 						y2: "518.22",
-						"xlink:href": "#mks-svg-5-linearGradient3892",
+						"xlink:href": "#mks-svg-10-linearGradient3892",
 						gradientUnits: "userSpaceOnUse",
 						x2: "702.92",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1749,9 +1749,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3906",
+						id: "mks-svg-10-linearGradient3906",
 						y2: "494.66",
-						"xlink:href": "#mks-svg-5-linearGradient3892",
+						"xlink:href": "#mks-svg-10-linearGradient3892",
 						gradientUnits: "userSpaceOnUse",
 						x2: "684.79",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1760,9 +1760,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3914",
+						id: "mks-svg-10-linearGradient3914",
 						y2: "485.06",
-						"xlink:href": "#mks-svg-5-linearGradient3892",
+						"xlink:href": "#mks-svg-10-linearGradient3892",
 						gradientUnits: "userSpaceOnUse",
 						x2: "704.14",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1771,7 +1771,7 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3916",
+						id: "mks-svg-10-linearGradient3916",
 						y2: "402.01",
 						gradientUnits: "userSpaceOnUse",
 						x2: "725.71",
@@ -1780,18 +1780,18 @@ var _sfc_main$79 = {
 						x1: "707.86",
 						"inkscape:collect": "always"
 					}, [createBaseVNode("stop", {
-						id: "mks-svg-5-stop3920",
+						id: "mks-svg-10-stop3920",
 						style: { "stop-color": "#64b0df" },
 						offset: "0"
 					}), createBaseVNode("stop", {
-						id: "mks-svg-5-stop3922",
+						id: "mks-svg-10-stop3922",
 						style: { "stop-color": "#539fd1" },
 						offset: "1"
 					})]),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3932",
+						id: "mks-svg-10-linearGradient3932",
 						y2: "375.4",
-						"xlink:href": "#mks-svg-5-linearGradient3926",
+						"xlink:href": "#mks-svg-10-linearGradient3926",
 						gradientUnits: "userSpaceOnUse",
 						x2: "538.39",
 						gradientTransform: "matrix(1 -.031008 0 1 401.75 -33.559)",
@@ -1800,9 +1800,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3948",
+						id: "mks-svg-10-linearGradient3948",
 						y2: "453.83",
-						"xlink:href": "#mks-svg-5-linearGradient3926",
+						"xlink:href": "#mks-svg-10-linearGradient3926",
 						gradientUnits: "userSpaceOnUse",
 						x2: "642.18",
 						gradientTransform: "translate(409.12 -63.708)",
@@ -1811,9 +1811,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3962",
+						id: "mks-svg-10-linearGradient3962",
 						y2: "510.54",
-						"xlink:href": "#mks-svg-5-linearGradient3926",
+						"xlink:href": "#mks-svg-10-linearGradient3926",
 						gradientUnits: "userSpaceOnUse",
 						x2: "889.71",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1822,9 +1822,9 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					}),
 					createBaseVNode("linearGradient", {
-						id: "mks-svg-5-linearGradient3974",
+						id: "mks-svg-10-linearGradient3974",
 						y2: "501.16",
-						"xlink:href": "#mks-svg-5-linearGradient3926",
+						"xlink:href": "#mks-svg-10-linearGradient3926",
 						gradientUnits: "userSpaceOnUse",
 						x2: "760.15",
 						gradientTransform: "translate(143.44 -64.65)",
@@ -1833,16 +1833,16 @@ var _sfc_main$79 = {
 						"inkscape:collect": "always"
 					})
 				]), createBaseVNode("g", {
-					id: "mks-svg-5-layer1",
+					id: "mks-svg-10-layer1",
 					"inkscape:label": "Calque 1",
 					"inkscape:groupmode": "layer",
 					transform: "translate(-155.88 -294.88)"
 				}, [createBaseVNode("g", {
-					id: "mks-svg-5-g4038",
+					id: "mks-svg-10-g4038",
 					transform: "translate(-515.36 -50)"
 				}, [
 					createBaseVNode("rect", {
-						id: "mks-svg-5-rect4023",
+						id: "mks-svg-10-rect4023",
 						style: { "fill": "#e7e700" },
 						transform: "matrix(-.10722 -.99424 .95818 .28618 0 0)",
 						ry: "1.6263",
@@ -1852,7 +1852,7 @@ var _sfc_main$79 = {
 						x: "-226.5"
 					}),
 					createBaseVNode("rect", {
-						id: "mks-svg-5-rect4025",
+						id: "mks-svg-10-rect4025",
 						style: { "fill": "#e45b00" },
 						transform: "matrix(-.10722 -.99424 .95818 .28618 0 0)",
 						ry: "1.6263",
@@ -1862,7 +1862,7 @@ var _sfc_main$79 = {
 						x: "-220.38"
 					}),
 					createBaseVNode("rect", {
-						id: "mks-svg-5-rect4027",
+						id: "mks-svg-10-rect4027",
 						style: { "fill": "#d90000" },
 						transform: "matrix(-.10722 -.99424 .95818 .28618 0 0)",
 						ry: "1.6263",
@@ -1872,7 +1872,7 @@ var _sfc_main$79 = {
 						x: "-213.34"
 					}),
 					createBaseVNode("rect", {
-						id: "mks-svg-5-rect4029",
+						id: "mks-svg-10-rect4029",
 						style: { "fill": "#fcf1df" },
 						transform: "matrix(-.10722 -.99424 .95818 .28618 0 0)",
 						ry: "1.6263",
@@ -1882,7 +1882,7 @@ var _sfc_main$79 = {
 						x: "-206.85"
 					}),
 					createBaseVNode("rect", {
-						id: "mks-svg-5-rect4031",
+						id: "mks-svg-10-rect4031",
 						style: { "fill": "#2c43b4" },
 						transform: "matrix(-.10722 -.99424 .95818 .28618 0 0)",
 						ry: "1.6263",
@@ -1892,106 +1892,106 @@ var _sfc_main$79 = {
 						x: "-199.95"
 					})
 				]), createBaseVNode("g", {
-					id: "mks-svg-5-g3976",
+					id: "mks-svg-10-g3976",
 					transform: "translate(-618.21)"
 				}, [
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3008",
+						id: "mks-svg-10-path3008",
 						d: "m859.13 485.67c25.927 62.101 109.2 65.424 145.94 23.832l35.892-67.853-169.66-34.269-4.8063 19.443z",
 						"sodipodi:nodetypes": "cccccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3825)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3825)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3002",
+						id: "mks-svg-10-path3002",
 						d: "m870.16 411.73-3.6607 15.089-14.643-5.3571-9.2857 46.25-7.5-3.0357c-5.5895-2.2624-5.8568-8.2162-4.4643-16.071l9.0841-51.246z",
 						"sodipodi:nodetypes": "ccccsscc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3906)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3906)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3000",
+						id: "mks-svg-10-path3000",
 						d: "m888.65 342.97c0.88659-0.63112 2.9383-2.856 2.2452-4.5929l-20.742-5.499c-8.4714-2.2459-11.107 3.3632-12.403 7.33l-16.871 51.615c-1.465 4.482-2.7296 9.9826 3.6607 11.964l25.625 7.9464 1.1456-4.354z",
 						"sodipodi:nodetypes": "ccssssccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3916)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3916)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3940",
+						id: "mks-svg-10-path3940",
 						d: "m1002.3 344.68 0.1262-6.0609c0.048-2.314 2.2345-1.9382 3.1567-1.389 17.36 10.338 37.269 23.738 45.836 51.518 0.4726 1.5326-2.2126 2.518-2.7779 3.5355l-3.1567 5.6821z",
 						"sodipodi:nodetypes": "csssscc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3948)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3948)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path2998",
+						id: "mks-svg-10-path2998",
 						d: "m973.97 294.88c-8.6552-0.17007-16.733 3.8557-18.625 13.75l-3.2812 17.188c-31.962-0.87953-47.954 7.1137-62 16.188-1.1924 0.77027-2.0067 1.6783-3.4062 1.2188l-16.906-5.5312-18.688 60.594 15.125 3.7812c3.4366 0.85915 4.842 4.4657 5.6875 6.8125 8.1662 22.666 27.113 33.581 48.875 51.281l-5.5625 17.688c-9.2012 29.277 43.79 44.925 48.5 15.406l3.7812-23.75c51.853-1.854 82.844-16.458 82.844-64.906 0-30.603-26.058-56.978-55.313-67.938l3.2812-19.188c2.2428-13.112-11.663-22.345-24.312-22.594zm0.75 5.5625c1.526-0.006 3.0972 0.13385 4.625 0.40625 7.5274 1.3421 12.273 8.7623 10.781 13.344-2.0803 6.3909-11.058 8.1446-17.375 5.4688-5.6873-2.4092-10.018-6.7164-7.9375-13.75 1.1777-3.9817 5.3284-5.4497 9.9062-5.4688zm-38.906 174.53c1.8191-0.008 3.6787 0.20517 5.5 0.5625 8.9737 1.7606 14.653 11.49 12.875 17.5-2.4799 8.3835-13.188 10.666-20.719 7.1562-6.78-3.1604-11.949-8.8359-9.4688-18.062 1.404-5.2231 6.3551-7.1312 11.812-7.1562z",
-						style: { "fill": "url(#mks-svg-5-linearGradient3833)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3833)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3006",
+						id: "mks-svg-10-path3006",
 						d: "m870.7 436.02-11.561 49.651-13.132-10.985c-2.8203-2.3593-2.975-4.5599-3.4316-6.9688l9.2857-46.25z",
 						"sodipodi:nodetypes": "ccsccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3898)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3898)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3004",
+						id: "mks-svg-10-path3004",
 						d: "m851.86 421.46 14.643 5.3571c1.3235 0.48419 2.9915 1.0906 3.2143 2.5893l0.98214 6.6071-11.786-3.5714c-2.3867-0.72323-3.1078-2.1308-3.75-3.5714z",
 						"sodipodi:nodetypes": "csscssc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3914)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3914)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path2989",
+						id: "mks-svg-10-path2989",
 						d: "m1045.9 405.14c0.5889 14.46-12.098 27.045-30.292 27.045s-33.239-16.994-33.239-33.232 13.911-26.851 32.06-25.571c16.721 1.1786 30.81 15.524 31.471 31.759z",
 						"sodipodi:nodetypes": "sssss",
-						style: { "fill": "url(#mks-svg-5-radialGradient3842)" },
+						style: { "fill": "url(#mks-svg-10-radialGradient3842)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3760",
+						id: "mks-svg-10-path3760",
 						"sodipodi:nodetypes": "sssss",
-						style: { "fill": "url(#mks-svg-5-linearGradient3856)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3856)" },
 						"inkscape:connector-curvature": "0",
 						d: "m1031.6 402.82c0.3056 6.5487-6.2784 12.248-15.721 12.248-9.4425 0-17.25-7.6966-17.25-15.051 0-7.3542 7.2193-12.161 16.638-11.581 8.6779 0.53378 15.989 7.0306 16.333 14.384z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3762",
+						id: "mks-svg-10-path3762",
 						d: "m1025.3 401.3-3.094 5.3036c-8.9591 0.0378-20.784-3.6534-21.038-15.935l12.811-29.923 19.106 14.933c2.7018 1.7652 2.1506 4.0726 0.595 6.5474z",
 						"sodipodi:nodetypes": "ccccccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3864)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3864)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3764",
+						id: "mks-svg-10-path3764",
 						d: "m1014 360.75 1.1943-3.2435 10.136-5.2375 3.8393 1.5178 16.429 11.875 1.0714 4.4643c-3.4848 7.0111-7.382 10.055-12.969 12.104 0.5751-2.5051 0.1355-4.6655-0.595-6.5474z",
 						"sodipodi:nodetypes": "ccccccccc",
-						style: { "fill": "url(#mks-svg-5-radialGradient3882)" },
+						style: { "fill": "url(#mks-svg-10-radialGradient3882)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3766",
+						id: "mks-svg-10-path3766",
 						d: "m1022.2 406.6 12.413-9.2 12.03-27.281c-3.584 4.4376-5.6757 6.8998-12.716 9.4522z",
 						"sodipodi:nodetypes": "ccccc",
 						style: { "fill": "#cecd6d" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3768",
+						id: "mks-svg-10-path3768",
 						d: "m935.79 474.98c-5.4574 0.025-10.377 1.9331-11.781 7.1562-0.58961 2.1935-0.75599 4.1963-0.5625 6 0.0946-0.94404 0.28509-1.9367 0.5625-2.9688 1.872-6.9642 10.027-8.0231 17.312-6.5938 7.1747 1.4076 12.232 7.9094 13.062 13.531 0.97937-6.0346-4.5452-14.891-13.062-16.562-1.8213-0.35733-3.7121-0.57084-5.5312-0.5625z",
 						style: { "fill": "#eaedec" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3790",
+						id: "mks-svg-10-path3790",
 						d: "m974.7 300.44c-4.5778 0.0191-8.6973 1.487-9.875 5.4688-0.52753 1.7835-0.65212 3.3662-0.4375 4.8125 0.0863-0.6175 0.24061-1.2406 0.4375-1.9062 1.5703-5.309 8.4202-6.1521 14.531-5.0625 5.8666 1.046 10.023 5.7923 10.875 10 1.0701-4.6015-3.5828-11.606-10.875-12.906-1.5278-0.2724-3.1303-0.41261-4.6562-0.40625z",
 						style: { "fill": "#b8c2bf" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3793",
+						id: "mks-svg-10-path3793",
 						"sodipodi:rx": "3.2829957",
 						"sodipodi:ry": "3.2829957",
 						style: { "fill": "#969f9c" },
@@ -2002,7 +2002,7 @@ var _sfc_main$79 = {
 						"sodipodi:cx": "520.98615"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3795",
+						id: "mks-svg-10-path3795",
 						"sodipodi:rx": "3.2829957",
 						"sodipodi:ry": "3.2829957",
 						style: { "fill": "#969f9c" },
@@ -2013,7 +2013,7 @@ var _sfc_main$79 = {
 						"sodipodi:cx": "520.98615"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3797",
+						id: "mks-svg-10-path3797",
 						"sodipodi:rx": "3.2829957",
 						"sodipodi:ry": "3.2829957",
 						style: { "fill": "#969f9c" },
@@ -2024,7 +2024,7 @@ var _sfc_main$79 = {
 						"sodipodi:cx": "520.98615"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3799",
+						id: "mks-svg-10-path3799",
 						"sodipodi:rx": "3.2829957",
 						"sodipodi:ry": "3.2829957",
 						style: { "fill": "#969f9c" },
@@ -2035,58 +2035,58 @@ var _sfc_main$79 = {
 						"sodipodi:cx": "520.98615"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3803",
+						id: "mks-svg-10-path3803",
 						d: "m937.04 463.06 0.88388-4.0406 13.385 3.5355-1.1364 4.9245z",
 						style: { "fill": "#b0bfb9" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3805",
+						id: "mks-svg-10-path3805",
 						d: "m937.04 463.06 2.3991-1.7678 8.902 2.5885 1.8309 3.5987 1.1364-4.9245-13.385-3.5355z",
 						"sodipodi:nodetypes": "ccccccc",
 						style: { "fill": "#767d7a" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3807",
+						id: "mks-svg-10-path3807",
 						"sodipodi:nodetypes": "ccccc",
 						"inkscape:connector-curvature": "0",
 						style: { "fill": "#b0bfb9" },
 						d: "m965.86 333.09 1.0326-3.359 11.688 1.7433 0.84109 4.4559z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3809",
+						id: "mks-svg-10-path3809",
 						"sodipodi:nodetypes": "ccccccc",
 						"inkscape:connector-curvature": "0",
 						style: { "fill": "#767d7a" },
 						d: "m965.86 333.09 2.0828-1.8876 9.2363 1.3702 2.2424 3.3577 0.42158-4.4559-13.329-2.1221z"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3924",
+						id: "mks-svg-10-path3924",
 						d: "m897.64 334.05c5.1258-5.3432 12.063-7.4825 19.554-8.642l0.625 5.0699c3.6828 0.51607 6.6129 0.11467 8.3928-1.6888l-0.35714-5.3461c5.9524-0.92671 11.905-1.4714 17.857-1.4466l-0.35714 5.1896c-4.5238-0.0978-9.0476 0.0424-13.571 0.42082l0.35714 4.0961c-3.0038 2.8937-7.177 4.2644-13.036 3.4399l-2.5-3.3153c-5.0764 0.70206-9.6724 2.8305-14.286 4.9072l-1.25 0.21733z",
 						"sodipodi:nodetypes": "cccccccccccccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3932)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3932)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3954",
+						id: "mks-svg-10-path3954",
 						d: "m980.42 468.73 1.0987-3.5347c24.14-2.7467 40.035-6.7854 53.547-20.934l3.1451 1.1554c-15.454 20.43-50.998 22.741-57.791 23.313z",
 						"sodipodi:nodetypes": "ccccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3962)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3962)" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3964",
+						id: "mks-svg-10-path3964",
 						d: "m875.6 417.17c5.8675 11.36 22.697 28.413 40.445 39.22-0.5746 2.7571-2.3033 6.2835-1.6 8.1886 0.33667 0.35088 1.2537 0.12783 1.5904 0.008-0.95664-1.7551 0.81595-5.0321 1.4538-7.8502-17.404-11.562-30.322-23.29-41.889-39.567z",
 						"sodipodi:nodetypes": "cccccc",
 						style: { "fill": "#4c5450" },
 						"inkscape:connector-curvature": "0"
 					}),
 					createBaseVNode("path", {
-						id: "mks-svg-5-path3966",
+						id: "mks-svg-10-path3966",
 						d: "m890.46 440.68c1.8688-3.123 3.3712-6.5209 7.8287-7.7024l6.9448 6.1872c-3.3604 2.448-5.8563 5.7604-7.1973 10.228z",
 						"sodipodi:nodetypes": "ccccc",
-						style: { "fill": "url(#mks-svg-5-linearGradient3974)" },
+						style: { "fill": "url(#mks-svg-10-linearGradient3974)" },
 						"inkscape:connector-curvature": "0"
 					})
 				])])])])], -1),
@@ -2885,7 +2885,7 @@ var _sfc_main$73 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[22] || (_cache[22] = [createTextVNode("{ \"UNO_R4_WiFi-LEDMatrix\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"files\": { \"20260203_113029 OP.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"20260203_113029 OP.avif\", \"name\": \"20260203_113029 OP.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"20260203_113029 OP.jpg\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"20260203_113029 OP.jpg\", \"name\": \"20260203_113029 OP.\", \"file_ext\": \"jpg\", \"content\": \"image\" }, \"UNO_R4_WiFi-LEDMatrix.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"Arduino_LED_Matrix.h\\\"\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    // lade eine eingebaute Animation\\n    // weiter mögliche animationen:\\n    // https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/#animation-generation\\n    matrix.loadSequence(LEDMATRIX_ANIMATION_OPENSOURCE);\\n    matrix.begin();\\n    // spiele die animation ab.\\n    matrix.play(true);\\n}\\n\\nvoid loop() {}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - einfacher Start\\n\\n![bild der animation](<20260203_113029 OP.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade einfach den Sketch hoch.\\n- Dann sollte die LED-Matrix eine Animation anzeigen.\\n\\n## Aufgabe\\n\\n### Ändere die Animation\\n\\nViele verschiedene vordefinierte Animationen findest du unter: \\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/#frame-gallery\\n\\n - `LEDMATRIX_ANIMATION_STARTUP`\\n - `LEDMATRIX_ANIMATION_TETRIS_INTRO`\\n - `LEDMATRIX_ANIMATION_ATMEGA`\\n - `LEDMATRIX_ANIMATION_LED_BLINK_HORIZONTAL`\\n - `LEDMATRIX_ANIMATION_LED_BLINK_VERTICAL`\\n - `LEDMATRIX_ANIMATION_ARROWS_COMPASS`\\n - `LEDMATRIX_ANIMATION_AUDIO_WAVEFORM`\\n - `LEDMATRIX_ANIMATION_BATTERY`\\n - `LEDMATRIX_ANIMATION_BOUNCING_BALL`\\n - `LEDMATRIX_ANIMATION_BUG`\\n - `LEDMATRIX_ANIMATION_CHECK`\\n - `LEDMATRIX_ANIMATION_CLOUD`\\n - `LEDMATRIX_ANIMATION_DOWNLOAD`\\n - `LEDMATRIX_ANIMATION_DVD`\\n - `LEDMATRIX_ANIMATION_HEARTBEAT_LINE`\\n - `LEDMATRIX_ANIMATION_HEARTBEAT`\\n - `LEDMATRIX_ANIMATION_INFINITY_LOOP_LOADER`\\n - `LEDMATRIX_ANIMATION_LOAD_CLOCK`\\n - `LEDMATRIX_ANIMATION_LOAD`\\n - `LEDMATRIX_ANIMATION_LOCK`\\n - `LEDMATRIX_ANIMATION_NOTIFICATION`\\n - `LEDMATRIX_ANIMATION_OPENSOURCE`\\n - `LEDMATRIX_ANIMATION_SPINNING_COIN`\\n - `LEDMATRIX_ANIMATION_TETRIS`\\n - `LEDMATRIX_ANIMATION_WIFI_SEARCH`\\n\\nProbiere die verschiedenen Animationen aus und suche dir eine aus.\\n\\n- Ändere den Sketch entsprechend ab.\\n\" } } }, \"UNO_R4_WiFi-LEDMatrix_MYS\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"files\": { \"MYS.mpj\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"MYS.mpj\", \"name\": \"MYS.\", \"file_ext\": \"mpj\", \"content\": \"[{\\\"matrix\\\":[[1,1,1,0,0,0,1,1,1,0,0,0],[1,0,0,1,0,1,0,0,1,0,0,0],[1,0,0,0,1,0,0,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,0,1,1,0,1,1,0,1,0,0,0],[1,0,1,0,1,0,1,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,1,1,0,0,0,1,1,1,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,0,0,1,1,1,0,0,0,0,0,0],[0,0,1,0,0,0,1,0,0,0,0,0],[0,1,0,0,0,0,0,1,0,0,0,0],[1,0,0,0,0,0,0,0,1,0,0,0],[1,0,0,1,1,1,1,0,1,0,0,0],[1,0,0,1,0,0,1,0,1,0,0,0],[1,0,0,1,0,0,1,0,1,0,0,0],[1,1,1,1,0,0,1,1,1,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,0,0,1,1,1,0,0,0,0,0,0],[0,0,0,1,1,1,0,0,0,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,1,1,0,0,0,1,1,1,0,0,0],[0,0,1,1,1,1,1,0,0,0,0,0],[0,0,1,1,0,1,1,0,0,0,0,0],[0,0,1,1,0,1,1,0,0,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,1,1,0,0,0,1,1,0,0,0,0],[1,0,1,1,0,1,1,0,1,0,0,0],[1,1,0,1,1,1,0,1,1,0,0,0],[1,0,1,0,1,0,1,0,1,0,0,0],[0,1,0,1,0,1,0,1,0,0,0,0],[0,0,1,0,1,0,1,0,0,0,0,0],[0,0,0,1,0,1,0,0,0,0,0,0],[0,0,0,0,1,0,0,0,0,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false}]\" }, \"UNO_R4_WiFi-LEDMatrix_MYS.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix_MYS.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"Arduino_LED_Matrix.h\\\"\\n\\n#include \\\"animation.h\\\"\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    matrix.begin();\\n\\n    matrix.loadSequence(animation);\\n    matrix.begin();\\n    matrix.play(true);\\n}\\n\\nvoid loop() {}\" }, \"animation.h\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"animation.h\", \"name\": \"animation.\", \"file_ext\": \"h\", \"content\": \"const uint32_t animation[][4] = {\\n\\t{\\n\\t\\t0xe3894888,\\n\\t\\t0x8a28b68a,\\n\\t\\t0xa8a28e38,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x1c022041,\\n\\t\\t0x8089e89,\\n\\t\\t0x28928f38,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x1c01c0a2,\\n\\t\\t0x8a28e383,\\n\\t\\t0xe0360360,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x630b68dd,\\n\\t\\t0x8aa85502,\\n\\t\\t0xa0140080,\\n\\t\\t1000\\n\\t}\\n};\" }, \"mys animation m.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys animation m.avif\", \"name\": \"mys animation m.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"mys animation m.jpg\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys animation m.jpg\", \"name\": \"mys animation m.\", \"file_ext\": \"jpg\", \"content\": \"image\" }, \"mys_animation.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys_animation.avif\", \"name\": \"mys_animation.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - eigene Animation\\n\\n![](<./mys animation m.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Dann sollte die LED-Matrix diese Animation anzeigen:\\n\\n![](./mys_animation.avif)\\n\\n## Aufgabe\\n\\n### Ändere die Animation\\n\\n- Öffne den Animations-Editor: https://ledmatrix-editor.arduino.cc/\\n- Lade die Animations-Datei `MYS.mpj` in den Editor (Button rechts oben).\\n- Ändere die Animation.\\n- Exportiere sie anschließend mit dem Namen `animation` und speichere sie im gleichen Ordner wie den Sketch (überschreibe z. B. die bereits vorhandene `animation.h`-Datei)\\n- Lade danach den Sketch erneut hoch.\\n\\n## Weitere Informationen\\n\\nFindest du unter:\\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/\\n\" } } }, \"UNO_R4_WiFi-LEDMatrix_Text\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"files\": { \"UNO_R4_WiFi-LEDMatrix_Text.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix_Text.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix_Text.\", \"file_ext\": \"ino\", \"content\": \"// bitte ArduinoGraphics library installieren!\\n\\n// um die ArduinoGraphics library zu verwenden diese vor der Arduino_LED_Matrix library includieren!\\n#include <ArduinoGraphics.h>\\n#include <Arduino_LED_Matrix.h>\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    matrix.begin();\\n\\n    // zeige Text *MYS* auf der LED-Matrix\\n    matrix.beginDraw();\\n    // *farbe* setzen (die leds kennen nur an und aus.)\\n    matrix.stroke(0xFFFFFFFF);\\n    const char text[] = \\\"MYS\\\";\\n    matrix.textFont(Font_4x6);\\n    matrix.beginText(0, 1, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText();\\n    matrix.endDraw();\\n\\n    delay(2000);\\n}\\n\\nvoid loop() {\\n\\n    // ein längerer text der *scrollt*\\n    matrix.beginDraw();\\n\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textScrollSpeed(50);\\n\\n    const char text[] = \\\"Hackdays :-)\\\";\\n    matrix.textFont(Font_5x7);\\n    matrix.beginText(0, 1, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText(SCROLL_LEFT);\\n\\n    matrix.endDraw();\\n}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - scrolling Text\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Dann sollte die LED-Matrix den Text scrollend anzeigen, wie hier im Video zu sehen: \\n\\n![](<./text_upload.avif>)\\n\\n## Aufgabe\\n\\n### Ändere den Text\\n\\nIm Sketch gibt es zwei Stellen, an denen der Text definiert ist:\\neine im `setup` und eine in der `loop`.\\nProbiere aus, wie sich Änderungen an den jeweiligen Stellen auswirken.\\n\\n## Weitere Informationen\\n\\nFindest du unter:\\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/\\n\" }, \"text_upload.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"text_upload.avif\", \"name\": \"text_upload.\", \"file_ext\": \"avif\", \"content\": \"image\" } } }, \"UNO_R4_WiFi-RTC_Alarm\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"files\": { \"UNO_R4_WiFi-RTC_Alarm.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"file_name\": \"UNO_R4_WiFi-RTC_Alarm.ino\", \"name\": \"UNO_R4_WiFi-RTC_Alarm.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"RTC.h\\\"\\n\\nbool ledState = false;\\nbool alarm = false;\\nunsigned long previousMillis = 0;\\nconst long interval = 1000;\\n\\nvoid setup() {\\n    delay(1000);\\n    Serial.begin(115200);\\n    while (!Serial) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        ;\\n    }\\n    delay(500);\\n    Serial.println(\\\"UNO_R4_WiFi_RTC_Alarm.ino\\\");\\n\\n    // setze pin für die eingebaute LED als Ausgang\\n    pinMode(LED_BUILTIN, OUTPUT);\\n\\n    // Verbindung zur RTC (real-time-clock) herstellen\\n    RTC.begin();\\n\\n    // wir müssen die RTC einmal mit `setTime` stellen.\\n    // für diess Beispiel ist es allerdings egal welche Datum/Uhrzeit wir\\n    // einstellen.\\n    RTCTime initialTime(3, Month::FEBRUARY, 2026, 13, 3, 1, DayOfWeek::THURSDAY,\\n                        SaveLight::SAVING_TIME_INACTIVE);\\n    RTC.setTime(initialTime);\\n    printTime(initialTime);\\n\\n    // Der Alarm soll jedes mal ausgelöst werden wenn die Sekunden gleich 0\\n    // sind.\\n    RTCTime alarmTime;\\n    alarmTime.setSecond(0);\\n    // dafür brauchen wir noch diesen *Match*:\\n    // markiere das nur die Sekunden relevanz haben\\n    AlarmMatch matchTime;\\n    matchTime.addMatchSecond();\\n    // nun den Alarm Konfigurieren:\\n    // Funktion die bei ausgelöstem Alarm aufgerufen werden soll:\\n    // `alarmCallbackISP`\\n    RTC.setAlarmCallback(alarmCallbackISP, alarmTime, matchTime);\\n}\\n\\nvoid loop() {\\n    // prüfen ob der alarm-flag gesetzt wurde..\\n    if (alarm) {\\n        alarm = false;\\n        alarmCallback();\\n    }\\n\\n    if (millis() - previousMillis >= interval) {\\n        previousMillis = millis();\\n        RTCTime tempTime;\\n        RTC.getTime(tempTime);\\n        printTime(tempTime);\\n    }\\n}\\n\\nvoid alarmCallbackISP() {\\n    // wird aufgerufen wenn der Alarm ausgelöst wurde\\n    // diese Funktion wird aus den internen *Tiefen* heraus aufgerufen.\\n    // ISP = Interrupt Service Provider\\n    // diese info list aktuell nur im library code selbst zu finden:\\n    // https://github.com/arduino/ArduinoCore-renesas/blob/main/libraries/RTC/src/RTC.cpp#L656\\n    // deshalb darf hier drinnen z.B. kein Serial.println() aufgerufen werden.\\n    // um diese Einschränkungen zu umgehen, setzen wir hier nur unser eigenes\\n    // *flag*. dieses fragen wir dann in der *loop* ab.\\n    alarm = true;\\n}\\n\\nvoid alarmCallback() {\\n    // wird aufgerufen wenn der Alarm ausgelöst wurde\\n    // dann *toggle* (tausche) den LED-Status.\\n    ledState = !ledState;\\n    // zeige aktuellen ledState auf der LED\\n    digitalWrite(LED_BUILTIN, ledState);\\n    Serial.println(\\\"Alarm!!\\\");\\n    RTCTime tempTime;\\n    RTC.getTime(tempTime);\\n    printTime(tempTime);\\n}\\n\\nvoid printTime(RTCTime ¤tTime) {\\n    // zeige datum als DD.MM.YYYY\\n    if (currentTime.getDayOfMonth() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getDayOfMonth());\\n    Serial.print(\\\".\\\");\\n    if (Month2int(currentTime.getMonth()) < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(Month2int(currentTime.getMonth()));\\n    Serial.print(\\\".\\\");\\n    Serial.print(currentTime.getYear());\\n\\n    Serial.print(\\\" - \\\");\\n\\n    // zeige Zeit als HH:MM:SS\\n    if (currentTime.getHour() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getHour());\\n    Serial.print(\\\":\\\");\\n    if (currentTime.getMinutes() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getMinutes());\\n    Serial.print(\\\":\\\");\\n    if (currentTime.getSeconds() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.println(currentTime.getSeconds());\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# RTC Wecker\\n\\n![start-bild der animation](<mys animation m.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird jede Sekunde die *aktuelle* Uhrzeit angezeigt.\\n  Das funktioniert aktuell nur, wenn die passende *Start-Zeit* kurz vor dem Hochladen des Sketches eingetragen wurde. \\n- Immer, wenn die Sekunden ´0´ sind, wird der Alarm ausgelöst und die eingebaute LED (nahe Pin 13) wechselt den Zustand zwischen Aus/Ein.\\n\\n## Weitere Informationen\\n\\nFindest du unter: https://docs.arduino.cc/tutorials/uno-r4-wifi/rtc\\n\" } } }, \"UNO_R4_WiFi-RTC_NetworkTime\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"files\": { \"UNO_R4_WiFi-RTC_NetworkTime.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"UNO_R4_WiFi-RTC_NetworkTime.ino\", \"name\": \"UNO_R4_WiFi-RTC_NetworkTime.\", \"file_ext\": \"ino\", \"content\": \"// Extra benötigte Libraries:\\n// - NTPClient\\n// - ArduinoGraphics\\n\\n#include \\\"RTC.h\\\"\\n\\n#include <NTPClient.h>\\n\\n#include \\\"arduino_secrets.h\\\"\\n#include <WiFiS3.h>\\n#include <WiFiUdp.h>\\n\\n#include <ArduinoGraphics.h>\\n#include <Arduino_LED_Matrix.h>\\n\\n// bitte deine Sensitiven-Daten in dem tab/arduino_secrets.h anpassen.\\nchar ssid[] = SECRET_SSID;\\nchar pass[] = SECRET_PASS;\\n\\nauto timeZoneOffsetHours = 1;\\n\\nint wifiStatus = WL_IDLE_STATUS;\\nWiFiUDP Udp;\\nNTPClient timeClient(Udp);\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid printWifiStatus() {\\n    // ssid == WiFi netzwerk name\\n    Serial.print(\\\"SSID: \\\");\\n    Serial.println(WiFi.SSID());\\n\\n    IPAddress ip = WiFi.localIP();\\n    Serial.print(\\\"IP Address: \\\");\\n    Serial.println(ip);\\n\\n    // zeige wie gut das Signal ist\\n    long rssi = WiFi.RSSI();\\n    Serial.print(\\\"signal strength (RSSI):\\\");\\n    Serial.print(rssi);\\n    Serial.println(\\\" dBm\\\");\\n}\\n\\nvoid connectToWiFi() {\\n    // check for the WiFi module:\\n    if (WiFi.status() == WL_NO_MODULE) {\\n        Serial.println(\\\"Verbindung zu WiFi module fehlgeschlagen!\\\");\\n        // wir können hier nicht weitermachen.\\n        // also bleiben wir extra in einer Endlosschleife hängen.\\n        while (true)\\n            ;\\n    }\\n\\n    String fv = WiFi.firmwareVersion();\\n    if (fv < WIFI_FIRMWARE_LATEST_VERSION) {\\n        Serial.println(\\n            \\\"Bitte die firmware des Wifi-Sub-Systems aktualisieren.\\\");\\n        Serial.println(\\\"https://support.arduino.cc/hc/en-us/articles/\\\"\\n                       \\\"9670986058780-Update-the-connectivity-module-firmware-\\\"\\n                       \\\"on-UNO-R4-WiFi\\\");\\n    }\\n\\n    while (wifiStatus != WL_CONNECTED) {\\n        Serial.println(\\\"verbinden mit SSID '\\\" + String(ssid) + \\\"' ...\\\");\\n        // verbinde mit WPA/WPA2 netzwerk.\\n        wifiStatus = WiFi.begin(ssid, pass);\\n\\n        // warte 10s:\\n        Serial.print(\\\"warten \\\");\\n        for (int i; i < 10; i++) {\\n            delay(1000);\\n            Serial.print(\\\". \\\");\\n        }\\n        Serial.println();\\n    }\\n\\n    Serial.println(\\\"Erfolgreich mit WiFi '\\\" + String(ssid) + \\\"' verbunden.\\\");\\n    printWifiStatus();\\n}\\n\\nvoid displayTime() {\\n    RTCTime tempTime;\\n    RTC.getTime(tempTime);\\n    char text[] = \\\"00:00:00\\\\0\\\";\\n    sprintf(text, \\\"%02d:%02d:%02d\\\", tempTime.getHour(), tempTime.getMinutes(),\\n            tempTime.getSeconds());\\n\\n    matrix.beginDraw();\\n    matrix.textScrollSpeed(80);\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textFont(Font_5x7);\\n    matrix.beginText(0, 0, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText(SCROLL_LEFT);\\n    matrix.endDraw();\\n}\\n\\nvoid setup() {\\n    delay(1000);\\n    Serial.begin(115200);\\n    while (!Serial) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        ;\\n    }\\n    delay(500);\\n    Serial.println(\\\"UNO_R4_WiFi_RTC_NetworkTime.ino\\\");\\n\\n    matrix.begin();\\n\\n    matrix.beginDraw();\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textFont(Font_5x7);\\n    matrix.clear();\\n    matrix.text(\\\"??\\\", 0, 0);\\n    matrix.endDraw();\\n    delay(100);\\n\\n    connectToWiFi();\\n    RTC.begin();\\n\\n    Serial.println(\\\"\\\\nStarte Verbindung zu NTP Server...\\\");\\n    timeClient.begin();\\n    timeClient.update();\\n\\n    // hole aktuelle Zeit und konvertiere diese entsprechend.\\n    auto unixTime = timeClient.getEpochTime() + (timeZoneOffsetHours * 3600);\\n    Serial.print(\\\"Unix time = \\\");\\n    Serial.println(unixTime);\\n    RTCTime timeToSet = RTCTime(unixTime);\\n    RTC.setTime(timeToSet);\\n\\n    // Retrieve the date and time from the RTC and print them\\n    RTCTime currentTime;\\n    RTC.getTime(currentTime);\\n    Serial.println(\\\"Die RTC ist nun auf '\\\" + String(currentTime) +\\n                   \\\"' gesetzt.\\\");\\n\\n    matrix.beginDraw();\\n    matrix.clear();\\n    matrix.endDraw();\\n}\\n\\nvoid loop() {\\n    // diese Funktion läuft solange bis der Text einmal über die LEDMatrix\\n    // gescrollt hat.\\n    displayTime();\\n}\\n\" }, \"arduino_secrets.h\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"arduino_secrets.h\", \"name\": \"arduino_secrets.\", \"file_ext\": \"h\", \"content\": \"#define SECRET_SSID \\\"MYS\\\"\\n#define SECRET_PASS \\\"Hackdays\\\"\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# RTC NTP (Network Time Protokoll)\\n\\nDieses Beispiel ist etwas komplexer.\\nDer Arduino verbindet sich mit dem in `arduino_secrets.h` definierten WLAN.\\nAnschließend bezieht er über das Internet die aktuelle Uhrzeit und setzt die RTC entsprechend.\\n\\nDie aktuelle Uhrzeit wird dann auf der LED-Matrix angezeigt.\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Installiere die folgenden zwei Libraries über den Library-Manager:\\n    - `NTPClient`\\n    - `ArduinoGraphics`\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird angezeigt, wann bzw. ob sich der Arduino erfolgreich mit dem WLAN verbunden hat.\\n- Auf der LED-Matrix wird, solange keine Verbindung zustande gekommen ist, `??` angezeigt.\\n- Sobald die Uhrzeit erfolgreich aus dem Internet bezogen wurde, wird sie angezeigt.\\n\\n## Weitere Informationen\\n\\nFindest du unter: \\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/rtc\\n\" } } }, \"UNO_R4_WiFi-Touch\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"files\": { \"UNO_R4_WiFi-Touch.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"file_name\": \"UNO_R4_WiFi-Touch.ino\", \"name\": \"UNO_R4_WiFi-Touch.\", \"file_ext\": \"ino\", \"content\": \"// bitte library `Arduino_CapacitiveTouch` installieren!\\n\\n#include \\\"Arduino_CapacitiveTouch.h\\\"\\n\\nCapacitiveTouch touchButton = CapacitiveTouch(A1);\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    if (touchButton.begin()) {\\n        Serial.println(\\\"Capacitive touch sensor initialisiert.\\\");\\n    } else {\\n        Serial.println(\\\"Bitte benutze einen unterstützten pin!\\\");\\n        while (true)\\n            ;\\n    }\\n\\n    touchButton.setThreshold(1000);\\n}\\n\\nvoid loop() {\\n    int sensorValue = touchButton.read();\\n    Serial.print(\\\"Roh-Wert: \\\");\\n    Serial.println(sensorValue);\\n\\n    if (touchButton.isTouched()) {\\n        Serial.println(\\\"Button berührt!\\\");\\n    }\\n\\n    delay(100);\\n}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Touch Sensor\\n\\nEinige der Pins des Arduino Uno R4 Wifi können als _Touch-Sensoren_ genutzt werden.\\nDieses Beispiel zeigt dir, wie das funktioniert.\\n\\n- Baue dir aus einem Stück Kabel und etwas Alufolie einen Sensor (etwa wie im Bild).\\n    - Im einfachsten Fall reicht auch nur ein Stück Kabel aus.\\n- Verbinde diesen mit Pin A1.\\n- Installiere die folgende Library über den Library-Manager:\\n    - `Arduino_CapacitiveTouch`\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird der aktuell gelesene Wert des Sensors angezeigt.\\n- Wenn du den Sensor berührst, wird der Wert größer.\\n\\n## Aufgabe\\n\\n### Sensor Verhalten \\n\\n- Probiere aus, wie sich die verschiedenen Eigenschaften des Sensor auf die folgenden Werte auswirken:\\n    - Fläche\\n    - Form\\n    - Material\\n    - Abstände\\n\\n### Mehrere Sensoren\\n\\nSchließe mehrere Sensorflächen an.\\n\\n### Mögliche Pins\\n\\n- `D0`\\n- `D1`\\n- `D2`\\n- `D3`\\n- `D6`\\n- `D8`\\n- `D9`\\n- `D11`\\n- `D12`\\n- `A1` (D15)\\n- `A2` (D16)\\n- `LOVE_BUTTON`\\n\\n## Weitere Informationen\\n\\nFindest du unter: https://docs.arduino.cc/tutorials/uno-r4-wifi/touch/\\n\\n\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[22] || (_cache[22] = [createTextVNode("{ \"UNO_R4_WiFi-LEDMatrix\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"files\": { \"20260203_113029 OP.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"20260203_113029 OP.avif\", \"name\": \"20260203_113029 OP.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"20260203_113029 OP.jpg\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/20260203_113029 OP.jpg\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"20260203_113029 OP.jpg\", \"name\": \"20260203_113029 OP.\", \"file_ext\": \"jpg\", \"content\": \"image\" }, \"UNO_R4_WiFi-LEDMatrix.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"Arduino_LED_Matrix.h\\\"\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    // lade eine eingebaute Animation\\n    // weiter mögliche animationen:\\n    // https://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/#animation-generation\\n    matrix.loadSequence(LEDMATRIX_ANIMATION_OPENSOURCE);\\n    matrix.begin();\\n    // spiele die animation ab.\\n    matrix.play(true);\\n}\\n\\nvoid loop() {}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - einfacher Start\\n\\n![bild der animation](<20260203_113029 OP.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade einfach den Sketch hoch.\\n- Dann sollte die LED-Matrix eine Animation anzeigen.\\n\\n## Aufgabe\\n\\n### Ändere die Animation\\n\\nViele verschiedene vordefinierte Animationen findest du unter: \\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/#frame-gallery\\n\\n - `LEDMATRIX_ANIMATION_STARTUP`\\n - `LEDMATRIX_ANIMATION_TETRIS_INTRO`\\n - `LEDMATRIX_ANIMATION_ATMEGA`\\n - `LEDMATRIX_ANIMATION_LED_BLINK_HORIZONTAL`\\n - `LEDMATRIX_ANIMATION_LED_BLINK_VERTICAL`\\n - `LEDMATRIX_ANIMATION_ARROWS_COMPASS`\\n - `LEDMATRIX_ANIMATION_AUDIO_WAVEFORM`\\n - `LEDMATRIX_ANIMATION_BATTERY`\\n - `LEDMATRIX_ANIMATION_BOUNCING_BALL`\\n - `LEDMATRIX_ANIMATION_BUG`\\n - `LEDMATRIX_ANIMATION_CHECK`\\n - `LEDMATRIX_ANIMATION_CLOUD`\\n - `LEDMATRIX_ANIMATION_DOWNLOAD`\\n - `LEDMATRIX_ANIMATION_DVD`\\n - `LEDMATRIX_ANIMATION_HEARTBEAT_LINE`\\n - `LEDMATRIX_ANIMATION_HEARTBEAT`\\n - `LEDMATRIX_ANIMATION_INFINITY_LOOP_LOADER`\\n - `LEDMATRIX_ANIMATION_LOAD_CLOCK`\\n - `LEDMATRIX_ANIMATION_LOAD`\\n - `LEDMATRIX_ANIMATION_LOCK`\\n - `LEDMATRIX_ANIMATION_NOTIFICATION`\\n - `LEDMATRIX_ANIMATION_OPENSOURCE`\\n - `LEDMATRIX_ANIMATION_SPINNING_COIN`\\n - `LEDMATRIX_ANIMATION_TETRIS`\\n - `LEDMATRIX_ANIMATION_WIFI_SEARCH`\\n\\nProbiere die verschiedenen Animationen aus und suche dir eine aus.\\n\\n- Ändere den Sketch entsprechend ab.\\n\" } } }, \"UNO_R4_WiFi-LEDMatrix_MYS\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"files\": { \"MYS.mpj\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/MYS.mpj\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"MYS.mpj\", \"name\": \"MYS.\", \"file_ext\": \"mpj\", \"content\": \"[{\\\"matrix\\\":[[1,1,1,0,0,0,1,1,1,0,0,0],[1,0,0,1,0,1,0,0,1,0,0,0],[1,0,0,0,1,0,0,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,0,1,1,0,1,1,0,1,0,0,0],[1,0,1,0,1,0,1,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,1,1,0,0,0,1,1,1,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,0,0,1,1,1,0,0,0,0,0,0],[0,0,1,0,0,0,1,0,0,0,0,0],[0,1,0,0,0,0,0,1,0,0,0,0],[1,0,0,0,0,0,0,0,1,0,0,0],[1,0,0,1,1,1,1,0,1,0,0,0],[1,0,0,1,0,0,1,0,1,0,0,0],[1,0,0,1,0,0,1,0,1,0,0,0],[1,1,1,1,0,0,1,1,1,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,0,0,1,1,1,0,0,0,0,0,0],[0,0,0,1,1,1,0,0,0,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,0,1,0,0,0,1,0,1,0,0,0],[1,1,1,0,0,0,1,1,1,0,0,0],[0,0,1,1,1,1,1,0,0,0,0,0],[0,0,1,1,0,1,1,0,0,0,0,0],[0,0,1,1,0,1,1,0,0,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false},{\\\"matrix\\\":[[0,1,1,0,0,0,1,1,0,0,0,0],[1,0,1,1,0,1,1,0,1,0,0,0],[1,1,0,1,1,1,0,1,1,0,0,0],[1,0,1,0,1,0,1,0,1,0,0,0],[0,1,0,1,0,1,0,1,0,0,0,0],[0,0,1,0,1,0,1,0,0,0,0,0],[0,0,0,1,0,1,0,0,0,0,0,0],[0,0,0,0,1,0,0,0,0,0,0,0]],\\\"duration\\\":\\\"1000\\\",\\\"selected\\\":false}]\" }, \"UNO_R4_WiFi-LEDMatrix_MYS.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix_MYS.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix_MYS.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"Arduino_LED_Matrix.h\\\"\\n\\n#include \\\"animation.h\\\"\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    matrix.begin();\\n\\n    matrix.loadSequence(animation);\\n    matrix.begin();\\n    matrix.play(true);\\n}\\n\\nvoid loop() {}\" }, \"animation.h\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/animation.h\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"animation.h\", \"name\": \"animation.\", \"file_ext\": \"h\", \"content\": \"const uint32_t animation[][4] = {\\n\\t{\\n\\t\\t0xe3894888,\\n\\t\\t0x8a28b68a,\\n\\t\\t0xa8a28e38,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x1c022041,\\n\\t\\t0x8089e89,\\n\\t\\t0x28928f38,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x1c01c0a2,\\n\\t\\t0x8a28e383,\\n\\t\\t0xe0360360,\\n\\t\\t1000\\n\\t},\\n\\t{\\n\\t\\t0x630b68dd,\\n\\t\\t0x8aa85502,\\n\\t\\t0xa0140080,\\n\\t\\t1000\\n\\t}\\n};\" }, \"mys animation m.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys animation m.avif\", \"name\": \"mys animation m.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"mys animation m.jpg\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys animation m.jpg\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys animation m.jpg\", \"name\": \"mys animation m.\", \"file_ext\": \"jpg\", \"content\": \"image\" }, \"mys_animation.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/mys_animation.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"mys_animation.avif\", \"name\": \"mys_animation.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_MYS/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - eigene Animation\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.\\n\\n![](<./mys animation m.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Dann sollte die LED-Matrix diese Animation anzeigen:\\n\\n![](./mys_animation.avif)\\n\\n## Aufgabe\\n\\n### Ändere die Animation\\n\\n- Öffne den Animations-Editor: https://ledmatrix-editor.arduino.cc/\\n- Lade die Animations-Datei `MYS.mpj` in den Editor (Button rechts oben).\\n- Ändere die Animation.\\n- Exportiere sie anschließend mit dem Namen `animation` und speichere sie im gleichen Ordner wie den Sketch (überschreibe z. B. die bereits vorhandene `animation.h`-Datei)\\n- Lade danach den Sketch erneut hoch.\\n\\n## Weitere Informationen\\n\\nFindest du unter:\\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/\\n\" } } }, \"UNO_R4_WiFi-LEDMatrix_Text\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"files\": { \"UNO_R4_WiFi-LEDMatrix_Text.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/UNO_R4_WiFi-LEDMatrix_Text.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"UNO_R4_WiFi-LEDMatrix_Text.ino\", \"name\": \"UNO_R4_WiFi-LEDMatrix_Text.\", \"file_ext\": \"ino\", \"content\": \"// bitte ArduinoGraphics library installieren!\\n\\n// um die ArduinoGraphics library zu verwenden diese vor der Arduino_LED_Matrix library includieren!\\n#include <ArduinoGraphics.h>\\n#include <Arduino_LED_Matrix.h>\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    matrix.begin();\\n\\n    // zeige Text *MYS* auf der LED-Matrix\\n    matrix.beginDraw();\\n    // *farbe* setzen (die leds kennen nur an und aus.)\\n    matrix.stroke(0xFFFFFFFF);\\n    const char text[] = \\\"MYS\\\";\\n    matrix.textFont(Font_4x6);\\n    matrix.beginText(0, 1, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText();\\n    matrix.endDraw();\\n\\n    delay(2000);\\n}\\n\\nvoid loop() {\\n\\n    // ein längerer text der *scrollt*\\n    matrix.beginDraw();\\n\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textScrollSpeed(50);\\n\\n    const char text[] = \\\"Hackdays :-)\\\";\\n    matrix.textFont(Font_5x7);\\n    matrix.beginText(0, 1, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText(SCROLL_LEFT);\\n\\n    matrix.endDraw();\\n}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# LEDMatrix - scrolling Text\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Dann sollte die LED-Matrix den Text scrollend anzeigen, wie hier im Video zu sehen: \\n\\n![](<./text_upload.avif>)\\n\\n## Aufgabe\\n\\n### Ändere den Text\\n\\nIm Sketch gibt es zwei Stellen, an denen der Text definiert ist:\\neine im `setup` und eine in der `loop`.\\nProbiere aus, wie sich Änderungen an den jeweiligen Stellen auswirken.\\n\\n## Weitere Informationen\\n\\nFindest du unter:\\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/led-matrix/\\n\" }, \"text_upload.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/text_upload.avif\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-LEDMatrix_Text/\", \"file_name\": \"text_upload.avif\", \"name\": \"text_upload.\", \"file_ext\": \"avif\", \"content\": \"image\" } } }, \"UNO_R4_WiFi-RTC_Alarm\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"files\": { \"UNO_R4_WiFi-RTC_Alarm.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/UNO_R4_WiFi-RTC_Alarm.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"file_name\": \"UNO_R4_WiFi-RTC_Alarm.ino\", \"name\": \"UNO_R4_WiFi-RTC_Alarm.\", \"file_ext\": \"ino\", \"content\": \"#include \\\"RTC.h\\\"\\n\\nbool ledState = false;\\nbool alarm = false;\\nunsigned long previousMillis = 0;\\nconst long interval = 1000;\\n\\nvoid setup() {\\n    delay(1000);\\n    Serial.begin(115200);\\n    while (!Serial) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        ;\\n    }\\n    delay(500);\\n    Serial.println(\\\"UNO_R4_WiFi_RTC_Alarm.ino\\\");\\n\\n    // setze pin für die eingebaute LED als Ausgang\\n    pinMode(LED_BUILTIN, OUTPUT);\\n\\n    // Verbindung zur RTC (real-time-clock) herstellen\\n    RTC.begin();\\n\\n    // wir müssen die RTC einmal mit `setTime` stellen.\\n    // für diess Beispiel ist es allerdings egal welche Datum/Uhrzeit wir\\n    // einstellen.\\n    RTCTime initialTime(3, Month::FEBRUARY, 2026, 13, 3, 1, DayOfWeek::THURSDAY,\\n                        SaveLight::SAVING_TIME_INACTIVE);\\n    RTC.setTime(initialTime);\\n    printTime(initialTime);\\n\\n    // Der Alarm soll jedes mal ausgelöst werden wenn die Sekunden gleich 0\\n    // sind.\\n    RTCTime alarmTime;\\n    alarmTime.setSecond(0);\\n    // dafür brauchen wir noch diesen *Match*:\\n    // markiere das nur die Sekunden relevanz haben\\n    AlarmMatch matchTime;\\n    matchTime.addMatchSecond();\\n    // nun den Alarm Konfigurieren:\\n    // Funktion die bei ausgelöstem Alarm aufgerufen werden soll:\\n    // `alarmCallbackISP`\\n    RTC.setAlarmCallback(alarmCallbackISP, alarmTime, matchTime);\\n}\\n\\nvoid loop() {\\n    // prüfen ob der alarm-flag gesetzt wurde..\\n    if (alarm) {\\n        alarm = false;\\n        alarmCallback();\\n    }\\n\\n    if (millis() - previousMillis >= interval) {\\n        previousMillis = millis();\\n        RTCTime tempTime;\\n        RTC.getTime(tempTime);\\n        printTime(tempTime);\\n    }\\n}\\n\\nvoid alarmCallbackISP() {\\n    // wird aufgerufen wenn der Alarm ausgelöst wurde\\n    // diese Funktion wird aus den internen *Tiefen* heraus aufgerufen.\\n    // ISP = Interrupt Service Provider\\n    // diese info list aktuell nur im library code selbst zu finden:\\n    // https://github.com/arduino/ArduinoCore-renesas/blob/main/libraries/RTC/src/RTC.cpp#L656\\n    // deshalb darf hier drinnen z.B. kein Serial.println() aufgerufen werden.\\n    // um diese Einschränkungen zu umgehen, setzen wir hier nur unser eigenes\\n    // *flag*. dieses fragen wir dann in der *loop* ab.\\n    alarm = true;\\n}\\n\\nvoid alarmCallback() {\\n    // wird aufgerufen wenn der Alarm ausgelöst wurde\\n    // dann *toggle* (tausche) den LED-Status.\\n    ledState = !ledState;\\n    // zeige aktuellen ledState auf der LED\\n    digitalWrite(LED_BUILTIN, ledState);\\n    Serial.println(\\\"Alarm!!\\\");\\n    RTCTime tempTime;\\n    RTC.getTime(tempTime);\\n    printTime(tempTime);\\n}\\n\\nvoid printTime(RTCTime ¤tTime) {\\n    // zeige datum als DD.MM.YYYY\\n    if (currentTime.getDayOfMonth() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getDayOfMonth());\\n    Serial.print(\\\".\\\");\\n    if (Month2int(currentTime.getMonth()) < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(Month2int(currentTime.getMonth()));\\n    Serial.print(\\\".\\\");\\n    Serial.print(currentTime.getYear());\\n\\n    Serial.print(\\\" - \\\");\\n\\n    // zeige Zeit als HH:MM:SS\\n    if (currentTime.getHour() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getHour());\\n    Serial.print(\\\":\\\");\\n    if (currentTime.getMinutes() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.print(currentTime.getMinutes());\\n    Serial.print(\\\":\\\");\\n    if (currentTime.getSeconds() < 10) {\\n        Serial.print(0);\\n    }\\n    Serial.println(currentTime.getSeconds());\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_Alarm/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# RTC Wecker\\n\\n![start-bild der animation](<mys animation m.avif>)\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird jede Sekunde die *aktuelle* Uhrzeit angezeigt.\\n  Das funktioniert aktuell nur, wenn die passende *Start-Zeit* kurz vor dem Hochladen des Sketches eingetragen wurde. \\n- Immer, wenn die Sekunden ´0´ sind, wird der Alarm ausgelöst und die eingebaute LED (nahe Pin 13) wechselt den Zustand zwischen Aus/Ein.\\n\\n## Weitere Informationen\\n\\nFindest du unter: https://docs.arduino.cc/tutorials/uno-r4-wifi/rtc\\n\" } } }, \"UNO_R4_WiFi-RTC_NetworkTime\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"files\": { \"UNO_R4_WiFi-RTC_NetworkTime.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/UNO_R4_WiFi-RTC_NetworkTime.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"UNO_R4_WiFi-RTC_NetworkTime.ino\", \"name\": \"UNO_R4_WiFi-RTC_NetworkTime.\", \"file_ext\": \"ino\", \"content\": \"// Extra benötigte Libraries:\\n// - NTPClient\\n// - ArduinoGraphics\\n\\n#include \\\"RTC.h\\\"\\n\\n#include <NTPClient.h>\\n\\n#include \\\"arduino_secrets.h\\\"\\n#include <WiFiS3.h>\\n#include <WiFiUdp.h>\\n\\n#include <ArduinoGraphics.h>\\n#include <Arduino_LED_Matrix.h>\\n\\n// bitte deine Sensitiven-Daten in dem tab/arduino_secrets.h anpassen.\\nchar ssid[] = SECRET_SSID;\\nchar pass[] = SECRET_PASS;\\n\\nauto timeZoneOffsetHours = 1;\\n\\nint wifiStatus = WL_IDLE_STATUS;\\nWiFiUDP Udp;\\nNTPClient timeClient(Udp);\\n\\nArduinoLEDMatrix matrix;\\n\\nvoid printWifiStatus() {\\n    // ssid == WiFi netzwerk name\\n    Serial.print(\\\"SSID: \\\");\\n    Serial.println(WiFi.SSID());\\n\\n    IPAddress ip = WiFi.localIP();\\n    Serial.print(\\\"IP Address: \\\");\\n    Serial.println(ip);\\n\\n    // zeige wie gut das Signal ist\\n    long rssi = WiFi.RSSI();\\n    Serial.print(\\\"signal strength (RSSI):\\\");\\n    Serial.print(rssi);\\n    Serial.println(\\\" dBm\\\");\\n}\\n\\nvoid connectToWiFi() {\\n    // check for the WiFi module:\\n    if (WiFi.status() == WL_NO_MODULE) {\\n        Serial.println(\\\"Verbindung zu WiFi module fehlgeschlagen!\\\");\\n        // wir können hier nicht weitermachen.\\n        // also bleiben wir extra in einer Endlosschleife hängen.\\n        while (true)\\n            ;\\n    }\\n\\n    String fv = WiFi.firmwareVersion();\\n    if (fv < WIFI_FIRMWARE_LATEST_VERSION) {\\n        Serial.println(\\n            \\\"Bitte die firmware des Wifi-Sub-Systems aktualisieren.\\\");\\n        Serial.println(\\\"https://support.arduino.cc/hc/en-us/articles/\\\"\\n                       \\\"9670986058780-Update-the-connectivity-module-firmware-\\\"\\n                       \\\"on-UNO-R4-WiFi\\\");\\n    }\\n\\n    while (wifiStatus != WL_CONNECTED) {\\n        Serial.println(\\\"verbinden mit SSID '\\\" + String(ssid) + \\\"' ...\\\");\\n        // verbinde mit WPA/WPA2 netzwerk.\\n        wifiStatus = WiFi.begin(ssid, pass);\\n\\n        // warte 10s:\\n        Serial.print(\\\"warten \\\");\\n        for (int i; i < 10; i++) {\\n            delay(1000);\\n            Serial.print(\\\". \\\");\\n        }\\n        Serial.println();\\n    }\\n\\n    Serial.println(\\\"Erfolgreich mit WiFi '\\\" + String(ssid) + \\\"' verbunden.\\\");\\n    printWifiStatus();\\n}\\n\\nvoid displayTime() {\\n    RTCTime tempTime;\\n    RTC.getTime(tempTime);\\n    char text[] = \\\"00:00:00\\\\0\\\";\\n    sprintf(text, \\\"%02d:%02d:%02d\\\", tempTime.getHour(), tempTime.getMinutes(),\\n            tempTime.getSeconds());\\n\\n    matrix.beginDraw();\\n    matrix.textScrollSpeed(80);\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textFont(Font_5x7);\\n    matrix.beginText(0, 0, 0xFFFFFF);\\n    matrix.println(text);\\n    matrix.endText(SCROLL_LEFT);\\n    matrix.endDraw();\\n}\\n\\nvoid setup() {\\n    delay(1000);\\n    Serial.begin(115200);\\n    while (!Serial) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        ;\\n    }\\n    delay(500);\\n    Serial.println(\\\"UNO_R4_WiFi_RTC_NetworkTime.ino\\\");\\n\\n    matrix.begin();\\n\\n    matrix.beginDraw();\\n    matrix.stroke(0xFFFFFFFF);\\n    matrix.textFont(Font_5x7);\\n    matrix.clear();\\n    matrix.text(\\\"??\\\", 0, 0);\\n    matrix.endDraw();\\n    delay(100);\\n\\n    connectToWiFi();\\n    RTC.begin();\\n\\n    Serial.println(\\\"\\\\nStarte Verbindung zu NTP Server...\\\");\\n    timeClient.begin();\\n    timeClient.update();\\n\\n    // hole aktuelle Zeit und konvertiere diese entsprechend.\\n    auto unixTime = timeClient.getEpochTime() + (timeZoneOffsetHours * 3600);\\n    Serial.print(\\\"Unix time = \\\");\\n    Serial.println(unixTime);\\n    RTCTime timeToSet = RTCTime(unixTime);\\n    RTC.setTime(timeToSet);\\n\\n    // Retrieve the date and time from the RTC and print them\\n    RTCTime currentTime;\\n    RTC.getTime(currentTime);\\n    Serial.println(\\\"Die RTC ist nun auf '\\\" + String(currentTime) +\\n                   \\\"' gesetzt.\\\");\\n\\n    matrix.beginDraw();\\n    matrix.clear();\\n    matrix.endDraw();\\n}\\n\\nvoid loop() {\\n    // diese Funktion läuft solange bis der Text einmal über die LEDMatrix\\n    // gescrollt hat.\\n    displayTime();\\n}\\n\" }, \"arduino_secrets.h\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/arduino_secrets.h\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"arduino_secrets.h\", \"name\": \"arduino_secrets.\", \"file_ext\": \"h\", \"content\": \"#define SECRET_SSID \\\"MYS\\\"\\n#define SECRET_PASS \\\"Hackdays\\\"\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-RTC_NetworkTime/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# RTC NTP (Network Time Protokoll)\\n\\nDieses Beispiel ist etwas komplexer.\\nDer Arduino verbindet sich mit dem in `arduino_secrets.h` definierten WLAN.\\nAnschließend bezieht er über das Internet die aktuelle Uhrzeit und setzt die RTC entsprechend.\\n\\nDie aktuelle Uhrzeit wird dann auf der LED-Matrix angezeigt.\\n\\nDu benötigst keine externen Bauteile.\\n\\n- Installiere die folgenden zwei Libraries über den Library-Manager:\\n    - `NTPClient`\\n    - `ArduinoGraphics`\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird angezeigt, wann bzw. ob sich der Arduino erfolgreich mit dem WLAN verbunden hat.\\n- Auf der LED-Matrix wird, solange keine Verbindung zustande gekommen ist, `??` angezeigt.\\n- Sobald die Uhrzeit erfolgreich aus dem Internet bezogen wurde, wird sie angezeigt.\\n\\n## Weitere Informationen\\n\\nFindest du unter: \\nhttps://docs.arduino.cc/tutorials/uno-r4-wifi/rtc\\n\" } } }, \"UNO_R4_WiFi-Touch\": { \"example_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch\", \"example_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"files\": { \"UNO_R4_WiFi-Touch.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/UNO_R4_WiFi-Touch.ino\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"file_name\": \"UNO_R4_WiFi-Touch.ino\", \"name\": \"UNO_R4_WiFi-Touch.\", \"file_ext\": \"ino\", \"content\": \"// bitte library `Arduino_CapacitiveTouch` installieren!\\n\\n#include \\\"Arduino_CapacitiveTouch.h\\\"\\n\\nCapacitiveTouch touchButton = CapacitiveTouch(A1);\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    if (touchButton.begin()) {\\n        Serial.println(\\\"Capacitive touch sensor initialisiert.\\\");\\n    } else {\\n        Serial.println(\\\"Bitte benutze einen unterstützten pin!\\\");\\n        while (true)\\n            ;\\n    }\\n\\n    touchButton.setThreshold(1000);\\n}\\n\\nvoid loop() {\\n    int sensorValue = touchButton.read();\\n    Serial.print(\\\"Roh-Wert: \\\");\\n    Serial.println(sensorValue);\\n\\n    if (touchButton.isTouched()) {\\n        Serial.println(\\\"Button berührt!\\\");\\n    }\\n\\n    delay(100);\\n}\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi/tree/main/examples/UNO_R4_WiFi-Touch/readme.md\", \"file_path\": \"public/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/readme.md\", \"file_path_web\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/readme.md\", \"example_path_app\": \"/mks/parts/mks-Arduino-UNO_R4_WiFi/examples/UNO_R4_WiFi-Touch/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Touch Sensor\\n\\nEinige der Pins des Arduino Uno R4 Wifi können als _Touch-Sensoren_ genutzt werden.\\nDieses Beispiel zeigt dir, wie das funktioniert.\\n\\n- Baue dir aus einem Stück Kabel und etwas Alufolie einen Sensor (etwa wie im Bild).\\n    - Im einfachsten Fall reicht auch nur ein Stück Kabel aus.\\n- Verbinde diesen mit Pin A1.\\n- Installiere die folgende Library über den Library-Manager:\\n    - `Arduino_CapacitiveTouch`\\n- Lade den Sketch hoch.\\n- Öffne den seriellen Monitor.\\n- Dort wird der aktuell gelesene Wert des Sensors angezeigt.\\n- Wenn du den Sensor berührst, wird der Wert größer.\\n\\n## Aufgabe\\n\\n### Sensor Verhalten \\n\\n- Probiere aus, wie sich die verschiedenen Eigenschaften des Sensor auf die folgenden Werte auswirken:\\n    - Fläche\\n    - Form\\n    - Material\\n    - Abstände\\n\\n### Mehrere Sensoren\\n\\nSchließe mehrere Sensorflächen an.\\n\\n### Mögliche Pins\\n\\n- `D0`\\n- `D1`\\n- `D2`\\n- `D3`\\n- `D6`\\n- `D8`\\n- `D9`\\n- `D11`\\n- `D12`\\n- `A1` (D15)\\n- `A2` (D16)\\n- `LOVE_BUTTON`\\n\\n## Weitere Informationen\\n\\nFindest du unter: https://docs.arduino.cc/tutorials/uno-r4-wifi/touch/\\n\\n\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[30] || (_cache[30] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://www.arduino.cc/\">Arduino Webseite</a></li><li><a href=\"https://www.arduino.cc/en/Main/Software\">Arduino IDE</a></li><li><a href=\"https://store.arduino.cc/products/uno-r4-wifi\">Technische Daten zum Arduino UNO</a></li><li><a href=\"https://docs.arduino.cc/language-reference/de/\">Programmiersprache</a></li><li><a href=\"https://www.instructables.com/class/Arduino-Class/\">Instructables Arduino Class (englisch)</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://create.arduino.cc/projecthub\">Arduino Project HUB (englisch)</a></li><li><a href=\"https://www.hackster.io/arduino/projects\">Hackster (englisch)</a></li><li><a href=\"https://www.arduino-tutorial.de/arduino-projekte/\">Arduino Tutorial (deutsch)</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Arduino_(Plattform)\">Arduino - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Mikrocontroller\">Mikrocontroller - Wikipedia Artikel</a></li></ul>", 6))
@@ -4022,7 +4022,7 @@ var _sfc_main$64 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Air_Quality_Sensor_v1.3_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"files\": { \"Grove_Air_Quality_Sensor_v1.3_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"file_name\": \"Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"name\": \"Grove_Air_Quality_Sensor_v1.3_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um die Luftqualität zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include \\\"Air_Quality_Sensor.h\\\"\\n\\n// Analog Pin, an dem der Luftqualitäts Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n\\nAirQualitySensor sensor(sensorPin);\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Air_Quality_Sensor_v1.3_minimal.ino\\\");\\n\\n    // der Sensor muss erst warm werden\\n    Serial.println(\\\"warte 20s auf den Sensor..\\\");\\n    delay(20000);\\n\\n    if (sensor.init()) {\\n        Serial.println(\\\"Sensor bereit.\\\");\\n    } else {\\n        Serial.println(\\\"Sensor Fehler!\\\");\\n    }\\n}\\n\\nvoid loop() {\\n    int qualitaet = sensor.slope();\\n\\n    Serial.print(\\\"Sensor: \\\");\\n    Serial.print(sensor.getValue());\\n    Serial.print(\\\" → \\\");\\n\\n    if (qualitaet == AirQualitySensor::FORCE_SIGNAL) {\\n        Serial.println(\\\"sehr starke Verschmutzung!\\\");\\n    } else if (qualitaet == AirQualitySensor::HIGH_POLLUTION) {\\n        Serial.println(\\\"starke Verschmutzung\\\");\\n    } else if (qualitaet == AirQualitySensor::LOW_POLLUTION) {\\n        Serial.println(\\\"leichte Verschmutzung\\\");\\n    } else {\\n        Serial.println(\\\"frische Luft\\\");\\n    }\\n\\n    delay(1000);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Luftqualität\\n\\nDer Sensor bewertet die Luftqualität in Stufen.\\n\\n- schließe den Luftqualitäts-Sensor an Pin A0 auf dem Grove Shield an\\n- installiere die Library `Grove - Air quality sensor` mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n- warte 20s, bis der Sensor bereit ist\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der Messwert und die Bewertung, z.B. `frische Luft` oder `starke Verschmutzung`\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Air_Quality_Sensor_v1.3_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"files\": { \"Grove_Air_Quality_Sensor_v1.3_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"file_name\": \"Grove_Air_Quality_Sensor_v1.3_minimal.ino\", \"name\": \"Grove_Air_Quality_Sensor_v1.3_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um die Luftqualität zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include \\\"Air_Quality_Sensor.h\\\"\\n\\n// Analog Pin, an dem der Luftqualitäts Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n\\nAirQualitySensor sensor(sensorPin);\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Air_Quality_Sensor_v1.3_minimal.ino\\\");\\n\\n    // der Sensor muss erst warm werden\\n    Serial.println(\\\"warte 20s auf den Sensor..\\\");\\n    delay(20000);\\n\\n    if (sensor.init()) {\\n        Serial.println(\\\"Sensor bereit.\\\");\\n    } else {\\n        Serial.println(\\\"Sensor Fehler!\\\");\\n    }\\n}\\n\\nvoid loop() {\\n    int qualitaet = sensor.slope();\\n\\n    Serial.print(\\\"Sensor: \\\");\\n    Serial.print(sensor.getValue());\\n    Serial.print(\\\" → \\\");\\n\\n    if (qualitaet == AirQualitySensor::FORCE_SIGNAL) {\\n        Serial.println(\\\"sehr starke Verschmutzung!\\\");\\n    } else if (qualitaet == AirQualitySensor::HIGH_POLLUTION) {\\n        Serial.println(\\\"starke Verschmutzung\\\");\\n    } else if (qualitaet == AirQualitySensor::LOW_POLLUTION) {\\n        Serial.println(\\\"leichte Verschmutzung\\\");\\n    } else {\\n        Serial.println(\\\"frische Luft\\\");\\n    }\\n\\n    delay(1000);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/tree/main/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3/examples/Grove_Air_Quality_Sensor_v1.3_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Luftqualität\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Luftqualitäts Sensor getestet.\\n\\nDer Sensor bewertet die Luftqualität in Stufen.\\n\\n- schließe den Luftqualitäts-Sensor an Pin A0 auf dem Grove Shield an\\n- installiere die Library `Grove - Air quality sensor` mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n- warte 20s, bis der Sensor bereit ist\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der Messwert und die Bewertung, z.B. `frische Luft` oder `starke Verschmutzung`\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[11] || (_cache[11] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Air_Quality_Sensor_v1.3/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Air_Quality_Sensor_v1.3/\">- Luftqualitätssensor</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/9-Luftqualitaetssensor\">GitHub-Repository: Luftqualitätssensor</a></li></ul>", 4))
@@ -5057,7 +5057,7 @@ var _sfc_main$57 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Digital_Infrared_Temperature_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"files\": { \"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"file_name\": \"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"name\": \"Grove_Digital_Infrared_Temperature_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um Temperaturen berührungslos zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <I2cMaster.h>\\n\\n#include \\\"MLX90615.h\\\"\\n\\n// die I2C Schnittstelle des Arduino (mit eingeschalteten PullUp Widerständen)\\nTwiMaster i2c(true);\\nMLX90615 sensor(DEVICE_ADDR, &i2c);\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\\\");\\n}\\n\\nvoid loop() {\\n    float objekt = sensor.getTemperature(MLX90615_OBJECT_TEMPERATURE);\\n    float umgebung = sensor.getTemperature(MLX90615_AMBIENT_TEMPERATURE);\\n\\n    Serial.print(\\\"Objekt: \\\");\\n    Serial.print(objekt);\\n    Serial.print(\\\" °C → Umgebung: \\\");\\n    Serial.print(umgebung);\\n    Serial.println(\\\" °C\\\");\\n\\n    delay(1000);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Infrarot Temperatur Sensor\\n\\nDer Sensor misst die Temperatur eines Objekts, ohne es zu berühren.\\n\\n- schließe den Sensor an einen der I2C Steckplätze auf dem Grove Shield an\\n- installiere die Library `Digital Infrared Temperature Sensor MLX90615` mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen die Temperatur des Objekts (`Objekt`) und der Umgebung (`Umgebung`)\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Digital_Infrared_Temperature_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"files\": { \"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"file_name\": \"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\", \"name\": \"Grove_Digital_Infrared_Temperature_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um Temperaturen berührungslos zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <I2cMaster.h>\\n\\n#include \\\"MLX90615.h\\\"\\n\\n// die I2C Schnittstelle des Arduino (mit eingeschalteten PullUp Widerständen)\\nTwiMaster i2c(true);\\nMLX90615 sensor(DEVICE_ADDR, &i2c);\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Digital_Infrared_Temperature_Sensor_minimal.ino\\\");\\n}\\n\\nvoid loop() {\\n    float objekt = sensor.getTemperature(MLX90615_OBJECT_TEMPERATURE);\\n    float umgebung = sensor.getTemperature(MLX90615_AMBIENT_TEMPERATURE);\\n\\n    Serial.print(\\\"Objekt: \\\");\\n    Serial.print(objekt);\\n    Serial.print(\\\" °C → Umgebung: \\\");\\n    Serial.print(umgebung);\\n    Serial.println(\\\" °C\\\");\\n\\n    delay(1000);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/tree/main/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor/examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Infrarot Temperatur Sensor\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Infrarot Temperatur Sensor getestet.\\n\\nDer Sensor misst die Temperatur eines Objekts, ohne es zu berühren.\\n\\n- schließe den Sensor an einen der I2C Steckplätze auf dem Grove Shield an\\n- installiere die Library `Digital Infrared Temperature Sensor MLX90615` mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen die Temperatur des Objekts (`Objekt`) und der Umgebung (`Umgebung`)\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[22] || (_cache[22] = createBaseVNode("h2", {
@@ -5191,7 +5191,7 @@ var _sfc_main$56 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Dust_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"files\": { \"Grove_Dust_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"file_name\": \"Grove_Dust_Sensor_minimal.ino\", \"name\": \"Grove_Dust_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Staub Sensor.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nint pin = 8;\\nunsigned long duration;\\nunsigned long starttime;\\n//sampe 30s ;\\nunsigned long sampletime_ms = 30000;\\nunsigned long lowpulseoccupancy = 0;\\nfloat ratio = 0;\\nfloat concentration = 0;\\n\\nvoid setup() \\n{\\n    Serial.begin(115200);\\n    pinMode(pin,INPUT);\\n    //get the current time;\\n    starttime = millis();\\n}\\n\\nvoid loop() \\n{\\n    duration = pulseIn(pin, LOW);\\n    lowpulseoccupancy = lowpulseoccupancy+duration;\\n\\n    //if the sampel time == 30s\\n    if ((millis()-starttime) > sampletime_ms)\\n    {\\n        // Integer percentage 0=>100\\n        ratio = lowpulseoccupancy/(sampletime_ms*10.0);\\n        // using spec sheet curve\\n        concentration = 1.1*pow(ratio,3)-3.8*pow(ratio,2)+520*ratio+0.62;\\n        Serial.print(lowpulseoccupancy);\\n        Serial.print(\\\",\\\");\\n        Serial.print(ratio);\\n        Serial.print(\\\",\\\");\\n        Serial.println(concentration);\\n        lowpulseoccupancy = 0;\\n        starttime = millis();\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Staub Sensor\\n\\nDer Sensor schätzt, wie viel Staub in der Luft ist.\\n\\n- schließe den Staub Sensor an Pin D8 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- alle 30s erscheinen drei Werte: Dauer der Low-Pulse, deren Anteil in % und die berechnete Konzentration\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Dust_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"files\": { \"Grove_Dust_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"file_name\": \"Grove_Dust_Sensor_minimal.ino\", \"name\": \"Grove_Dust_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Staub Sensor.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\nint pin = 8;\\nunsigned long duration;\\nunsigned long starttime;\\n// Messdauer: 30s\\nunsigned long sampletime_ms = 30000;\\nunsigned long lowpulseoccupancy = 0;\\nfloat ratio = 0;\\nfloat concentration = 0;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    pinMode(pin, INPUT);\\n    // merke dir den Startzeitpunkt\\n    starttime = millis();\\n}\\n\\nvoid loop() {\\n    duration = pulseIn(pin, LOW);\\n    lowpulseoccupancy = lowpulseoccupancy + duration;\\n\\n    // wenn die Messdauer vorbei ist..\\n    if ((millis() - starttime) > sampletime_ms) {\\n        // Anteil der Zeit in Prozent (0 bis 100), in der das Signal LOW war\\n        ratio = lowpulseoccupancy / (sampletime_ms * 10.0);\\n        // Konzentration berechnen (Kurve aus dem Datenblatt)\\n        concentration = 1.1 * pow(ratio, 3) - 3.8 * pow(ratio, 2) + 520 * ratio + 0.62;\\n        Serial.print(lowpulseoccupancy);\\n        Serial.print(\\\",\\\");\\n        Serial.print(ratio);\\n        Serial.print(\\\",\\\");\\n        Serial.println(concentration);\\n        lowpulseoccupancy = 0;\\n        starttime = millis();\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor/tree/main/examples/Grove_Dust_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Dust_Sensor/examples/Grove_Dust_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Staub Sensor\\n\\nDer Sensor schätzt, wie viel Staub in der Luft ist.\\n\\n- schließe den Staub Sensor an Pin D8 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- alle 30s erscheinen drei Werte: Dauer der Low-Pulse, deren Anteil in % und die berechnete Konzentration\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[10] || (_cache[10] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Dust_Sensor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Dust_Sensor/\">- Feinstaubsensor</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/8-Feinstaubsensor\">GitHub-Repository: Feinstaubsensor</a></li></ul>", 4))
@@ -5386,7 +5386,7 @@ var _sfc_main$54 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("{ \"Grove_Electricity_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"files\": { \"Grove_Electricity_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"file_name\": \"Grove_Electricity_Sensor_minimal.ino\", \"name\": \"Grove_Electricity_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Wechselstrom zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/****************************************************************************/  \\n    //  Function: Measure the amplitude current of the alternating current and\\n    //            the effective current of the sinusoidal alternating current.\\n    //  Hardware: Grove - Electricity Sensor        \\n    //  Date:    Jan 19,2013\\n    //  by www.seeedstudio.com\\n    // Analog input pin that sensor is attached to\\n    #define ELECTRICITY_SENSOR A0\\n\\n    //amplitude current\\n    float amplitude_current;\\n    //effective current\\n    float effective_value;\\n\\n    void setup()\\n    {\\n        Serial.begin(115200);\\n        pins_init();\\n    }\\n    void loop()\\n    {\\n        int sensor_max;\\n        sensor_max = getMaxValue();\\n        Serial.print(\\\"sensor_max = \\\");\\n        Serial.println(sensor_max);\\n        //the VCC on the Grove interface of the sensor is 5v\\n        amplitude_current=(float)sensor_max/1024*5/800*2000000;\\n        //minimum_current=1/1024*5/800*2000000/1.414=8.6(mA)\\n        //Only for sinusoidal alternating current\\n        effective_value=amplitude_current/1.414;\\n        Serial.println(\\\"The amplitude of the current is(in mA)\\\");\\n        //Only one number after the decimal point\\n        Serial.println(amplitude_current,1);\\n        Serial.println(\\\"The effective value of the current is(in mA)\\\");\\n        Serial.println(effective_value,1);\\n    }\\n    void pins_init()\\n    {\\n        pinMode(ELECTRICITY_SENSOR, INPUT);\\n    }\\n    /*Function: Sample for 1000ms and get the maximum value from the SIG pin*/\\n    int getMaxValue()\\n    {\\n        //value read from the sensor\\n        int sensorValue;\\n        int sensorMax = 0;\\n        uint32_t start_time = millis();\\n        //sample for 1000ms\\n        while((millis()-start_time) < 1000)\\n        {\\n            sensorValue = analogRead(ELECTRICITY_SENSOR);\\n            if (sensorValue > sensorMax)\\n            {\\n                /*record the maximum sensor value*/\\n                sensorMax = sensorValue;\\n            }\\n        }\\n        return sensorMax;\\n    }\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Stromsensor\\n\\nDer Sensor misst die Stärke eines Wechselstroms.\\n\\n- schließe den Stromsensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der Rohwert, die Amplitude und der Effektivwert des Stroms (in mA)\\n\\n> **Achtung:** Arbeite niemals selbst an 230V Netzspannung - Lebensgefahr!\\n> Frage immer deine Lehrkraft.\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("{ \"Grove_Electricity_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"files\": { \"Grove_Electricity_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/Grove_Electricity_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"file_name\": \"Grove_Electricity_Sensor_minimal.ino\", \"name\": \"Grove_Electricity_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um einen Wechselstrom zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/****************************************************************************/\\n//  Function: Measure the amplitude current of the alternating current and\\n//            the effective current of the sinusoidal alternating current.\\n//  Hardware: Grove - Electricity Sensor\\n//  Date:    Jan 19,2013\\n//  by www.seeedstudio.com\\n// Analog Pin, an dem der Sensor angeschlossen ist\\n#define ELECTRICITY_SENSOR A0\\n\\n// Scheitelwert des Stroms\\nfloat amplitude_current;\\n// Effektivwert des Stroms\\nfloat effective_value;\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n    pins_init();\\n}\\nvoid loop() {\\n    int sensor_max;\\n    sensor_max = getMaxValue();\\n    Serial.print(\\\"sensor_max = \\\");\\n    Serial.println(sensor_max);\\n    // der Grove Anschluss des Sensors hat 5V\\n    amplitude_current = (float)sensor_max / 1024 * 5 / 800 * 2000000;\\n    // kleinster messbarer Strom: 1/1024*5/800*2000000/1.414 = 8.6mA\\n    // gilt nur für sinusförmigen Wechselstrom\\n    effective_value = amplitude_current / 1.414;\\n    Serial.println(\\\"The amplitude of the current is(in mA)\\\");\\n    // nur eine Nachkommastelle ausgeben\\n    Serial.println(amplitude_current, 1);\\n    Serial.println(\\\"The effective value of the current is(in mA)\\\");\\n    Serial.println(effective_value, 1);\\n}\\nvoid pins_init() {\\n    pinMode(ELECTRICITY_SENSOR, INPUT);\\n}\\n// messe 1000ms lang und gib den größten Wert zurück\\nint getMaxValue() {\\n    // vom Sensor gelesener Wert\\n    int sensorValue;\\n    int sensorMax = 0;\\n    uint32_t start_time = millis();\\n    // 1000ms lang messen\\n    while ((millis() - start_time) < 1000) {\\n        sensorValue = analogRead(ELECTRICITY_SENSOR);\\n        if (sensorValue > sensorMax) {\\n            // merke dir den größten Wert\\n            sensorMax = sensorValue;\\n        }\\n    }\\n    return sensorMax;\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Electricity_Sensor/tree/main/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Electricity_Sensor/examples/Grove_Electricity_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Stromsensor\\n\\nDer Sensor misst die Stärke eines Wechselstroms.\\n\\n- schließe den Stromsensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der Rohwert, die Amplitude und der Effektivwert des Stroms (in mA)\\n\\n> **Achtung:** Arbeite niemals selbst an 230V Netzspannung - Lebensgefahr!\\n> Frage immer deine Lehrkraft.\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[9] || (_cache[9] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Electricity_Sensor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Electricity_Sensor/\">- Stromsensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/ingo-lohs/ac-current-sensor-182aff\">Hackster - AC Stromsensor</a> (Achtung: Hier wurde ein Sensor mit anderem Messverhältnis eingesetzt.)</li><li><a href=\"http://henrysbench.capnfatz.com/henrys-bench/arduino-current-measurements/ta12-100-arduino-ac-current-sensor-tutorial/\">Henry’s Bench - AC Stromsensor</a> (Achtung: Hier wurde ein Sensor mit anderem Messverhältnis eingesetzt.)</li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"http://www.electronicoscaldas.com/datasheet/TA12-TA12L-Series_YHDC.pdf\">TA12-200 - Datenblatt</a></li><li><a href=\"https://de.wikipedia.org/wiki/Wechselstrom\">Wechselstrom - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Gleichstrom\">Gleichstrom - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/26-Stromsensor\">GitHub-Repository: Stromsensor</a></li></ul>", 6))
@@ -5615,7 +5615,7 @@ var _sfc_main$52 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_GPS_v1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"files\": { \"Grove_GPS_v1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"file_name\": \"Grove_GPS_v1.2_minimal.ino\", \"name\": \"Grove_GPS_v1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um Daten vom GPS Modul zu empfangen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\nSoftwareSerial SoftSerial(2, 3);\\n// buffer array for data receive over serial port\\nunsigned char buffer[64];\\n// counter for buffer array\\nint count=0;\\nvoid setup()\\n{\\n    // the SoftSerial baud rate\\n    SoftSerial.begin(9600);\\n    // the Serial port of Arduino baud rate.\\n    Serial.begin(115200);\\n}\\n\\nvoid loop()\\n{\\n    // if date is coming from software serial port ==> data is coming from SoftSerial shield\\n    if (SoftSerial.available())\\n    {\\n        // reading data into char array\\n        while(SoftSerial.available())\\n        {\\n            // writing data into array\\n            buffer[count++]=SoftSerial.read();\\n            if(count == 64)break;\\n        }\\n        // if no data transmission ends, write buffer to hardware serial port\\n        Serial.write(buffer,count);\\n        // call clearBufferArray function to clear the stored data from the array\\n        clearBufferArray();\\n        // set counter of while loop to zero\\n        count = 0;\\n    }\\n    // if data is available on hardware serial port ==> data is coming from PC or notebook\\n    if (Serial.available())\\n    // write it to the SoftSerial shield\\n    SoftSerial.write(Serial.read());\\n}\\n\\n// function to clear buffer array\\nvoid clearBufferArray()\\n{\\n    // clear all index of array with command NULL\\n    for (int i=0; i<count;i++)\\n    {\\n        buffer[i]=NULL;\\n    }\\n}\\n\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# GPS - minimal\\n\\nAlle Daten des GPS Moduls werden an den Computer weitergeleitet.\\n\\n- schließe das GPS Modul an Pin D2 auf dem Grove Shield an (nutzt D2 und D3)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen die Rohdaten (NMEA Sätze) des GPS\\n\\nTipp: für einen guten Empfang braucht das GPS freie Sicht zum Himmel.\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_GPS_v1.2_TinyGPSPlus\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_TinyGPSPlus\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/\", \"files\": { \"Grove_GPS_v1.2_TinyGPSPlus.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_TinyGPSPlus/Grove_GPS_v1.2_TinyGPSPlus.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/Grove_GPS_v1.2_TinyGPSPlus.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/Grove_GPS_v1.2_TinyGPSPlus.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/\", \"file_name\": \"Grove_GPS_v1.2_TinyGPSPlus.ino\", \"name\": \"Grove_GPS_v1.2_TinyGPSPlus.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um die Daten des GPS Moduls mit der Library TinyGPSPlus auszuwerten.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n#include <TinyGPSPlus.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom GPS Modul\\nconst int rxPin = 2;\\n// auf diesem Pin sendet der Arduino Daten an das GPS Modul\\nconst int txPin = 3;\\n// so oft werden die Werte angezeigt (in Millisekunden)\\nconst unsigned long anzeigeIntervall = 1000;\\n\\nSoftwareSerial gpsSerial(rxPin, txPin);\\n// die Library wertet die Daten des GPS Moduls für uns aus\\nTinyGPSPlus gps;\\n\\n// Zeitpunkt der letzten Anzeige\\nunsigned long letzteAnzeige = 0;\\n// Anzahl der Zeichen, die bis zur letzten Anzeige empfangen wurden\\nunsigned long letzteZeichenAnzahl = 0;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_GPS_v1.2_TinyGPSPlus.ino\\\");\\n\\n    // die Geschwindigkeit des GPS Moduls\\n    gpsSerial.begin(9600);\\n}\\n\\nvoid loop() {\\n    // gib alle empfangenen Zeichen an die Library weiter\\n    while (gpsSerial.available()) {\\n        gps.encode(gpsSerial.read());\\n    }\\n\\n    if (millis() - letzteAnzeige >= anzeigeIntervall) {\\n        letzteAnzeige = millis();\\n        zeigeDaten();\\n    }\\n}\\n\\nvoid zeigeDaten() {\\n    Serial.println();\\n\\n    // sind seit der letzten Anzeige neue Zeichen angekommen?\\n    if (gps.charsProcessed() == letzteZeichenAnzahl) {\\n        Serial.println(\\\"keine Daten vom GPS Modul - prüfe die Verkabelung!\\\");\\n        return;\\n    }\\n    letzteZeichenAnzahl = gps.charsProcessed();\\n\\n    Serial.print(\\\"Satelliten: \\\");\\n    Serial.println(gps.satellites.value());\\n\\n    // ist eine aktuelle Position (nicht älter als 2s) bekannt?\\n    if (!gps.location.isValid() || gps.location.age() > 2000) {\\n        Serial.println(\\\"warte auf GPS Signal..\\\");\\n        return;\\n    }\\n\\n    zeigePosition();\\n    zeigeDatumUndZeit();\\n    zeigeKartenLink();\\n}\\n\\nvoid zeigePosition() {\\n    Serial.print(\\\"Position: \\\");\\n    // 6 Nachkommastellen\\n    Serial.print(gps.location.lat(), 6);\\n    Serial.print(\\\", \\\");\\n    Serial.println(gps.location.lng(), 6);\\n\\n    Serial.print(\\\"Höhe: \\\");\\n    Serial.print(gps.altitude.meters(), 1);\\n    Serial.print(\\\" m → Geschwindigkeit: \\\");\\n    Serial.print(gps.speed.kmph(), 1);\\n    Serial.println(\\\" km/h\\\");\\n}\\n\\nvoid zeigeDatumUndZeit() {\\n    if (!gps.date.isValid() || !gps.time.isValid()) {\\n        return;\\n    }\\n    Serial.print(\\\"Datum: \\\");\\n    zeigeZweistellig(gps.date.day());\\n    Serial.print(\\\".\\\");\\n    zeigeZweistellig(gps.date.month());\\n    Serial.print(\\\".\\\");\\n    Serial.print(gps.date.year());\\n\\n    // GPS liefert die Weltzeit UTC, nicht die deutsche Zeit\\n    Serial.print(\\\" → Uhrzeit (UTC): \\\");\\n    zeigeZweistellig(gps.time.hour());\\n    Serial.print(\\\":\\\");\\n    zeigeZweistellig(gps.time.minute());\\n    Serial.print(\\\":\\\");\\n    zeigeZweistellig(gps.time.second());\\n    Serial.println();\\n}\\n\\n// gibt Zahlen kleiner als 10 mit führender Null aus\\nvoid zeigeZweistellig(int zahl) {\\n    if (zahl < 10) {\\n        Serial.print(\\\"0\\\");\\n    }\\n    Serial.print(zahl);\\n}\\n\\nvoid zeigeKartenLink() {\\n    Serial.print(\\\"Karte: https://www.openstreetmap.org/?mlat=\\\");\\n    Serial.print(gps.location.lat(), 6);\\n    Serial.print(\\\"&mlon=\\\");\\n    Serial.print(gps.location.lng(), 6);\\n    Serial.print(\\\"#map=17/\\\");\\n    Serial.print(gps.location.lat(), 6);\\n    Serial.print(\\\"/\\\");\\n    Serial.println(gps.location.lng(), 6);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_TinyGPSPlus/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_TinyGPSPlus/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# GPS - Position auswerten\\n\\nDie Library `TinyGPSPlus` wertet die Daten des GPS Moduls aus: Position, Höhe,\\nGeschwindigkeit, Datum und Uhrzeit.\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit einem GPS Modul getestet.\\n\\n- schließe das GPS Modul an Pin D2 auf dem Grove Shield an (nutzt D2 und D3)\\n- installiere die Library `TinyGPSPlus` mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n- gehe nach draußen oder ans Fenster - das GPS braucht freie Sicht zum Himmel\\n- warte ein paar Minuten, bis das Modul genug Satelliten gefunden hat\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- jede Sekunde erscheint:\\n    - `keine Daten vom GPS Modul`: prüfe die Verkabelung\\n    - `warte auf GPS Signal..`: das Modul sucht noch Satelliten\\n    - sonst: Position, Höhe, Geschwindigkeit, Datum und Uhrzeit (UTC)\\n\\n## Karte\\n\\nAm Ende jeder Ausgabe steht ein Link zu [OpenStreetMap](https://www.openstreetmap.org/).\\nKopiere ihn in deinen Browser - dort siehst du, wo du gerade bist.\\n\\n## Aufgabe\\n\\n### Wie weit ist es bis zur Schule?\\n\\n- suche deine Schule auf OpenStreetMap, zoome nah heran und schiebe sie in die\\n  Mitte. Die Position steht dann in der Adresszeile des Browsers\\n  (`#map=Zoom/Breitengrad/Längengrad`)\\n- speichere die beiden Zahlen als Konstanten im Sketch\\n- berechne die Entfernung mit `TinyGPSPlus::distanceBetween(...)`.\\n  Das Ergebnis ist in Metern.\\n- zeige die Entfernung im Seriellen Monitor an\\n\\n### Bist du angekommen?\\n\\nLasse eine LED leuchten, wenn du näher als 20 m an deinem Ziel bist.\\n\\n## Weitere Informationen\\n\\n[TinyGPSPlus Library](https://github.com/mikalhart/TinyGPSPlus)\\n\" } } }, \"Grove_GPS_v1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"files\": { \"Grove_GPS_v1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/Grove_GPS_v1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"file_name\": \"Grove_GPS_v1.2_minimal.ino\", \"name\": \"Grove_GPS_v1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um Daten vom GPS Modul zu empfangen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\nSoftwareSerial SoftSerial(2, 3);\\n// Zwischenspeicher für die empfangenen Daten\\nunsigned char buffer[64];\\n// Anzahl der Zeichen im Zwischenspeicher\\nint count = 0;\\nvoid setup() {\\n    // Verbindung zum GPS Modul (Geschwindigkeit des Moduls)\\n    SoftSerial.begin(9600);\\n    // Verbindung zum Computer\\n    Serial.begin(115200);\\n}\\n\\nvoid loop() {\\n    // wenn Daten vom GPS Modul ankommen..\\n    if (SoftSerial.available()) {\\n        // lese alle Daten in den Zwischenspeicher\\n        while (SoftSerial.available()) {\\n            buffer[count++] = SoftSerial.read();\\n            if (count == 64)\\n                break;\\n        }\\n        // sende den Zwischenspeicher an den Computer\\n        Serial.write(buffer, count);\\n        // leere den Zwischenspeicher\\n        clearBufferArray();\\n        // und beginne wieder von vorne zu zählen\\n        count = 0;\\n    }\\n    // wenn Daten vom Computer ankommen..\\n    if (Serial.available())\\n        // ..sende sie an das GPS Modul\\n        SoftSerial.write(Serial.read());\\n}\\n\\n// leert den Zwischenspeicher\\nvoid clearBufferArray() {\\n    // setze jede Stelle auf NULL\\n    for (int i = 0; i < count; i++) {\\n        buffer[i] = NULL;\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_GPS_v1.2/tree/main/examples/Grove_GPS_v1.2_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_GPS_v1.2/examples/Grove_GPS_v1.2_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# GPS - minimal\\n\\nAlle Daten des GPS Moduls werden an den Computer weitergeleitet.\\n\\n- schließe das GPS Modul an Pin D2 auf dem Grove Shield an (nutzt D2 und D3)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen die Rohdaten (NMEA Sätze) des GPS\\n\\nTipp: für einen guten Empfang braucht das GPS freie Sicht zum Himmel.\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[24] || (_cache[24] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-GPS/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-GPS/\">- GPS</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2>", 3)),
@@ -7333,7 +7333,7 @@ var _sfc_main$39 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_Magnetic_Switch_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"files\": { \"Grove_Magnetic_Switch_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"file_name\": \"Grove_Magnetic_Switch_minimal.ino\", \"name\": \"Grove_Magnetic_Switch_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Magnet Schalter.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/*******************************************************************************/\\n\\n/*macro definitions of magnetic pin and LED pin*/\\n#define MAGNECTIC_SWITCH 2\\n//the on board LED of the Arduino or Seeeduino\\n#define LED 13\\n\\nvoid setup()\\n{\\n    pinsInit();\\n}\\n\\nvoid loop() \\n{\\n    //if the magnetic switch is near the magnet?\\n    if(isNearMagnet())\\n    {\\n        turnOnLED();\\n    }\\n    else\\n    {\\n        turnOffLED();\\n    }\\n}\\nvoid pinsInit()\\n{\\n    pinMode(MAGNECTIC_SWITCH, INPUT);\\n    pinMode(LED,OUTPUT);\\n}\\n\\n/*If the magnetic switch is near the magnet, it will return ture, */\\n/*otherwise it will return false                                */\\nboolean isNearMagnet()\\n{\\n    int sensorValue = digitalRead(MAGNECTIC_SWITCH);\\n    //if the sensor value is HIGH?\\n    if(sensorValue == HIGH)\\n    {\\n        //yes,return ture\\n        return true;\\n    }\\n    else\\n    {\\n        //no,return false\\n        return false;\\n    }\\n}\\nvoid turnOnLED()\\n{\\n    digitalWrite(LED,HIGH);\\n}\\nvoid turnOffLED()\\n{\\n    digitalWrite(LED,LOW);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Magnet Schalter\\n\\nEin Magnet schaltet die eingebaute LED.\\n\\n- schließe den Magnet Schalter an Pin D2 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- halte einen Magneten an den Sensor - die eingebaute LED leuchtet\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_Magnetic_Switch_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"files\": { \"Grove_Magnetic_Switch_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/Grove_Magnetic_Switch_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"file_name\": \"Grove_Magnetic_Switch_minimal.ino\", \"name\": \"Grove_Magnetic_Switch_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Magnet Schalter.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/*******************************************************************************/\\n\\n// Pins des Magnet Schalters und der LED\\n#define MAGNECTIC_SWITCH 2\\n// die eingebaute LED des Arduino\\n#define LED 13\\n\\nvoid setup() {\\n    pinsInit();\\n}\\n\\nvoid loop() {\\n    // ist ein Magnet in der Nähe?\\n    if (isNearMagnet()) {\\n        turnOnLED();\\n    } else {\\n        turnOffLED();\\n    }\\n}\\nvoid pinsInit() {\\n    pinMode(MAGNECTIC_SWITCH, INPUT);\\n    pinMode(LED, OUTPUT);\\n}\\n\\n// gibt true zurück, wenn ein Magnet in der Nähe ist,\\n// sonst false\\nboolean isNearMagnet() {\\n    int sensorValue = digitalRead(MAGNECTIC_SWITCH);\\n    // HIGH bedeutet: Magnet erkannt\\n    if (sensorValue == HIGH) {\\n        return true;\\n    } else {\\n        return false;\\n    }\\n}\\nvoid turnOnLED() {\\n    digitalWrite(LED, HIGH);\\n}\\nvoid turnOffLED() {\\n    digitalWrite(LED, LOW);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Magnetic_Switch/tree/main/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Magnetic_Switch/examples/Grove_Magnetic_Switch_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Magnet Schalter\\n\\nEin Magnet schaltet die eingebaute LED.\\n\\n- schließe den Magnet Schalter an Pin D2 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- halte einen Magneten an den Sensor - die eingebaute LED leuchtet\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[13] || (_cache[13] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Magnetic_Switch/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Magnetic_Switch/\">- Magnetschalter</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.hackster.io/iot-team-24/magnetic-reed-switch-door-alarm-103721\">Hackster - Türalarm mit Magnetschalter</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/28-Magnetschalter\">GitHub-Repository: Magnetschalter</a></li></ul>", 6))
@@ -8463,7 +8463,7 @@ var _sfc_main$29 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Rotary_Angle_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"files\": { \"Grove_Rotary_Angle_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"file_name\": \"Grove_Rotary_Angle_Sensor_minimal.ino\", \"name\": \"Grove_Rotary_Angle_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um mit dem Drehwinkelsensor die Helligkeit einer LED einzustellen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// Analog Pin, an dem der Drehwinkelsensor angeschlossen ist\\nconst int sensorPin = A0;\\n// PWM Pin, an dem die LED angeschlossen ist\\nconst int ledPin = 3;\\n// der Sensor lässt sich von 0 bis 300 Grad drehen\\nconst int winkelMaximal = 300;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Rotary_Angle_Sensor_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n    pinMode(ledPin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // rechne den Wert in den Drehwinkel um\\n    int winkel = map(valRoh, 0, 1023, 0, winkelMaximal);\\n    // rechne den Wert in die Helligkeit der LED um (0 bis 255)\\n    int helligkeit = map(valRoh, 0, 1023, 0, 255);\\n\\n    analogWrite(ledPin, helligkeit);\\n\\n    // gib die Werte im Seriellen Monitor aus\\n    Serial.print(\\\"Winkel: \\\");\\n    Serial.print(winkel);\\n    Serial.print(\\\"° → Helligkeit: \\\");\\n    Serial.println(helligkeit);\\n\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Drehwinkelsensor\\n\\nJe nach Drehwinkel des Sensors ändert sich die Helligkeit einer LED.\\n\\n- schließe den Grove Drehwinkelsensor an Pin A0 auf dem Grove Shield an\\n- schließe eine Grove LED an Pin D3 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- drehe am Sensor - die LED wird heller oder dunkler\\n\\nWenn du den Winkel sehen willst:\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort wird der aktuelle Winkel (0 bis 300 Grad) und die Helligkeit der LED angezeigt\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[6] || (_cache[6] = [createTextVNode("{ \"Grove_Rotary_Angle_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"files\": { \"Grove_Rotary_Angle_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"file_name\": \"Grove_Rotary_Angle_Sensor_minimal.ino\", \"name\": \"Grove_Rotary_Angle_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um mit dem Drehwinkelsensor die Helligkeit einer LED einzustellen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// Analog Pin, an dem der Drehwinkelsensor angeschlossen ist\\nconst int sensorPin = A0;\\n// PWM Pin, an dem die LED angeschlossen ist\\nconst int ledPin = 3;\\n// der Sensor lässt sich von 0 bis 300 Grad drehen\\nconst int winkelMaximal = 300;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Rotary_Angle_Sensor_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n    pinMode(ledPin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // rechne den Wert in den Drehwinkel um\\n    int winkel = map(valRoh, 0, 1023, 0, winkelMaximal);\\n    // rechne den Wert in die Helligkeit der LED um (0 bis 255)\\n    int helligkeit = map(valRoh, 0, 1023, 0, 255);\\n\\n    analogWrite(ledPin, helligkeit);\\n\\n    // gib die Werte im Seriellen Monitor aus\\n    Serial.print(\\\"Winkel: \\\");\\n    Serial.print(winkel);\\n    Serial.print(\\\"° → Helligkeit: \\\");\\n    Serial.println(helligkeit);\\n\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/tree/main/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Rotary_Angle_Sensor/examples/Grove_Rotary_Angle_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Drehwinkelsensor\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Drehwinkelsensor getestet.\\n\\nJe nach Drehwinkel des Sensors ändert sich die Helligkeit einer LED.\\n\\n- schließe den Grove Drehwinkelsensor an Pin A0 auf dem Grove Shield an\\n- schließe eine Grove LED an Pin D3 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- drehe am Sensor - die LED wird heller oder dunkler\\n\\nWenn du den Winkel sehen willst:\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort wird der aktuelle Winkel (0 bis 300 Grad) und die Helligkeit der LED angezeigt\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[11] || (_cache[11] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/\">- Drehwinkelsensor</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-7-potentiometer\">Funduino Tutorials - Blinkgeschwindigkeit einer LED</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Potentiometer\">Potentiometer - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Spannungsteiler\">Spannungsteiler - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/21-Drehwinkelsensor\">GitHub-Repository: Drehwinkelsensor</a></li></ul>", 6))
@@ -8623,7 +8623,7 @@ var _sfc_main$28 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[19] || (_cache[19] = [createTextVNode("{ \"Grove_Serial_Bluetooth_v3.0_client_LED\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_client_LED.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_client_LED.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um eine LED über Bluetooth zu schalten.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.\\n#define LED_Pin 13\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    pinMode(LED_Pin, OUTPUT);\\n    Serial.begin(115200);\\n    Bluetooth.begin(9600);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0_client_LED.ino\\\");\\n}\\n\\nvoid loop() {\\n    // wenn neue Daten angekommen sind...\\n    if (Bluetooth.available()) {\\n        // Daten lesen und in \\\"command\\\" abspeichern\\n        command = Bluetooth.read();\\n        Serial.print(\\\"command: '\\\");\\n        Serial.print(command);\\n        Serial.println(\\\"'\\\");\\n\\n        if (command == '1') {\\n            // wenn eine \\\"1\\\" empfangen wurde: LED anschalten\\n            digitalWrite(LED_Pin, HIGH);\\n            Serial.println(\\\"led an.\\\");\\n        } else if (command == '\\\\n' || command == '\\\\r') {\\n            // zeilen ende empfangen - dieses ignorieren wir einfach..\\n        } else {\\n            // bei jedem anderen empfangenen Zeichen: LED ausschalten\\n            digitalWrite(LED_Pin, LOW);\\n            Serial.println(\\\"led aus.\\\");\\n        }\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - LED schalten\\n\\nSchalte die eingebaute LED über Bluetooth an und aus.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n- verbinde dich per Bluetooth mit dem Modul\\n- sende `1`: LED an - jedes andere Zeichen: LED aus\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort werden die empfangenen Befehle angezeigt\\n\\n## Vorbereitung\\n\\nDas Bluetooth Modul sollte (einmalig) konfiguriert werden. Wie das geht, steht in *Anleitungen - Bluetooth-Modul konfigurieren*. Für den Einstieg reicht es, das Modul auf Werkseinstellungen zu setzen.\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_client__DroidPad\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.\", \"file_ext\": \"ino\", \"content\": \"/*\\nDroidPad * Arduino\\ndetails siehe readme.md\\n*/\\n\\n#include <SoftwareSerial.h>\\n// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.\\n#define LED_Pin 13\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nString befehl = \\\"\\\";\\n\\nvoid setup() {\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    pinMode(LED_Pin, OUTPUT);\\n    Serial.begin(115200);\\n    Bluetooth.begin(9600);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0__DroidPad.ino\\\");\\n}\\n\\nvoid loop() {\\n    // wenn neue Daten angekommen sind...\\n    if (Bluetooth.available()) {\\n        // debugOutput();\\n        checkInput();\\n    }\\n}\\n\\nvoid checkInput() {\\n    // Daten lesen und in \\\"befehl\\\" abspeichern\\n    String objID = Bluetooth.readStringUntil(',');\\n    String objType = Bluetooth.readStringUntil(',');\\n    String objAction = Bluetooth.readStringUntil('\\\\n');\\n    Serial.println(\\\"empfangener Befehl:\\\");\\n    Serial.print(\\\"    id: '\\\");\\n    Serial.print(objID);\\n    Serial.println(\\\"'\\\");\\n    Serial.print(\\\"    type: '\\\");\\n    Serial.print(objType);\\n    Serial.println(\\\"'\\\");\\n    Serial.print(\\\"    action: '\\\");\\n    Serial.print(objAction);\\n    Serial.println(\\\"'\\\");\\n    bearbeiteEvent(objID, objType, objAction);\\n}\\n\\nvoid bearbeiteEvent(String id, String type, String action) {\\n    if (id == \\\"led\\\") {\\n        if (action == \\\"CLICK\\\") {\\n            // wechsele status der led\\n            // lese aktuellen zustand\\n            bool LEDState = digitalRead(LED_Pin);\\n            // invertiere zustand\\n            LEDState = !LEDState;\\n            // schreibe neuen zustand zur led pin\\n            digitalWrite(LED_Pin, LEDState);\\n\\n            // sende aktuellen zustand an app zurück\\n            // dieser wird sehr speziell als JSON codiert..\\n            if (LEDState) {\\n                const String msg = \\\"{\\\\\\\"id\\\\\\\": \\\\\\\"led\\\\\\\",\\\\\\\"type\\\\\\\": \\\\\\\"LED\\\\\\\",\\\\\\\"state\\\\\\\": \\\\\\\"ON\\\\\\\"}\\\";\\n                Serial.println(\\\" → sende 'led on' an app..\\\");\\n                Bluetooth.println(msg);\\n                Bluetooth.flush();\\n            } else {\\n                const String msg = \\\"{\\\\\\\"id\\\\\\\": \\\\\\\"led\\\\\\\",\\\\\\\"type\\\\\\\": \\\\\\\"LED\\\\\\\",\\\\\\\"state\\\\\\\": \\\\\\\"OFF\\\\\\\"}\\\";\\n                Serial.println(\\\" → sende 'led off' an app..\\\");\\n                Bluetooth.println(msg);\\n                Bluetooth.flush();\\n            }\\n        }\\n    }\\n}\\n\\nvoid debugOutput() {\\n    // Daten lesen und in \\\"befehl\\\" abspeichern\\n    // lese bis zeilenende (newline)\\n    befehl = Bluetooth.readStringUntil('\\\\n');\\n    Serial.print(\\\"empfangener Befehl: '\\\");\\n    Serial.print(befehl);\\n    Serial.println(\\\"'\\\");\\n}\\n\" }, \"droidpad led simple.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.avif\", \"name\": \"droidpad led simple.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"droidpad led simple.json\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.json\", \"name\": \"droidpad led simple.\", \"file_ext\": \"json\", \"content\": \"{\\n    \\\"controlPad\\\": {\\n        \\\"name\\\": \\\"led simple\\\",\\n        \\\"orientation\\\": \\\"PORTRAIT\\\",\\n        \\\"width\\\": 1080,\\n        \\\"height\\\": 1975\\n    },\\n    \\\"controlPadItems\\\": [\\n        {\\n            \\\"itemIdentifier\\\": \\\"led\\\",\\n            \\\"controlPadId\\\": 2,\\n            \\\"offsetX\\\": 391.14844,\\n            \\\"offsetY\\\": 1034.3281,\\n            \\\"itemType\\\": \\\"BUTTON\\\",\\n            \\\"properties\\\": \\\"{\\\\\\\"useIcon\\\\\\\":true,\\\\\\\"useClickAction\\\\\\\":true,\\\\\\\"iconId\\\\\\\":9}\\\"\\n        },\\n        {\\n            \\\"itemIdentifier\\\": \\\"led\\\",\\n            \\\"controlPadId\\\": 2,\\n            \\\"offsetX\\\": 423.77637,\\n            \\\"offsetY\\\": 614.72266,\\n            \\\"itemType\\\": \\\"LED\\\",\\n            \\\"properties\\\": \\\"{\\\\\\\"color\\\\\\\":18374964651818483712}\\\"\\n        }\\n    ],\\n    \\\"connectionConfig\\\": {\\n        \\\"controlPadId\\\": 2,\\n        \\\"connectionType\\\": \\\"BLUETOOTH\\\",\\n        \\\"configJson\\\": \\\"{\\\\\\\"remoteDevice\\\\\\\":null}\\\"\\n    }\\n}\\n\" }, \"droidpad led simple.png\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.png\", \"name\": \"droidpad led simple.\", \"file_ext\": \"png\", \"content\": \"image\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\\n\\nDroidPad * Arduino\\n\\nDieses Beispiel zeigt wie man mit der [kostenfreien OpenSource App **DroidPad**](https://github.com/UmerCodez/DroidPad/) befehle auf einem Arduino empfängt und verwertet.\\n\\nfür genaue schritte schaue momentan auf der Bauteil-Seite nach.\\n\\n## weitere Informationen\\n\\nfür ein Code-Beispiel welches all Funktionen der app darstellt schaue in \\nhttps://github.com/UmerCodez/DroidPad-Arduino-template/blob/main/DroidPad-CSV-Parsing/sketch.ino\\nnach.\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_config\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_config.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_config.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_config.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um das Bluetooth Modul zu konfigurieren.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    Bluetooth.begin(9600);\\n\\n    delay(100);\\n    Serial.flush();\\n    Bluetooth.flush();\\n\\n    Serial.println(\\\"Los geht's\\\");\\n}\\n\\nvoid loop() {\\n    // Daten vom Bluetooth-Modul empfangen und an PC weiterleiten\\n    if (Bluetooth.available()) {\\n        command = Bluetooth.read();\\n        Serial.write(command);\\n    }\\n\\n    // Daten vom PC (serieller Monitor) an das Bluetooth-Modul senden\\n    if (Serial.available()) {\\n        Bluetooth.write(Serial.read());\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - Konfiguration\\n\\nAlles aus dem Seriellen Monitor wird an das Bluetooth Modul gesendet und umgekehrt.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- hier kannst du Befehle an das Modul senden und siehst die Antworten\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_main_Taster\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_main_Taster.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um den Zustand eines Tasters per Bluetooth zu senden.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\nconst int rxPin = 6;\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\nconst int txPin = 7;\\n// Pin, an dem der Taster angeschlossen ist\\nconst int tasterPin = A0;\\n\\nSoftwareSerial bluetooth(rxPin, txPin);\\n\\n// hier merken wir uns den letzten Zustand des Tasters\\nint tasterZustandAlt = LOW;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\\\");\\n\\n    pinMode(tasterPin, INPUT);\\n    pinMode(rxPin, INPUT);\\n    pinMode(txPin, OUTPUT);\\n\\n    // die Geschwindigkeit des Bluetooth-Moduls\\n    bluetooth.begin(9600);\\n    delay(500);\\n\\n    // konfiguriere das Bluetooth-Modul als *main*\\n    bluetooth.print(\\\"AT+DEFAULT\\\");\\n    delay(100);\\n    bluetooth.print(\\\"AT+ROLEM\\\");\\n    delay(100);\\n}\\n\\nvoid loop() {\\n    // Antworten des Bluetooth-Moduls im Seriellen Monitor anzeigen\\n    if (bluetooth.available()) {\\n        Serial.write(bluetooth.read());\\n    }\\n\\n    int tasterZustand = digitalRead(tasterPin);\\n    // nur senden wenn sich der Zustand verändert hat\\n    if (tasterZustand != tasterZustandAlt) {\\n        tasterZustandAlt = tasterZustand;\\n        if (tasterZustand == HIGH) {\\n            bluetooth.print('1');\\n            Serial.println(\\\"Taster gedrückt → sende 1\\\");\\n        } else {\\n            bluetooth.print('0');\\n            Serial.println(\\\"Taster losgelassen → sende 0\\\");\\n        }\\n        // kurz warten um den Taster zu *entprellen*\\n        delay(30);\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - Taster senden\\n\\nDer Zustand eines Tasters wird per Bluetooth an ein zweites Modul gesendet.\\nZusammen mit dem Beispiel `client_LED` auf einem zweiten Arduino schaltest du so\\neine LED aus der Ferne.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- schließe einen Taster an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- lade `client_LED` auf den zweiten Arduino\\n- drücke den Taster - die LED des zweiten Arduino leuchtet\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort steht was gesendet wird, und die Antworten des Bluetooth Moduls\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Test für das Bluetooth Modul.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    Bluetooth.begin(9600);\\n\\n    delay(100);\\n    Serial.flush();\\n    Bluetooth.flush();\\n\\n    Serial.println(\\\"Los geht's\\\");\\n}\\n\\nvoid loop() {\\n    // Daten vom Bluetooth-Modul empfangen und an PC weiterleiten\\n    if (Bluetooth.available()) {\\n        command = Bluetooth.read();\\n        Serial.write(command);\\n    }\\n\\n    // Daten vom PC (serieller Monitor) an das Bluetooth-Modul senden\\n    if (Serial.available()) {\\n        Bluetooth.write(Serial.read());\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - minimal\\n\\nEin einfacher Test: Daten werden zwischen Computer und Bluetooth Modul weitergeleitet.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- was du hier sendest, geht an das Modul - was das Modul empfängt, erscheint hier\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[19] || (_cache[19] = [createTextVNode("{ \"Grove_Serial_Bluetooth_v3.0_client_LED\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_client_LED.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_client_LED.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_client_LED.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um eine LED über Bluetooth zu schalten.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.\\n#define LED_Pin 13\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    pinMode(LED_Pin, OUTPUT);\\n    Serial.begin(115200);\\n    Bluetooth.begin(9600);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0_client_LED.ino\\\");\\n}\\n\\nvoid loop() {\\n    // wenn neue Daten angekommen sind...\\n    if (Bluetooth.available()) {\\n        // Daten lesen und in \\\"command\\\" abspeichern\\n        command = Bluetooth.read();\\n        Serial.print(\\\"command: '\\\");\\n        Serial.print(command);\\n        Serial.println(\\\"'\\\");\\n\\n        if (command == '1') {\\n            // wenn eine \\\"1\\\" empfangen wurde: LED anschalten\\n            digitalWrite(LED_Pin, HIGH);\\n            Serial.println(\\\"led an.\\\");\\n        } else if (command == '\\\\n' || command == '\\\\r') {\\n            // zeilen ende empfangen - dieses ignorieren wir einfach..\\n        } else {\\n            // bei jedem anderen empfangenen Zeichen: LED ausschalten\\n            digitalWrite(LED_Pin, LOW);\\n            Serial.println(\\\"led aus.\\\");\\n        }\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client_LED/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - LED schalten\\n\\nSchalte die eingebaute LED über Bluetooth an und aus.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n- verbinde dich per Bluetooth mit dem Modul\\n- sende `1`: LED an - jedes andere Zeichen: LED aus\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort werden die empfangenen Befehle angezeigt\\n\\n## Vorbereitung\\n\\nDas Bluetooth Modul sollte (einmalig) konfiguriert werden. Wie das geht, steht in *Anleitungen - Bluetooth-Modul konfigurieren*. Für den Einstieg reicht es, das Modul auf Werkseinstellungen zu setzen.\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_client__DroidPad\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_client__DroidPad.\", \"file_ext\": \"ino\", \"content\": \"/*\\nDroidPad * Arduino\\ndetails siehe readme.md\\n*/\\n\\n#include <SoftwareSerial.h>\\n// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.\\n#define LED_Pin 13\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nString befehl = \\\"\\\";\\n\\nvoid setup() {\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    pinMode(LED_Pin, OUTPUT);\\n    Serial.begin(115200);\\n    Bluetooth.begin(9600);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0__DroidPad.ino\\\");\\n}\\n\\nvoid loop() {\\n    // wenn neue Daten angekommen sind...\\n    if (Bluetooth.available()) {\\n        // debugOutput();\\n        checkInput();\\n    }\\n}\\n\\nvoid checkInput() {\\n    // Daten lesen und in \\\"befehl\\\" abspeichern\\n    String objID = Bluetooth.readStringUntil(',');\\n    String objType = Bluetooth.readStringUntil(',');\\n    String objAction = Bluetooth.readStringUntil('\\\\n');\\n    Serial.println(\\\"empfangener Befehl:\\\");\\n    Serial.print(\\\"    id: '\\\");\\n    Serial.print(objID);\\n    Serial.println(\\\"'\\\");\\n    Serial.print(\\\"    type: '\\\");\\n    Serial.print(objType);\\n    Serial.println(\\\"'\\\");\\n    Serial.print(\\\"    action: '\\\");\\n    Serial.print(objAction);\\n    Serial.println(\\\"'\\\");\\n    bearbeiteEvent(objID, objType, objAction);\\n}\\n\\nvoid bearbeiteEvent(String id, String type, String action) {\\n    if (id == \\\"led\\\") {\\n        if (action == \\\"CLICK\\\") {\\n            // wechsele status der led\\n            // lese aktuellen zustand\\n            bool LEDState = digitalRead(LED_Pin);\\n            // invertiere zustand\\n            LEDState = !LEDState;\\n            // schreibe neuen zustand zur led pin\\n            digitalWrite(LED_Pin, LEDState);\\n\\n            // sende aktuellen zustand an app zurück\\n            // dieser wird sehr speziell als JSON codiert..\\n            if (LEDState) {\\n                const String msg = \\\"{\\\\\\\"id\\\\\\\": \\\\\\\"led\\\\\\\",\\\\\\\"type\\\\\\\": \\\\\\\"LED\\\\\\\",\\\\\\\"state\\\\\\\": \\\\\\\"ON\\\\\\\"}\\\";\\n                Serial.println(\\\" → sende 'led on' an app..\\\");\\n                Bluetooth.println(msg);\\n                Bluetooth.flush();\\n            } else {\\n                const String msg = \\\"{\\\\\\\"id\\\\\\\": \\\\\\\"led\\\\\\\",\\\\\\\"type\\\\\\\": \\\\\\\"LED\\\\\\\",\\\\\\\"state\\\\\\\": \\\\\\\"OFF\\\\\\\"}\\\";\\n                Serial.println(\\\" → sende 'led off' an app..\\\");\\n                Bluetooth.println(msg);\\n                Bluetooth.flush();\\n            }\\n        }\\n    }\\n}\\n\\nvoid debugOutput() {\\n    // Daten lesen und in \\\"befehl\\\" abspeichern\\n    // lese bis zeilenende (newline)\\n    befehl = Bluetooth.readStringUntil('\\\\n');\\n    Serial.print(\\\"empfangener Befehl: '\\\");\\n    Serial.print(befehl);\\n    Serial.println(\\\"'\\\");\\n}\\n\" }, \"droidpad led simple.avif\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.avif\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.avif\", \"name\": \"droidpad led simple.\", \"file_ext\": \"avif\", \"content\": \"image\" }, \"droidpad led simple.json\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.json\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.json\", \"name\": \"droidpad led simple.\", \"file_ext\": \"json\", \"content\": \"{\\n    \\\"controlPad\\\": {\\n        \\\"name\\\": \\\"led simple\\\",\\n        \\\"orientation\\\": \\\"PORTRAIT\\\",\\n        \\\"width\\\": 1080,\\n        \\\"height\\\": 1975\\n    },\\n    \\\"controlPadItems\\\": [\\n        {\\n            \\\"itemIdentifier\\\": \\\"led\\\",\\n            \\\"controlPadId\\\": 2,\\n            \\\"offsetX\\\": 391.14844,\\n            \\\"offsetY\\\": 1034.3281,\\n            \\\"itemType\\\": \\\"BUTTON\\\",\\n            \\\"properties\\\": \\\"{\\\\\\\"useIcon\\\\\\\":true,\\\\\\\"useClickAction\\\\\\\":true,\\\\\\\"iconId\\\\\\\":9}\\\"\\n        },\\n        {\\n            \\\"itemIdentifier\\\": \\\"led\\\",\\n            \\\"controlPadId\\\": 2,\\n            \\\"offsetX\\\": 423.77637,\\n            \\\"offsetY\\\": 614.72266,\\n            \\\"itemType\\\": \\\"LED\\\",\\n            \\\"properties\\\": \\\"{\\\\\\\"color\\\\\\\":18374964651818483712}\\\"\\n        }\\n    ],\\n    \\\"connectionConfig\\\": {\\n        \\\"controlPadId\\\": 2,\\n        \\\"connectionType\\\": \\\"BLUETOOTH\\\",\\n        \\\"configJson\\\": \\\"{\\\\\\\"remoteDevice\\\\\\\":null}\\\"\\n    }\\n}\\n\" }, \"droidpad led simple.png\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/droidpad led simple.png\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"droidpad led simple.png\", \"name\": \"droidpad led simple.\", \"file_ext\": \"png\", \"content\": \"image\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_client__DroidPad/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino\\n\\nDroidPad * Arduino\\n\\nDieses Beispiel zeigt wie man mit der [kostenfreien OpenSource App **DroidPad**](https://github.com/UmerCodez/DroidPad/) befehle auf einem Arduino empfängt und verwertet.\\n\\nfür genaue schritte schaue momentan auf der Bauteil-Seite nach.\\n\\n## weitere Informationen\\n\\nfür ein Code-Beispiel welches all Funktionen der app darstellt schaue in \\nhttps://github.com/UmerCodez/DroidPad-Arduino-template/blob/main/DroidPad-CSV-Parsing/sketch.ino\\nnach.\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_config\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_config.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/Grove_Serial_Bluetooth_v3.0_config.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_config.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_config.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um das Bluetooth Modul zu konfigurieren.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    Bluetooth.begin(9600);\\n\\n    delay(100);\\n    Serial.flush();\\n    Bluetooth.flush();\\n\\n    Serial.println(\\\"Los geht's\\\");\\n}\\n\\nvoid loop() {\\n    // Daten vom Bluetooth-Modul empfangen und an PC weiterleiten\\n    if (Bluetooth.available()) {\\n        command = Bluetooth.read();\\n        Serial.write(command);\\n    }\\n\\n    // Daten vom PC (serieller Monitor) an das Bluetooth-Modul senden\\n    if (Serial.available()) {\\n        Bluetooth.write(Serial.read());\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_config/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - Konfiguration\\n\\nAlles aus dem Seriellen Monitor wird an das Bluetooth Modul gesendet und umgekehrt.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- hier kannst du Befehle an das Modul senden und siehst die Antworten\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_main_Taster\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_main_Taster.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um den Zustand eines Tasters per Bluetooth zu senden.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\nconst int rxPin = 6;\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\nconst int txPin = 7;\\n// Pin, an dem der Taster angeschlossen ist\\nconst int tasterPin = A0;\\n\\nSoftwareSerial bluetooth(rxPin, txPin);\\n\\n// hier merken wir uns den letzten Zustand des Tasters\\nint tasterZustandAlt = LOW;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Serial_Bluetooth_v3.0_main_Taster.ino\\\");\\n\\n    pinMode(tasterPin, INPUT);\\n    pinMode(rxPin, INPUT);\\n    pinMode(txPin, OUTPUT);\\n\\n    // die Geschwindigkeit des Bluetooth-Moduls\\n    bluetooth.begin(9600);\\n    delay(500);\\n\\n    // konfiguriere das Bluetooth-Modul als *main*\\n    bluetooth.print(\\\"AT+DEFAULT\\\");\\n    delay(100);\\n    bluetooth.print(\\\"AT+ROLEM\\\");\\n    delay(100);\\n}\\n\\nvoid loop() {\\n    // Antworten des Bluetooth-Moduls im Seriellen Monitor anzeigen\\n    if (bluetooth.available()) {\\n        Serial.write(bluetooth.read());\\n    }\\n\\n    int tasterZustand = digitalRead(tasterPin);\\n    // nur senden wenn sich der Zustand verändert hat\\n    if (tasterZustand != tasterZustandAlt) {\\n        tasterZustandAlt = tasterZustand;\\n        if (tasterZustand == HIGH) {\\n            bluetooth.print('1');\\n            Serial.println(\\\"Taster gedrückt → sende 1\\\");\\n        } else {\\n            bluetooth.print('0');\\n            Serial.println(\\\"Taster losgelassen → sende 0\\\");\\n        }\\n        // kurz warten um den Taster zu *entprellen*\\n        delay(30);\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_main_Taster/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - Taster senden\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit den Bluetooth Modulen getestet.\\n\\nDer Zustand eines Tasters wird per Bluetooth an ein zweites Modul gesendet.\\nZusammen mit dem Beispiel `client_LED` auf einem zweiten Arduino schaltest du so\\neine LED aus der Ferne.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- schließe einen Taster an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- lade `client_LED` auf den zweiten Arduino\\n- drücke den Taster - die LED des zweiten Arduino leuchtet\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort steht was gesendet wird, und die Antworten des Bluetooth Moduls\\n\" } } }, \"Grove_Serial_Bluetooth_v3.0_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"files\": { \"Grove_Serial_Bluetooth_v3.0_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"file_name\": \"Grove_Serial_Bluetooth_v3.0_minimal.ino\", \"name\": \"Grove_Serial_Bluetooth_v3.0_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Test für das Bluetooth Modul.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <SoftwareSerial.h>\\n\\n// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)\\n#define RxD 6\\n// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)\\n#define TxD 7\\n\\n// Bluetoothmodul an D6 auf dem Grove Shield anschließen\\nSoftwareSerial Bluetooth(RxD, TxD);\\n\\nchar command = '0';\\n\\nvoid setup() {\\n    Serial.begin(115200);\\n\\n    pinMode(RxD, INPUT);\\n    pinMode(TxD, OUTPUT);\\n    Bluetooth.begin(9600);\\n\\n    delay(100);\\n    Serial.flush();\\n    Bluetooth.flush();\\n\\n    Serial.println(\\\"Los geht's\\\");\\n}\\n\\nvoid loop() {\\n    // Daten vom Bluetooth-Modul empfangen und an PC weiterleiten\\n    if (Bluetooth.available()) {\\n        command = Bluetooth.read();\\n        Serial.write(command);\\n    }\\n\\n    // Daten vom PC (serieller Monitor) an das Bluetooth-Modul senden\\n    if (Serial.available()) {\\n        Bluetooth.write(Serial.read());\\n    }\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/tree/main/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/examples/Grove_Serial_Bluetooth_v3.0_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Bluetooth - minimal\\n\\nEin einfacher Test: Daten werden zwischen Computer und Bluetooth Modul weitergeleitet.\\n\\n- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- was du hier sendest, geht an das Modul - was das Modul empfängt, erscheint hier\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[90] || (_cache[90] = createStaticVNode("<h2 id=\"anleitungen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#anleitungen\">Anleitungen</a></h2><p>Grundsätzlich:</p><ul><li>Bluetooth-Modul am Arduino anschließen (am besten über das Grove Shield). Den richtigen Port findest du im jeweiligen Beispiel-Code</li><li>Sobald der Arduino mit Strom versorgt wird, sollte das Bluetooth-Modul anfangen zu blinken.</li></ul><h3 id=\"bluetooth-modul-konfigurieren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#bluetooth-modul-konfigurieren\">Bluetooth-Modul konfigurieren</a></h3><p><img src=\"/mks/parts/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0/assets/bluetooth-arduino-ide-config.avif\" alt=\"Screenshot: Konfiguration der Arduino IDE zur Benutzung des Bluetooth Moduls\"></p>", 5)),
@@ -9000,7 +9000,7 @@ var _sfc_main$26 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("{ \"Grove_Slide_Potentiometer_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"files\": { \"Grove_Slide_Potentiometer_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"file_name\": \"Grove_Slide_Potentiometer_minimal.ino\", \"name\": \"Grove_Slide_Potentiometer_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Schiebe-Regler.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// select the input pin for the potentiometer\\nint adcPin = A0;\\n// select the pin for the LED\\nint ledPin = A1;\\n// variable to store the value coming from the sensor\\nint adcIn = 0;\\nvoid setup()\\n{\\n    // init serial to 115200b/s\\n    Serial.begin(115200);\\n    // set ledPin to OUTPUT\\n    pinMode(ledPin, OUTPUT);\\n    Serial.println(\\\"Sliding Potentiometer Test Code!!\\\");\\n}\\nvoid loop()\\n{\\n    // read the value from the sensor:\\n    adcIn = analogRead(adcPin);\\n    // if adcIn > 500, led light\\n    if(adcIn > 500) digitalWrite(ledPin,HIGH);\\n    else digitalWrite(ledPin, LOW);\\n    Serial.println(adcIn);\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Schiebe-Regler\\n\\nDie Position des Schiebe-Reglers wird gemessen und schaltet eine LED.\\n\\n- schließe den Schiebe-Regler an Pin A0 auf dem Grove Shield an (die LED auf dem Modul nutzt A1)\\n- lade den Beispiel-Code auf den Arduino\\n- bewege den Regler - ab einem Wert über 500 leuchtet die LED\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der gemessene Wert (0 bis 1023)\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[3] || (_cache[3] = [createTextVNode("{ \"Grove_Slide_Potentiometer_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"files\": { \"Grove_Slide_Potentiometer_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/Grove_Slide_Potentiometer_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"file_name\": \"Grove_Slide_Potentiometer_minimal.ino\", \"name\": \"Grove_Slide_Potentiometer_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Schiebe-Regler.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// Analog Pin, an dem der Schiebe-Regler angeschlossen ist\\nint adcPin = A0;\\n// Pin der LED\\nint ledPin = A1;\\n// gemessener Wert\\nint adcIn = 0;\\nvoid setup() {\\n    // Verbindung zum Computer starten\\n    Serial.begin(115200);\\n    // der LED Pin ist ein Ausgang\\n    pinMode(ledPin, OUTPUT);\\n    Serial.println(\\\"Sliding Potentiometer Test Code!!\\\");\\n}\\nvoid loop() {\\n    // lese den Sensor aus\\n    adcIn = analogRead(adcPin);\\n    // ist der Wert größer als 500, leuchtet die LED\\n    if (adcIn > 500)\\n        digitalWrite(ledPin, HIGH);\\n    else\\n        digitalWrite(ledPin, LOW);\\n    Serial.println(adcIn);\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Slide_Potentiometer/tree/main/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Slide_Potentiometer/examples/Grove_Slide_Potentiometer_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Schiebe-Regler\\n\\nDie Position des Schiebe-Reglers wird gemessen und schaltet eine LED.\\n\\n- schließe den Schiebe-Regler an Pin A0 auf dem Grove Shield an (die LED auf dem Modul nutzt A1)\\n- lade den Beispiel-Code auf den Arduino\\n- bewege den Regler - ab einem Wert über 500 leuchtet die LED\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der gemessene Wert (0 bis 1023)\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[8] || (_cache[8] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Slide_Potentiometer/\">Seeed Studio Wiki</a> <a href=\"http://wiki.seeedstudio.com/Grove-Slide_Potentiometer/\">- Schiebepotentiometer</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://funduino.de/nr-7-potentiometer\">Funduino Tutorials - Blinkgeschwindigkeit einer LED</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Spannungsteiler\">Spannungsteiler - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Potentiometer\">Potentiometer - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/23-Schiebepotentiometer\">GitHub-Repository: Schiebepotentiometer</a></li></ul>", 6))
@@ -9274,7 +9274,7 @@ var _sfc_main$24 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_Temperature_Sensor_V1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"files\": { \"Grove_Temperature_Sensor_V1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"file_name\": \"Grove_Temperature_Sensor_V1.2_minimal.ino\", \"name\": \"Grove_Temperature_Sensor_V1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um mit dem Grove Temperatur Sensor V1.1/1.2 zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <math.h>\\n\\n// Analog Pin, an dem der Temperatur Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n\\n// Werte des Temperatur-Widerstands (Thermistor) aus dem Datenblatt\\nconst float bWert = 4275.0;\\n// Widerstand bei 25°C: 100kΩ\\nconst float r0 = 100000.0;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Temperature_Sensor_V1.2_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n}\\n\\nvoid loop() {\\n    float temperatur = leseTemperatur();\\n\\n    Serial.print(\\\"Temperatur: \\\");\\n    Serial.print(temperatur);\\n    Serial.println(\\\" °C\\\");\\n\\n    delay(500);\\n}\\n\\nfloat leseTemperatur() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // berechne den Widerstand des Thermistors\\n    float widerstand = r0 * (1023.0 / valRoh - 1.0);\\n    // rechne den Widerstand in eine Temperatur um (Formel aus dem Datenblatt)\\n    return 1.0 / (log(widerstand / r0) / bWert + 1.0 / 298.15) - 273.15;\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Temperatur Sensor\\n\\nDie gemessene Temperatur wird angezeigt.\\n\\n- schließe den Temperatur Sensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- halte den Sensor zwischen zwei Fingern - die Temperatur steigt\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint die Temperatur in °C\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("{ \"Grove_Temperature_Sensor_V1.2_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"files\": { \"Grove_Temperature_Sensor_V1.2_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"file_name\": \"Grove_Temperature_Sensor_V1.2_minimal.ino\", \"name\": \"Grove_Temperature_Sensor_V1.2_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um mit dem Grove Temperatur Sensor V1.1/1.2 zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include <math.h>\\n\\n// Analog Pin, an dem der Temperatur Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n\\n// Werte des Temperatur-Widerstands (Thermistor) aus dem Datenblatt\\nconst float bWert = 4275.0;\\n// Widerstand bei 25°C: 100kΩ\\nconst float r0 = 100000.0;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Grove_Temperature_Sensor_V1.2_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n}\\n\\nvoid loop() {\\n    float temperatur = leseTemperatur();\\n\\n    Serial.print(\\\"Temperatur: \\\");\\n    Serial.print(temperatur);\\n    Serial.println(\\\" °C\\\");\\n\\n    delay(500);\\n}\\n\\nfloat leseTemperatur() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // berechne den Widerstand des Thermistors\\n    float widerstand = r0 * (1023.0 / valRoh - 1.0);\\n    // rechne den Widerstand in eine Temperatur um (Formel aus dem Datenblatt)\\n    return 1.0 / (log(widerstand / r0) / bWert + 1.0 / 298.15) - 273.15;\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/tree/main/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2/examples/Grove_Temperature_Sensor_V1.2_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Temperatur Sensor\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Temperatur Sensor getestet.\\n\\nDie gemessene Temperatur wird angezeigt.\\n\\n- schließe den Temperatur Sensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n- halte den Sensor zwischen zwei Fingern - die Temperatur steigt\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint die Temperatur in °C\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[13] || (_cache[13] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"http://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/\">Seeed Studio Wiki – Temperatursensor v1.2</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.instructables.com/id/Interface-Groove-Temperature-Sensor-With-Arduino-U/\">Instructables – Groove Temperature Sensor with Arduino UNO</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Thermistor\">Thermistor – Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/4-Temperatursensor\">GitHub-Repository: Temperatursensor</a></li></ul>", 6))
@@ -9824,7 +9824,7 @@ var _sfc_main$20 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("{ \"Grove_UV_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"files\": { \"Grove_UV_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"file_name\": \"Grove_UV_Sensor_minimal.ino\", \"name\": \"Grove_UV_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um den UV-Index zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// modified by Victor\\n// to calculate UV index directly\\nvoid setup(){\\n\\n    Serial.begin(115200);\\n}\\n\\nvoid loop()\\n{\\n    int sensorValue;\\n    long  sum=0;\\n    // accumulate readings for 1024 times\\n    for(int i=0;i<1024;i++)\\n    {\\n        sensorValue=analogRead(A0);\\n        sum=sensorValue+sum;\\n        delay(2);\\n    }\\n    // get mean value\\n    long meanVal = sum/1024;\\n    Serial.print(\\\"The current UV index is:\\\");\\n    // get a detailed calculating expression for UV index in schematic files.\\n    Serial.print((meanVal*1000/4.3-83)/21);\\n    Serial.print(\\\"\\\\n\\\");\\n    delay(20);\\n\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# UV Sensor\\n\\nDer Sensor schätzt den UV-Index.\\n\\n- schließe den UV Sensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der berechnete UV-Index (etwa alle 2s)\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[5] || (_cache[5] = [createTextVNode("{ \"Grove_UV_Sensor_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"files\": { \"Grove_UV_Sensor_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"file_name\": \"Grove_UV_Sensor_minimal.ino\", \"name\": \"Grove_UV_Sensor_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel um den UV-Index zu messen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// modified by Victor\\n// to calculate UV index directly\\nvoid setup() {\\n    Serial.begin(115200);\\n}\\n\\nvoid loop() {\\n    int sensorValue;\\n    long sum = 0;\\n    // messe 1024 mal und addiere die Werte\\n    for (int i = 0; i < 1024; i++) {\\n        sensorValue = analogRead(A0);\\n        sum = sensorValue + sum;\\n        delay(2);\\n    }\\n    // berechne den Mittelwert\\n    long meanVal = sum / 1024;\\n    Serial.print(\\\"The current UV index is:\\\");\\n    // rechne den Wert in den UV-Index um (Formel laut Schaltplan des Sensors)\\n    Serial.print((meanVal * 1000 / 4.3 - 83) / 21);\\n    Serial.print(\\\"\\\\n\\\");\\n    delay(20);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor/tree/main/examples/Grove_UV_Sensor_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_UV_Sensor/examples/Grove_UV_Sensor_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# UV Sensor\\n\\nDer Sensor schätzt den UV-Index.\\n\\n- schließe den UV Sensor an Pin A0 auf dem Grove Shield an\\n- lade den Beispiel-Code auf den Arduino\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der berechnete UV-Index (etwa alle 2s)\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[10] || (_cache[10] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://wiki.seeedstudio.com/Grove-UV_Sensor/\">Seeed Studio Wiki – UV Sensor</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Ultraviolettstrahlung\">UV-Strahlung – Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Elektromagnetisches_Spektrum\">Spektrum Elektromagnetische Strahlung – Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/6-UV-Lichtsensor\">GitHub-Repository: UV-Lichtsensor</a></li></ul>", 4))
@@ -9944,7 +9944,7 @@ var _sfc_main$19 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("{ \"Grove_Ultrasonic_Ranger_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"files\": { \"Grove_Ultrasonic_Ranger_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"file_name\": \"Grove_Ultrasonic_Ranger_minimal.ino\", \"name\": \"Grove_Ultrasonic_Ranger_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Ultraschall Entfernungsmesser.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n#include \\\"Ultrasonic.h\\\"\\n\\nUltrasonic ultrasonic(7);\\nvoid setup()\\n{\\n Serial.begin(115200);\\n}\\nvoid loop()\\n{\\n long RangeInInches;\\n long RangeInCentimeters;\\n\\n Serial.println(\\\"The distance to obstacles in front is: \\\");\\n RangeInInches = ultrasonic.MeasureInInches();\\n //0~157 inches\\n Serial.print(RangeInInches);\\n Serial.println(\\\" inch\\\");\\n delay(250);\\n\\n // two measurements should keep an interval\\n RangeInCentimeters = ultrasonic.MeasureInCentimeters();\\n //0~400cm\\n Serial.print(RangeInCentimeters);\\n Serial.println(\\\" cm\\\");\\n delay(250);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Ultraschall Entfernungsmesser\\n\\nDer Sensor misst den Abstand zu einem Hindernis.\\n\\n- schließe den Ultraschall Sensor an Pin D7 auf dem Grove Shield an\\n- installiere die benötigte Library (im Sketch eingebunden mit `Ultrasonic.h`)\\n- lade den Beispiel-Code auf den Arduino\\n- halte deine Hand vor den Sensor\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der Abstand in Inch und in cm\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[11] || (_cache[11] = [createTextVNode("{ \"Grove_Ultrasonic_Ranger_minimal\": { \"example_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"files\": { \"Grove_Ultrasonic_Ranger_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/Grove_Ultrasonic_Ranger_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"file_name\": \"Grove_Ultrasonic_Ranger_minimal.ino\", \"name\": \"Grove_Ultrasonic_Ranger_minimal.\", \"file_ext\": \"ino\", \"content\": \"// minimal Beispiel für den Ultraschall Entfernungsmesser.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n// Achtung: installiere die Library \\\"Grove Ultrasonic Ranger\\\" von Seeed Studio!\\n#include \\\"Ultrasonic.h\\\"\\n\\nUltrasonic ultrasonic(7);\\nvoid setup()\\n{\\n Serial.begin(115200);\\n}\\nvoid loop()\\n{\\n long RangeInInches;\\n long RangeInCentimeters;\\n\\n Serial.println(\\\"The distance to obstacles in front is: \\\");\\n RangeInInches = ultrasonic.MeasureInInches();\\n //0~157 inches\\n Serial.print(RangeInInches);\\n Serial.println(\\\" inch\\\");\\n delay(250);\\n\\n // two measurements should keep an interval\\n RangeInCentimeters = ultrasonic.MeasureInCentimeters();\\n //0~400cm\\n Serial.print(RangeInCentimeters);\\n Serial.println(\\\" cm\\\");\\n delay(250);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger/tree/main/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SeeedStudio-Grove_Ultrasonic_Ranger/examples/Grove_Ultrasonic_Ranger_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Ultraschall Entfernungsmesser\\n\\nDer Sensor misst den Abstand zu einem Hindernis.\\n\\n> **Achtung - richtige Library wählen!**\\n> Es gibt mehrere Libraries mit ähnlichem Namen. Du brauchst genau\\n> `Grove Ultrasonic Ranger` von *Seeed Studio*. Sie ist bei der Suche im\\n> Library-Manager nicht unbedingt der erste Treffer.\\n> Die Library `Ultrasonic` funktioniert mit diesem Beispiel **nicht**.\\n\\n- schließe den Ultraschall Sensor an Pin D7 auf dem Grove Shield an\\n- installiere die Library `Grove Ultrasonic Ranger` von *Seeed Studio* mit dem Library-Manager\\n- lade den Beispiel-Code auf den Arduino\\n- halte deine Hand vor den Sensor\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheint der Abstand in Inch und in cm\\n\" } } } }")])),
 					_: 1
 				}),
 				createBaseVNode("p", null, [createVNode(_component_YTEmbed, {
@@ -10757,12 +10757,12 @@ var _sfc_main$12 = {
 					width: "580",
 					height: "370",
 					role: "img",
-					"aria-labelledby": "mks-svg-8-t mks-svg-8-d"
+					"aria-labelledby": "mks-svg-2-t mks-svg-2-d"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-8-t" }, "Schaltplan: Biegesensor als Spannungsteiler am Arduino"),
-					createBaseVNode("desc", { id: "mks-svg-8-d" }, "Von 5V führt ein 10 kΩ Widerstand zum Pin A0. Vom selben Punkt führt der Biegesensor nach GND."),
+					createBaseVNode("title", { id: "mks-svg-2-t" }, "Schaltplan: Biegesensor als Spannungsteiler am Arduino"),
+					createBaseVNode("desc", { id: "mks-svg-2-d" }, "Von 5V führt ein 10 kΩ Widerstand zum Pin A0. Vom selben Punkt führt der Biegesensor nach GND."),
 					createBaseVNode("mask", {
-						id: "mks-svg-8-pins",
+						id: "mks-svg-2-pins",
 						maskUnits: "userSpaceOnUse",
 						x: "0",
 						y: "0",
@@ -10795,7 +10795,7 @@ var _sfc_main$12 = {
 							fill: "#000"
 						})
 					]),
-					createBaseVNode("g", { mask: "url(#mks-svg-8-pins)" }, [
+					createBaseVNode("g", { mask: "url(#mks-svg-2-pins)" }, [
 						createBaseVNode("rect", {
 							class: "f",
 							x: "400",
@@ -11052,7 +11052,7 @@ var _sfc_main$12 = {
 					pathRel: "./examples/",
 					basePath: "public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/"
 				}, {
-					contentJSON: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("{ \"Flex_Sensor_v1_minimal\": { \"example_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"files\": { \"Flex_Sensor_v1_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"file_name\": \"Flex_Sensor_v1_minimal.ino\", \"name\": \"Flex_Sensor_v1_minimal.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um eine LED mit dem Biege-Sensor zu dimmen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/* basiert auf: How to use a flex sensor/resistor - Arduino Tutorial\\n   http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html\\n   Dev: Michalis Vasilakis // Date: 9/7/2015 // www.ardumotive.com  */\\n\\n// Analog Pin, an dem der Biege-Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n// PWM Pin, an dem die LED angeschlossen ist\\nconst int ledPin = 3;\\n\\n// gemessene Werte für den geraden und den gebogenen Sensor\\n// passe diese an deinen Sensor an.\\nconst int wertGerade = 700;\\nconst int wertGebogen = 900;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Flex_Sensor_v1_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n    pinMode(ledPin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // rechne den Wert in die Helligkeit der LED um (0 bis 255)\\n    int helligkeit = map(valRoh, wertGerade, wertGebogen, 0, 255);\\n    // begrenze die Helligkeit auf den erlaubten Bereich\\n    helligkeit = constrain(helligkeit, 0, 255);\\n\\n    analogWrite(ledPin, helligkeit);\\n\\n    // gib die Werte im Seriellen Monitor aus\\n    Serial.print(\\\"Sensor: \\\");\\n    Serial.print(valRoh);\\n    Serial.print(\\\" → Helligkeit: \\\");\\n    Serial.println(helligkeit);\\n\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Biege Sensor\\n\\nDurch Biegen des Sensors ändert sich die Helligkeit einer LED.\\n\\n- schließe den Biege-Sensor an, wie oben unter *Anschließen* beschrieben\\n- schließe eine LED über einen 220 Ω Widerstand zwischen Pin D3 und GND an\\n- lade den Beispiel-Code auf den Arduino\\n- biege den Sensor\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der gemessene Wert und die Helligkeit der LED\\n\\nWeitere Informationen: [ardumotive - flex sensor](http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html)\\n\\nTipp: lies im Seriellen Monitor die Werte für den geraden und den gebogenen Sensor ab und trage sie im Sketch bei `wertGerade` und `wertGebogen` ein.\\n\" } } } }")])),
+					contentJSON: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("{ \"Flex_Sensor_v1_minimal\": { \"example_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal\", \"example_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"files\": { \"Flex_Sensor_v1_minimal.ino\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"file_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"file_path_web\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/Flex_Sensor_v1_minimal.ino\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"file_name\": \"Flex_Sensor_v1_minimal.ino\", \"name\": \"Flex_Sensor_v1_minimal.\", \"file_ext\": \"ino\", \"content\": \"// Beispiel um eine LED mit dem Biege-Sensor zu dimmen.\\n// für eine Anleitung schaue in die readme.md Datei.\\n\\n/* basiert auf: How to use a flex sensor/resistor - Arduino Tutorial\\n   http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html\\n   Dev: Michalis Vasilakis // Date: 9/7/2015 // www.ardumotive.com  */\\n\\n// Analog Pin, an dem der Biege-Sensor angeschlossen ist\\nconst int sensorPin = A0;\\n// PWM Pin, an dem die LED angeschlossen ist\\nconst int ledPin = 3;\\n\\n// gemessene Werte für den geraden und den gebogenen Sensor\\n// passe diese an deinen Sensor an.\\nconst int wertGerade = 700;\\nconst int wertGebogen = 900;\\n\\nvoid setup() {\\n    delay(500);\\n    Serial.begin(115200);\\n    unsigned long startZeit = millis();\\n    while ((!Serial) && ((millis() - startZeit) < 6000)) {\\n        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.\\n        // oder mache nach über 6s warten ohne Verbindung weiter.\\n        1;\\n    }\\n    delay(500);\\n    Serial.println(\\\"Flex_Sensor_v1_minimal.ino\\\");\\n\\n    pinMode(sensorPin, INPUT);\\n    pinMode(ledPin, OUTPUT);\\n}\\n\\nvoid loop() {\\n    // lese den Sensor aus (Wert zwischen 0 und 1023)\\n    int valRoh = analogRead(sensorPin);\\n    // rechne den Wert in die Helligkeit der LED um (0 bis 255)\\n    int helligkeit = map(valRoh, wertGerade, wertGebogen, 0, 255);\\n    // begrenze die Helligkeit auf den erlaubten Bereich\\n    helligkeit = constrain(helligkeit, 0, 255);\\n\\n    analogWrite(ledPin, helligkeit);\\n\\n    // gib die Werte im Seriellen Monitor aus\\n    Serial.print(\\\"Sensor: \\\");\\n    Serial.print(valRoh);\\n    Serial.print(\\\" → Helligkeit: \\\");\\n    Serial.println(helligkeit);\\n\\n    delay(100);\\n}\\n\" }, \"readme.md\": { \"file_url\": \"https://github.com/Make-Your-School/mks-SpectraSymbol-Flex_Sensor_v1/tree/main/examples/Flex_Sensor_v1_minimal/readme.md\", \"file_path\": \"public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/readme.md\", \"file_path_web\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/readme.md\", \"example_path_app\": \"/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal/\", \"file_name\": \"readme.md\", \"name\": \"readme.\", \"file_ext\": \"md\", \"content\": \"# Biege Sensor\\n\\n> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Biege-Sensor getestet.\\n\\nDurch Biegen des Sensors ändert sich die Helligkeit einer LED.\\n\\n- schließe den Biege-Sensor an, wie oben unter *Anschließen* beschrieben\\n- schließe eine LED über einen 220 Ω Widerstand zwischen Pin D3 und GND an\\n- lade den Beispiel-Code auf den Arduino\\n- biege den Sensor\\n\\n## Serieller Monitor\\n\\n- öffne den Seriellen Monitor\\n- stelle die Geschwindigkeit auf 115200 ein\\n- dort erscheinen der gemessene Wert und die Helligkeit der LED\\n\\nWeitere Informationen: [ardumotive - flex sensor](http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html)\\n\\nTipp: lies im Seriellen Monitor die Werte für den geraden und den gebogenen Sensor ab und trage sie im Sketch bei `wertGerade` und `wertGebogen` ein.\\n\" } } } }")])),
 					_: 1
 				}),
 				_cache[25] || (_cache[25] = createStaticVNode("<h2 id=\"wichtige-links-f%C3%BCr-die-ersten-schritte%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wichtige-links-f%C3%BCr-die-ersten-schritte%3A\">Wichtige Links für die ersten Schritte:</a></h2><ul><li><a href=\"https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf\">Datenblatt</a> <a href=\"https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf\">- Flexsensor 2.2”</a></li></ul><h2 id=\"projektbeispiele%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#projektbeispiele%3A\">Projektbeispiele:</a></h2><ul><li><a href=\"https://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/\">Instructables - Beispielnutzung Biegesensor</a></li></ul><h2 id=\"weiterf%C3%BChrende-hintergrundinformationen%3A\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#weiterf%C3%BChrende-hintergrundinformationen%3A\">Weiterführende Hintergrundinformationen:</a></h2><ul><li><a href=\"https://de.wikipedia.org/wiki/Spannungsteiler\">Spannungsteiler - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Messverst%C3%A4rker\">Messverstärker - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Force_Sensing_Resistor\">Force Sensing Resistor - Wikipedia Artikel</a></li><li><a href=\"https://de.wikipedia.org/wiki/Allzweckeingabe/-ausgabe\">GPIO - Wikipedia Artikel</a></li><li><a href=\"https://github.com/MakeYourSchool/20-Biegesensor\">GitHub-Repository: Biegesensor</a></li></ul>", 6))
@@ -11150,12 +11150,12 @@ var _sfc_main$11 = {
 					width: "760",
 					height: "650",
 					role: "img",
-					"aria-labelledby": "mks-svg-9-t mks-svg-9-d"
+					"aria-labelledby": "mks-svg-3-t mks-svg-3-d"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-9-t" }, "Schaltplan: Gabel-Lichtschranke TCST 2103 am Arduino"),
-					createBaseVNode("desc", { id: "mks-svg-9-d" }, "Sender: 5V über 220 Ω an den Anschluss +, Anschluss E an GND. Empfänger: Anschluss + an Pin D2 und über 10 kΩ an 5V, Anschluss D an GND."),
+					createBaseVNode("title", { id: "mks-svg-3-t" }, "Schaltplan: Gabel-Lichtschranke TCST 2103 am Arduino"),
+					createBaseVNode("desc", { id: "mks-svg-3-d" }, "Sender: 5V über 220 Ω an den Anschluss +, Anschluss E an GND. Empfänger: Anschluss + an Pin D2 und über 10 kΩ an 5V, Anschluss D an GND."),
 					createBaseVNode("mask", {
-						id: "mks-svg-9-pins",
+						id: "mks-svg-3-pins",
 						maskUnits: "userSpaceOnUse",
 						x: "0",
 						y: "0",
@@ -11236,7 +11236,7 @@ var _sfc_main$11 = {
 							fill: "#000"
 						})
 					]),
-					createBaseVNode("g", { mask: "url(#mks-svg-9-pins)" }, [
+					createBaseVNode("g", { mask: "url(#mks-svg-3-pins)" }, [
 						createBaseVNode("rect", {
 							class: "f",
 							x: "580",
@@ -12920,10 +12920,10 @@ var _sfc_main$4 = {
 					width: "280",
 					height: "210",
 					role: "img",
-					"aria-labelledby": "mks-svg-10-t mks-svg-10-d"
+					"aria-labelledby": "mks-svg-4-t mks-svg-4-d"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-10-t" }, "Schaltdiagramm des Tasters"),
-					createBaseVNode("desc", { id: "mks-svg-10-d" }, "Zwei Leitungen A-D und B-C, die durch den Taster verbunden werden, wenn er gedrückt wird."),
+					createBaseVNode("title", { id: "mks-svg-4-t" }, "Schaltdiagramm des Tasters"),
+					createBaseVNode("desc", { id: "mks-svg-4-d" }, "Zwei Leitungen A-D und B-C, die durch den Taster verbunden werden, wenn er gedrückt wird."),
 					createBaseVNode("line", {
 						class: "l",
 						x1: "55",
@@ -13216,10 +13216,10 @@ var _sfc_main$4 = {
 					width: "360",
 					height: "300",
 					role: "img",
-					"aria-labelledby": "mks-svg-11-t mks-svg-11-d"
+					"aria-labelledby": "mks-svg-5-t mks-svg-5-d"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-11-t" }, "Schaltdiagramm: Kurzschluss ohne Widerstand"),
-					createBaseVNode("desc", { id: "mks-svg-11-d" }, "Von 5V führt eine Leitung direkt zum Pin 4 und zum Taster. Der Taster führt nach GND. Wird der Taster gedrückt, sind 5V und GND ohne Widerstand direkt verbunden: das ist ein Kurzschluss."),
+					createBaseVNode("title", { id: "mks-svg-5-t" }, "Schaltdiagramm: Kurzschluss ohne Widerstand"),
+					createBaseVNode("desc", { id: "mks-svg-5-d" }, "Von 5V führt eine Leitung direkt zum Pin 4 und zum Taster. Der Taster führt nach GND. Wird der Taster gedrückt, sind 5V und GND ohne Widerstand direkt verbunden: das ist ein Kurzschluss."),
 					createBaseVNode("line", {
 						class: "l",
 						x1: "90",
@@ -13461,10 +13461,10 @@ var _sfc_main$4 = {
 					width: "360",
 					height: "300",
 					role: "img",
-					"aria-labelledby": "mks-svg-12-t mks-svg-12-d"
+					"aria-labelledby": "mks-svg-6-t mks-svg-6-d"
 				}, [
-					createBaseVNode("title", { id: "mks-svg-12-t" }, "Schaltdiagramm: Taster mit externem Pull-up-Widerstand"),
-					createBaseVNode("desc", { id: "mks-svg-12-d" }, "Von 5V führt ein Widerstand (10 kΩ) zum Pin 4 des Arduino. Vom selben Punkt führt der Taster nach GND. Ist der Taster offen, liegt der Pin über den Widerstand an 5V (HIGH). Ist der Taster gedrückt, liegt der Pin an GND (LOW)."),
+					createBaseVNode("title", { id: "mks-svg-6-t" }, "Schaltdiagramm: Taster mit externem Pull-up-Widerstand"),
+					createBaseVNode("desc", { id: "mks-svg-6-d" }, "Von 5V führt ein Widerstand (10 kΩ) zum Pin 4 des Arduino. Vom selben Punkt führt der Taster nach GND. Ist der Taster offen, liegt der Pin über den Widerstand an 5V (HIGH). Ist der Taster gedrückt, liegt der Pin an GND (LOW)."),
 					createBaseVNode("line", {
 						class: "l",
 						x1: "90",

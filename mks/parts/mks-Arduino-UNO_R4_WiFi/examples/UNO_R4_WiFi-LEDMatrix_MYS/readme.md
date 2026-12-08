@@ -1,5 +1,7 @@
 # LEDMatrix - eigene Animation
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Arduino UNO R4 WiFi getestet.
+
 ![](<./mys animation m.avif>)
 
 Du benötigst keine externen Bauteile.

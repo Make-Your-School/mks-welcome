@@ -1,5 +1,7 @@
 # Drehwinkelsensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Drehwinkelsensor getestet.
+
 Je nach Drehwinkel des Sensors ändert sich die Helligkeit einer LED.
 
 - schließe den Grove Drehwinkelsensor an Pin A0 auf dem Grove Shield an

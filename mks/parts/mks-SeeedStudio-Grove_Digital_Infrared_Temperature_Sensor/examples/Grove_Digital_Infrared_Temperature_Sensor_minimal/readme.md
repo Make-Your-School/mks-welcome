@@ -1,5 +1,7 @@
 # Infrarot Temperatur Sensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Infrarot Temperatur Sensor getestet.
+
 Der Sensor misst die Temperatur eines Objekts, ohne es zu berühren.
 
 - schließe den Sensor an einen der I2C Steckplätze auf dem Grove Shield an

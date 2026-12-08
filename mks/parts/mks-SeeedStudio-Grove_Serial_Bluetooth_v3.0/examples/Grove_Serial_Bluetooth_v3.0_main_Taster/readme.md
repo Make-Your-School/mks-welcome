@@ -1,5 +1,7 @@
 # Bluetooth - Taster senden
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit den Bluetooth Modulen getestet.
+
 Der Zustand eines Tasters wird per Bluetooth an ein zweites Modul gesendet.
 Zusammen mit dem Beispiel `client_LED` auf einem zweiten Arduino schaltest du so
 eine LED aus der Ferne.

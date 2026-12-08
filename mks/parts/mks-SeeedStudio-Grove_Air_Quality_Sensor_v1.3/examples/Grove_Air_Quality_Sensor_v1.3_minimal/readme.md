@@ -1,5 +1,7 @@
 # Luftqualität
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Luftqualitäts Sensor getestet.
+
 Der Sensor bewertet die Luftqualität in Stufen.
 
 - schließe den Luftqualitäts-Sensor an Pin A0 auf dem Grove Shield an

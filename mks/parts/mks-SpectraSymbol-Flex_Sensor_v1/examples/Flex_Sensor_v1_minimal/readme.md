@@ -1,5 +1,7 @@
 # Biege Sensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit einem Biege-Sensor getestet.
+
 Durch Biegen des Sensors ändert sich die Helligkeit einer LED.
 
 - schließe den Biege-Sensor an, wie oben unter *Anschließen* beschrieben

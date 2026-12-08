@@ -1,6 +1,7 @@
 // minimal Beispiel für den Ultraschall Entfernungsmesser.
 // für eine Anleitung schaue in die readme.md Datei.
 
+// Achtung: installiere die Library "Grove Ultrasonic Ranger" von Seeed Studio!
 #include "Ultrasonic.h"
 
 Ultrasonic ultrasonic(7);
