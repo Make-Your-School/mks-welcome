@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/i18n-D5DUqEu0.js","assets/vue.esm-bundler-CSDxXasc.js","assets/chunk-f7LOQL_L.js","assets/addressbar-color-CindEbb_.js","assets/AddressbarColor-BC2TI0xT.js","assets/Platform-3_x3EUk-.js","assets/inject-obj-prop-C_1E-dTE.js","assets/event-CZ3cWPqD.js","assets/register-global-components-f1fgf6ot.js","assets/_plugin-vue_export-helper-Dl-_tC7C.js","assets/preload-helper-Chyirnlg.js","assets/MyMarkdown-pwRIS9Qh.js","assets/es-CzTDTLdD.js","assets/pinia-8J74ym7N.js","assets/QBtn-Bm0UsmL6.js","assets/QIcon-DrD298cB.js","assets/render-Cg54Eti2.js","assets/QSpinner-CeqjojFr.js","assets/use-router-link-TGMXFUQ-.js","assets/Ripple-DuuFUtnk.js","assets/QCard-BEiHez3V.js","assets/use-dark-qINv2WvG.js","assets/QCheckbox-rb6WKN8l.js","assets/use-checkbox-DBC3XhwM.js","assets/QItemLabel-C0rz_RdU.js","assets/position-engine-BG35obL2.js","assets/nodes-CYg92j_D.js","assets/focus-manager-CCRkHNDL.js","assets/private.use-form-Cp_Z2tvc.js","assets/QExpansionItem-amvQYbOq.js","assets/QSeparator-DjEpbFzs.js","assets/use-id-DSYYIzRb.js","assets/touch-DxF6ZnBj.js","assets/use-quasar-B-68WCfh.js","assets/is-DmJudke2.js","assets/symbols-lKOm88Pp.js","assets/register-global-components-ckc0ZZEc.css","assets/markdown-load-css-CmS3QTyk.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/i18n-D5DUqEu0.js","assets/vue.esm-bundler-CSDxXasc.js","assets/chunk-f7LOQL_L.js","assets/addressbar-color-CindEbb_.js","assets/AddressbarColor-BC2TI0xT.js","assets/Platform-3_x3EUk-.js","assets/inject-obj-prop-C_1E-dTE.js","assets/event-CZ3cWPqD.js","assets/register-global-components-ClGzHCKP.js","assets/_plugin-vue_export-helper-Dl-_tC7C.js","assets/preload-helper-Chyirnlg.js","assets/MyMarkdown-pwRIS9Qh.js","assets/es-CzTDTLdD.js","assets/pinia-8J74ym7N.js","assets/QBtn-Bm0UsmL6.js","assets/QIcon-DrD298cB.js","assets/render-Cg54Eti2.js","assets/QSpinner-CeqjojFr.js","assets/use-router-link-TGMXFUQ-.js","assets/Ripple-DuuFUtnk.js","assets/QCard-BEiHez3V.js","assets/use-dark-qINv2WvG.js","assets/QCheckbox-rb6WKN8l.js","assets/use-checkbox-DBC3XhwM.js","assets/QItemLabel-C0rz_RdU.js","assets/position-engine-BG35obL2.js","assets/nodes-CYg92j_D.js","assets/focus-manager-CCRkHNDL.js","assets/private.use-form-Cp_Z2tvc.js","assets/QExpansionItem-amvQYbOq.js","assets/QSeparator-DjEpbFzs.js","assets/use-id-DSYYIzRb.js","assets/touch-DxF6ZnBj.js","assets/use-quasar-B-68WCfh.js","assets/is-DmJudke2.js","assets/symbols-lKOm88Pp.js","assets/register-global-components-BvrGERFA.css","assets/markdown-load-css-CmS3QTyk.css"])))=>i.map(i=>d[i]);
 import { F as openBlock, Z as markRaw, d as computed, et as ref, n as TransitionGroup, p as createBlock, r as createApp, x as h, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
 import { n as injectProp } from "./inject-obj-prop-C_1E-dTE.js";
 import { n as client, r as isRuntimeSsrPreHydration, t as Platform } from "./Platform-3_x3EUk-.js";
@@ -13,7 +13,7 @@ import { i as store, r as route, t as AddressbarColor_default } from "./Addressb
 import { t as createPinia } from "./pinia-8J74ym7N.js";
 import { n as createWebHistory, t as createRouter } from "./vue-router-AN5mYWLL.js";
 import { t as __vitePreload } from "./preload-helper-Chyirnlg.js";
-import { n as routes } from "./routes-CRVYaBYg.js";
+import { n as routes } from "./routes-CWMO1GlX.js";
 import { t as QSpinner_default } from "./QSpinner-CeqjojFr.js";
 import { t as QBtn_default } from "./QBtn-Bm0UsmL6.js";
 //#region node_modules/quasar/src/plugins/screen/Screen.js
@@ -1279,7 +1279,7 @@ app_default(createApp, quasar_user_options_default).then((app) => {
 	return Promise[method]([
 		__vitePreload(() => import("./i18n-D5DUqEu0.js"), __vite__mapDeps([0,1,2])),
 		__vitePreload(() => import("./addressbar-color-CindEbb_.js"), __vite__mapDeps([3,4,5,1,2,6,7])),
-		__vitePreload(() => import("./register-global-components-f1fgf6ot.js"), __vite__mapDeps([8,9,2,10,11,1,12,13,14,15,16,6,17,18,19,7,20,21,22,23,24,25,5,26,27,28,29,30,31,32,33,34,35,36])),
+		__vitePreload(() => import("./register-global-components-ClGzHCKP.js"), __vite__mapDeps([8,9,2,10,11,1,12,13,14,15,16,6,17,18,19,7,20,21,22,23,24,25,5,26,27,28,29,30,31,32,33,34,35,36])),
 		__vitePreload(() => Promise.resolve({}), __vite__mapDeps([37]))
 	]).then((bootFiles) => {
 		start(app, mapFn(bootFiles).filter((entry) => typeof entry === "function"));

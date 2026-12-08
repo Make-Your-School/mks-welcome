@@ -1,11 +1,11 @@
-.part-detail-page[data-v-8180d0eb] {
+.part-detail-page[data-v-96fbfd3b] {
   padding: 1em;
 }
-.back[data-v-8180d0eb] {
+.back[data-v-96fbfd3b] {
   display: block;
   cursor: pointer;
 }
-header[data-v-8180d0eb] {
+header[data-v-96fbfd3b] {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -14,7 +14,7 @@ header[data-v-8180d0eb] {
   align-items: center;
   margin-top: 1em;
 }
-header .info[data-v-8180d0eb] {
+header .info[data-v-96fbfd3b] {
   order: 0;
   flex: 0 1 auto;
   align-self: auto;
@@ -25,16 +25,18 @@ header .info[data-v-8180d0eb] {
   align-content: center;
   align-items: center;
 }
-header .info .material_number[data-v-8180d0eb] {
+header .info .material_number[data-v-96fbfd3b] {
   position: relative;
   margin-bottom: 1em;
 }
-header .info .title[data-v-8180d0eb] {
+header .info .title[data-v-96fbfd3b] {
   margin: 0;
   text-align: center;
-  font-size: var(--display-large);
+  font-size: clamp(20px, 6vw, var(--display-large));
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
-header img[data-v-8180d0eb] {
+header img[data-v-96fbfd3b] {
   max-width: 100vw;
   max-height: 35rem;
 }.part-content > h1:first-of-type {

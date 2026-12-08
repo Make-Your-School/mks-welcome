@@ -3,7 +3,7 @@ import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-hel
 import { t as QCard_default } from "./QCard-BEiHez3V.js";
 import { t as QPage_default } from "./QPage-6b-wnmmC.js";
 import { t as QCardSection_default } from "./QCardSection-DsMvWeHH.js";
-import { t as useMDContentStore } from "./mdContent-BOUxuOwm.js";
+import { t as useMDContentStore } from "./mdContent-B7vufYhZ.js";
 import { t as QInput_default } from "./QInput-C1UMc0Cy.js";
 import { t as TagBauteilListe_default } from "./TagBauteilListe-BOWSP9pp.js";
 //#region src/components/TagOverview.vue

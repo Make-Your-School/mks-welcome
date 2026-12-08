@@ -1,6 +1,6 @@
 import { B as resolveDynamicComponent, F as openBlock, G as withCtx, at as unref, p as createBlock, v as createVNode } from "./vue.esm-bundler-CSDxXasc.js";
 import { t as QPage_default } from "./QPage-6b-wnmmC.js";
-import { t as useMDContentStore } from "./mdContent-BOUxuOwm.js";
+import { t as useMDContentStore } from "./mdContent-B7vufYhZ.js";
 import { t as TagBauteilListe_default } from "./TagBauteilListe-BOWSP9pp.js";
 //#region src/pages/MKS_Tag_Details.vue
 var _sfc_main = {

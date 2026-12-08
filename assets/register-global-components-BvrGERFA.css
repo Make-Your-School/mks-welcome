@@ -30,16 +30,21 @@
   display: none;
   white-space: pre;
   font-family: monospace;
-}.video-embed[data-v-5b13e3db] {
-  display: block;
-  width: 560px;
-  height: 315px;
-  background: var(--card-fill);
-}
-.question[data-v-5b13e3db] {
+}.video-embed[data-v-4b25a9c7] {
   display: block;
   width: 100%;
-  height: 100%;
+  max-width: 560px;
+  background: var(--card-fill);
+}
+iframe[data-v-4b25a9c7] {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+}
+.question[data-v-4b25a9c7] {
+  aspect-ratio: 16/9;
+  width: 100%;
   padding: 2em;
   font-size: 0.7em;
   display: flex;

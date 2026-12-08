@@ -3551,7 +3551,7 @@ var YTEmbed_default = /* @__PURE__ */ _plugin_vue_export_helper_default({
 			]))]);
 		};
 	}
-}, [["__scopeId", "data-v-5b13e3db"]]);
+}, [["__scopeId", "data-v-4b25a9c7"]]);
 //#endregion
 //#region src/boot/register-global-components.js
 var register_global_components_default = defineBoot(async ({ app }) => {

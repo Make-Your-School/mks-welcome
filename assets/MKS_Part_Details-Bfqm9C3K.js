@@ -3,7 +3,7 @@ import { i as onBeforeRouteUpdate, o as useRouter, r as onBeforeRouteLeave } fro
 import { t as QBtn_default } from "./QBtn-Bm0UsmL6.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-Dl-_tC7C.js";
 import { t as QPage_default } from "./QPage-6b-wnmmC.js";
-import { t as useMDContentStore } from "./mdContent-BOUxuOwm.js";
+import { t as useMDContentStore } from "./mdContent-B7vufYhZ.js";
 //#region src/pages/MKS_Part_Details.vue
 var _hoisted_1 = { class: "info" };
 var _hoisted_2 = { class: "material_number" };
@@ -78,6 +78,6 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 			});
 		};
 	}
-}, [["__scopeId", "data-v-8180d0eb"]]);
+}, [["__scopeId", "data-v-96fbfd3b"]]);
 //#endregion
 export { MKS_Part_Details_default as default };

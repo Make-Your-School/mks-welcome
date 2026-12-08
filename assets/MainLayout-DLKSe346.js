@@ -4,7 +4,7 @@ import { i as hSlot, n as hMergeSlot, o as createComponent, s as createDirective
 import { a as listenOpts, c as prevent, d as stopAndPrevent, i as leftClick, l as preventDraggable, n as cleanEvt, o as noop, s as position, t as addEvt, u as stop } from "./event-CZ3cWPqD.js";
 import { t as QIcon_default } from "./QIcon-DrD298cB.js";
 import { i as pageContainerKey, r as layoutKey, t as emptyRenderFn } from "./symbols-lKOm88Pp.js";
-import { t as childrenCommon } from "./routes-CRVYaBYg.js";
+import { t as childrenCommon } from "./routes-CWMO1GlX.js";
 import { t as QBtn_default } from "./QBtn-Bm0UsmL6.js";
 import { t as useQuasar } from "./use-quasar-B-68WCfh.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-Dl-_tC7C.js";
@@ -1430,9 +1430,9 @@ var MainLayout_default = /* @__PURE__ */ _plugin_vue_export_helper_default(/* @_
 			"previewUrl": "https://materialkoffer.makeyourschool.de/"
 		};
 		const buildinfo = {
-			"buildDate": "2026-12-08T12:22:12.349Z",
-			"gitCommitHash": "788bbe8",
-			"gitCommitDate": "2026-12-08T13:17:56+01:00",
+			"buildDate": "2026-12-08T12:39:48.275Z",
+			"gitCommitHash": "9d3c2d8",
+			"gitCommitDate": "2026-12-08T13:37:01+01:00",
 			"gitBranch": "main",
 			"gitDirty": false
 		};
