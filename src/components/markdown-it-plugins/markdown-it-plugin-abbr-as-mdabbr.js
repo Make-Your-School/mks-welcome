@@ -203,6 +203,17 @@ export default function abbr_plugin(md, opts) {
         return true;
     }
 
+    const isOwnTopicPage = (topic, env) => env?.id?.includes(`/mks/topics/${topic.name}/`);
+
+    function createAbbrToken(state, keyword) {
+        const token = new state.Token("abbr", "MDAbbr", 0);
+        token.content = keyword;
+        token.meta = {
+            abbrDescription: opts.abbreviations[":" + keyword].toString(),
+        };
+        return token;
+    }
+
     function abbr_replace(state) {
         // console.log(`MarkdownItPluginAbbrAsMDAbbr.abbr_replace`);
         const blockTokens = state.tokens;
@@ -285,6 +296,23 @@ export default function abbr_plugin(md, opts) {
                 const currentToken = tokens[i];
                 if (currentToken.type === "link_close") linkDepth++;
                 if (currentToken.type === "link_open") linkDepth--;
+                // inline code only if the whole content is a keyword,
+                // so that real code snippets like `x == HIGH` stay untouched.
+                if (currentToken.type === "code_inline") {
+                    const keyword = currentToken.content;
+                    const topic = topics.get(keyword);
+                    // headings: the anchor id is built from text and code tokens only
+                    if (
+                        !inHeading &&
+                        Object.hasOwn(opts.abbreviations, ":" + keyword) &&
+                        !(topic && (linkDepth > 0 || isOwnTopicPage(topic, state.env)))
+                    ) {
+                        const token = createAbbrToken(state, keyword);
+                        token.meta.inlineCode = true;
+                        tokens[i] = token;
+                    }
+                    continue;
+                }
                 if (currentToken.type !== "text") {
                     continue;
                 }
@@ -305,7 +333,7 @@ export default function abbr_plugin(md, opts) {
                 while ((m = reg.exec(text))) {
                     // console.log("m", m);
                     const topic = topics.get(m[2]);
-                    const ownPage = topic && state.env?.id?.includes(`/mks/topics/${topic.name}/`);
+                    const ownPage = topic && isOwnTopicPage(topic, state.env);
                     if (topic && (inHeading || linkDepth > 0 || ownPage)) {
                         // keep as plain text
                         reg.lastIndex -= m[3].length;
@@ -321,17 +349,7 @@ export default function abbr_plugin(md, opts) {
                     // token_o.attrs = [["title", opts.abbreviations[":" + m[2]]]];
                     // nodes.push(token_o);
 
-                    const token_t = new state.Token("abbr", "MDAbbr", 0);
-                    token_t.content = m[2];
-                    if (token_t.meta == undefined) {
-                        token_t.meta = {
-                            abbrDescription: "",
-                        };
-                    }
-                    token_t.meta.abbrDescription = opts.abbreviations[":" + m[2]].toString();
-                    // token_t.attrJoin('abbrDescription', token_t.meta.abbrDescription)
-                    nodes.push(token_t);
-                    // console.log("token_t", token_t);
+                    nodes.push(createAbbrToken(state, m[2]));
 
                     // const token_c = new state.Token("abbr_close", "abbr", -1);
                     // nodes.push(token_c);
@@ -365,8 +383,10 @@ export default function abbr_plugin(md, opts) {
         // the default rendering does escape html... we want it raw!
         const token = tokens[idx];
         // console.log(`token: `, token)
+        // inline code is not HTML, so it has to be escaped
+        const content = token.meta?.inlineCode ? `<code>${md.utils.escapeHtml(token.content)}</code>` : token.content;
         const resultHTML = `<${token.tag} ${slf.renderAttrs(token)}>
-        <template #default>${token.content}</template>
+        <template #default>${content}</template>
         <template #abbrDescription>${token.meta?.abbrDescription}</template>
         </${token.tag}>`;
         // console.log(`resultHTML: `, resultHTML)
