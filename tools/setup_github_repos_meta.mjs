@@ -63,7 +63,7 @@ export async function main() {
     for (const [submodule_name, submodule] of Object.entries(submodules)) {
         console.log('submodule_name', submodule_name)
         console.log('submodule', submodule)
-        // const homepage = `https://make-your-school.github.io/mks-welcome/part/${repoData.repo_name.toLowerCase()}`
+        // const homepage = `https://materialkoffer.makeyourschool.de/part/${repoData.repo_name}/`
         // await repoSetHomepage(octokit, repoData.repo_name, homepage)
     }
 
