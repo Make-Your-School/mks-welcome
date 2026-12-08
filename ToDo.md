@@ -117,6 +117,13 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Magnetic_Switch` - `minimal`: LED and messages
       follow the magnet.
 - [ ] `mks-SeeedStudio-Grove_Slide_Potentiometer` - `minimal`: LED above 500.
+- [ ] `mks-SeeedStudio-Grove_Barometer_Sensor-BMP280` - `minimal`
+- [ ] `mks-SeeedStudio-Grove_DHT11` - `minimal`: plausible values.
+- [ ] `mks-generic-Force_Sensitive_Resistor` - `minimal`: LED follows pressure.
+- [ ] `mks-SeeedStudio-Grove_Infrared_Emitter` - `minimal`: does a device react?
+- [ ] `mks-SeeedStudio-Grove_I2C_Color_Sensor` - `minimal`: plausible color code,
+      RGB LED shows the color.
+- (`Grove_125KHz_RFID_Reader` `minimal` is converted too - see #51 above)
 
 ### Not marked
 

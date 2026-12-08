@@ -55,7 +55,15 @@ Lizenz-, Autor\*innen- und Quellen-Angaben bleiben im Sketch (unter dem Kopf).
 
 ### Stil
 
-- Namen und Kommentare auf Deutsch.
+- Namen und Kommentare auf Deutsch. Viele Schüler\*innen tun sich mit Englisch
+  schwer - es soll keine zusätzliche Hürde sein.
+    - Eigene Namen (Funktionen, Variablen, Konstanten) immer auf Deutsch:
+      `istMagnetDa`, `leseMaximalWert`.
+    - Namen von Arduino und Libraries bleiben wie sie sind. Ist einer nicht
+      selbsterklärend, steht darüber ein deutscher Kommentar, z.B.
+      `// lese den Pin: HIGH oder LOW` vor `digitalRead`.
+    - Geläufige Fachwörter wie `Pin` und `LED` sind in Namen in Ordnung.
+    - Keine deutschen Ersatz-Funktionen für Arduino Befehle.
 - Einrückung mit 4 Leerzeichen, `{` am Ende der Zeile.
 - Pins als Konstanten mit sprechendem Namen in `camelCase`:
   `const int sensorPin = A0;`
