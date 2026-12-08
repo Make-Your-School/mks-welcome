@@ -12,7 +12,7 @@ Am Ende jeder Bauteil-Seite findest du einen Link mit „edit source“. Er füh
 
 **Beispiel**:
 Ganz unten auf der Grove-Button-Seite
-https://make-your-school.github.io/mks-welcome/part/mks-seeedstudio-grove_button
+https://materialkoffer.makeyourschool.de/part/mks-SeeedStudio-Grove_Button/
 findest du den Link zum dazugehörigen Repo:
 https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Button
 
@@ -54,7 +54,7 @@ Das sollte dann in etwa so aussehen:
 
 ## Formatierungen
 Welche Formatierungen verfügbar sind, zeigt dir diese Demo-Seite:
-https://make-your-school.github.io/mks-welcome/md-demo
+https://materialkoffer.makeyourschool.de/md-demo
 
 
 Du findest sie auch über ein verstecktes Menü:

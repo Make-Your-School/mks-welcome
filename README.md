@@ -3,7 +3,7 @@
 Dieses Repository beinhaltet die Dokumentation zu allen technischen Materialien im Projekt Make Your School.
 
 Eine gerenderte Version gibt es unter:
-https://Make-Your-School.github.io/mks-welcome/
+https://materialkoffer.makeyourschool.de/
 
 Stöbere gern in den verschiedenen Unterordnern bzw. Sub-Repositories - für jedes Bauteil gibt es hier ein Repository:
 https://github.com/orgs/Make-Your-School/repositories?q=mks-
