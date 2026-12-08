@@ -1,0 +1,11 @@
+import { C as inject } from "./vue.esm-bundler-CSDxXasc.js";
+//#region node_modules/quasar/src/composables/use-quasar/use-quasar.js
+/**
+* Returns the $q instance.
+* Equivalent to `this.$q` inside templates.
+*/
+function useQuasar() {
+	return inject("_q_");
+}
+//#endregion
+export { useQuasar as t };
