@@ -158,7 +158,7 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Vibration_Motor_v1.2` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Relay` - `minimal`: one button switches on, the other
       off.
-- [ ] `mks-SeeedStudio-Grove_Servo` - `minimal`, `HinUndHer`
+- [x] `mks-SeeedStudio-Grove_Servo` - all four examples (tested on the R4)
 - [ ] `mks-generic-mico_linear_servo` - `minimal`, `HinUndHer`
 - [ ] `mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3` - all four examples
 - [ ] `mks-generic-steppermotor_5VDC_32-Step_1-16_Gearing` - both examples
