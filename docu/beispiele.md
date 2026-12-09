@@ -27,6 +27,8 @@ markierten. Nach jedem Deploy aktualisiert die CI damit das Issue
 Damit ein Beispiel als ungetestet erkannt wird, muss die Zeile mit
 `**Hinweis:**` beginnen und `noch nicht ... getestet` enthalten.
 
+Wie man ein Beispiel mit der Hardware testet: [technical/hardware-test.md](./technical/hardware-test.md) (English).
+
 ## Kompilieren prüfen
 
 ```bash
