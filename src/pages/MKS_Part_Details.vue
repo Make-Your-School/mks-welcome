@@ -82,7 +82,9 @@ const part_description = computed(() => {
 import { useRouter } from 'vue-router'
 const router = useRouter()
 async function backHandler() {
-    if (navigation.canGoBack) {
+    // vue-router stores the previous in-app entry in history.state.back
+    // (the Navigation API is not available in older browsers)
+    if (window.history.state?.back) {
         console.log('canGoBack')
         await router.back()
         // Handle any required clean-up after
