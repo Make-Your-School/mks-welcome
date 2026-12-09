@@ -118,9 +118,7 @@ on what to look for.
 - [x] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal` (tested)
 - [x] #49 `mks-DFRobot-DFR0534` - `minimal`
 - [x] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples (tested on the R4)
-- [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - still open:
-      `client__DroidPad` (phone, import `droidpad led simple.json`, button toggles
-      the LED, app shows the state). `config` is tested.
+- [x] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - all five examples tested (`client__DroidPad` with a phone: button toggles the LED, app shows the state)
 - [x] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
       `UNO_R4_WiFi-RTC_NetworkTime` (tested)
 
