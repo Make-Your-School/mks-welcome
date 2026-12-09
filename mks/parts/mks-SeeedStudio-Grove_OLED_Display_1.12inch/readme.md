@@ -30,7 +30,7 @@ difficulty: 'advanced'
 ## Beschreibung
 Auf den 96x96 Pixel des OLED-Bildschirms können Bilder, Informationen oder auch Diagramme o.ä. in 16 Graustufen und hohem Kontrast dargestellt werden. Der Bildschirm lässt sich direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) über die serielle Schnittstelle I2C anschließen.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/) (englisch).
 
 
 

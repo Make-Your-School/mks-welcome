@@ -39,7 +39,7 @@ Bei Verlust eines Transponders ließe sich dieser nachträglich ohne Austausch d
 Schaue dir die Beispiele im Ordner [`examples`](./examples/) an.
 Dort haben wir verschiedene Szenarien hinterlegt.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-125KHz_RFID_Reader/) (englisch).
 Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
 
 
@@ -63,11 +63,6 @@ Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eing
 - Chip [`RDM630`](http://www.datarfid.com/product/showproduct.php?id=14) ([Datenblatt](https://github.com/SeeedDocument/125Khz_RFID_module-UART/blob/master/res/RDM630-Spec.pdf))
 - Lesbare Karten Typen:  EM4100, TK4200, EM4200
 
-
-## library
-
-Um dieses Bauteil zu verwenden, wird lediglich die Bibliothek "SoftwareSerial" benötigt.
-(diese ist schon fest in die Arduino IDE integriert - du musst nichts installieren.)
 
 ## Beispiele
 

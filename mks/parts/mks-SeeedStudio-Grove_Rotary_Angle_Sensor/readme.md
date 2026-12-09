@@ -29,7 +29,7 @@ Der Drehwinkelsensor kann den Drehwinkel seiner Drehachse bestimmen. Dafür best
 
 Eine der häufigsten Anwendungen eines Drehwinkelsensors (oder Drehpotentiometers) ist die Nutzung des Sensors als Drehknopf und damit als Eingabe. Mit einem solchen Drehknopf kann so beispielsweise die Helligkeit einer Leuchte oder die Geschwindigkeit eines Motors eingestellt werden.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/) (englisch).
 
 
 

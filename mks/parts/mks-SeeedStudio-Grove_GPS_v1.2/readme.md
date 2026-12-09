@@ -30,7 +30,7 @@ difficulty: 'advanced'
 ## Beschreibung
 Das GPS-Modul liefert seine genaue Position in Längen- und Breitengraden. Es kann dazu eingesetzt werden, um Bewegungen auf der Erde aufzuzeichnen oder auch Geotagging-Aufgaben zu bewältigen. Das Modul lässt sich direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) anschließen. Es kommuniziert über die serielle Schnittstelle I2C.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-GPS/) (englisch).
 
 
 

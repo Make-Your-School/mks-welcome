@@ -8,7 +8,7 @@ Zwei Stepper-Motoren drehen sich nacheinander in entgegengesetzte Richtungen.
 - schließe jeweils einen 5V Stepper-Motor am Pin-Header an
 - wenn der Stepper-Motor 5 Kabel hat, bleibt wahrscheinlich das rote Kabel übrig - es wird nicht an den Motortreiber angeschlossen
 - stelle die I2C Adressen ein (siehe unten)
-- installiere die `Grove_I2C_Motor_Driver` Library mit dem Library-Manager
+- installiere die Bibliothek `Grove I2C Motor Driver v1.3` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 - drücke den Reset Knopf auf beiden Motortreibern und dem Arduino
 

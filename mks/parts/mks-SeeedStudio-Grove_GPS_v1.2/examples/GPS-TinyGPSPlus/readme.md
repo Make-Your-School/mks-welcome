@@ -1,12 +1,12 @@
 # GPS - Position auswerten
 
-Die Library `TinyGPSPlus` wertet die Daten des GPS Moduls aus: Position, Höhe,
+Die Bibliothek `TinyGPSPlus` wertet die Daten des GPS Moduls aus: Position, Höhe,
 Geschwindigkeit, Datum und Uhrzeit.
 
 > **Hinweis:** dieses Beispiel wurde noch nicht mit einem GPS Modul getestet.
 
 - schließe das GPS Modul an Pin D2 auf dem Grove Shield an (nutzt D2 und D3)
-- installiere die Library `TinyGPSPlus` mit dem Library-Manager
+- installiere die Bibliothek `TinyGPSPlus` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 - gehe nach draußen oder ans Fenster - das GPS braucht freie Sicht zum Himmel
 - warte ein paar Minuten, bis das Modul genug Satelliten gefunden hat

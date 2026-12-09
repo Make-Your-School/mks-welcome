@@ -32,7 +32,7 @@ Das abgebildete Shield ist speziell für alle Raspberry Pi-ähnliche Einplatinen
 
 Beim Einsatz vom Grove Pi+ Shield können Fehler beim internen Bluetooth des Raspberry Pi's oder Fehler beim Serial Port des Grove Pi auftreten. Falls Bluetooth- oder serielle Schnitstellenprobleme auftreten wird die Verwendung des Raspberry Pi's ohne Grove Shield empfohlen.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/GrovePi_Plus/) (englisch).
 
 
 

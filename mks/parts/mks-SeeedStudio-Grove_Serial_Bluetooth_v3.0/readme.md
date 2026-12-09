@@ -53,11 +53,6 @@ So kann beispielsweise ein Bluetooth-Pin oder der angezeigte Bluetooth-Name eing
 - Modul-Bezeichnung `HM-01`
 - Chip `BC417143`
 
-## library
-
-Um dieses Bauteil zu verwenden, wird lediglich die Bibliothek "SoftwareSerial" benötigt.
-(diese ist schon fest in die Arduino IDE integriert - du musst nichts installieren.)
-
 ## Beispiele
 
 !!!show-examples:./examples/

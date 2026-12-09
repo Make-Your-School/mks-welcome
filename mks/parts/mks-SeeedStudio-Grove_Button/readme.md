@@ -59,7 +59,7 @@ Hier ist ein Video, welches erklärt wie man einen Taster anschließt und was ma
 
 ## Wichtige Links für die ersten Schritte:
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-Button/) (englisch).
 
 - [Seeed Studio Wiki - Taster](http://wiki.seeedstudio.com/Grove-Button/)
 

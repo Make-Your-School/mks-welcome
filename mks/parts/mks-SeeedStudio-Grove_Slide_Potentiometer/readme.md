@@ -29,7 +29,7 @@ Der Schiebepotentiometer ist ein veränderbarer Widerstand. Durch Verschieben de
 
 Der Schiebepotentiometer kann vor allem als Eingabe (Schieberegler) für einen Mikrocontroller verwendet werden. Mit einem solchen Schieberegler kann beispielsweise die Helligkeit einer Leuchte oder die Geschwindigkeit eines Motors eingestellt werden.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-Slide_Potentiometer/) (englisch).
 
 
 

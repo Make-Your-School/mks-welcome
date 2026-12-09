@@ -5,7 +5,7 @@
 Der Sensor erkennt die Farbe eines Gegenstands.
 
 - schließe den Farb Sensor an einen der I2C Steckplätze auf dem Grove Shield an
-- installiere die Library `Adafruit TCS34725`
+- installiere die Bibliothek `Adafruit TCS34725` (siehe [Bibliotheken](/topics/Bibliotheken))
 - optional: schließe eine RGB-LED (mit Vorwiderständen) an die Pins D3 (rot), D5 (grün) und D6 (blau) an
 - lade den Beispiel-Code auf den Arduino
 - halte farbige Gegenstände vor den Sensor

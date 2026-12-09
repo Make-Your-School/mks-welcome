@@ -29,7 +29,7 @@ Das WiFi-Modul ermöglicht es Informationen, Befehle und Daten kabellos zwischen
 
 Das WiFi-Modul ist eines der Grundsteine für alle vernetzte Projekte und Internet-of-Things-Projekte.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-UART_Wifi/) (englisch).
 
 Die genaue Bezeichnung des Moduls, die bei der Suche von Beschreibungen und Anleitungen wichtig sein kann, lautet ESP8266.
 

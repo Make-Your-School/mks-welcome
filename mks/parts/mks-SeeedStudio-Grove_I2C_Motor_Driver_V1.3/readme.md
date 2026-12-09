@@ -49,7 +49,7 @@ Der Treiber benötigt dabei eine separate Stromversorgung zwischen 6V und 15V.
 Ein Beispielprojekt könnte ein Roboter sein, der ein frei drehbares und zwei angetriebene Räder besitzt. Die zwei Räder können mithilfe des Motortreibers sowohl vorwärts als auch rückwärts gesteuert werden. 
 So kann der Roboter in alle Richtungen navigiert werden.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. 
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/) (englisch).
 Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponenten-Bezeichnung entsprechende Projektbeispiele und Tutorials.
 
 > [!wichtig]

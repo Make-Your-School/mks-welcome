@@ -5,7 +5,7 @@
 Auf Tastendruck am Computer wird ein Fernbedienungs-Signal gesendet.
 
 - schließe den Infrarot Sender an Pin D3 auf dem Grove Shield an
-- installiere die Library `IRremote` mit dem Library-Manager
+- installiere die Bibliothek `IRremote` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 
 ## Serieller Monitor

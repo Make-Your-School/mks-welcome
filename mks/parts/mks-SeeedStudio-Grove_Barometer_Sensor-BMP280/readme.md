@@ -32,7 +32,7 @@ Der Druck- und Temperatursensor besteht u.a. aus einem sogenannten Barometer. Di
 
 Das Modul wird beispielsweise in einer Messstation für Umweltdaten, wie Feinstaub, Lautstärke, Luftfeuchtigkeit, Luftdruck, Temperatur und UV-Strahlung eingesetzt. Alternativ kann der Sensor auch als Höhenmesser während eines Ballonflug oder in einem Gebäude verwendet werden.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-Barometer_Sensor-BMP280/) (englisch).
 
 
 

@@ -2,17 +2,17 @@ import { n as __exportAll } from "./chunk-f7LOQL_L.js";
 import { F as openBlock, G as withCtx, _ as createTextVNode, f as createBaseVNode, g as createStaticVNode, h as createElementBlock, v as createVNode, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
 import { t as importSingleFile } from "./helperFn-C91W5F4Z.js";
 //#region public/mks/topics/ArduinoIDE/readme.md
-var readme_exports$4 = /* @__PURE__ */ __exportAll({
-	default: () => _sfc_main$4,
-	excerpt: () => excerpt$4,
-	keywords: () => keywords$4,
-	title: () => title$4
+var readme_exports$5 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$5,
+	excerpt: () => excerpt$5,
+	keywords: () => keywords$5,
+	title: () => title$5
 });
-var _hoisted_1$4 = { class: "markdown-body" };
-var title$4 = "Arduino IDE";
-var keywords$4 = ["Arduino IDE", "Arduino-IDE"];
-var excerpt$4 = "<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n";
-var _sfc_main$4 = {
+var _hoisted_1$5 = { class: "markdown-body" };
+var title$5 = "Arduino IDE";
+var keywords$5 = ["Arduino IDE", "Arduino-IDE"];
+var excerpt$5 = "<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n";
+var _sfc_main$5 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {
@@ -23,8 +23,8 @@ var _sfc_main$4 = {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDCode = resolveComponent("MDCode");
-			return openBlock(), createElementBlock("div", _hoisted_1$4, [
-				_cache[9] || (_cache[9] = createStaticVNode("<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1><p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p><p><img src=\"/mks/topics/ArduinoIDE/IDE.png\" alt=\"Arduino IDE\"></p><h2 id=\"installieren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#installieren\">Installieren</a></h2><p>Falls sie noch nicht auf deinem Computer ist, lade sie von der <a href=\"https://www.arduino.cc/en/software\">Arduino Webseite</a> herunter.</p><h2 id=\"board-und-port-ausw%C3%A4hlen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#board-und-port-ausw%C3%A4hlen\">Board und Port auswählen</a></h2><ol><li>Verbinde das Board per USB-Kabel mit dem Computer.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Board</code> dein Board aus.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Port</code> den Anschluss aus, an dem das Board steckt.</li></ol><h2 id=\"die-wichtigsten-kn%C3%B6pfe\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#die-wichtigsten-kn%C3%B6pfe\">Die wichtigsten Knöpfe</a></h2><p><img src=\"/mks/topics/ArduinoIDE/toolbar.png\" alt=\"Werkzeugleiste der Arduino IDE mit den Knöpfen zum Überprüfen, Hochladen und für den seriellen Monitor\"></p>", 9)),
+			return openBlock(), createElementBlock("div", _hoisted_1$5, [
+				_cache[29] || (_cache[29] = createStaticVNode("<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1><p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p><p><img src=\"/mks/topics/ArduinoIDE/IDE.png\" alt=\"Arduino IDE\"></p><h2 id=\"installieren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#installieren\">Installieren</a></h2><p>Falls sie noch nicht auf deinem Computer ist, lade sie von der <a href=\"https://www.arduino.cc/en/software\">Arduino Webseite</a> herunter.</p><h2 id=\"board-und-port-ausw%C3%A4hlen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#board-und-port-ausw%C3%A4hlen\">Board und Port auswählen</a></h2><ol><li>Verbinde das Board per USB-Kabel mit dem Computer.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Board</code> dein Board aus.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Port</code> den Anschluss aus, an dem das Board steckt.</li></ol><h2 id=\"die-wichtigsten-kn%C3%B6pfe\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#die-wichtigsten-kn%C3%B6pfe\">Die wichtigsten Knöpfe</a></h2><p><img src=\"/mks/topics/ArduinoIDE/toolbar.png\" alt=\"Werkzeugleiste der Arduino IDE mit den Knöpfen zum Überprüfen, Hochladen und für den seriellen Monitor\"></p>", 9)),
 				createBaseVNode("ul", null, [
 					_cache[7] || (_cache[7] = createBaseVNode("li", null, [createBaseVNode("strong", null, "Haken"), createTextVNode(" (Überprüfen): prüft, ob dein Code Fehler enthält.")], -1)),
 					_cache[8] || (_cache[8] = createBaseVNode("li", null, [createBaseVNode("strong", null, "Pfeil"), createTextVNode(" (Hochladen): übersetzt den Code und lädt ihn auf das Board.")], -1)),
@@ -46,14 +46,14 @@ var _sfc_main$4 = {
 						_cache[6] || (_cache[6] = createTextVNode("."))
 					])
 				]),
-				_cache[10] || (_cache[10] = createBaseVNode("h2", {
+				_cache[30] || (_cache[30] = createBaseVNode("h2", {
 					id: "aufbau-eines-programms",
 					tabindex: "-1"
 				}, [createBaseVNode("a", {
 					class: "header-anchor",
 					href: "#aufbau-eines-programms"
 				}, "Aufbau eines Programms")], -1)),
-				_cache[11] || (_cache[11] = createBaseVNode("p", null, [
+				_cache[31] || (_cache[31] = createBaseVNode("p", null, [
 					createTextVNode("Ein Arduino-Programm heißt "),
 					createBaseVNode("em", null, "Sketch"),
 					createTextVNode(" und hat immer zwei Teile:")
@@ -65,7 +65,201 @@ var _sfc_main$4 = {
 					codeFilePath: "",
 					fileExists: "undefined"
 				}),
-				_cache[12] || (_cache[12] = createStaticVNode("<h2 id=\"beispiele-und-bibliotheken\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele-und-bibliotheken\">Beispiele und Bibliotheken</a></h2><ul><li>Unter <code>Datei</code> → <code>Beispiele</code> findest du fertige Programme zum Ausprobieren.</li><li>Manche Bauteile brauchen eine <em>Bibliothek</em> (zusätzlichen Code). Du installierst sie unter <code>Werkzeuge</code> → <code>Bibliotheken verwalten</code>.</li></ul><div class=\"markdown-alert markdown-alert-wichtig\"><p class=\"markdown-alert-title\">Wichtig</p><p>Achte darauf, genau die Bibliothek zu verwenden, die in der Beschreibung bei dem jeweiligen Sensor/Aktor genannt ist.</p><p>Es gibt durchaus viele Bibliotheken, die ähnlich sind - allerdings eben nicht identisch. Unsere Empfehlung ist jeweils mit dem dazugehörigen Beispiel getestet.</p></div><h2 id=\"wenn-etwas-nicht-klappt\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wenn-etwas-nicht-klappt\">Wenn etwas nicht klappt</a></h2><ul><li>Lies die Fehlermeldung im unteren Fenster. Oft steht dort die Zeile mit dem Fehler.</li><li>Prüfe, ob Board und Port richtig ausgewählt sind.</li><li>Probiere ein anderes USB-Kabel: Manche Kabel können nur laden und keine Daten übertragen.</li></ul>", 5))
+				_cache[32] || (_cache[32] = createBaseVNode("h2", {
+					id: "beispiele-und-bibliotheken",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#beispiele-und-bibliotheken"
+				}, "Beispiele und Bibliotheken")], -1)),
+				createBaseVNode("ul", null, [createBaseVNode("li", null, [
+					_cache[13] || (_cache[13] = createTextVNode("Unter ")),
+					_cache[14] || (_cache[14] = createBaseVNode("code", null, "Datei", -1)),
+					_cache[15] || (_cache[15] = createTextVNode(" → ")),
+					_cache[16] || (_cache[16] = createBaseVNode("code", null, "Beispiele", -1)),
+					_cache[17] || (_cache[17] = createTextVNode(" findest du fertige Programme zum Ausprobieren. Die Beispiele zu den Bauteilen kommen mit der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[9] || (_cache[9] = [createTextVNode("Bibliothek")])),
+						abbrDescription: withCtx(() => [
+							_cache[11] || (_cache[11] = createBaseVNode("h1", null, "Bibliotheken", -1)),
+							_cache[12] || (_cache[12] = createBaseVNode("p", null, "Eine Bibliothek ist fertiger Code von anderen Leuten. Du kannst ihn in deinem Programm benutzen, ohne ihn selbst zu schreiben.", -1)),
+							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/Bibliotheken" }, {
+								default: withCtx(() => _cache[10] || (_cache[10] = [createTextVNode("Mehr dazu →")])),
+								_: 1
+							})])
+						]),
+						_: 1
+					}),
+					_cache[18] || (_cache[18] = createTextVNode()),
+					_cache[19] || (_cache[19] = createBaseVNode("code", null, "MakeYourSchool", -1)),
+					_cache[20] || (_cache[20] = createTextVNode("."))
+				]), createBaseVNode("li", null, [
+					_cache[26] || (_cache[26] = createTextVNode("Manche Bauteile brauchen eine ")),
+					createBaseVNode("em", null, [createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[21] || (_cache[21] = [createTextVNode("Bibliothek")])),
+						abbrDescription: withCtx(() => [
+							_cache[23] || (_cache[23] = createBaseVNode("h1", null, "Bibliotheken", -1)),
+							_cache[24] || (_cache[24] = createBaseVNode("p", null, "Eine Bibliothek ist fertiger Code von anderen Leuten. Du kannst ihn in deinem Programm benutzen, ohne ihn selbst zu schreiben.", -1)),
+							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/Bibliotheken" }, {
+								default: withCtx(() => _cache[22] || (_cache[22] = [createTextVNode("Mehr dazu →")])),
+								_: 1
+							})])
+						]),
+						_: 1
+					})]),
+					_cache[27] || (_cache[27] = createTextVNode(" (zusätzlichen Code). Wie du sie installierst, steht auf der Seite ")),
+					createVNode(_component_router_link, { to: "/topics/Bibliotheken" }, {
+						default: withCtx(() => _cache[25] || (_cache[25] = [createTextVNode("Bibliotheken")])),
+						_: 1
+					}),
+					_cache[28] || (_cache[28] = createTextVNode("."))
+				])]),
+				_cache[33] || (_cache[33] = createBaseVNode("h2", {
+					id: "wenn-etwas-nicht-klappt",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#wenn-etwas-nicht-klappt"
+				}, "Wenn etwas nicht klappt")], -1)),
+				_cache[34] || (_cache[34] = createBaseVNode("ul", null, [
+					createBaseVNode("li", null, "Lies die Fehlermeldung im unteren Fenster. Oft steht dort die Zeile mit dem Fehler."),
+					createBaseVNode("li", null, "Prüfe, ob Board und Port richtig ausgewählt sind."),
+					createBaseVNode("li", null, "Probiere ein anderes USB-Kabel: Manche Kabel können nur laden und keine Daten übertragen.")
+				], -1))
+			]);
+		};
+	}
+};
+//#endregion
+//#region public/mks/topics/Bibliotheken/readme.md
+var readme_exports$4 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$4,
+	excerpt: () => excerpt$4,
+	keywords: () => keywords$4,
+	title: () => title$4
+});
+var _hoisted_1$4 = { class: "markdown-body" };
+var title$4 = "Bibliotheken";
+var keywords$4 = [
+	"Bibliothek",
+	"Bibliotheken",
+	"Library",
+	"Libraries",
+	"Bibliotheksverwalter",
+	"Library-Manager"
+];
+var excerpt$4 = "<h1 id=\"bibliotheken\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#bibliotheken\">Bibliotheken</a></h1>\n<p>Eine Bibliothek ist fertiger Code von anderen Leuten. Du kannst ihn in deinem Programm benutzen, ohne ihn selbst zu schreiben.</p>\n";
+var _sfc_main$4 = {
+	__name: "readme",
+	setup(__props, { expose: __expose }) {
+		__expose({ frontmatter: {
+			"title": "Bibliotheken",
+			"keywords": [
+				"Bibliothek",
+				"Bibliotheken",
+				"Library",
+				"Libraries",
+				"Bibliotheksverwalter",
+				"Library-Manager"
+			]
+		} });
+		return (_ctx, _cache) => {
+			const _component_router_link = resolveComponent("router-link");
+			const _component_MDAbbr = resolveComponent("MDAbbr");
+			return openBlock(), createElementBlock("div", _hoisted_1$4, [
+				_cache[22] || (_cache[22] = createBaseVNode("h1", {
+					id: "bibliotheken",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#bibliotheken"
+				}, "Bibliotheken")], -1)),
+				_cache[23] || (_cache[23] = createBaseVNode("p", null, "Eine Bibliothek ist fertiger Code von anderen Leuten. Du kannst ihn in deinem Programm benutzen, ohne ihn selbst zu schreiben.", -1)),
+				_cache[24] || (_cache[24] = createBaseVNode("p", null, "Viele Bauteile brauchen eine Bibliothek, damit du sie leicht ansteuern kannst. Der Code für ein Display oder einen GPS-Empfänger ist zum Beispiel ziemlich lang. Mit der Bibliothek reicht oft eine Zeile.", -1)),
+				_cache[25] || (_cache[25] = createBaseVNode("h2", {
+					id: "die-makeyourschool-bibliothek",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#die-makeyourschool-bibliothek"
+				}, "Die MakeYourSchool Bibliothek")], -1)),
+				_cache[26] || (_cache[26] = createBaseVNode("p", null, [
+					createTextVNode("Die Bibliothek "),
+					createBaseVNode("code", null, "MakeYourSchool"),
+					createTextVNode(" machst du "),
+					createBaseVNode("strong", null, "einmal"),
+					createTextVNode(" am Anfang. Danach hast du zwei Dinge:")
+				], -1)),
+				createBaseVNode("ul", null, [_cache[6] || (_cache[6] = createBaseVNode("li", null, "alle Bibliotheken, die die Beispiele auf dieser Seite brauchen, sind schon installiert", -1)), createBaseVNode("li", null, [
+					_cache[4] || (_cache[4] = createTextVNode("alle Beispiele der Bauteile sind direkt in der ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[0] || (_cache[0] = [createTextVNode("Arduino IDE")])),
+						abbrDescription: withCtx(() => [
+							_cache[2] || (_cache[2] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+							_cache[3] || (_cache[3] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
+								default: withCtx(() => _cache[1] || (_cache[1] = [createTextVNode("Mehr dazu →")])),
+								_: 1
+							})])
+						]),
+						_: 1
+					}),
+					_cache[5] || (_cache[5] = createTextVNode(" zu finden"))
+				])]),
+				_cache[27] || (_cache[27] = createBaseVNode("p", null, "So installierst du sie:", -1)),
+				createBaseVNode("ol", null, [
+					createBaseVNode("li", null, [
+						_cache[11] || (_cache[11] = createTextVNode("Klicke am linken Rand der ")),
+						createVNode(_component_MDAbbr, null, {
+							default: withCtx(() => _cache[7] || (_cache[7] = [createTextVNode("Arduino IDE")])),
+							abbrDescription: withCtx(() => [
+								_cache[9] || (_cache[9] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+								_cache[10] || (_cache[10] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+								createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
+									default: withCtx(() => _cache[8] || (_cache[8] = [createTextVNode("Mehr dazu →")])),
+									_: 1
+								})])
+							]),
+							_: 1
+						}),
+						_cache[12] || (_cache[12] = createTextVNode(" auf den Knopf mit dem Büchersymbol. Das ist der Bibliotheksverwalter."))
+					]),
+					_cache[13] || (_cache[13] = createBaseVNode("li", null, [
+						createTextVNode("Gib oben in die Suchleiste "),
+						createBaseVNode("code", null, "MakeYourSchool"),
+						createTextVNode(" ein.")
+					], -1)),
+					_cache[14] || (_cache[14] = createBaseVNode("li", null, [
+						createTextVNode("Klicke auf "),
+						createBaseVNode("code", null, "Installieren"),
+						createTextVNode(".")
+					], -1)),
+					_cache[15] || (_cache[15] = createBaseVNode("li", null, [
+						createTextVNode("Die IDE fragt, ob sie die Bibliotheken installieren soll, die dazugehören. Klicke auf "),
+						createBaseVNode("code", null, "Alle installieren"),
+						createTextVNode(" (englisch: "),
+						createBaseVNode("code", null, "Install all"),
+						createTextVNode(").")
+					], -1))
+				]),
+				_cache[28] || (_cache[28] = createStaticVNode("<h3 id=\"beispiele-finden\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#beispiele-finden\">Beispiele finden</a></h3><p>Unter <code>Datei</code> → <code>Beispiele</code> → <code>MakeYourSchool</code> gibt es für jedes Bauteil einen Ordner. Darin liegen die Beispiele, zum Beispiel:</p><p><code>Datei</code> → <code>Beispiele</code> → <code>MakeYourSchool</code> → <code>taster-knopf</code> → <code>Taster-minimal</code></p><p>Die Ordner heißen wie die kurze Adresse des Bauteils auf dieser Seite. Der Name des Beispiels beginnt mit dem Bauteil. Dahinter steht, was das Beispiel macht. Das einfachste Beispiel heißt immer <code>…-minimal</code>.</p>", 4)),
+				createBaseVNode("p", null, [
+					_cache[20] || (_cache[20] = createTextVNode("Findest du die Beispiele nicht, starte die ")),
+					createVNode(_component_MDAbbr, null, {
+						default: withCtx(() => _cache[16] || (_cache[16] = [createTextVNode("Arduino IDE")])),
+						abbrDescription: withCtx(() => [
+							_cache[18] || (_cache[18] = createBaseVNode("h1", null, "Arduino IDE", -1)),
+							_cache[19] || (_cache[19] = createBaseVNode("p", null, "Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.", -1)),
+							createBaseVNode("p", null, [createVNode(_component_router_link, { to: "/topics/ArduinoIDE" }, {
+								default: withCtx(() => _cache[17] || (_cache[17] = [createTextVNode("Mehr dazu →")])),
+								_: 1
+							})])
+						]),
+						_: 1
+					}),
+					_cache[21] || (_cache[21] = createTextVNode(" einmal neu."))
+				]),
+				_cache[29] || (_cache[29] = createStaticVNode("<h2 id=\"eine-einzelne-bibliothek-installieren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#eine-einzelne-bibliothek-installieren\">Eine einzelne Bibliothek installieren</a></h2><p>Brauchst du nur eine bestimmte Bibliothek, geht es genauso:</p><ol><li>Klicke am linken Rand auf den Knopf mit dem Büchersymbol.</li><li>Gib den Namen in die Suchleiste ein, zum Beispiel <code>Grove - LCD RGB Backlight</code>.</li><li>Klicke bei der richtigen Bibliothek auf <code>Installieren</code>.</li></ol><p>Beim Bauteil und bei jedem Beispiel steht, welche Bibliothek es braucht.</p><div class=\"markdown-alert markdown-alert-wichtig\"><p class=\"markdown-alert-title\">Wichtig</p><p>Achte darauf, genau die Bibliothek zu verwenden, die beim jeweiligen Sensor oder Aktor genannt ist.</p><p>Es gibt viele Bibliotheken, die ähnlich heißen, aber nicht gleich sind. Unsere Empfehlung ist mit dem dazugehörigen Beispiel getestet.</p></div><h2 id=\"wenn-etwas-nicht-klappt\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#wenn-etwas-nicht-klappt\">Wenn etwas nicht klappt</a></h2><ul><li>Steht im unteren Fenster <code>No such file or directory</code> und der Name einer Datei, fehlt eine Bibliothek. Installiere sie, wie oben beschrieben.</li><li>Gibt es mehrere Treffer in der Suche, nimm den mit genau dem Namen, der beim Bauteil steht.</li><li>Ein Beispiel läuft nur mit einer älteren Version der Bibliothek? Dann melde dich bei uns. Wir testen die Beispiele mit der aktuellen Version.</li></ul>", 7))
 			]);
 		};
 	}
@@ -482,7 +676,8 @@ var _sfc_main = {
 //#endregion
 //#region src/content_md/mksTopics.js
 var mksTopics = Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
-	"../../public/mks/topics/ArduinoIDE/readme.md": readme_exports$4,
+	"../../public/mks/topics/ArduinoIDE/readme.md": readme_exports$5,
+	"../../public/mks/topics/Bibliotheken/readme.md": readme_exports$4,
 	"../../public/mks/topics/Breadboard/readme.md": readme_exports$3,
 	"../../public/mks/topics/GroveSystem/readme.md": readme_exports$2,
 	"../../public/mks/topics/SerialMonitor/readme.md": readme_exports$1,

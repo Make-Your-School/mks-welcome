@@ -45,14 +45,8 @@ void loop() {
 
 ## Beispiele und Bibliotheken
 
-- Unter `Datei` → `Beispiele` findest du fertige Programme zum Ausprobieren.
-- Manche Bauteile brauchen eine _Bibliothek_ (zusätzlichen Code). Du installierst sie unter `Werkzeuge` → `Bibliotheken verwalten`.
-
-> [!wichtig]
-> Achte darauf, genau die Bibliothek zu verwenden, die in der Beschreibung bei dem jeweiligen Sensor/Aktor genannt ist.
->
-> Es gibt durchaus viele Bibliotheken, die ähnlich sind - allerdings eben nicht identisch.
-> Unsere Empfehlung ist jeweils mit dem dazugehörigen Beispiel getestet.
+- Unter `Datei` → `Beispiele` findest du fertige Programme zum Ausprobieren. Die Beispiele zu den Bauteilen kommen mit der Bibliothek `MakeYourSchool`.
+- Manche Bauteile brauchen eine _Bibliothek_ (zusätzlichen Code). Wie du sie installierst, steht auf der Seite [Bibliotheken](/topics/Bibliotheken).
 
 ## Wenn etwas nicht klappt
 

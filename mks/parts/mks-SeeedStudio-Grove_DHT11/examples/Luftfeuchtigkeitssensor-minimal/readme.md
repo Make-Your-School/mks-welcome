@@ -3,7 +3,7 @@
 Luftfeuchtigkeit und Temperatur werden regelmäßig angezeigt.
 
 - schließe den DHT11 Sensor an Pin D2 auf dem Grove Shield an
-- installiere die Library `Grove Temperature And Humidity Sensor` von *Seeed Studio* mit dem Library-Manager
+- installiere die Bibliothek `Grove Temperature And Humidity Sensor` von *Seeed Studio* (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 
 ## Serieller Monitor

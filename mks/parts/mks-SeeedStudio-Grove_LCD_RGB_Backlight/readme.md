@@ -36,7 +36,7 @@ Der LCD Bildschirm ist ein bisschen wie der Bildschirm dieses Laptops, nur *viel
 ### Aufbau
 
 1. Schließe das LCD an einen der I2C Pins des Grove-Shields an.
-1. Klicke am linken Rand der Arduino IDE auf den Knopf mit Büchersymbol (das ist der Bibliotheksverwalter) und suche nach `Grove LCD RGB Backlight`, klicke anschließend auf installieren. Das ist eine Bibliothek mit Code, damit man den LCD leicht bedienen kann.
+1. Installiere die Bibliothek `Grove - LCD RGB Backlight` (siehe [Bibliotheken](/topics/Bibliotheken)). Sie hilft dir, den Bildschirm leicht zu bedienen.
 1. Lade den Beispielcode unten auf den Arduino und führe ihn aus.
 1. Auf dem LCD wird nun `Hallo, Welt!` und die Sekunden ab Programmstart angezeigt.
 1. Danach kannst du folgendes machen:
@@ -66,7 +66,7 @@ Der Schalter auf dem Grove Shield muss auf `5V` stehen.
 
 ## Wichtige Links für die ersten Schritte:
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/) (englisch).
 
 - [Seeed Studio Wiki](http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/) [- LCD Display](http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/)
 

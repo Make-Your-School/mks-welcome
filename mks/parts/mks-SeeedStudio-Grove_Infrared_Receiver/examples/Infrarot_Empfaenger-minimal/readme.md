@@ -5,7 +5,7 @@
 Empfange die Signale einer Fernbedienung.
 
 - schließe den Infrarot Empfänger an Pin D2 auf dem Grove Shield an
-- installiere die Library `IRremote` mit dem Library-Manager
+- installiere die Bibliothek `IRremote` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 
 ## Serieller Monitor

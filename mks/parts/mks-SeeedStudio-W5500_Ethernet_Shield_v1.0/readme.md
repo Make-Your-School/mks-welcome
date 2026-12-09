@@ -29,7 +29,7 @@ Das Ethernet Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikrocon
 
 Diese spezielle Ausführung erweitert einen Arduino um einen Ethernet-Anschluss. Dadurch kann der Mikrocontroller in ein LAN-Netzwerk eingebunden werden und damit auch beispielsweise Sensordaten ins Internet streamen. Dieses Modul ist ebenfalls der Grundstein für jedes Internet-of-Things-Projekt.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/W5500_Ethernet_Shield_v1.0/) (englisch).
 
  
 

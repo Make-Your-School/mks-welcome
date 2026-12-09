@@ -59,10 +59,7 @@ Hier ist eine Übersicht, welche Motoren es gibt und was sie machen:
     (z.B. mit einem *weiblich-weiblich* Jumper-Kabel)
 <!-- 1. Schließe eine Batterie an den Motortreiber. Nimm dazu eine 9V-Blockbatterie und einen Batterieclip. Es sollte in etwa so aussehen:  
     ![Aufbau](./aufbau.avif) -->
-1. Öffne die Arduino IDE und klicke am linken Rand auf das Symbol mit den Büchern (das ist der Bibliotheksverwalter). 
-    - Suche nach `Grove I2C Motor Driver`
-    - klicke anschließend auf Installieren
-    - Das ist eine Bibliothek mit Code, mit der man den Motortreiber steuern kann.
+1. Installiere die Bibliothek `Grove I2C Motor Driver v1.3` (siehe [Bibliotheken](/topics/Bibliotheken)). Sie hilft dir, den Motortreiber zu steuern.
 1. Nimm den untenstehenden Code mit dem Namen `Schrittmotor-mitGrossemMotortreiber` und lade ihn auf den Arduino hoch. 
 1. Der Motor sollte sich nun abwechselnd hin- und herdrehen.
     - spiele mit den Werten in `Motor.StepperRun(512);` 
@@ -79,7 +76,7 @@ Hier ist eine Anleitung, wie man ihn benutzt:
 1. Der normale Weg, wäre alles mit einzelnen Kabeln zu verbinden, aber am schnellsten verbindet man es und testet es so:  
 ![](./uebersicht.avif)  
 So stecken die Pins `IN1` - `IN4` vom Motortreiber bei dem Arduino in den Pins `3` - `6`. Jetzt müssen wir noch `GND` und `VCC` verbinden, das machen wir mit Kabeln, die wir zu den gleichnamigen Pins am Arduino stecken (siehe Bild). Jetzt ist alles verbunden. Nun brauchen wir den Code.
-1. Um den Schrittmotor zu benutzen braucht man eine Bibliothek (das ist Code, den andere Leute geschrieben haben, den wir nutzen). Klicke dazu links im Programm auf das Büchersymbol. Das öffnet eine Seitenleiste. Gebe dort oben im Suchfeld `Stepper` ein und klicke bei der Bibliothek mit diesem Namen auf installieren (falls nicht schon geschehen).
+1. Installiere die Bibliothek `Stepper` (siehe [Bibliotheken](/topics/Bibliotheken)), falls nicht schon geschehen.
 1. Öffne unten das Codebeispiel mit dem Namen `Schrittmotor-28BYJ_48` und kopiere es und füge es in der Arduino IDE ein. Falls du den Motortreiber nicht genau mit den Pins `3` - `6` verbunden hast, dann ändere die Pins im Code entsprechend. 
 1. Lade den Code auf den Arduino hoch und teste ob es funktioniert. 
 
@@ -98,7 +95,7 @@ Dieser Motortreiber hat den Namen "28BYJ-48". Hier sind ein paar Anleitungen daz
 
 ## Wichtige Links für die ersten Schritte:
 
-Weitere Hintergrundinformationen, ein Beispielaufbau und alle benötigten Programmbibliotheken lassen sich über gängige Suchmaschinen finden, indem man die genauen Komponentenbezeichnungen eingibt.
+Mehr Informationen findest du, wenn du die genaue Bezeichnung des Bauteils in eine Suchmaschine eingibst.
 
 - [Adafruit Schrittmotor](https://www.adafruit.com/product/858)
     - hier findest du Bilder wie der Steppermotor innen aussieht.

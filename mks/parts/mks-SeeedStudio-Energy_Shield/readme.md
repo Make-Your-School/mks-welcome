@@ -31,7 +31,7 @@ Diese spezielle Ausführung ermöglicht es, das eigene Projekt über ganz versch
 
 Mit diesem Modul kann beispielsweise ein solarbetriebenes Projekt realisiert werden: Ein Solarpanel wird als Hauptstromversorgung angeschlossen. Ein Li-Po-Akku dient als Zwischenspeicher und wird immer aufgeladen, sobald das Solarpanel genügend Strom erzeugt. Nun können Mikrocontroller angesteckt oder per USB mit Strom versorgt werden.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Energy_Shield/) (englisch).
 
 
 

@@ -10,7 +10,7 @@ material_short_descr: "Seeed Studio Grove – White LED"
 manufacture: "Seeed Studio"
 manufacture_url: "https://www.seeedstudio.com/"
 repo_name: "mks-SeeedStudio-Grove_LED_Socket"
-product_url: "http://wiki.seeedstudio.com/Grove-LED_Socket_Kit/)"
+product_url: "http://wiki.seeedstudio.com/Grove-LED_Socket_Kit/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_LED_Socket.git"
 repo_prefix: "mks"
 repo_part: "Grove_LED_Socket"
@@ -48,7 +48,7 @@ Mit einem Kreuz-Schraubenzieher kann man kann die Helligkeit der LED ändern und
 
 ## Weitere Informationen
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-LED_Socket_Kit/) (englisch).
 
 
 ## Beispiele

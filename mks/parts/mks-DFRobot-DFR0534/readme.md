@@ -112,7 +112,7 @@ Eine große Auswahl an frei verfügbaren Sound-Effekten findest du auf:
 
 ### 3 Programmieren
 
-Bitte die Library `DFR0534` über den Library-Manager installieren. Das macht man in der Arduino IDE links bei dem Büchersymbol. Klicke dort oben auf die Suchleiste und gib dann DFR0534 ein. Dort findest du dann ein Ergebnis mit diesem Namen, welches du installieren kannst.
+Installiere die Bibliothek `DFR0534` (siehe [Bibliotheken](/topics/Bibliotheken)).
 
 ## Beispiele
 

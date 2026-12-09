@@ -1,6 +1,6 @@
 # LEDMatrix - eigene Animation
 
-![](<./mys animation m.avif>)
+![](./mys-animation-m.avif)
 
 Du benötigst keine externen Bauteile.
 

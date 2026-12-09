@@ -31,7 +31,7 @@ Mit den Makey-Makey-Modulen lassen sich viele Alltagsgegenst채nde in Eingabeger�
 
 Dadurch lassen sich beispielsweise Fr체chte oder auch Treppenstufen zu Klaviertasten verwandeln.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf der offiziellen Produktseite von Makey Makey zusammengefasst. Zus채tzlich findet man 체ber alle g채ngigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du auf der [Produktseite von Makey Makey](https://www.makeymakey.com/).
 
 
 

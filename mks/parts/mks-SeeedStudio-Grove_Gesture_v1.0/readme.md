@@ -34,7 +34,7 @@ Der Sensor kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-G
 
 Das Modul kann beispielsweise zum Auslösen eines automatischen Seifenspenders eingesetzt werden.
 
-Alle weiteren Hintergrundinformationen, sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnungen entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Grove-Gesture_v1.0/) (englisch).
 
 Die genaue Bezeichnung des Sensors, die bei der Suche von Beschreibungen und Anleitungen wichtig sein kann, lautet PAJ7620U2.
 

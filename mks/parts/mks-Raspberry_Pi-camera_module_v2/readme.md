@@ -29,7 +29,7 @@ Das Kameramodul kann wie eine handelsübliche Webcam eingesetzt werden. Die Kame
 
 Ideale Anwendungsbereiche des Moduls sind unter anderem Überwachungskameras, sowie Haus- und Wildtierbeobachtungen. Für dunklere Lichtverhältnisse empfiehlt sich die NoIR-Version der Raspberry Pi Camera V2.
 
-Alle weiteren Hintergrundinformationen, sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnungen.
+Mehr Informationen findest du, wenn du die genaue Bezeichnung des Bauteils in eine Suchmaschine eingibst.
 
 
 

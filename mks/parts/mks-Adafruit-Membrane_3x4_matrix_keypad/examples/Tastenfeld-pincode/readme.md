@@ -6,7 +6,7 @@ Ein kleines Zahlenschloss: gib den richtigen 4-stelligen PIN ein.
 
 - verbinde die Reihen des Tastenfelds mit den Pins D8, D7, D6, D5
 - verbinde die Spalten des Tastenfelds mit den Pins D4, D3, D2
-- installiere die Library `Keypad`
+- installiere die Bibliothek `Keypad` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 
 ## Serieller Monitor

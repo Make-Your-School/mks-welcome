@@ -9,7 +9,7 @@ Der Sensor misst den Abstand zu einem Hindernis.
 > Die Library `Ultrasonic` funktioniert mit diesem Beispiel **nicht**.
 
 - schließe den Ultraschall Sensor an Pin D7 auf dem Grove Shield an
-- installiere die Library `Grove Ultrasonic Ranger` von *Seeed Studio* mit dem Library-Manager
+- installiere die Bibliothek `Grove Ultrasonic Ranger` von *Seeed Studio* (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 - halte deine Hand vor den Sensor
 - eine Hand wird nur bis etwa 70 cm erkannt - für größere Abstände brauchst du ein größeres Ziel

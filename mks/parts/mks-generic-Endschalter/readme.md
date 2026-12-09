@@ -73,11 +73,6 @@ So wird die bevorstehende Kollision erkannt und kann vermieden werden.
 
 -   -
 
-## library
-
-keine library nötig.
-
-
 ## Beispiele
 
 !!!show-examples:./examples/
@@ -92,15 +87,15 @@ keine library nötig.
 -   nehm Beispiel Code
     -   kopiere von hier drüber in neuen leeren arduino sketch
     -   oder direkt über das Menü der Arduino IDE \*1:
-        `Datei-Beispiele-MakeYourSchool-Taster-Endschalter-Endschalter_Minimal`
+        `Datei → Beispiele → MakeYourSchool → endschalter-anschlag → Endschalter-minimal`
 -   Sketch Hochladen
 -   Das Sollte nun passieren:
     -   Öffne den Serial-Monitor (Symbol ganz rechts oben in der IDE)
     -   Wenn du nun den Endschalter drückst sollte `Endschalter wurde gerade gedrückt!` angezeigt werden.
     -   Wenn du ihn wieder los lässt sollte `Endschalter wurde wieder geöffnet` angezeigt werden.
 
-\*1: dafür musst du einmalig die `MakeYourSchool` library installiert haben.
-diese bringt alle hier im system vorhandenen Beispielcodes in die IDE..
+\*1: dafür musst du einmalig die Bibliothek `MakeYourSchool` installiert haben (siehe [Bibliotheken](/topics/Bibliotheken)).
+Sie bringt alle Beispiele in die IDE.
 
 
 

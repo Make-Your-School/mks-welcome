@@ -10,7 +10,7 @@ material_short_descr: "Membrane 3x4 Matrix Keypad + Extras 3x4"
 manufacture: "Adafruit"
 manufacture_url: "https://www.adafruit.com/"
 repo_name: "mks-Adafruit-Membrane_3x4_matrix_keypad"
-product_url: "www.adafruit.com/product/419"
+product_url: "https://www.adafruit.com/product/419"
 clone_url: "https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix_keypad.git"
 repo_prefix: "mks"
 repo_part: "Membrane_3x4_matrix_keypad"
@@ -46,7 +46,7 @@ Tastenfelder sind überall. Digital in Handys, an Snackautomaten am Bahnhof oder
 ![connected](./connector-connected.avif)  
 Mit Kabeln würde es in etwa so aussehen:  
 ![cables-setup](./setup-cables.avif)
-1. Gehe in die Arduino IDE und klicke am linken Rand der Arduino IDE auf den Knopf mit Büchersymbol (das ist der Bibliotheksverwalter) und suche nach `Keypad`, klicke anschließend auf installieren. Das ist eine Bibliothek mit Code, damit man das Tastenfeld leicht bedienen kann.
+1. Installiere die Bibliothek `Keypad` (siehe [Bibliotheken](/topics/Bibliotheken)). Sie hilft dir, das Tastenfeld leicht zu bedienen.
 1. Gehe in der Arduino IDE oben auf `Werkzeuge` und klicke auf `Serieller Monitor`. Dadurch öffnet sich unten ein Fenster, wo man Nachrichten vom Arduino auf dem Laptop sehen kann.
 1. Nehme einer der  Beispielcodes von unten und lade ihn auf den Arduino. Drücke nun auf den Tasten des Tastenfelds herum und siehe im Seriellen Monitor, ob es funktioniert!
 
@@ -62,7 +62,7 @@ Mit Kabeln würde es in etwa so aussehen:
 
 ## Wichtige Links für die ersten Schritte:
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf der Produktseite zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponenten-Bezeichnungen.
+Mehr Informationen findest du auf der [Produktseite](https://www.adafruit.com/product/419).
 
 - [How to Set Up a Keypad on an Arduino](https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/) (Englisch)
 - [Interface 4×3 & 4×4 Membrane Keypad with Arduino](https://lastminuteengineers.com/arduino-keypad-tutorial/) (Englisch)

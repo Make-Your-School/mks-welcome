@@ -30,7 +30,7 @@ Das Grove Base Shield ist eine Erweiterungsplatine für Arduino-ähnliche Mikroc
 
 Das abgebildete Shield ist speziell für alle Arduino-ähnlichen Controller entwickelt. Das Shield stellt alle wichtigen Anschlüsse des Mikrocontrollers auf vereinfachten Steckplätzen zur Verfügung, sodass alle weiteren Komponenten über standardisierte Steckkabel angeschlossen werden können (ohne zu löten). Das Shield stellt so digitale und analoge Anschlüsse sowie die seriellen Anschlüsse I2C und SPI in komfortablen Steckplätzen bereit.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](https://wiki.seeedstudio.com/Base_Shield_V2/) (englisch).
 
 **Wichtige Hinweise:**
 

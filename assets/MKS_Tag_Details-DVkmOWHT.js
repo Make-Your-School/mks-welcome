@@ -1,8 +1,8 @@
 import { B as resolveDynamicComponent, F as openBlock, G as withCtx, at as unref, p as createBlock, v as createVNode } from "./vue.esm-bundler-CSDxXasc.js";
 import { t as useMeta } from "./use-meta-KML9tYpJ.js";
-import { n as useMDContentStore } from "./mdContent-CD5jQY50.js";
+import { n as useMDContentStore } from "./mdContent-BnOT7TGX.js";
 import { t as QPage_default } from "./QPage-BuRa0LBk.js";
-import { t as TagBauteilListe_default } from "./TagBauteilListe-htgu1Q1f.js";
+import { t as TagBauteilListe_default } from "./TagBauteilListe-DGWPjhky.js";
 //#region src/pages/MKS_Tag_Details.vue
 var _sfc_main = {
 	__name: "MKS_Tag_Details",

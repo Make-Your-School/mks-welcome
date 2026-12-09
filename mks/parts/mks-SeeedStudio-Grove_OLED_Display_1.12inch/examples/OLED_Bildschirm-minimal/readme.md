@@ -5,5 +5,5 @@
 Das Display zeigt `Hallo, Welt!` an.
 
 - schließe das OLED Display an einen der I2C Steckplätze auf dem Grove Shield an
-- installiere die Library `U8g2`
+- installiere die Bibliothek `U8g2` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino

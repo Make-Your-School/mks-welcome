@@ -8,7 +8,7 @@ allerdings ist es aktuell nicht gelungen ein einfaches Funktionsfähiges Beispie
 
 Grundsätzlich gibt es einige Fertige Beispiele in der Arduino IDE:
 
-- library `ArduinoBLE` per Library Manager installieren
+- installiere die Bibliothek `ArduinoBLE` (siehe [Bibliotheken](/topics/Bibliotheken))
 - und dann in den Beispielen nachschauen.
 
 der R4 hat das Bluetooth Low Energy (kurz Bluetooth LE oder BLE) verfügbar.

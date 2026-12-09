@@ -13,7 +13,7 @@ repo_name: "mks-SeeedStudio-Grove_Voltage_Divider"
 repo_prefix: "mks"
 repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Voltage_Divider"
-product_url: "http://wiki.seeedstudio.com/Grove-Voltage_Divider/)"
+product_url: "http://wiki.seeedstudio.com/Grove-Voltage_Divider/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Voltage_Divider.git"
 embedded_example_file: "examples/Spannungsteiler-minimal/Spannungsteiler-minimal.ino"
 status: 'active'
@@ -42,7 +42,7 @@ Mit dem Spannungsteiler kann z.B. der ungefähre Füllstand eines Li-Po-Akkus er
 
 ACHTUNG: Hiermit können keine Spannungsquellen oder Stromversorgungen umgewandelt werden. Es dient lediglich der Messung oder Erfassung von Spannungen.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen meist nur mit der Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/Grove-Voltage_Divider/) (englisch).
 
  
 

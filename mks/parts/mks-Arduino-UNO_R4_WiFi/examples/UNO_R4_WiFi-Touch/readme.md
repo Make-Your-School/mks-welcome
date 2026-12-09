@@ -6,7 +6,7 @@ Dieses Beispiel zeigt dir, wie das funktioniert.
 - Baue dir aus einem Stück Kabel und etwas Alufolie einen Sensor.
     - Im einfachsten Fall reicht auch nur ein Stück Kabel aus.
 - Verbinde diesen mit Pin A1.
-- Installiere die folgende Library über den Library-Manager:
+- Installiere die folgende Bibliothek (siehe [Bibliotheken](/topics/Bibliotheken)):
     - `Arduino_CapacitiveTouch`
 - Lade den Sketch hoch.
 

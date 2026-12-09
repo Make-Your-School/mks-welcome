@@ -10,7 +10,7 @@ Infrarot Empfänger und einen Arduino. Beide werden am selben Arduino angeschlos
 - schließe den Infrarot Empfänger an Pin D2 auf dem Grove Shield an
 - schließe den Infrarot Sender an Pin D3 auf dem Grove Shield an
 - richte beide so aus, dass sie sich direkt ansehen
-- installiere die Library `IRremote` mit dem Library-Manager
+- installiere die Bibliothek `IRremote` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 - halte deine Hand dazwischen - die eingebaute LED leuchtet
 

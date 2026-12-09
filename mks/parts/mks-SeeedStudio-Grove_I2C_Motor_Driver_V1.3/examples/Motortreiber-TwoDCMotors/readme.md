@@ -7,7 +7,7 @@ Mit zwei Motortreibern werden vier DC-Motoren gesteuert.
 - verbinde zwei Motortreiber mit je einem I2C Steckplatz auf dem Grove Shield
 - schließe an jeden Motortreiber zwei DC-Motoren an
 - stelle die I2C Adressen ein (siehe unten)
-- installiere die `Grove_I2C_Motor_Driver` Library mit dem Library-Manager
+- installiere die Bibliothek `Grove I2C Motor Driver v1.3` (siehe [Bibliotheken](/topics/Bibliotheken))
 - lade den Beispiel-Code auf den Arduino
 - drücke den Reset Knopf auf beiden Motortreibern und dem Arduino
 

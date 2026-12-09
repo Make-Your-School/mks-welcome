@@ -8,7 +8,7 @@ Die aktuelle Uhrzeit wird dann auf der LED-Matrix angezeigt.
 
 Du benötigst keine externen Bauteile.
 
-- Installiere die folgenden zwei Libraries über den Library-Manager:
+- Installiere die folgenden zwei Bibliotheken (siehe [Bibliotheken](/topics/Bibliotheken)):
     - `NTPClient`
     - `ArduinoGraphics`
 - Lade den Sketch hoch.

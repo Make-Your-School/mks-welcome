@@ -31,7 +31,7 @@ Diese spezielle Ausführung erweitert einen Arduino um einen SD-Karten-Anschluss
 
 Das Shield wird auf den Arduino gesteckt und ist damit mit allen relevanten Anschlüssen des Controllers verbunden. Es nutzt die serielle Schnittstelle SPI und lässt alle anderen Anschlusspins des Arduinos unberührt. Es stellt zusätzlich zwei serielle Anschlüsse in Form des standardisierten Grove-Steckplatzes bereit.
 
-Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau und alle notwendigen Programmbibliotheken sind auf dem offiziellen Wiki (bisher nur in englischer Sprache) von Seeed Studio zusammengefasst. Zusätzlich findet man über alle gängigen Suchmaschinen durch die Eingabe der genauen Komponentenbezeichnung entsprechende Projektbeispiele und Tutorials.
+Mehr Informationen findest du im [offiziellen Wiki von Seeed Studio](http://wiki.seeedstudio.com/SD_Card_shield_V4.0/) (englisch).
 
 
 

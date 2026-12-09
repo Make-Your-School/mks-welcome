@@ -1,5 +1,5 @@
 import { F as openBlock, G as withCtx, at as unref, f as createBaseVNode, p as createBlock, v as createVNode } from "./vue.esm-bundler-CSDxXasc.js";
-import { n as readme_exports, t as _sfc_main$1 } from "./readme-DpoK3MRB.js";
+import { n as readme_exports, t as _sfc_main$1 } from "./readme-OJZoukzI.js";
 import { t as QPage_default } from "./QPage-BuRa0LBk.js";
 //#region src/pages/dev/MDDev.vue
 var _hoisted_1 = { style: { "overflow": "scroll" } };
