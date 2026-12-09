@@ -4,7 +4,7 @@ import { t as useMeta } from "./use-meta-KML9tYpJ.js";
 import { t as QIcon_default } from "./QIcon-D-CDqjGS.js";
 import { n as useCheckboxEmits, r as useCheckboxProps, t as useCheckbox } from "./use-checkbox-iYNIN400.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-C2m3N2IV.js";
+import { t as useMDContentStore } from "./mdContent-DtworOZI.js";
 import { t as QSelect_default } from "./QSelect-BWOdaEsl.js";
 //#region node_modules/quasar/src/components/toggle/QToggle.js
 var QToggle_default = createComponent({
