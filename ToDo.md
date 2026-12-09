@@ -89,6 +89,12 @@ on what to look for.
       hint appear?
 - [x] `mks-SeeedStudio-Grove_Rotary_Angle_Sensor` - `minimal` (tested on the R4):
       LED brightness and printed angle follow the sensor.
+- [ ] `mks-Adafruit-Membrane_3x4_matrix_keypad` - `tastfeld_minimal`,
+      `tastfeld_pincode` (rewritten): wiring D8-D5 rows, D4-D2 columns, does
+      every key print, does the PIN `1234` work?
+- [ ] `mks-SeeedStudio-Grove_Ear-clip_Heart_Rate_Sensor` - `minimal` (new,
+      with readme, OLED code removed): does the sensor give one pulse per
+      beat on D2? Is the printed pulse plausible?
 - [ ] `mks-SpectraSymbol-Flex_Sensor_v1` - `minimal` (rewritten): wiring as in
       the schematic, do `wertGerade` / `wertGebogen` fit?
 - [ ] `mks-SeeedStudio-Grove_Temperature_Sensor_V1.2` - `minimal` (rewritten):
