@@ -9,7 +9,17 @@ const reposDataFile = './reposData.json'
 const submodule_pathBase = './public/mks/parts/'
 
 async function createExample(repoData) {
-    const exampleName = `${repoData.frontmatter.repo_part}_minimal`
+    // Teil-Beschreibung: the name of the part from the title, see docu/beispiele.md
+    const partName = repoData.frontmatter.title
+        .replace(/\(.*?\)/g, '')
+        .split('/')[0]
+        .replace(/ä/g, 'ae')
+        .replace(/ö/g, 'oe')
+        .replace(/ü/g, 'ue')
+        .replace(/ß/g, 'ss')
+        .replace(/[^A-Za-z0-9]+/g, '_')
+        .replace(/^_|_$/g, '')
+    const exampleName = `${partName}-minimal`
     const filepath = path.join('..', repoData.submodule_path, 'examples', exampleName)
     fs.mkdirSync(filepath, { recursive: true })
 

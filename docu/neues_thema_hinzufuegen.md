@@ -16,8 +16,8 @@ public/mks/topics/
     ├── readme.md
     ├── ide-serial-monitor-opened.png
     └── examples/
-        └── SerialPrint_minimal/
-            └── SerialPrint_minimal.ino
+        └── Serieller_Monitor-minimal/
+            └── Serieller_Monitor-minimal.ino
 ```
 
 Der Ordnername wird Teil der Adresse (`/topics/SerialMonitor`). Verwende ihn ohne Leerzeichen und Umlaute.

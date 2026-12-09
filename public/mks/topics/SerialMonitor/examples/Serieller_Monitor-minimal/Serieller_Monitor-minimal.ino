@@ -21,7 +21,7 @@ void setup() {
     }
     delay(500);
     // zeige was gerade auf dem Arduino läuft
-    Serial.println("SerialPrint_minimal.ino");
+    Serial.println("Serieller_Monitor-minimal.ino");
 
     pinMode(ledPin, OUTPUT);
 }

@@ -22,17 +22,17 @@ const contentJSONRef = useTemplateRef('content-json-ref')
 // let contentJSON = {}
 const content = shallowRef({})
 
-// function sort_examples(examples) {
-//     const checkKey = (key) =>
-//         key.includes('minimal') || key.includes('simple') || key.includes('einfach')
+// the simplest examples (`...-minimal`) first, then the others in alphabetical order.
+function sort_examples(examples) {
+    const checkKey = (key) =>
+        key.includes('minimal') || key.includes('simple') || key.includes('einfach')
 
-//     const entries = Object.entries(examples)
-//     const firstEntries = entries.filter(([key]) => checkKey(key))
-//     const otherEntries = entries.filter(([key]) => !checkKey(key))
-//     otherEntries.sort(([a], [b]) => a.localeCompare(b))
-//     const sortedEntries = [...firstEntries, ...otherEntries]
-//     return sortedEntries
-// }
+    const entries = Object.entries(examples)
+    const firstEntries = entries.filter(([key]) => checkKey(key))
+    const otherEntries = entries.filter(([key]) => !checkKey(key))
+    otherEntries.sort(([a], [b]) => a.localeCompare(b))
+    return Object.fromEntries([...firstEntries, ...otherEntries])
+}
 
 function fixWhitespace(obj) {
     for (const [item_name, item] of Object.entries(obj)) {
@@ -57,11 +57,7 @@ onMounted(() => {
         // console.log('parsed', parsed)
         fixWhitespace(parsed)
         // console.log('fixed white-space', parsed)
-        content.value = parsed
-        // const sorted = sort_examples()
-        // console.log('sorted', sorted)
-        // content.value = sorted
-        // console.log('content', content)
+        content.value = sort_examples(parsed)
     } catch (error) {
         console.log(error)
     }
