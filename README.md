@@ -50,7 +50,6 @@ Im Ordner [`public/mks/tags/`](./public/mks/tags/) findest du die Erklärungen f
             - [`UART.md`](./public/mks/abbr/UART.md)
             - ...
 
-
 ## contributions
 
 ### mks-welcome Struktur & Inhalt
