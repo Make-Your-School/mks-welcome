@@ -50,8 +50,8 @@ This is an SPA (no pre-rendered pages): the alias is resolved in the browser, on
 
 The settings page has _Adressen der Bauteile_:
 
-- `teil` (_Einfach_): the part overview and the tag lists link to `/teil/…`
-- `part` (_Technisch_, default): they link to `/part/…`
+- `teil` (_Einfach_, default): the part overview and the tag lists link to `/teil/…`
+- `part` (_Technisch_): they link to `/part/…`
 
 It is `settings.part_url_style` in `src/stores/mdContent.js` and is kept in the `LocalStorage` of the browser (`mks-part-url-style`).
 It is the only setting that is kept between visits so far.

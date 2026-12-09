@@ -233,7 +233,7 @@ const filterByMaterialType = (obj, by_material_type) => {
 export const URL_STYLE_STORAGE_KEY = 'mks-part-url-style'
 const loadUrlStyle = () => {
     const stored = LocalStorage.getItem(URL_STYLE_STORAGE_KEY)
-    return [URL_STYLE_PART, URL_STYLE_TEIL].includes(stored) ? stored : URL_STYLE_PART
+    return [URL_STYLE_PART, URL_STYLE_TEIL].includes(stored) ? stored : URL_STYLE_TEIL
 }
 
 export const useMDContentStore = defineStore('MDContent', {
