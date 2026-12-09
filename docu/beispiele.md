@@ -160,6 +160,10 @@ Ein Satz: was passiert.
   ausgehen - keine Hinweise zu alten Versionen.
   Der Name steht auch im Feld `arduino_libraries` in der `readme.md` des Bauteils
   (siehe [neues_bauteil_hinzufuegen.md](./neues_bauteil_hinzufuegen.md)).
+    - Genau der Name aus dem Bibliotheksverwalter, eine Zeile pro Bibliothek:
+      `- installiere die Bibliothek `Grove - LCD RGB Backlight` (siehe [Bibliotheken](/topics/Bibliotheken))`
+    - Wie man eine Bibliothek installiert, steht nur auf der Seite
+      [Bibliotheken](/topics/Bibliotheken). Nicht in jedem Beispiel wiederholen.
 
 ## Anschließen
 

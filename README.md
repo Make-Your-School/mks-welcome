@@ -80,6 +80,12 @@ Mehr infos zu diesem Prozess findest du in [docu/contributions.md](./docu/contri
 
 [docu/technical/schematics.md](./docu/technical/schematics.md)
 
+### Bibliothek `MakeYourSchool`
+
+Die Arduino Bibliothek mit allen Beispielen und den Bibliotheken, die sie brauchen,
+wird aus diesem Repository erzeugt (Repository [mks-library](https://github.com/Make-Your-School/mks-library)):
+[docu/technical/library.md](./docu/technical/library.md)
+
 ## DEV
 
 Für development des renderings an sich, siehe [./docu/technical/dev.md](./docu/technical/dev.md)

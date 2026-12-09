@@ -92,6 +92,8 @@ arduino_libraries:
 - Ein Eintrag pro Bibliothek, für alle Beispiele des Bauteils zusammen.
 - Die Bibliothek `MakeYourSchool` installiert diese Bibliotheken automatisch mit
   (siehe [`docu/technical/library.md`](technical/library.md)).
+- Im Text des Bauteils beschreibst du nicht, wie man eine Bibliothek installiert. Nenne den Namen und
+  verlinke die Themen-Seite: `Installiere die Bibliothek `Keypad` (siehe [Bibliotheken](/topics/Bibliotheken)).`
 - Fehlt der Eintrag, bricht `node tools/build-library.mjs` ab.
 
 #### Repository merken
