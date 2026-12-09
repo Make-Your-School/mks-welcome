@@ -2,6 +2,9 @@
 	"folders": [
 		{
 			"path": "."
+		},
+		{
+			"path": "../mks-library"
 		}
 	],
 	"settings": {}
