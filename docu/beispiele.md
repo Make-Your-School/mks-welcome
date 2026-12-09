@@ -143,4 +143,4 @@ Ein Satz: was passiert.
 
 Ist eine Schaltung nötig, um das Bauteil überhaupt benutzen zu können, gehört
 sie in die `readme.md` des Bauteils (Abschnitt `## Anschließen`), mit
-[Schaltplan](./schaltplaene.md). Das Beispiel verweist nur darauf.
+[Schaltplan](./technical/schematics.md) (English). Das Beispiel verweist nur darauf.

@@ -22,7 +22,7 @@
 
 - Schematics must follow the light/dark auto-switching: draw in `currentColor`,
   no background.
-- Read `docu/schaltplaene.md` before creating or changing one.
+- Read `docu/technical/schematics.md` before creating or changing one.
 - This also applies to SVGs in the submodules under `public/mks/parts/`.
 
 ## Examples (sketches and their readme)

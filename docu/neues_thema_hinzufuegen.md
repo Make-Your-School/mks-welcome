@@ -98,7 +98,7 @@ Vor und nach dieser Zeile muss eine Leerzeile stehen.
 
 ## Testen
 
-Mit `yarn dev` starten (siehe [dev.md](./dev.md)).
+Mit `yarn dev` starten (siehe [dev.md](./technical/dev.md)).
 
 Nach dem Anlegen eines Themas oder dem Ändern von Stichwörtern oder Tool-Tip-Text muss `yarn dev`
 neu gestartet werden.

@@ -79,8 +79,8 @@ Mehr infos zu diesem Prozess findest du in [docu/contributions.md](./docu/contri
 
 ### Schaltpläne zeichnen
 
-[docu/schaltplaene.md](./docu/schaltplaene.md)
+[docu/technical/schematics.md](./docu/technical/schematics.md)
 
 ## DEV
 
-Für development des renderings an sich, siehe [./docu/dev.md](./docu/dev.md)
+Für development des renderings an sich, siehe [./docu/technical/dev.md](./docu/technical/dev.md)

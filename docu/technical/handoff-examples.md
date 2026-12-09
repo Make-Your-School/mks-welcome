@@ -10,7 +10,7 @@ readme work.
 - Global rule: plain `git commit` only. If GPG signing times out, wait.
 - `docu/beispiele.md`: the conventions (including the Serial Plotter format).
   `docu/technical/hardware-test.md`: how to test an example with the hardware.
-  `docu/schaltplaene.md` for SVGs.
+  `docu/technical/schematics.md` for SVGs.
 - `ToDo.md`, section "Test examples with the hardware".
 
 ## State
