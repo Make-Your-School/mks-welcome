@@ -1,5 +1,5 @@
 import { n as defineStore } from "./pinia-Bjebch6C.js";
-import { a as mksContent_default, n as URL_STYLE_TEIL, t as URL_STYLE_PART } from "./partAlias-DiIAa59U.js";
+import { a as mksContent_default, n as URL_STYLE_TEIL, t as URL_STYLE_PART } from "./partAlias-CqZ4DIvb.js";
 import { t as Plugin } from "./LocalStorage-Dui5B8w9.js";
 import { t as about_default } from "./about-BYF5J3W4.js";
 //#region src/stores/mdContent.js

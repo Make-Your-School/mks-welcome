@@ -1,5 +1,5 @@
 import { t as defineBoot } from "./wrappers-BM0-QIt7.js";
-import { n as useMDContentStore, t as saveSettings } from "./mdContent-BnOT7TGX.js";
+import { n as useMDContentStore, t as saveSettings } from "./mdContent-Bd3gb8Tb.js";
 //#region src/boot/settings-storage.js
 var settings_storage_default = defineBoot(({ store }) => {
 	const mdContent = useMDContentStore(store);

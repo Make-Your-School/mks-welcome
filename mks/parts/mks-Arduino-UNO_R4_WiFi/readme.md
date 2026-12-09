@@ -17,6 +17,7 @@ product_url: 'https://store.arduino.cc/products/uno-r4-wifi'
 clone_url: 'https://github.com/Make-Your-School/mks-Arduino-UNO_R4_WiFi.git'
 embedded_example_file: 'examples/UNO_R4_WiFi-LEDMatrix/UNO_R4_WiFi-LEDMatrix.ino'
 arduino_libraries:
+    - 'ArduinoBLE'
     - 'ArduinoGraphics'
     - 'Arduino_CapacitiveTouch'
     - 'NTPClient'
