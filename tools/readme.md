@@ -62,3 +62,19 @@ The parts are matched by title.
 Lines with `-` are only on the old site, lines with `+` only in the repo.
 Parts that exist only on one side are listed at the end.
 Needs network access and the `diff` command.
+
+
+## changes since the last release
+
+```bash
+yarn diff:release                 # since the latest git tag
+yarn diff:release --since v2.1.0
+yarn diff:release --report diff.md
+```
+
+`tools/diff-release.mjs` lists the changed, new and removed parts (text diff of the `readme.md`,
+file names of changed examples) and the changed topics.
+It needs the full git history, also of the submodules.
+
+The `Build and Deploy` workflow runs this and `diff:old-site` and keeps the result in one issue (`Content changes`).
+The issue is closed when both are empty.
