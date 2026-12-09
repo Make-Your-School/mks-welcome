@@ -77,9 +77,9 @@ for (const topic of fs.readdirSync(topicsPath, { withFileTypes: true })) {
 }
 
 const sections = [
+    ['untested', 'Examples not yet tested with the hardware'],
     ['missing', 'Missing examples'],
     ['noReadme', 'Examples without readme.md'],
-    ['untested', 'Examples not yet tested with the hardware'],
 ]
 const report = sections
     .filter(([key]) => result[key].length > 0)
