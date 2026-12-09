@@ -100,5 +100,6 @@ Vor und nach dieser Zeile muss eine Leerzeile stehen.
 
 Mit `yarn dev` starten (siehe [dev.md](./technical/dev.md)).
 
-Nach dem Anlegen eines Themas oder dem Ändern von Stichwörtern oder Tool-Tip-Text muss `yarn dev`
-neu gestartet werden.
+Ein neues Thema und Änderungen an der `readme.md` lädt `yarn dev` von allein.
+Wenn Stichwörter oder Tool-Tips auf anderen Seiten danach noch alt aussehen, lade die Seite neu
+oder starte `yarn dev` neu.
