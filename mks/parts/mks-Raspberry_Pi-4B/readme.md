@@ -14,7 +14,7 @@ product_url: "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/"
 clone_url: "https://github.com/Make-Your-School/mks-Raspberry_Pi-4B.git"
 repo_prefix: "mks"
 repo_part: "4B"
-embedded_example_file: "examples/4B_minimal/4B_minimal.ino"
+embedded_example_file: "examples/Raspberry_Pi_4_B-minimal/Raspberry_Pi_4_B-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

@@ -14,7 +14,9 @@ product_url: "https://wiki.seeedstudio.com/Grove-Digital_Infrared_Temperature_Se
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Digital_Infrared_Temperature_Sensor"
-embedded_example_file: "examples/Grove_Digital_Infrared_Temperature_Sensor_minimal/Grove_Digital_Infrared_Temperature_Sensor_minimal.ino"
+embedded_example_file: "examples/IRTemperatursensor-minimal/IRTemperatursensor-minimal.ino"
+arduino_libraries:
+    - 'Digital Infrared Temperature Sensor MLX90615'
 status: 'active'
 difficulty: 'recommend'
 ---

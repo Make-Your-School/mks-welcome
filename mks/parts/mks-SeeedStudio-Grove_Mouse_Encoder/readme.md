@@ -15,7 +15,7 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Mouse_Encoder"
 product_url: "https://wiki.seeedstudio.com/Grove-Mouse_Encoder/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Mouse_Encoder.git"
-embedded_example_file: "examples/Grove_Mouse_Encoder_minimal/Grove_Mouse_Encoder_minimal.ino"
+embedded_example_file: "examples/Drehsensor-minimal/Drehsensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

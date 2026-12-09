@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/W5500_Ethernet_Shield_v1.0/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-W5500_Ethernet_Shield_v1.0.git"
 repo_prefix: "mks"
 repo_part: "W5500_Ethernet_Shield_v1.0"
-embedded_example_file: "examples/W5500_Ethernet_Shield_v1.0_minimal/W5500_Ethernet_Shield_v1.0_minimal.ino"
+embedded_example_file: "examples/Ethernet_Shield-minimal/Ethernet_Shield-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

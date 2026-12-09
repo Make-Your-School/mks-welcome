@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-UV_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UV_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_UV_Sensor"
-embedded_example_file: "examples/Grove_UV_Sensor_minimal/Grove_UV_Sensor_minimal.ino"
+embedded_example_file: "examples/UV_Lichtsensor-minimal/UV_Lichtsensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

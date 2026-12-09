@@ -14,7 +14,7 @@ product_url: 'https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/'
 clone_url: 'https://github.com/Make-Your-School/mks-SeeedStudio-Grove_PIR_Motion_Sensor.git'
 repo_prefix: 'mks'
 repo_part: 'Grove_PIR_Motion_Sensor'
-embedded_example_file: 'examples/Grove_PIR_Motion_Sensor_minimal/Grove_PIR_Motion_Sensor_minimal.ino'
+embedded_example_file: 'examples/Bewegungsmelder-minimal/Bewegungsmelder-minimal.ino'
 status: 'active'
 difficulty: 'recommend'
 ---

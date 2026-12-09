@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/SD_Card_shield_V4.0/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-SD_Card_shield_V4.0.git"
 repo_prefix: "mks"
 repo_part: "SD_Card_shield_V4.0"
-embedded_example_file: "examples/SD_Card_shield_V4.0_minimal/SD_Card_shield_V4.0_minimal.ino"
+embedded_example_file: "examples/SD_Karten_Shield-minimal/SD_Karten_Shield-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

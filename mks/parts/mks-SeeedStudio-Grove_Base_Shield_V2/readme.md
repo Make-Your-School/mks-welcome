@@ -15,7 +15,7 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Base_Shield_V2"
 product_url: "https://wiki.seeedstudio.com/Base_Shield_V2/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Base_Shield_V2.git"
-embedded_example_file: "examples/Grove_Base_Shield_V2_minimal/Grove_Base_Shield_V2_minimal.ino"
+embedded_example_file: "examples/Grove_Shield-minimal/Grove_Shield-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

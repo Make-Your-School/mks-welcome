@@ -1,5 +1,6 @@
 // Beispiel: sendet den Zustand eines Tasters per WLAN an einen zweiten Arduino.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 // die WLAN Zugangsdaten stehen in der Datei arduino_secrets.h
 #include "arduino_secrets.h"

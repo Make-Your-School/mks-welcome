@@ -1,5 +1,6 @@
 // Beispiel um eine eingebaute Animation auf der LED-Matrix zu zeigen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 #include "Arduino_LED_Matrix.h"
 

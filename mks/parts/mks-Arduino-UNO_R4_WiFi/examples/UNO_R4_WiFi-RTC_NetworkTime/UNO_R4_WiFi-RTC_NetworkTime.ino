@@ -1,5 +1,6 @@
 // Beispiel: holt die Uhrzeit aus dem Internet und zeigt sie auf der LED-Matrix.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 // Achtung: installiere die Libraries "NTPClient" und "ArduinoGraphics"!
 #include "RTC.h"

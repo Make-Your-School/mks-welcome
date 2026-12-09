@@ -15,7 +15,7 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Temperature_Sensor_V1.2"
 product_url: "https://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Temperature_Sensor_V1.2.git"
-embedded_example_file: "examples/Grove_Temperature_Sensor_V1.2_minimal/Grove_Temperature_Sensor_V1.2_minimal.ino"
+embedded_example_file: "examples/Temperatursensor-minimal/Temperatursensor-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

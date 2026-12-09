@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/Energy_Shield/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Energy_Shield.git"
 repo_prefix: "mks"
 repo_part: "Energy_Shield"
-embedded_example_file: "examples/Energy_Shield_minimal/Energy_Shield_minimal.ino"
+embedded_example_file: "examples/Energy_Shield-minimal/Energy_Shield-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

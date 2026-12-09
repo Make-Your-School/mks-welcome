@@ -13,7 +13,7 @@ repo_name: "mks-SenseBox-Shield"
 clone_url: "https://github.com/Make-Your-School/mks-SenseBox-Shield.git"
 repo_prefix: "mks"
 repo_part: "Shield"
-embedded_example_file: "examples/Shield_minimal/Shield_minimal.ino"
+embedded_example_file: "examples/SenseBox_Shield-minimal/SenseBox_Shield-minimal.ino"
 status: 'EOL'
 difficulty: 'EOL'
 ---

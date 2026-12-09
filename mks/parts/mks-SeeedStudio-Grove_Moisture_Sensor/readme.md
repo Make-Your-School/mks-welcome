@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Moisture_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Moisture_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Moisture_Sensor"
-embedded_example_file: "examples/Grove_Moisture_Sensor_minimal/Grove_Moisture_Sensor_minimal.ino"
+embedded_example_file: "examples/Bodenfeuchtigkeitssensor-minimal/Bodenfeuchtigkeitssensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

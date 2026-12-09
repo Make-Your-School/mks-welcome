@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Rotary_Angle_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Rotary_Angle_Sensor"
-embedded_example_file: "examples/Grove_Rotary_Angle_Sensor_minimal/Grove_Rotary_Angle_Sensor_minimal.ino"
+embedded_example_file: "examples/Drehwinkelsensor-minimal/Drehwinkelsensor-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

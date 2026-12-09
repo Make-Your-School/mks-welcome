@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Vibration_Motor"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Vibration_Motor_v1.2.git"
 repo_prefix: "mks"
 repo_part: "Grove_Vibration_Motor_v1.2"
-embedded_example_file: "examples/Grove_Vibration_Motor_v1.2_minimal/Grove_Vibration_Motor_v1.2_minimal.ino"
+embedded_example_file: "examples/Vibrationsmotor-minimal/Vibrationsmotor-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

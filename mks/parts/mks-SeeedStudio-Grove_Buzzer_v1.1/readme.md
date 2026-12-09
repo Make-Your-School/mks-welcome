@@ -15,7 +15,7 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Buzzer_v1.1"
 product_url: "https://wiki.seeedstudio.com/Grove-Buzzer/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Buzzer_v1.1.git"
-embedded_example_file: "examples/Grove_Buzzer_v1.1_minimal/Grove_Buzzer_v1.1_minimal.ino"
+embedded_example_file: "examples/Summer-minimal/Summer-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---
@@ -29,7 +29,7 @@ difficulty: 'recommend'
 ## Beschreibung
 
 
-Der Summer (oder engl. Buzzer) gibt Pieptöne in unterschiedlichen Tonhöhen aus. Achtung, er kann ganz schön nervig sein! 😉 Dafür wird der Summer direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen. Durch ein einfaches digitales `HIGH` oder `LOW`-Signal (also Strom an oder Strom aus) kann der Pieper an- oder ausgeschaltet werden. Alternativ kann er auch Effekte oder unterschiedliche Tonhöhen ausgeben, wenn er durch ein PWM-Signal angesteuert wird.
+Der Summer (oder engl. Buzzer) gibt Pieptöne aus. Achtung, er kann ganz schön nervig sein! 😉 Dafür wird der Summer direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) angeschlossen. Durch ein einfaches digitales `HIGH` oder `LOW`-Signal (also Strom an oder Strom aus) kann der Pieper an- oder ausgeschaltet werden. Der Summer hat selbst einen Schwingkreis eingebaut. Ein PWM-Signal ändert vor allem die Tonhöhe, damit kann der Summer Melodien spielen. Die Lautstärke lässt sich damit nicht ändern.
 
 Der Summer wird oftmals als Warnton oder auch als akustisches Feedback in diversen Projekten eingesetzt.
 

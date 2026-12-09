@@ -14,7 +14,7 @@ product_url: "https://www.vishay.com/en/product/81147/"
 clone_url: "https://github.com/Make-Your-School/mks-VISHAY-TCST_2103.git"
 repo_prefix: "mks"
 repo_part: "TCST_2103"
-embedded_example_file: "examples/TCST_2103_minimal/TCST_2103_minimal.ino"
+embedded_example_file: "examples/Lichtschranke-minimal/Lichtschranke-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

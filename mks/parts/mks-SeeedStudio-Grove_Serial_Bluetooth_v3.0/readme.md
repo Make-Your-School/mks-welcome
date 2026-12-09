@@ -14,7 +14,7 @@ product_url: 'http://wiki.seeedstudio.com/Grove-Serial_Bluetooth_v3.0/'
 clone_url: 'https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0.git'
 repo_prefix: 'mks'
 repo_part: 'Grove_Serial_Bluetooth_v3.0'
-embedded_example_file: 'examples/Grove_Serial_Bluetooth_v3.0_minimal/Grove_Serial_Bluetooth_v3.0_minimal.ino'
+embedded_example_file: 'examples/Bluetooth_Modul-minimal/Bluetooth_Modul-minimal.ino'
 status: 'active'
 difficulty: 'expert'
 ---
@@ -78,7 +78,7 @@ Das BT-Modul kann über sogenannte AT-Befehle konfiguriert werden. Diese können
 Dies muss nur einmalig gemacht werden. Das Modul speichert die Konfiguration dauerhaft.
 Damit das BT-Modul AT-Befehle korrekt verarbeitet müssen diese Bedingungen erfüllt sein:
 
-- Der Beispiel-Code (`Grove_Serial_Bluetooth_v3.0_config` oder ein vergleichbarer Sketch) muss auf den Arduino hochgeladen sein.
+- Der Beispiel-Code (`Bluetooth_Modul-config` oder ein vergleichbarer Sketch) muss auf den Arduino hochgeladen sein.
 - Der Befehl wird gesendet, sobald du Enter drückst oder kurz nichts mehr tippst. Die Zeilenende-Einstellung des seriellen Monitors ist egal (der Screenshot zeigt "No line ending").
 - Es darf keine aktive Bluetoothverbindung bestehen (LED muss blinken).
 

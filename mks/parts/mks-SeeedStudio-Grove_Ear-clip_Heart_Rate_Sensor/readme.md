@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ear-clip_Heart_Rate_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Ear-clip_Heart_Rate_Sensor"
-embedded_example_file: "examples/Grove_Ear-clip_Heart_Rate_Sensor_minimal/Grove_Ear-clip_Heart_Rate_Sensor_minimal.ino"
+embedded_example_file: "examples/Pulssensor-minimal/Pulssensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

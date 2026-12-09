@@ -1,5 +1,6 @@
 // Beispiel: empfängt einen Analogwert per WLAN von einem zweiten Arduino.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 // Achtung: installiere die Library "ArduinoGraphics"!
 // sie muss vor der Arduino_LED_Matrix Library eingebunden werden.

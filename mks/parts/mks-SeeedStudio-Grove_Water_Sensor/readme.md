@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Water_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Water_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Water_Sensor"
-embedded_example_file: "examples/Grove_Water_Sensor_minimal/Grove_Water_Sensor_minimal.ino"
+embedded_example_file: "examples/Wasserspiegelsensor-minimal/Wasserspiegelsensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

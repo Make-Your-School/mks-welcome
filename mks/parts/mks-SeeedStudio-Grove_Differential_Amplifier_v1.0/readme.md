@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/Grove-Differential_Amplifier_v1.0/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Differential_Amplifier_v1.0.git"
 repo_prefix: "mks"
 repo_part: "Grove_Differential_Amplifier_v1.0"
-embedded_example_file: "examples/Grove_Differential_Amplifier_v1.0_minimal/Grove_Differential_Amplifier_v1.0_minimal.ino"
+embedded_example_file: "examples/Verstaerker-minimal/Verstaerker-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

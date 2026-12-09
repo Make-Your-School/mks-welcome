@@ -14,7 +14,7 @@ product_url: "http://wiki.seeedstudio.com/Grove-UART_Wifi/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_UART_Wifi.git"
 repo_prefix: "mks"
 repo_part: "Grove_UART_Wifi"
-embedded_example_file: "examples/Grove_UART_Wifi_minimal/Grove_UART_Wifi_minimal.ino"
+embedded_example_file: "examples/WiFi_Modul-minimal/WiFi_Modul-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

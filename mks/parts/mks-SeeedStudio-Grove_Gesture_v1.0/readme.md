@@ -15,7 +15,9 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Gesture_v1.0"
 product_url: "https://wiki.seeedstudio.com/Grove-Gesture_v1.0/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Gesture_v1.0.git"
-embedded_example_file: "examples/Grove_Gesture_v1.0_minimal/Grove_Gesture_v1.0_minimal.ino"
+embedded_example_file: "examples/Gestenerkennung-minimal/Gestenerkennung-minimal.ino"
+arduino_libraries:
+    - 'Gesture PAJ7620'
 status: 'active'
 difficulty: 'advanced'
 ---

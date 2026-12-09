@@ -15,7 +15,7 @@ repo_manufacture: "generic"
 repo_part: "PeristalticPump"
 product_url: "https://www.adafruit.com/product/3910"
 clone_url: "https://github.com/Make-Your-School/mks-generic-PeristalticPump.git"
-embedded_example_file: "examples/PeristalticPump_minimal/PeristalticPump_minimal.ino"
+embedded_example_file: "examples/Peristaltikpumpe-minimal/Peristaltikpumpe-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

@@ -14,7 +14,9 @@ product_url: 'https://wiki.seeedstudio.com/Grove-Infrared_Receiver/'
 clone_url: 'https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Infrared_Receiver.git'
 repo_prefix: 'mks'
 repo_part: 'Grove_Infrared_Receiver'
-embedded_example_file: 'examples/Grove_Infrared_Receiver_minimal/Grove_Infrared_Receiver_minimal.ino'
+embedded_example_file: 'examples/Infrarot_Empfaenger-minimal/Infrarot_Empfaenger-minimal.ino'
+arduino_libraries:
+    - 'IRremote'
 status: 'active'
 difficulty: 'expert'
 ---

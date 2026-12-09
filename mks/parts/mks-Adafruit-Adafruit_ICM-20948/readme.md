@@ -14,7 +14,7 @@ product_url: "https://learn.adafruit.com/adafruit-tdk-invensense-icm-20948-9-dof
 clone_url: "https://github.com/Make-Your-School/mks-Adafruit-Adafruit_ICM-20948.git"
 repo_prefix: "mks"
 repo_part: "Adafruit_ICM-20948"
-embedded_example_file: "examples/Adafruit_ICM-20948_minimal/Adafruit_ICM-20948_minimal.ino"
+embedded_example_file: "examples/Inertialsensor-minimal/Inertialsensor-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

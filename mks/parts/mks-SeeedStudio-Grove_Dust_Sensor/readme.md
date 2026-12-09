@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-Dust_Sensor/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Dust_Sensor.git"
 repo_prefix: "mks"
 repo_part: "Grove_Dust_Sensor"
-embedded_example_file: "examples/Grove_Dust_Sensor_minimal/Grove_Dust_Sensor_minimal.ino"
+embedded_example_file: "examples/Feinstaubsensor-minimal/Feinstaubsensor-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

@@ -19,7 +19,9 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_I2C_Motor_Driver_V1.3"
 product_url: "http://wiki.seeedstudio.com/Grove-I2C_Motor_Driver_V1.3/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_I2C_Motor_Driver_V1.3.git"
-embedded_example_file: "examples/Grove_I2C_Motor_Driver_V1.3-DCMotor/Grove_I2C_Motor_Driver_V1.3-DCMotor.ino"
+embedded_example_file: "examples/Motortreiber-DCMotor/Motortreiber-DCMotor.ino"
+arduino_libraries:
+    - 'Grove I2C Motor Driver v1.3'
 status: 'active'
 difficulty: 'recommend'
 ---

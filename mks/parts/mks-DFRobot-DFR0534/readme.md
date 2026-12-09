@@ -16,7 +16,9 @@ repo_manufacture: 'DFRobot'
 repo_part: 'DFR0534'
 product_url: 'https://wiki.dfrobot.com/Voice_Module_SKU__DFR0534#target_0'
 clone_url: 'https://github.com/Make-Your-School/mks-DFRobot-DFR0534.git'
-embedded_example_file: 'examples/DFR0534_minimal/DFR0534_minimal.ino'
+embedded_example_file: 'examples/MP3_Modul-minimal/MP3_Modul-minimal.ino'
+arduino_libraries:
+    - 'DFR0534'
 status: 'active'
 difficulty: 'advanced'
 ---

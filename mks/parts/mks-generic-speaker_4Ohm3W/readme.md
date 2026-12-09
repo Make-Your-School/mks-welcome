@@ -12,7 +12,7 @@ repo_name: "mks-generic-speaker_4Ohm3W"
 clone_url: "https://github.com/Make-Your-School/mks-generic-speaker_4Ohm3W.git"
 repo_prefix: "mks"
 repo_part: "speaker_4Ohm3W"
-embedded_example_file: "examples/speaker_4Ohm3W_minimal/speaker_4Ohm3W_minimal.ino"
+embedded_example_file: "examples/Lautsprecher-minimal/Lautsprecher-minimal.ino"
 status: 'active'
 difficulty: 'recommend'
 ---

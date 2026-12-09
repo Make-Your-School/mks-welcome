@@ -13,7 +13,7 @@ product_url: 'https://calliope.cc/calliope-mini/technische-daten'
 clone_url: 'https://github.com/Make-Your-School/mks-Calliope-Calliope_mini.git'
 repo_prefix: 'mks'
 repo_part: 'Calliope_mini'
-embedded_example_file: 'examples/Calliope_mini_minimal/Calliope_mini_minimal.ino'
+embedded_example_file: 'examples/Calliope_mini-minimal/Calliope_mini-minimal.ino'
 status: 'active'
 difficulty: 'recommend'
 ---

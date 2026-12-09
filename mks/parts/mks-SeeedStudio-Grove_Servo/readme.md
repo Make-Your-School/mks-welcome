@@ -14,7 +14,9 @@ product_url: "https://wiki.seeedstudio.com/Grove-Servo/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Servo.git"
 repo_prefix: "mks"
 repo_part: "Grove_Servo"
-embedded_example_file: "examples/Servo_minimal/Servo_minimal.ino"
+embedded_example_file: "examples/Servomotor-minimal/Servomotor-minimal.ino"
+arduino_libraries:
+    - 'Servo'
 status: 'active'
 difficulty: 'recommend'
 ---

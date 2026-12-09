@@ -14,7 +14,7 @@ product_url: "https://www.raspberrypi.com/products/camera-module-v2/"
 clone_url: "https://github.com/Make-Your-School/mks-Raspberry_Pi-camera_module_v2.git"
 repo_prefix: "mks"
 repo_part: "camera_module_v2"
-embedded_example_file: "examples/camera_module_v2_minimal/camera_module_v2_minimal.ino"
+embedded_example_file: "examples/PiKamera-minimal/PiKamera-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

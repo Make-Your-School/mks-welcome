@@ -1,5 +1,6 @@
 // Beispiel um einen Pin als Touch-Sensor zu benutzen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 // Achtung: installiere die Library "Arduino_CapacitiveTouch"!
 #include "Arduino_CapacitiveTouch.h"

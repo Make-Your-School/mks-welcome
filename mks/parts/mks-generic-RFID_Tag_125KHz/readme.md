@@ -14,7 +14,7 @@ product_url: "https://wiki.seeedstudio.com/Grove-125KHz_RFID_Reader/"
 clone_url: "https://github.com/Make-Your-School/mks-generic-RFID_Tag_125KHz.git"
 repo_prefix: "mks"
 repo_part: "RFID_Tag_125KHz"
-embedded_example_file: "examples/RFID_Tag_125KHz_minimal/RFID_Tag_125KHz_minimal.ino"
+embedded_example_file: "examples/RFID_Transponder-minimal/RFID_Transponder-minimal.ino"
 status: 'active'
 difficulty: 'advanced'
 ---

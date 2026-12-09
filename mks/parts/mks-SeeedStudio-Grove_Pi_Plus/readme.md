@@ -15,7 +15,7 @@ repo_manufacture: "SeeedStudio"
 repo_part: "Grove_Pi_Plus"
 product_url: "http://wiki.seeedstudio.com/GrovePi_Plus/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Pi_Plus.git"
-embedded_example_file: "examples/Grove_Pi_Plus_minimal/Grove_Pi_Plus_minimal.ino"
+embedded_example_file: "examples/PiGrove_Shield-minimal/PiGrove_Shield-minimal.ino"
 status: 'active'
 difficulty: 'expert'
 ---

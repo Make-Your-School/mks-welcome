@@ -1,5 +1,6 @@
 // Beispiel für die eingebaute Uhr (RTC) mit einem Alarm.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Arduino-UNO_R4_WiFi
 
 #include "RTC.h"
 
