@@ -10,6 +10,7 @@
             aria-label="zurück"
             @click="backHandler()"
             class="fixed-top-left q-ma-sm back"
+            style="left: 2.5em"
         >
             <!-- @click="$router.go(-1)" -->
         </q-btn>

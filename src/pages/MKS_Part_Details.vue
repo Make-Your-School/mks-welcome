@@ -9,6 +9,7 @@
             icon="arrow_back"
             aria-label="zurück zur Übersicht"
             class="fixed-top-left q-ma-sm back"
+            style="left: 2.5em"
             @click="backHandler()"
         >
             <!--

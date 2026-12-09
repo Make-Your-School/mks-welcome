@@ -18,7 +18,7 @@
             icon="menu"
             aria-label="Menu"
             @click="toggleLeftDrawer"
-            class="fixed-bottom-left q-ma-sm"
+            class="fixed-top-left q-ma-sm"
             style="z-index: 10000"
         >
         </q-btn>

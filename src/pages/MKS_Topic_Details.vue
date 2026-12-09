@@ -7,6 +7,7 @@
             icon="arrow_back"
             aria-label="zurück"
             class="fixed-top-left q-ma-sm"
+            style="left: 2.5em"
             @click="backHandler()"
         />
         <div class="q-pt-lg">
