@@ -14,7 +14,7 @@ import { i as store, r as route, t as AddressbarColor_default } from "./Addressb
 import { t as createPinia } from "./pinia-DS1NWXGl.js";
 import { n as createWebHistory, t as createRouter } from "./vue-router-ctWEaU81.js";
 import { t as __vitePreload } from "./preload-helper-BsSQZHsL.js";
-import { n as routes } from "./routes-B9fEKS_x.js";
+import { n as routes } from "./routes-CKP14TV1.js";
 import { i as useSizeProps, n as useSize, t as QIcon_default } from "./QIcon-D-CDqjGS.js";
 import { t as QSpinner_default } from "./QSpinner-BRGPyaBs.js";
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
