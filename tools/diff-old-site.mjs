@@ -173,5 +173,7 @@ if (args.report) {
         out.push(
             `**Only on the old site:**\n\n${onlyOnSite.map((i) => `- [${i.title}](${i.link})`).join('\n')}\n`,
         )
-    fs.writeFileSync(args.report, out.join('\n'))
+    // empty if there is no difference (the CI closes its issue then)
+    const differences = changed.length || onlyInRepo.length || onlyOnSite.length
+    fs.writeFileSync(args.report, differences ? out.join('\n') : '')
 }

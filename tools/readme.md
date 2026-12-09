@@ -76,5 +76,5 @@ yarn diff:release --report diff.md
 file names of changed examples) and the changed topics.
 It needs the full git history, also of the submodules.
 
-The `Build and Deploy` workflow runs this and `diff:old-site` and keeps the result in one issue (`Content changes`).
-The issue is closed when both are empty.
+The `Build and Deploy` workflow runs this and `diff:old-site` and keeps each result in its own issue (`Changes since the last release`, `Differences to the old materialkoffer`).
+An issue is closed when its report is empty.

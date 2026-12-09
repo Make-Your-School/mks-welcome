@@ -144,7 +144,8 @@ jobs:
                       core.summary.addRaw(report || 'All examples are complete.')
                       await core.summary.write()
 
-            # one issue with all content changes: since the last release and compared to the old materialkoffer.
+            # two issues: the content changes since the last release and the differences to the old materialkoffer.
+
             - name: Diff release 📑
               continue-on-error: true
               run: yarn diff:release --report "$RUNNER_TEMP/diff-release.md"
@@ -153,23 +154,12 @@ jobs:
               continue-on-error: true
               run: yarn diff:old-site --report "$RUNNER_TEMP/diff-old-site.md"
 
-            - name: Update changes issue 📝
+            - name: Update diff issues 📝
               continue-on-error: true
               uses: actions/github-script@v8
               with:
                   script: |
                       const fs = require('node:fs')
-                      const read = (name) => {
-                          try {
-                              return fs.readFileSync(`${process.env.RUNNER_TEMP}/${name}`, 'utf8')
-                          } catch {
-                              return ''
-                          }
-                      }
-                      const release = read('diff-release.md')
-                      const oldSite = read('diff-old-site.md')
-
-                      const marker = '<!-- diff-changes -->'
                       const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`
 
                       // the issue body is limited to 65536 characters: cut between two parts, the full text is in the job summary.
@@ -180,34 +170,54 @@ jobs:
                           return `${kept}\n\n_shortened - the complete list is in the [job summary](${runUrl})._\n`
                       }
 
-                      const sections = []
-                      if (release) sections.push('## Since the last release\n\n' + cut(release, 38000))
-                      if (oldSite) sections.push('## Compared to the old materialkoffer\n\n' + cut(oldSite, 20000))
-                      const body = [
-                          marker,
-                          ...sections,
-                          'This issue is maintained by the `Build and Deploy` workflow - manual changes here are overwritten.',
-                      ].join('\n\n')
-
                       const open = await github.paginate(github.rest.issues.listForRepo, {
                           ...context.repo,
                           state: 'open',
                           creator: 'github-actions[bot]',
                       })
-                      const issue = open.find((item) => item.body?.startsWith(marker))
 
-                      if (sections.length && !issue) {
-                          await github.rest.issues.create({ ...context.repo, title: 'Content changes', body })
-                      } else if (sections.length && issue.body !== body) {
-                          await github.rest.issues.update({ ...context.repo, issue_number: issue.number, body })
-                      } else if (!sections.length && issue) {
-                          const issue_number = issue.number
-                          await github.rest.issues.createComment({
-                              ...context.repo,
-                              issue_number,
-                              body: `No changes left: ${runUrl}`,
-                          })
-                          await github.rest.issues.update({ ...context.repo, issue_number, state: 'closed' })
+                      const issues = [
+                          {
+                              file: 'diff-release.md',
+                              marker: '<!-- diff-release -->',
+                              title: 'Changes since the last release',
+                              intro: 'Content changes (parts and topics) since the last release.',
+                              done: 'No changes since the last release',
+                          },
+                          {
+                              file: 'diff-old-site.md',
+                              marker: '<!-- diff-old-site -->',
+                              title: 'Differences to the old materialkoffer',
+                              intro: 'Text of the parts compared with https://makeyourschool.de/materialkoffer/ (`-` only on the old site, `+` only here).',
+                              done: 'No differences to the old materialkoffer',
+                          },
+                      ]
+
+                      for (const { file, marker, title, intro, done } of issues) {
+                          let report = ''
+                          try {
+                              report = fs.readFileSync(`${process.env.RUNNER_TEMP}/${file}`, 'utf8')
+                          } catch {
+                              core.warning(`${file} was not written - skipped`)
+                              continue
+                          }
+                          const body = [
+                              marker,
+                              intro,
+                              cut(report, 60000),
+                              'This issue is maintained by the `Build and Deploy` workflow - manual changes here are overwritten.',
+                          ].join('\n\n')
+                          const issue = open.find((item) => item.body?.startsWith(marker))
+
+                          if (report && !issue) {
+                              await github.rest.issues.create({ ...context.repo, title, body })
+                          } else if (report && issue.body !== body) {
+                              await github.rest.issues.update({ ...context.repo, issue_number: issue.number, body })
+                          } else if (!report && issue) {
+                              const issue_number = issue.number
+                              await github.rest.issues.createComment({ ...context.repo, issue_number, body: `${done}: ${runUrl}` })
+                              await github.rest.issues.update({ ...context.repo, issue_number, state: 'closed' })
+                          }
+                          core.summary.addHeading(title, 2).addRaw(report || `${done}.`, true)
                       }
-                      core.summary.addRaw(sections.length ? [release, oldSite].join('\n\n') : 'No content changes.')
                       await core.summary.write()
