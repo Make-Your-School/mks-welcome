@@ -74,7 +74,9 @@ const coverImage = `${publicPath}${part.path_base}/${part.meta.coverImage}`
 import { computed } from 'vue'
 const part_description = computed(() => {
     // console.log(part?.meta)
-    return `${part?.meta?.repo_manufacture?.replace(/([A-Z])/g, ' $1')} - ${part?.meta?.repo_part?.replaceAll('_', ' ')}`
+    // many readmes have no repo_manufacture: use manufacture instead
+    const manufacture = part?.meta?.repo_manufacture ?? part?.meta?.manufacture
+    return `${manufacture?.replace(/([A-Z])/g, ' $1')} - ${part?.meta?.repo_part?.replaceAll('_', ' ')}`
 })
 
 import { useRouter } from 'vue-router'
