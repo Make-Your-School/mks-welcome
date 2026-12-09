@@ -229,12 +229,39 @@ const filterByMaterialType = (obj, by_material_type) => {
     }
 }
 
-// the only setting that is kept between visits (so far)
-export const URL_STYLE_STORAGE_KEY = 'mks-part-url-style'
-const loadUrlStyle = () => {
-    const stored = LocalStorage.getItem(URL_STYLE_STORAGE_KEY)
-    return [URL_STYLE_PART, URL_STYLE_TEIL].includes(stored) ? stored : URL_STYLE_TEIL
+// the settings are kept in the LocalStorage of the browser (one object, see `src/boot/settings-storage.js`).
+export const SETTINGS_STORAGE_KEY = 'mks-settings'
+
+const defaultSettings = () => ({
+    sorting: 'material_number',
+    hide_EOL: true,
+    search_in_content: false,
+    // address of the parts in lists: 'teil' (short, readable) or 'part' (technical)
+    part_url_style: URL_STYLE_TEIL,
+})
+
+// a stored value is only used if it is valid - everything else keeps the default
+const settingsValid = {
+    sorting: (value) => ['recommend', 'material_number'].includes(value),
+    hide_EOL: (value) => typeof value === 'boolean',
+    search_in_content: (value) => typeof value === 'boolean',
+    part_url_style: (value) => [URL_STYLE_PART, URL_STYLE_TEIL].includes(value),
 }
+
+const loadSettings = () => {
+    const settings = defaultSettings()
+    const stored = LocalStorage.getItem(SETTINGS_STORAGE_KEY)
+    if (stored && typeof stored === 'object') {
+        for (const [key, isValid] of Object.entries(settingsValid)) {
+            if (isValid(stored[key])) {
+                settings[key] = stored[key]
+            }
+        }
+    }
+    return settings
+}
+
+export const saveSettings = (settings) => LocalStorage.set(SETTINGS_STORAGE_KEY, { ...settings })
 
 export const useMDContentStore = defineStore('MDContent', {
     state: () => ({
@@ -248,13 +275,7 @@ export const useMDContentStore = defineStore('MDContent', {
             tags: mksContent.tags,
             // abbr: mksAbbr,
         },
-        settings: {
-            sorting: 'material_number',
-            hide_EOL: true,
-            search_in_content: false,
-            // address of the parts in lists: 'teil' (short, readable) or 'part' (technical)
-            part_url_style: loadUrlStyle(),
-        },
+        settings: loadSettings(),
         about: about,
         // demo: demo,
         // abbr: {abbr:mksAbbrLoad()},

@@ -53,8 +53,10 @@ The settings page has _Adressen der Bauteile_:
 - `teil` (_Einfach_, default): the part overview and the tag lists link to `/teil/…`
 - `part` (_Technisch_): they link to `/part/…`
 
-It is `settings.part_url_style` in `src/stores/mdContent.js` and is kept in the `LocalStorage` of the browser (`mks-part-url-style`).
-It is the only setting that is kept between visits so far.
+It is `settings.part_url_style` in `src/stores/mdContent.js`.
+Like all settings it is kept in the `LocalStorage` of the browser (key `mks-settings`, one object):
+the store loads it at start and `src/boot/settings-storage.js` saves every change.
+Values that are not valid are ignored and the default is used.
 Parts without an alias always link to `/part/…`.
 
 The link checker (`yarn check:links`) only checks `/part/` and `/topics/` links, not `/teil/`.

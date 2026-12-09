@@ -45,7 +45,7 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { computed } from 'vue'
 import { shallowRef } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 // import { useQuasar } from "quasar";
@@ -74,7 +74,6 @@ console.log('mks_parts_sorted', mks_parts_sorted)
 
 // const filter_by_type = ref('')
 // const searchText = ref('')
-const search_in_content = ref(false)
 
 const filter_by_type = computed({
     get() {
@@ -110,7 +109,6 @@ const mks_items_filtered = computed(() => {
     return mdContent.parts_filtered({
         by_searchText: searchText.value,
         by_material_type: filter_by_type.value,
-        in_content: search_in_content.value,
     })
 })
 

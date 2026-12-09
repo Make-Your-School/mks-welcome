@@ -84,7 +84,7 @@ export default defineConfig(() => {
         // app boot file (/src/boot)
         // --> boot files are part of "main.js"
         // https://v2.quasar.dev/quasar-cli-vite/boot-files
-        boot: ['i18n', 'addressbar-color', 'register-global-components', 'markdown-load-css'],
+        boot: ['i18n', 'addressbar-color', 'register-global-components', 'markdown-load-css', 'settings-storage'],
 
         // https://v2.quasar.dev/quasar-cli-vite/quasar-config-js#css
         css: ['app.scss'],
