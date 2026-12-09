@@ -1,7 +1,7 @@
 import { F as openBlock, G as withCtx, L as renderList, _ as createTextVNode, at as unref, f as createBaseVNode, h as createElementBlock, lt as toDisplayString, m as createCommentVNode, s as Fragment, v as createVNode, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
-import { i as partPath } from "./partAlias-CqZ4DIvb.js";
+import { i as partPath } from "./partAlias-D7rL_fLQ.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-DYah3zau.js";
-import { n as useMDContentStore } from "./mdContent-Bd3gb8Tb.js";
+import { n as useMDContentStore } from "./mdContent-B3RBr3_9.js";
 //#region src/components/TagBauteilListe.vue
 var _hoisted_1 = { key: 0 };
 var TagBauteilListe_default = /* @__PURE__ */ _plugin_vue_export_helper_default({
