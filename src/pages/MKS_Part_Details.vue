@@ -26,6 +26,15 @@
             </div>
             <img :src="coverImage" :alt="part.meta.title" />
         </header>
+        <div v-if="libraries.length" class="part-libraries">
+            <strong>Benötigte Bibliotheken:</strong>
+            <ul>
+                <li v-for="name in libraries" :key="name">
+                    <code>{{ name }}</code>
+                </li>
+            </ul>
+            <router-link to="/topics/Bibliotheken">So installierst du sie</router-link>
+        </div>
         <component class="part-content" :is="part.content" />
         <hr />
         <a :href="mysLink">{{ props.part_name }}</a> - (<a
@@ -73,6 +82,8 @@ const coverImage = `${publicPath}${part.path_base}/${part.meta.coverImage}`
 // console.log('coverImage', coverImage)
 
 import { computed } from 'vue'
+// Library Manager names from the front matter field `arduino_libraries`
+const libraries = computed(() => part?.meta?.arduino_libraries ?? [])
 const part_description = computed(() => {
     // console.log(part?.meta)
     // many readmes have no repo_manufacture: use manufacture instead
@@ -125,6 +136,14 @@ onBeforeRouteUpdate(async (to, from) => {
 <style lang="sass" scoped>
 .part-detail-page
     padding: 1em
+.part-libraries
+    max-width: 50rem
+    margin: 1em auto
+    padding: 0.5em 1em
+    border: 1px solid currentColor
+    border-radius: 0.5em
+    ul
+        margin: 0.3em 0
 .back
     display: block
     // margin-left: 3em
