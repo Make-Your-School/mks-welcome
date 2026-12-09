@@ -155,6 +155,8 @@ Ein Satz: was passiert.
 - Den Abschnitt _Serieller Monitor_ weglassen, wenn nichts ausgegeben wird.
 - Libraries nennen, die installiert werden müssen. Von der aktuellen Version
   ausgehen - keine Hinweise zu alten Versionen.
+  Der Name steht auch im Feld `arduino_libraries` in der `readme.md` des Bauteils
+  (siehe [neues_bauteil_hinzufuegen.md](./neues_bauteil_hinzufuegen.md)).
 
 ## Anschließen
 

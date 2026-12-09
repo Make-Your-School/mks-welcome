@@ -16,30 +16,12 @@ import path from 'node:path'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 
-// the same loader as the website uses - so we compile what the visitors see.
-import { loadExamplesFolder } from '../src/components/markdown-it-plugins/markdown-it-plugin-include-examples.js'
+// the same list as the website shows - so we compile what the visitors see.
+import { findSketches } from './examples-list.mjs'
 
 const run = promisify(execFile)
 const cli = process.env.ARDUINO_CLI || 'arduino-cli'
 const filter = process.argv[2] ?? ''
-
-function findSketches() {
-    const sketches = []
-    for (const base of ['public/mks/parts', 'public/mks/topics']) {
-        for (const name of fs.readdirSync(base)) {
-            const examplesPath = path.join(base, name, 'examples')
-            if (!fs.existsSync(examplesPath)) continue
-            for (const example of Object.values(loadExamplesFolder(`${examplesPath}/`, name))) {
-                const dir = example.example_path
-                const sketch = path.join(dir, `${path.basename(dir)}.ino`)
-                if (!fs.existsSync(sketch) || !dir.includes(filter)) continue
-                if (/Noch nicht vorhanden/.test(fs.readFileSync(sketch, 'utf8'))) continue
-                sketches.push(dir)
-            }
-        }
-    }
-    return sketches.sort()
-}
 
 async function compile(dir, tempDir) {
     const sketchDir = path.join(tempDir, path.basename(dir))
@@ -67,7 +49,7 @@ async function main() {
         console.error(`'${cli}' not found. set ARDUINO_CLI to the path of your arduino-cli.`)
         process.exit(2)
     }
-    const sketches = findSketches()
+    const sketches = findSketches(filter).map((sketch) => sketch.dir)
     const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mks-compile-'))
     const failed = []
     let next = 0

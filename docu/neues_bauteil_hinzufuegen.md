@@ -79,6 +79,21 @@ eine kurze, lesbare Adresse, die aus dem `title` in der `readme.md` entsteht:
 
 Mehr dazu: [`docu/technical/part-urls.md`](technical/part-urls.md)
 
+#### Benötigte Bibliotheken
+
+Brauchen die Beispiele eine Bibliothek (`#include <...>`), die nicht zur Arduino IDE gehört,
+trage sie im Kopf der `readme.md` ein. Der Name ist genau der aus dem Bibliotheksverwalter der Arduino IDE:
+
+```yaml
+arduino_libraries:
+    - 'Grove - LCD RGB Backlight'
+```
+
+- Ein Eintrag pro Bibliothek, für alle Beispiele des Bauteils zusammen.
+- Die Bibliothek `MakeYourSchool` installiert diese Bibliotheken automatisch mit
+  (siehe [`docu/technical/library.md`](technical/library.md)).
+- Fehlt der Eintrag, bricht `node tools/build-library.mjs` ab.
+
 #### Repository merken
 
 - merke dir die git addresse des neu erstellten repository
