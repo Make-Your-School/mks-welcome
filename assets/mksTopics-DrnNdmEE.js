@@ -2,17 +2,17 @@ import { n as __exportAll } from "./chunk-f7LOQL_L.js";
 import { F as openBlock, G as withCtx, _ as createTextVNode, f as createBaseVNode, g as createStaticVNode, h as createElementBlock, v as createVNode, z as resolveComponent } from "./vue.esm-bundler-CSDxXasc.js";
 import { t as importSingleFile } from "./helperFn-CNujrvI2.js";
 //#region public/mks/topics/ArduinoIDE/readme.md
-var readme_exports$3 = /* @__PURE__ */ __exportAll({
-	default: () => _sfc_main$3,
-	excerpt: () => excerpt$3,
-	keywords: () => keywords$3,
-	title: () => title$3
+var readme_exports$4 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$4,
+	excerpt: () => excerpt$4,
+	keywords: () => keywords$4,
+	title: () => title$4
 });
-var _hoisted_1$3 = { class: "markdown-body" };
-var title$3 = "Arduino IDE";
-var keywords$3 = ["Arduino IDE", "Arduino-IDE"];
-var excerpt$3 = "<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n";
-var _sfc_main$3 = {
+var _hoisted_1$4 = { class: "markdown-body" };
+var title$4 = "Arduino IDE";
+var keywords$4 = ["Arduino IDE", "Arduino-IDE"];
+var excerpt$4 = "<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n";
+var _sfc_main$4 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {
@@ -23,7 +23,7 @@ var _sfc_main$3 = {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDCode = resolveComponent("MDCode");
-			return openBlock(), createElementBlock("div", _hoisted_1$3, [
+			return openBlock(), createElementBlock("div", _hoisted_1$4, [
 				_cache[9] || (_cache[9] = createStaticVNode("<h1 id=\"arduino-ide\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#arduino-ide\">Arduino IDE</a></h1><p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p><p><img src=\"/mks/topics/ArduinoIDE/IDE.png\" alt=\"Arduino IDE\"></p><h2 id=\"installieren\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#installieren\">Installieren</a></h2><p>Falls sie noch nicht auf deinem Computer ist, lade sie von der <a href=\"https://www.arduino.cc/en/software\">Arduino Webseite</a> herunter.</p><h2 id=\"board-und-port-ausw%C3%A4hlen\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#board-und-port-ausw%C3%A4hlen\">Board und Port auswählen</a></h2><ol><li>Verbinde das Board per USB-Kabel mit dem Computer.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Board</code> dein Board aus.</li><li>Wähle unter <code>Werkzeuge</code> → <code>Port</code> den Anschluss aus, an dem das Board steckt.</li></ol><h2 id=\"die-wichtigsten-kn%C3%B6pfe\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#die-wichtigsten-kn%C3%B6pfe\">Die wichtigsten Knöpfe</a></h2><p><img src=\"/mks/topics/ArduinoIDE/toolbar.png\" alt=\"Werkzeugleiste der Arduino IDE mit den Knöpfen zum Überprüfen, Hochladen und für den seriellen Monitor\"></p>", 9)),
 				createBaseVNode("ul", null, [
 					_cache[7] || (_cache[7] = createBaseVNode("li", null, [createBaseVNode("strong", null, "Haken"), createTextVNode(" (Überprüfen): prüft, ob dein Code Fehler enthält.")], -1)),
@@ -72,13 +72,13 @@ var _sfc_main$3 = {
 };
 //#endregion
 //#region public/mks/topics/Breadboard/readme.md
-var readme_exports$2 = /* @__PURE__ */ __exportAll({
-	default: () => _sfc_main$2,
-	excerpt: () => excerpt$2,
-	keywords: () => keywords$2,
-	title: () => title$2
+var readme_exports$3 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$3,
+	excerpt: () => excerpt$3,
+	keywords: () => keywords$3,
+	title: () => title$3
 });
-var _hoisted_1$2 = { class: "markdown-body" };
+var _hoisted_1$3 = { class: "markdown-body" };
 var _hoisted_2 = { class: "md-svg-inline" };
 var _hoisted_3 = {
 	xmlns: "http://www.w3.org/2000/svg",
@@ -91,14 +91,14 @@ var _hoisted_3 = {
 		"stroke-linejoin": "round"
 	}
 };
-var title$2 = "Breadboard (Steckplatine)";
-var keywords$2 = [
+var title$3 = "Breadboard (Steckplatine)";
+var keywords$3 = [
 	"Breadboards",
 	"Steckplatine",
 	"Steckbrett"
 ];
-var excerpt$2 = "<h1 id=\"breadboard-(steckplatine)\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#breadboard-(steckplatine)\">Breadboard (Steckplatine)</a></h1>\n<p>Auf einem Breadboard kannst du Schaltungen ohne Löten aufbauen: Du steckst Bauteile und Kabel einfach in die Löcher.</p>\n";
-var _sfc_main$2 = {
+var excerpt$3 = "<h1 id=\"breadboard-(steckplatine)\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#breadboard-(steckplatine)\">Breadboard (Steckplatine)</a></h1>\n<p>Auf einem Breadboard kannst du Schaltungen ohne Löten aufbauen: Du steckst Bauteile und Kabel einfach in die Löcher.</p>\n";
+var _sfc_main$3 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {
@@ -110,7 +110,7 @@ var _sfc_main$2 = {
 			]
 		} });
 		return (_ctx, _cache) => {
-			return openBlock(), createElementBlock("div", _hoisted_1$2, [
+			return openBlock(), createElementBlock("div", _hoisted_1$3, [
 				_cache[1] || (_cache[1] = createBaseVNode("h1", {
 					id: "breadboard-(steckplatine)",
 					tabindex: "-1"
@@ -135,15 +135,15 @@ var _sfc_main$2 = {
 };
 //#endregion
 //#region public/mks/topics/GroveSystem/readme.md
-var readme_exports$1 = /* @__PURE__ */ __exportAll({
-	default: () => _sfc_main$1,
-	excerpt: () => excerpt$1,
-	keywords: () => keywords$1,
-	title: () => title$1
+var readme_exports$2 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$2,
+	excerpt: () => excerpt$2,
+	keywords: () => keywords$2,
+	title: () => title$2
 });
-var _hoisted_1$1 = { class: "markdown-body" };
-var title$1 = "Grove System";
-var keywords$1 = [
+var _hoisted_1$2 = { class: "markdown-body" };
+var title$2 = "Grove System";
+var keywords$2 = [
 	"Grove System",
 	"Grove-System",
 	"Grove Systems",
@@ -153,8 +153,8 @@ var keywords$1 = [
 	"Grove-Stecker",
 	"Grove-Anschluss"
 ];
-var excerpt$1 = "<h1 id=\"grove-system\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#grove-system\">Grove System</a></h1>\n<p>Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.</p>\n";
-var _sfc_main$1 = {
+var excerpt$2 = "<h1 id=\"grove-system\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#grove-system\">Grove System</a></h1>\n<p>Das Grove System ist ein Stecksystem: Sensoren und andere Bauteile werden mit einem einheitlichen Kabel angeschlossen, ganz ohne Löten.</p>\n";
+var _sfc_main$2 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {
@@ -173,7 +173,7 @@ var _sfc_main$1 = {
 		return (_ctx, _cache) => {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
-			return openBlock(), createElementBlock("div", _hoisted_1$1, [
+			return openBlock(), createElementBlock("div", _hoisted_1$2, [
 				_cache[35] || (_cache[35] = createBaseVNode("h1", {
 					id: "grove-system",
 					tabindex: "-1"
@@ -300,15 +300,15 @@ var _sfc_main$1 = {
 };
 //#endregion
 //#region public/mks/topics/SerialMonitor/readme.md
-var readme_exports = /* @__PURE__ */ __exportAll({
-	default: () => _sfc_main,
-	excerpt: () => excerpt,
-	keywords: () => keywords,
-	title: () => title
+var readme_exports$1 = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main$1,
+	excerpt: () => excerpt$1,
+	keywords: () => keywords$1,
+	title: () => title$1
 });
-var _hoisted_1 = { class: "markdown-body" };
-var title = "Serieller Monitor";
-var keywords = [
+var _hoisted_1$1 = { class: "markdown-body" };
+var title$1 = "Serieller Monitor";
+var keywords$1 = [
 	"Serieller Monitor",
 	"serieller Monitor",
 	"Seriellen Monitor",
@@ -316,8 +316,8 @@ var keywords = [
 	"serielle Monitor",
 	"Serial Monitor"
 ];
-var excerpt = "<h1 id=\"serieller-monitor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#serieller-monitor\">Serieller Monitor</a></h1>\n<p>Der serielle Monitor ist ein Fenster in der <MDAbbr >\n        <template #default>Arduino IDE</template>\n        <template #abbrDescription><h1>Arduino IDE</h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n<p><router-link to=\"/topics/ArduinoIDE\">Mehr dazu &rarr;</router-link></p></template>\n        </MDAbbr>. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.</p>\n";
-var _sfc_main = {
+var excerpt$1 = "<h1 id=\"serieller-monitor\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#serieller-monitor\">Serieller Monitor</a></h1>\n<p>Der serielle Monitor ist ein Fenster in der <MDAbbr >\n        <template #default>Arduino IDE</template>\n        <template #abbrDescription><h1>Arduino IDE</h1>\n<p>Die Arduino IDE ist das Programm, mit dem du Code für deinen Mikrocontroller schreibst und auf das Board lädst.</p>\n<p><router-link to=\"/topics/ArduinoIDE\">Mehr dazu &rarr;</router-link></p></template>\n        </MDAbbr>. Darin siehst du Nachrichten, die dein Mikrocontroller an den Computer schickt.</p>\n";
+var _sfc_main$1 = {
 	__name: "readme",
 	setup(__props, { expose: __expose }) {
 		__expose({ frontmatter: {
@@ -335,7 +335,7 @@ var _sfc_main = {
 			const _component_router_link = resolveComponent("router-link");
 			const _component_MDAbbr = resolveComponent("MDAbbr");
 			const _component_MDExamples = resolveComponent("MDExamples");
-			return openBlock(), createElementBlock("div", _hoisted_1, [
+			return openBlock(), createElementBlock("div", _hoisted_1$1, [
 				_cache[18] || (_cache[18] = createBaseVNode("h1", {
 					id: "serieller-monitor",
 					tabindex: "-1"
@@ -433,12 +433,60 @@ var _sfc_main = {
 	}
 };
 //#endregion
+//#region public/mks/topics/Timers/readme.md
+var readme_exports = /* @__PURE__ */ __exportAll({
+	default: () => _sfc_main,
+	excerpt: () => excerpt,
+	keywords: () => keywords,
+	title: () => title
+});
+var _hoisted_1 = { class: "markdown-body" };
+var title = "Timer";
+var keywords = [
+	"Timer",
+	"Timern",
+	"Hardware-Timer"
+];
+var excerpt = "<h1 id=\"timer\" tabindex=\"-1\"><a class=\"header-anchor\" href=\"#timer\">Timer</a></h1>\n<p>Ein Timer ist ein <strong>Zähler</strong> im Mikrocontroller, der von allein im festen Takt zählt.\nDamit lassen sich Zeiten genau messen und Signale erzeugen.</p>\n";
+var _sfc_main = {
+	__name: "readme",
+	setup(__props, { expose: __expose }) {
+		__expose({ frontmatter: {
+			"title": "Timer",
+			"keywords": [
+				"Timer",
+				"Timern",
+				"Hardware-Timer"
+			]
+		} });
+		return (_ctx, _cache) => {
+			return openBlock(), createElementBlock("div", _hoisted_1, _cache[0] || (_cache[0] = [
+				createBaseVNode("h1", {
+					id: "timer",
+					tabindex: "-1"
+				}, [createBaseVNode("a", {
+					class: "header-anchor",
+					href: "#timer"
+				}, "Timer")], -1),
+				createBaseVNode("p", null, [
+					createTextVNode("Ein Timer ist ein "),
+					createBaseVNode("strong", null, "Zähler"),
+					createTextVNode(" im Mikrocontroller, der von allein im festen Takt zählt. Damit lassen sich Zeiten genau messen und Signale erzeugen.")
+				], -1),
+				createBaseVNode("p", null, "Dieses Thema ist für Fortgeschrittene. Eine ausführliche Anleitung (auf Englisch) mit vielen Beispielen für den Arduino UNO gibt es hier:", -1),
+				createBaseVNode("p", null, [createBaseVNode("a", { href: "https://gammon.com.au/forum/threads/11504.html?id=11504" }, "Timers and counters"), createTextVNode(" von Nick Gammon")], -1)
+			]));
+		};
+	}
+};
+//#endregion
 //#region src/content_md/mksTopics.js
 var mksTopics = Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
-	"../../public/mks/topics/ArduinoIDE/readme.md": readme_exports$3,
-	"../../public/mks/topics/Breadboard/readme.md": readme_exports$2,
-	"../../public/mks/topics/GroveSystem/readme.md": readme_exports$1,
-	"../../public/mks/topics/SerialMonitor/readme.md": readme_exports
+	"../../public/mks/topics/ArduinoIDE/readme.md": readme_exports$4,
+	"../../public/mks/topics/Breadboard/readme.md": readme_exports$3,
+	"../../public/mks/topics/GroveSystem/readme.md": readme_exports$2,
+	"../../public/mks/topics/SerialMonitor/readme.md": readme_exports$1,
+	"../../public/mks/topics/Timers/readme.md": readme_exports
 })).map(([path, importedObj]) => {
 	const name = path.split("/").at(-2);
 	return [name, importSingleFile(importedObj, `mks/topics/${name}/`, path, name)];
