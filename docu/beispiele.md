@@ -73,11 +73,14 @@ Jedes Beispiel hat einen eigenen Ordner mit gleichnamigem Sketch und einer
 
 ### Kopf
 
-Zwei Zeilen: was macht das Beispiel, und der Verweis auf die Anleitung.
+Drei Zeilen: was macht das Beispiel, der Verweis auf die Anleitung und der genaue
+Name des Bauteils (der Name des Repositories). Wer nur den Sketch hat, weiß so,
+für welches Bauteil er gedacht ist.
 
 ```cpp
 // minimal Beispiel um einen Taster abzufragen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-Taster
 ```
 
 Keine Anleitung im Sketch - die steht in der `readme.md`.
