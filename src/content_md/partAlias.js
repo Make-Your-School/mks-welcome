@@ -54,8 +54,10 @@ export const buildAliases = (parts) => {
 
 const { aliasToName, nameToAlias } = buildAliases(mksContent.parts)
 
-// part name (repo name) of an alias, `undefined` if there is none
-export const partNameFromAlias = (alias) => aliasToName[alias]
+// part name (repo name) of an alias, `undefined` if there is none.
+// the lookup ignores the case: /teil/Tastenfeld/ finds the same part as /teil/tastenfeld/
+// (the alias is meant to be easy to type - unlike the repo name of /part/).
+export const partNameFromAlias = (alias) => aliasToName[String(alias).toLowerCase()]
 
 export const partAliasFromName = (partName) => nameToAlias[partName]
 

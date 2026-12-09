@@ -22,6 +22,10 @@ The alias is the `title` from the front matter of the part `readme.md`:
 
 `Taster/Knopf (Platine)` becomes `taster-knopf-platine`, `Schrittmotor` becomes `schrittmotor`.
 
+The lookup ignores the case: `/teil/Tastenfeld/` shows the same page as `/teil/tastenfeld/`.
+(`/part/…` is case sensitive, because it is the repository name.)
+The app always links to the lower case address.
+
 There is no extra meta field.
 Changing a `title` changes the `/teil/` address of that part.
 
