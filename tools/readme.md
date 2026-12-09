@@ -45,3 +45,20 @@ maybe tweak the scripts to fix errors..
 /mks-welcome/tools (main *)$ node prepare_frontmatter.mjs
 /mks-welcome/tools (main *)$ node fill_content.mjs
 ```
+
+
+## compare the parts with the old materialkoffer
+
+```bash
+yarn diff:old-site                # all parts
+yarn diff:old-site --part UNO_R3  # only matching folders
+yarn diff:old-site --report diff.md
+```
+
+`tools/diff-old-site.mjs` reads the old site through the WordPress REST API
+(`https://makeyourschool.de/wp-json/wp/v2/cpt_material`, no login needed)
+and compares the text of the `## Beschreibung` section of every part with it.
+The parts are matched by title.
+Lines with `-` are only on the old site, lines with `+` only in the repo.
+Parts that exist only on one side are listed at the end.
+Needs network access and the `diff` command.

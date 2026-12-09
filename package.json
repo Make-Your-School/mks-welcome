@@ -13,6 +13,7 @@
         "lint": "eslint -c ./eslint.config.js \"./src*/**/*.{js,cjs,mjs,vue}\"",
         "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
         "check:links": "node tools/check-links.mjs",
+        "diff:old-site": "node tools/diff-old-site.mjs",
         "check:examples": "node tools/list-missing-examples.mjs",
         "check:compile": "node tools/compile-examples.mjs",
         "test": "echo \"No test specified\" && exit 0",
