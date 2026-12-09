@@ -102,8 +102,9 @@ on what to look for.
       the schematic, do `wertGerade` / `wertGebogen` fit?
 - [ ] `mks-SeeedStudio-Grove_Temperature_Sensor_V1.2` - `minimal` (rewritten):
       plausible temperature.
-- [ ] `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `main_Taster` (rewritten):
-      together with `client_LED` on a second Arduino. Do the modules pair?
+- [x] `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `main_Taster` and
+      `client_LED` (tested on two UNO R3 type boards: modules pair, LED follows
+      the button)
 - [ ] `mks-SeeedStudio-Grove_Air_Quality_Sensor_v1.3` - `minimal` (ported to the
       current library).
 - [ ] `mks-SeeedStudio-Grove_Digital_Infrared_Temperature_Sensor` - `minimal`
@@ -117,8 +118,9 @@ on what to look for.
 - [x] #46 `mks-SeeedStudio-Grove_PIR_Motion_Sensor` - `minimal` (tested)
 - [x] #49 `mks-DFRobot-DFR0534` - `minimal`
 - [x] #51 `mks-SeeedStudio-Grove_125KHz_RFID_Reader_v1.0` - all four examples (tested on the R4)
-- [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - `minimal`, `config`,
-      `client_LED`, `client__DroidPad`
+- [ ] #52 `mks-SeeedStudio-Grove_Serial_Bluetooth_v3.0` - still open: `config`
+      (unpaired module answers AT commands) and `client__DroidPad` (phone, import
+      `droidpad led simple.json`, button toggles the LED, app shows the state)
 - [x] #53 `mks-Arduino-UNO_R4_WiFi` - the four `UNO_R4_WiFi-Connect` examples and
       `UNO_R4_WiFi-RTC_NetworkTime` (tested)
 
