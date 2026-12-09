@@ -95,6 +95,9 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Ear-clip_Heart_Rate_Sensor` - `minimal` (new,
       with readme, OLED code removed): does the sensor give one pulse per
       beat on D2? Is the printed pulse plausible?
+- [ ] `mks-generic-mico_linear_servo` - `Servo_Kalibrieren` (new, copied from the
+      Grove servo) and `pulsMin` / `pulsMax` in the other three examples (start
+      values 544 / 2400): find the real limits, does the servo hum at the ends?
 - [ ] `mks-SpectraSymbol-Flex_Sensor_v1` - `minimal` (rewritten): wiring as in
       the schematic, do `wertGerade` / `wertGebogen` fit?
 - [ ] `mks-SeeedStudio-Grove_Temperature_Sensor_V1.2` - `minimal` (rewritten):
