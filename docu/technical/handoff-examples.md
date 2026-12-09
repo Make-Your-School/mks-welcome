@@ -15,12 +15,8 @@ readme work.
 
 ## State
 
-- Everything is committed. Only this file is untracked.
-- `mks-welcome` is 11 commits ahead of `origin/main`. 11 part repos are ahead
-  too (keypad, UNO R3, UNO R4 WiFi, DFR0534, heart rate sensor, I2C motor
-  driver, IR emitter, Bluetooth, FSR, linear servo, stepper motor). The user
-  decides when to push. Part repos have to be pushed no later than
-  `mks-welcome`.
+- Everything is committed.
+- Everything is pushed (`mks-welcome` and the part repos) as of 2026-12-09.
 - `yarn check:examples`: 16 missing, 53 marked untested.
 - `yarn check:compile`: 95 sketches, 0 failed. Here:
   `ARDUINO_CLI=/home/stefan/mydata/tools/arduino/arduino-cli/bin/arduino-cli`.
