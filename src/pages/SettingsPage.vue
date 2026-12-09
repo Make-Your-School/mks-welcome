@@ -27,6 +27,23 @@
                 />
                 <br />
             </div>
+            <div>
+                <h3>Adressen der Bauteile</h3>
+                <q-btn-toggle
+                    v-model="settings.part_url_style"
+                    rounded
+                    no-caps
+                    toggle-color="primary"
+                    :options="[
+                        { label: 'Einfach: /teil/tastenfeld', value: 'teil' },
+                        { label: 'Technisch: /part/mks-Adafruit-…', value: 'part' },
+                    ]"
+                />
+                <p>
+                    Gilt für die Links in der Bauteil-Übersicht. Beide Adressen zeigen dieselbe
+                    Seite.
+                </p>
+            </div>
             <!-- <div>
                 ToDo
                 <ul>
@@ -43,13 +60,19 @@
 <script setup>
 // import { ref, computed } from "vue";
 // import { useQuasar } from "quasar";
-import { useMDContentStore } from 'src/stores/mdContent'
-import { useMeta } from 'quasar'
+import { watch } from 'vue'
+import { LocalStorage, useMeta } from 'quasar'
+import { useMDContentStore, URL_STYLE_STORAGE_KEY } from 'src/stores/mdContent'
 useMeta({ title: 'Settings' })
 
 const mdContent = useMDContentStore()
 console.log('mdContent', mdContent)
 const settings = mdContent.settings
+
+watch(
+    () => settings.part_url_style,
+    (style) => LocalStorage.set(URL_STYLE_STORAGE_KEY, style),
+)
 
 const appinfo = process.env.appinfo
 </script>

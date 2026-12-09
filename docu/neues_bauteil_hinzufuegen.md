@@ -66,6 +66,19 @@ Wenn du im Text ein anderes Bauteil erwähnst, verlinke es:
 Prüfen kannst du die Links im Ordner von `mks-welcome` mit `yarn check:links`.
 Nach jedem Build werden kaputte Links auch automatisch in einem GitHub-Issue gesammelt.
 
+#### Kurze Adresse des Bauteils
+
+Jedes Bauteil hat zusätzlich zur langen Adresse (`/part/mks-Adafruit-Membrane_3x4_matrix_keypad/`)
+eine kurze, lesbare Adresse, die aus dem `title` in der `readme.md` entsteht:
+`title: 'Tastenfeld'` ergibt `/teil/tastenfeld/`.
+
+- Der `title` muss bei allen Bauteilen **unterschiedlich** sein.
+  Sonst bekommen beide Bauteile keine kurze Adresse.
+- Wenn du den `title` änderst, ändert sich auch die kurze Adresse.
+- In Links im Text bleibst du bei der langen Adresse (`/part/...`, siehe oben).
+
+Mehr dazu: [`docu/technical/part-urls.md`](technical/part-urls.md)
+
 #### Repository merken
 
 - merke dir die git addresse des neu erstellten repository

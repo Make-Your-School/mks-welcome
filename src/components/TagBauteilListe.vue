@@ -3,7 +3,10 @@
         <h2>Bauteile</h2>
         <ul>
             <li v-for="(part_item, part_name) in tag.parts" :key="part_name">
-                <router-link :to="`/part/${part_name}`" class="clickable">
+                <router-link
+                    :to="partPath(part_name, mdContent.settings.part_url_style)"
+                    class="clickable"
+                >
                     {{ part_name }} {{ part_item.meta?.id }}
                 </router-link>
             </li>
@@ -27,10 +30,14 @@
 // import { computed, h, shallowRef, ref, watch, watchEffect } from "vue";
 // import { useQuasar } from "quasar";
 
-// const props = defineProps({
+import { partPath } from 'src/content_md/partAlias'
+import { useMDContentStore } from 'src/stores/mdContent'
+
 defineProps({
     tag: Object,
-});
+})
+
+const mdContent = useMDContentStore()
 </script>
 
 <style lang="sass" scoped>

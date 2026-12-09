@@ -28,7 +28,10 @@
                 :key="mks_item_name"
                 class="my-card q-pa-md"
             >
-                <router-link :to="`/part/${mks_item_name}/`" class="clickable">
+                <router-link
+                    :to="partPath(mks_item_name, mdContent.settings.part_url_style)"
+                    class="clickable"
+                >
                     <!--
                         <router-link :to="{ name: 'part', params: { 'part_name':mks_item_name } }" class="clickable">
                     @click="$router.push({ name: 'parts', params: { 'part_name':mks_item_name } }) "
@@ -51,6 +54,7 @@ const router = useRouter()
 const route = useRoute()
 
 import PartOverview from 'src/components/PartOverview.vue'
+import { partPath } from 'src/content_md/partAlias'
 // import PartDetails from "src/components/PartDetails.vue";
 
 // import mksContent from "../../public/mks/";

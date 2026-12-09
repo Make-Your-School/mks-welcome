@@ -3,7 +3,7 @@
 // the output has to be compiled by Vue - it does not work with `v-html`.
 
 // `/mks-welcome` is the former base path - still found in older content.
-const INTERNAL_LINK_RE = /^(?:\/mks-welcome)?(\/(?:part|topics|tag|abbr)(?:[/?#].*)?)$/
+const INTERNAL_LINK_RE = /^(?:\/mks-welcome)?(\/(?:part|teil|topics|tag|abbr)(?:[/?#].*)?)$/
 
 // returns the router path for links to app pages, otherwise `null`
 export const toInternalPath = (href) => INTERNAL_LINK_RE.exec(href)?.[1] ?? null

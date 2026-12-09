@@ -72,7 +72,7 @@
             <!-- key: the part pages read their content only once,
                  so linking from one part to another needs a new instance -->
             <router-view v-slot="{ Component, route }">
-                <component :is="Component" :key="route.params.part_name" />
+                <component :is="Component" :key="route.params.part_name ?? route.params.alias" />
             </router-view>
         </q-page-container>
     </q-layout>

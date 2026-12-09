@@ -28,7 +28,8 @@
 <script setup>
 import { watchEffect, ref } from 'vue'
 // import { shallowRef } from 'vue'
-// import { useRoute } from 'vue-router'
+import { useRoute } from 'vue-router'
+import { partPath, URL_STYLE_PART, URL_STYLE_TEIL } from 'src/content_md/partAlias'
 // import { useQuasar } from "quasar";
 
 // import PartDetails from 'src/components/PartDetails.vue'
@@ -49,6 +50,7 @@ const part = mdContent.mks.parts[props.part_name]
 console.log('part', part)
 
 const mysLink = location.href
+const route = useRoute()
 
 import { useMeta } from 'quasar'
 useMeta(() => {
@@ -60,12 +62,13 @@ useMeta(() => {
 
 const urlWebSource = part.submodule.urlWeb + '/blob/main/' + props.pathMatch.join('/')
 
-const appPartURL = ref(`/part/${props.part_name}`)
+// back to the part page in the same address style
+const appPartURL = ref(
+    partPath(props.part_name, route.path.startsWith('/teil/') ? URL_STYLE_TEIL : URL_STYLE_PART),
+)
 const mdFile = ref(`${process.env.publicPath}${part.path_base}${props.pathMatch.join('/')}`)
 const mdFileContent = ref('')
 
-// const route = useRoute()
-// console.log('route', route);
 import { useRouter } from 'vue-router'
 const router = useRouter()
 async function backHandler() {

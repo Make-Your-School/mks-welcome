@@ -1,5 +1,7 @@
 // import { ref} from 'vue'
 import { defineStore, acceptHMRUpdate } from 'pinia'
+import { LocalStorage } from 'quasar'
+import { URL_STYLE_PART, URL_STYLE_TEIL } from '../content_md/partAlias.js'
 
 // import {mksAbbrLoad} from '../content_md/mksAbbr.js'
 import mksContent from '../content_md/mksContent.js'
@@ -227,6 +229,13 @@ const filterByMaterialType = (obj, by_material_type) => {
     }
 }
 
+// the only setting that is kept between visits (so far)
+export const URL_STYLE_STORAGE_KEY = 'mks-part-url-style'
+const loadUrlStyle = () => {
+    const stored = LocalStorage.getItem(URL_STYLE_STORAGE_KEY)
+    return [URL_STYLE_PART, URL_STYLE_TEIL].includes(stored) ? stored : URL_STYLE_PART
+}
+
 export const useMDContentStore = defineStore('MDContent', {
     state: () => ({
         mks: {
@@ -243,6 +252,8 @@ export const useMDContentStore = defineStore('MDContent', {
             sorting: 'material_number',
             hide_EOL: true,
             search_in_content: false,
+            // address of the parts in lists: 'teil' (short, readable) or 'part' (technical)
+            part_url_style: loadUrlStyle(),
         },
         about: about,
         // demo: demo,

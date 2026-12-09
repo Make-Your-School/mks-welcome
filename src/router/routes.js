@@ -1,3 +1,19 @@
+import { partNameFromAlias } from '../content_md/partAlias.js'
+
+// `/teil/:alias/` shows the same pages as `/part/:part_name/`:
+// the alias is translated to the part name before the page gets it.
+// an alias that does not exist shows the not-found page (and keeps the address).
+const teilExists = (to) => {
+    if (partNameFromAlias(to.params.alias) === undefined) {
+        return {
+            name: 'NotFound',
+            params: { catchAll: to.path.substring(1).split('/') },
+            query: to.query,
+            hash: to.hash,
+        }
+    }
+}
+
 export const childrenCommon = [
     {
         // title: 'Welcome',
@@ -139,6 +155,26 @@ const routes = [
                 path: 'part/',
                 redirect: '/',
             },
+            // short, readable addresses - see docu/technical/part-urls.md
+            {
+                path: 'teil/:alias/',
+                component: () => import('pages/MKS_Part_Details.vue'),
+                beforeEnter: teilExists,
+                props: (route) => ({ part_name: partNameFromAlias(route.params.alias) }),
+            },
+            {
+                path: 'teil/:alias/:pathMatch(.*.md)+',
+                component: () => import('pages/MKS_Part_SubMarkdownFile.vue'),
+                beforeEnter: teilExists,
+                props: (route) => ({
+                    part_name: partNameFromAlias(route.params.alias),
+                    pathMatch: route.params.pathMatch,
+                }),
+            },
+            {
+                path: 'teil/',
+                redirect: '/',
+            },
             {
                 path: 'topics/:topic_name',
                 component: () => import('pages/MKS_Topic_Details.vue'),
@@ -178,6 +214,7 @@ const routes = [
     // but you can also remove it
     {
         path: '/:catchAll(.*)*',
+        name: 'NotFound',
         component: () => import('pages/ErrorNotFound.vue'),
     },
 ]
