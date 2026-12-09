@@ -31,6 +31,7 @@ var _sfc_main = {
 					icon: "arrow_back",
 					"aria-label": "zurück",
 					class: "fixed-top-left q-ma-sm",
+					style: { "left": "2.5em" },
 					onClick: _cache[0] || (_cache[0] = ($event) => backHandler())
 				}), createBaseVNode("div", _hoisted_1, [topic.value ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
 					(openBlock(), createBlock(resolveDynamicComponent(topic.value.content), { key: topic.value.name })),

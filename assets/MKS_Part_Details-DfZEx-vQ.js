@@ -4,7 +4,7 @@ import { i as onBeforeRouteUpdate, o as useRouter, r as onBeforeRouteLeave } fro
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-BplhZBOL.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-RaGTVhsp.js";
+import { t as useMDContentStore } from "./mdContent-BmTe5jgN.js";
 //#region src/pages/MKS_Part_Details.vue
 var _hoisted_1 = { class: "info" };
 var _hoisted_2 = { class: "material_number" };
@@ -32,7 +32,7 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 		});
 		const router = useRouter();
 		async function backHandler() {
-			if (navigation.canGoBack) {
+			if (window.history.state?.back) {
 				console.log("canGoBack");
 				await router.back();
 			} else router.push("/");
@@ -57,6 +57,7 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 						icon: "arrow_back",
 						"aria-label": "zurück zur Übersicht",
 						class: "fixed-top-left q-ma-sm back",
+						style: { "left": "2.5em" },
 						onClick: _cache[0] || (_cache[0] = ($event) => backHandler())
 					}),
 					createBaseVNode("header", null, [createBaseVNode("div", _hoisted_1, [
@@ -81,6 +82,6 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 			});
 		};
 	}
-}, [["__scopeId", "data-v-356711a1"]]);
+}, [["__scopeId", "data-v-f596e95c"]]);
 //#endregion
 export { MKS_Part_Details_default as default };

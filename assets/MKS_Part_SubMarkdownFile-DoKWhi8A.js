@@ -5,7 +5,7 @@ import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as _sfc_main$1 } from "./MyMarkdown-Bo_xG9ML.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-BplhZBOL.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-RaGTVhsp.js";
+import { t as useMDContentStore } from "./mdContent-BmTe5jgN.js";
 //#region src/pages/MKS_Part_SubMarkdownFile.vue
 var _hoisted_1 = ["href"];
 var MKS_Part_SubMarkdownFile_default = /* @__PURE__ */ _plugin_vue_export_helper_default({
@@ -32,7 +32,7 @@ var MKS_Part_SubMarkdownFile_default = /* @__PURE__ */ _plugin_vue_export_helper
 		const mdFileContent = ref("");
 		const router = useRouter();
 		async function backHandler() {
-			if (navigation.canGoBack) await router.back();
+			if (window.history.state?.back) await router.back();
 			else {
 				console.log("appPartURL", appPartURL.value);
 				router.push(appPartURL.value);
@@ -52,7 +52,8 @@ var MKS_Part_SubMarkdownFile_default = /* @__PURE__ */ _plugin_vue_export_helper
 						icon: "arrow_back",
 						"aria-label": "zurück",
 						onClick: _cache[0] || (_cache[0] = ($event) => backHandler()),
-						class: "fixed-top-left q-ma-sm back"
+						class: "fixed-top-left q-ma-sm back",
+						style: { "left": "2.5em" }
 					}),
 					createVNode(_sfc_main$1, {
 						source: mdFileContent.value,
@@ -71,6 +72,6 @@ var MKS_Part_SubMarkdownFile_default = /* @__PURE__ */ _plugin_vue_export_helper
 			});
 		};
 	}
-}, [["__scopeId", "data-v-170bd3b5"]]);
+}, [["__scopeId", "data-v-870fba09"]]);
 //#endregion
 export { MKS_Part_SubMarkdownFile_default as default };
