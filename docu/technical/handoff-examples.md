@@ -90,6 +90,8 @@ that are only about this setup:
 5. `yarn check:compile`. Format check: clang-format with
    `{BasedOnStyle: LLVM, IndentWidth: 4, ColumnLimit: 100, SortIncludes: false, ReflowComments: false, AllowShortFunctionsOnASingleLine: None}`
 6. Commit in the part repo first, then the submodule pointer in `mks-welcome`.
+   Push both with `git push --recurse-submodules=on-demand` (see
+   [dev.md](./dev.md#push-a-submodule-pointer-together-with-the-part)).
 
 ## Open points (ask before doing)
 

@@ -99,3 +99,21 @@ git submodule foreach "(git commit -a -m 'bulk-update readme.md')&"
 ```bash
 git submodule foreach "(git push)&"
 ```
+
+### push a submodule pointer together with the part
+
+The order is always: commit in the part repo, then commit the new submodule pointer in `mks-welcome`.
+If only `mks-welcome` is pushed, `main` points to a part commit that does not exist on GitHub
+(the build then fails on checkout of the submodules).
+
+```bash
+git push --recurse-submodules=on-demand
+```
+
+pushes the commits of the changed parts first and `mks-welcome` afterwards.
+If a part cannot be pushed, nothing is pushed at all.
+
+- Only parts whose pointer changed in the pushed commits are pushed.
+- The part has to be on a branch (`git checkout main` in the part), not on a detached HEAD.
+- To make this the default for the repo: `git config push.recurseSubmodules on-demand`.
+- To only check that all parts are pushed: `git push --recurse-submodules=check`.

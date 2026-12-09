@@ -15,6 +15,8 @@ One example at a time:
    getestet` from the example's `readme.md` and tick the entry in `ToDo.md`.
 3. Commit in the part repo first, then the new submodule pointer in the
    `mks-welcome` repo.
+   Push both with `git push --recurse-submodules=on-demand` (see
+   [dev.md](./dev.md#push-a-submodule-pointer-together-with-the-part)).
 
 ## Uploading
 
