@@ -84,18 +84,18 @@ on what to look for.
 
 ### Marked as untested in their readme
 
-- [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `Grove_GPS_v1.2_TinyGPSPlus` (new):
+- [ ] `mks-SeeedStudio-Grove_GPS_v1.2` - `GPS-TinyGPSPlus` (new):
       position, date, time, map link. Also unplug the module: does the wiring
       hint appear?
 - [x] `mks-SeeedStudio-Grove_Rotary_Angle_Sensor` - `minimal` (tested on the R4):
       LED brightness and printed angle follow the sensor.
-- [ ] `mks-Adafruit-Membrane_3x4_matrix_keypad` - `tastfeld_minimal`,
-      `tastfeld_pincode` (rewritten): wiring D8-D5 rows, D4-D2 columns, does
+- [ ] `mks-Adafruit-Membrane_3x4_matrix_keypad` - `Tastenfeld-minimal`,
+      `Tastenfeld-pincode` (rewritten): wiring D8-D5 rows, D4-D2 columns, does
       every key print, does the PIN `1234` work?
 - [ ] `mks-SeeedStudio-Grove_Ear-clip_Heart_Rate_Sensor` - `minimal` (new,
       with readme, OLED code removed): does the sensor give one pulse per
       beat on D2? Is the printed pulse plausible?
-- [ ] `mks-generic-mico_linear_servo` - `Servo_Kalibrieren` (new, copied from the
+- [ ] `mks-generic-mico_linear_servo` - `Linearservomotor-Kalibrieren` (new, copied from the
       Grove servo) and `pulsMin` / `pulsMax` in the other three examples (start
       values 544 / 2400): find the real limits, does the servo hum at the ends?
 - [ ] `mks-SpectraSymbol-Flex_Sensor_v1` - `minimal` (rewritten): wiring as in
@@ -144,8 +144,9 @@ on what to look for.
 - [ ] `mks-SeeedStudio-Grove_Infrared_Receiver` - `Lichtschranke` (new, sends RC5
       codes with `IRremote`): emitter on D3, receiver on D2. Every interruption
       reported? No false alarms with a free beam? Range?
-- [ ] `mks-SeeedStudio-Grove_Buzzer_v1.1` - all three examples: beep, volume,
-      melody.
+- [x] `mks-SeeedStudio-Grove_Buzzer_v1.1` - `Summer-minimal`, `Summer-Melodie` and
+      `Summer-Sirene` (tested on the R4): beep, "Alle meine Entchen", siren. The volume example was
+      removed: PWM only changes the pitch of this buzzer.
 - [ ] `mks-SeeedStudio-Grove_Electromagnet` - `minimal`
 - [ ] `mks-SeeedStudio-Grove_Gesture_v1.0` - `minimal` (pin D4 is now set as
       `OUTPUT`): up switches the LED on, down off.

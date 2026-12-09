@@ -11,8 +11,8 @@ Ausnahmen werden in der `readme.md` des Beispiels gekennzeichnet:
 
 Vorlagen:
 
-- [`mks-generic-Taster/examples/Taster_minimal`](../public/mks/parts/mks-generic-Taster/examples/Taster_minimal)
-- [`mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal`](../public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Flex_Sensor_v1_minimal)
+- [`mks-generic-Taster/examples/Taster-minimal`](../public/mks/parts/mks-generic-Taster/examples/Taster-minimal)
+- [`mks-SpectraSymbol-Flex_Sensor_v1/examples/Biegesensor-minimal`](../public/mks/parts/mks-SpectraSymbol-Flex_Sensor_v1/examples/Biegesensor-minimal)
 
 ## Übersicht: was fehlt noch?
 
@@ -44,13 +44,30 @@ kompiliert alle angezeigten Sketche. `ARDUINO_CLI` ist nur nötig, wenn das
 
 ```text
 examples/
-    Name_minimal/
-        Name_minimal.ino
+    Teil-minimal/
+        Teil-minimal.ino
         readme.md
 ```
 
 Jedes Beispiel hat einen eigenen Ordner mit gleichnamigem Sketch und einer
 `readme.md`. Ordner mit `dev` oder `old` im Namen werden nicht angezeigt.
+
+### Namen
+
+`Teil-Beschreibung`, zum Beispiel `Taster-minimal` oder `Servomotor-Kalibrieren`:
+
+- Vor dem `-` steht der Name des Bauteils, wie im Materialkoffer (aus dem
+  `title` der `readme.md`, ohne Umlaute). Hinter dem `-` steht, was das
+  Beispiel macht. Genau ein `-` im Namen, damit man beides trennen kann.
+- Wörter innerhalb einer Hälfte mit `_` verbinden oder zusammenschreiben:
+  `Taster-externe_LED`, `Schrittmotor-mitGrossemMotortreiber`.
+- Das einfachste Beispiel heißt `…-minimal`.
+- Erlaubt sind nur `A-Z a-z 0-9 _ -`. Die Arduino IDE verlangt, dass Ordner und
+  Sketch gleich heißen, und mag keine Umlaute oder Leerzeichen.
+- Kurz halten. Der Name soll im Tab der Arduino IDE lesbar bleiben.
+- Der Name muss nur innerhalb eines Bauteils eindeutig sein. Welches Bauteil
+  genau gemeint ist, steht in der `readme.md` des Bauteils und im Ordner des
+  Bauteils in der MakeYourSchool Bibliothek (`mks-library`).
 
 ## Sketch
 
@@ -103,7 +120,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Name_minimal.ino");
+    Serial.println("Teil-minimal.ino");
 }
 ```
 
