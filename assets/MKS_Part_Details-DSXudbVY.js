@@ -4,7 +4,7 @@ import { i as onBeforeRouteUpdate, o as useRouter, r as onBeforeRouteLeave } fro
 import { t as QBtn_default } from "./QBtn-CxEEcRwY.js";
 import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-BplhZBOL.js";
 import { t as QPage_default } from "./QPage-DCEP-UbS.js";
-import { t as useMDContentStore } from "./mdContent-DjJ93xpT.js";
+import { t as useMDContentStore } from "./mdContent-qwh5q_VT.js";
 //#region src/pages/MKS_Part_Details.vue
 var _hoisted_1 = { class: "info" };
 var _hoisted_2 = { class: "material_number" };
@@ -28,7 +28,7 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 		useMeta(() => ({ title: part.meta.title.replaceAll("­", "") }));
 		const coverImage = `/${part.path_base}/${part.meta.coverImage}`;
 		const part_description = computed(() => {
-			return `${part?.meta?.repo_manufacture?.replace(/([A-Z])/g, " $1")} - ${part?.meta?.repo_part?.replaceAll("_", " ")}`;
+			return `${(part?.meta?.repo_manufacture ?? part?.meta?.manufacture)?.replace(/([A-Z])/g, " $1")} - ${part?.meta?.repo_part?.replaceAll("_", " ")}`;
 		});
 		const router = useRouter();
 		async function backHandler() {
@@ -81,6 +81,6 @@ var MKS_Part_Details_default = /* @__PURE__ */ _plugin_vue_export_helper_default
 			});
 		};
 	}
-}, [["__scopeId", "data-v-ecb0841f"]]);
+}, [["__scopeId", "data-v-356711a1"]]);
 //#endregion
 export { MKS_Part_Details_default as default };

@@ -3,7 +3,7 @@
 Einige der Pins des Arduino Uno R4 Wifi können als _Touch-Sensoren_ genutzt werden.
 Dieses Beispiel zeigt dir, wie das funktioniert.
 
-- Baue dir aus einem Stück Kabel und etwas Alufolie einen Sensor (etwa wie im Bild).
+- Baue dir aus einem Stück Kabel und etwas Alufolie einen Sensor.
     - Im einfachsten Fall reicht auch nur ein Stück Kabel aus.
 - Verbinde diesen mit Pin A1.
 - Installiere die folgende Library über den Library-Manager:

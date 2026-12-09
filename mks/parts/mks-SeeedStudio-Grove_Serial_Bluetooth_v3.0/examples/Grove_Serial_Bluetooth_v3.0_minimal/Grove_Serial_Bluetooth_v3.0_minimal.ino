@@ -1,41 +1,42 @@
-// minimal Test für das Bluetooth Modul.
+// minimal Test für das Bluetooth Modul: sende AT und zeige die Antwort.
 // für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
 
 // auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
-#define RxD 6
+const int rxPin = 6;
 // auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
-#define TxD 7
+const int txPin = 7;
 
-// Bluetoothmodul an D6 auf dem Grove Shield anschließen
-SoftwareSerial Bluetooth(RxD, TxD);
-
-char command = '0';
+// Bluetooth Modul an D6 auf dem Grove Shield anschließen
+SoftwareSerial bluetooth(rxPin, txPin);
 
 void setup() {
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Serial_Bluetooth_v3.0_minimal.ino");
 
-    pinMode(RxD, INPUT);
-    pinMode(TxD, OUTPUT);
-    Bluetooth.begin(9600);
+    pinMode(rxPin, INPUT);
+    pinMode(txPin, OUTPUT);
+    // die Geschwindigkeit des Bluetooth-Moduls
+    bluetooth.begin(9600);
+    delay(500);
 
-    delay(100);
-    Serial.flush();
-    Bluetooth.flush();
-
-    Serial.println("Los geht's");
+    // frage das Modul, ob es da ist. Es antwortet mit OK
+    Serial.println("sende: AT");
+    bluetooth.print("AT");
 }
 
 void loop() {
-    // Daten vom Bluetooth-Modul empfangen und an PC weiterleiten
-    if (Bluetooth.available()) {
-        command = Bluetooth.read();
-        Serial.write(command);
-    }
-
-    // Daten vom PC (serieller Monitor) an das Bluetooth-Modul senden
-    if (Serial.available()) {
-        Bluetooth.write(Serial.read());
+    // zeige alles was das Bluetooth-Modul sendet im Seriellen Monitor
+    if (bluetooth.available()) {
+        Serial.write(bluetooth.read());
     }
 }

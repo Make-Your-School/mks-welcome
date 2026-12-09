@@ -4,45 +4,55 @@
 #include <DFR0534.h>
 #include <SoftwareSerial.h>
 
-#define TX_PIN A1
-#define RX_PIN A0
-SoftwareSerial mp3_serial(RX_PIN, TX_PIN);
-DFR0534 mp3_audio(mp3_serial);
+// Pin, an dem der Arduino vom Modul empfängt (Modul T)
+const int empfangenPin = A0;
+// Pin, an dem der Arduino zum Modul sendet (Modul R, mit 10K Widerstand)
+const int sendenPin = A1;
+// Lautstärke (0 bis 30)
+const int lautstaerke = 18;
+// so lange läuft jeder Sound, bevor der nächste startet (in Millisekunden)
+const int abspielDauer = 4000;
+
+// serielle Verbindung zum MP3 Modul
+SoftwareSerial mp3Seriell(empfangenPin, sendenPin);
+// das MP3 Modul
+DFR0534 mp3Modul(mp3Seriell);
 
 void setup() {
-    // Serial für Informationen am Laptop
+    delay(500);
     Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("DFR0534_minimal.ino");
 
-    // Software serial für die Kommunikation mit dem MP3 Module (DFR0534)
-    mp3_serial.begin(9600);
-
-    // Setze Lautstärke (0..30)
-    mp3_audio.setVolume(18);
+    // das Modul spricht mit 9600 (nicht 115200)
+    mp3Seriell.begin(9600);
+    mp3Modul.setVolume(lautstaerke);
 }
 
 void loop() {
-
-    // für die Dateinamen dieses format Verwenden:
-    // "/01BELL  MP3"
-    // "/02DOOR*WAV"
-    // "/03*MP3"
-    //
-    // - falls der Dateiname weniger als 8 Zeichen hat 
-    //     die fehlenden Zeichen mit Leerzeichen füllen.
-    // - oder zum füllen das * verwenden
-    // - nur GROßBUCHSTABEN verwenden
-    // - den Punkt weglassen
+    // Dateinamen haben dieses Format:
+    // "/01BELL*MP3" für die Datei 01BELL.mp3
+    // - Schrägstrich am Anfang, der Punkt fällt weg
     // - der Datei-Typ (MP3 oder WAV) muss angegeben werden
+    // - nur GROSSBUCHSTABEN verwenden
+    // - ist der Name kürzer als 8 Zeichen, fülle mit Leerzeichen
+    //   oder mit * auf (* steht für alle restlichen Zeichen)
 
-    Serial.println("play /BELL*MP3");
-    mp3_audio.playFileByName("/BELL*MP3");
-    delay(4000);
+    Serial.println("Spiele: /01BELL*MP3");
+    mp3Modul.playFileByName("/01BELL*MP3");
+    delay(abspielDauer);
 
-    Serial.println("play /DOOR*WAV");
-    mp3_audio.playFileByName("/DOOR*WAV");
-    delay(4000);
+    Serial.println("Spiele: /02DOOR*WAV");
+    mp3Modul.playFileByName("/02DOOR*WAV");
+    delay(abspielDauer);
 
-    Serial.println("play /03*MP3");
-    mp3_audio.playFileByName("/03*MP3");
-    delay(4000);
+    Serial.println("Spiele: /03*MP3");
+    mp3Modul.playFileByName("/03*MP3");
+    delay(abspielDauer);
 }

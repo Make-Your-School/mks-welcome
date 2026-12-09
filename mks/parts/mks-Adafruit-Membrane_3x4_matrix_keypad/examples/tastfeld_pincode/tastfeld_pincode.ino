@@ -1,72 +1,76 @@
-// Beispiel für eine PIN-Eingabe mit dem Tastfeld.
+// Beispiel für eine PIN-Eingabe mit dem Tastenfeld.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen
+// die Library, die uns hilft das Tastenfeld zu benutzen
 #include <Keypad.h>
 
-// Wieviele Tasten Reihen und Spalten es gibt
-const byte REIHEN = 4;
-const byte SPALTEN = 3;
+// wie viele Reihen und Spalten es gibt
+const byte reihenAnzahl = 4;
+const byte spaltenAnzahl = 3;
 
-// Hier sagen wir was für Tasten es gibt
-char tasten[REIHEN][SPALTEN] = {
-  { '1', '2', '3' },
-  { '4', '5', '6' },
-  { '7', '8', '9' },
-  { '*', '0', '#' }
+// welche Taste an welcher Stelle sitzt
+char tasten[reihenAnzahl][spaltenAnzahl] = {
+    {'1', '2', '3'},
+    {'4', '5', '6'},
+    {'7', '8', '9'},
+    {'*', '0', '#'},
 };
 
-byte rowPins[REIHEN] = { 8, 7, 6, 5 };
-byte colPins[SPALTEN] = { 4, 3, 2 };
+// die Pins, mit denen die Reihen und Spalten verbunden sind
+byte reihenPins[reihenAnzahl] = {8, 7, 6, 5};
+byte spaltenPins[spaltenAnzahl] = {4, 3, 2};
 
-// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können
-Keypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);
+// das Tastenfeld-Objekt, das wir im Code benutzen
+Keypad tastenfeld =
+    Keypad(makeKeymap(tasten), reihenPins, spaltenPins, reihenAnzahl, spaltenAnzahl);
 
-// Der Pin, welcher eingegeben werden soll (4-stellig)
-String korrekterPin = "1234";
-// Eine Variable um zu merken, welche Zahlen gedrückt werden
+// der PIN, der eingegeben werden soll (4-stellig)
+const String korrekterPin = "1234";
+// hier merken wir uns, welche Ziffern bisher gedrückt wurden
 String eingegebenerPin = "";
 
 void setup() {
-  // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(115200);
-  Serial.println("Bitte geben Sie den 4-stelligen Pin ein:");
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("tastfeld_pincode.ino");
+    Serial.println("Gib den 4-stelligen PIN ein:");
 }
 
 void loop() {
-  // Lese aus ob eine Taste gedrückt wird
-  char taste = keypad.getKey();
+    // lese, ob eine Taste gedrückt wird (0 wenn keine)
+    char taste = tastenfeld.getKey();
 
-  // Wenn eine taste gedrückt wird, dann ...
-  if (taste) {
-    // Wenn # gedrückt wird, prüfe den Pin
+    if (!taste) {
+        return;
+    }
+
     if (taste == '#') {
-      if (eingegebenerPin.length() == 4) {
-        if (eingegebenerPin == korrekterPin) {
-          Serial.println("\nPin korrekt! Zugang gewährt.");
+        // prüfe den PIN
+        if (eingegebenerPin.length() != 4) {
+            Serial.println("\nDer PIN muss 4-stellig sein. Gib ihn noch einmal ein:");
+        } else if (eingegebenerPin == korrekterPin) {
+            Serial.println("\nPIN richtig! Zugang gewährt.");
+            Serial.println("Gib den 4-stelligen PIN ein:");
         } else {
-          Serial.println("\nPin falsch! Bitte versuchen Sie es erneut.");
+            Serial.println("\nPIN falsch! Versuche es noch einmal:");
         }
         eingegebenerPin = "";
-        Serial.println("\nBitte geben Sie den 4-stelligen Pin ein:");
-      } else {
-        Serial.println("\nPin muss 4-stellig sein! Bitte erneut eingeben:");
-        eingegebenerPin = "";
-      }
+    } else if (taste == '*') {
+        // lösche die letzte Ziffer
+        if (eingegebenerPin.length() > 0) {
+            eingegebenerPin.remove(eingegebenerPin.length() - 1);
+            Serial.println("\nLetzte Ziffer gelöscht.");
+        }
+    } else {
+        // füge die Ziffer zum PIN hinzu
+        eingegebenerPin += taste;
+        Serial.print("*");
     }
-
-    // Wenn * gedrückt wird, lösche die letzte Ziffer
-    else if (taste == '*') {
-      if (eingegebenerPin.length() > 0) {
-        eingegebenerPin.remove(eingegebenerPin.length() - 1);
-        Serial.println("\nLetzte Ziffer gelöscht.");
-      }
-    }
-
-    // Sonst füge die Ziffer zum aktuellen Pin hinzu
-    else {
-      eingegebenerPin += taste;
-      Serial.print("*");
-    }
-  }
 }

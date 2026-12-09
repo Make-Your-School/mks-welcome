@@ -4,8 +4,7 @@
 
 Je fester du drückst, desto heller leuchtet eine LED.
 
-- verbinde ein Ende des Sensors mit 5V, das andere mit Pin A0
-- verbinde Pin A0 über einen 10kΩ Widerstand mit GND
+- schließe den Sensor an, wie oben unter *Anschließen* beschrieben
 - schließe eine LED mit Vorwiderstand zwischen Pin D11 und GND an
 - lade den Beispiel-Code auf den Arduino
 - drücke auf den Sensor

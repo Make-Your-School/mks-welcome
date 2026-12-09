@@ -1,39 +1,48 @@
-// minimal Beispiel um ein Tastfeld auszulesen.
+// minimal Beispiel um ein Tastenfeld auszulesen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen
+// die Library, die uns hilft das Tastenfeld zu benutzen
 #include <Keypad.h>
 
-// Wieviele Tasten Reihen und Spalten es gibt
-const byte REIHEN = 4;  
-const byte SPALTEN = 3;  
+// wie viele Reihen und Spalten es gibt
+const byte reihenAnzahl = 4;
+const byte spaltenAnzahl = 3;
 
-// Hier sagen wir was für Tasten es gibt
-char tasten[REIHEN][SPALTEN] = {
-  { '1', '2', '3' },
-  { '4', '5', '6' },
-  { '7', '8', '9' },
-  { '*', '0', '#' }
+// welche Taste an welcher Stelle sitzt
+char tasten[reihenAnzahl][spaltenAnzahl] = {
+    {'1', '2', '3'},
+    {'4', '5', '6'},
+    {'7', '8', '9'},
+    {'*', '0', '#'},
 };
 
-byte rowPins[REIHEN] = { 8, 7, 6, 5 };
-byte colPins[SPALTEN] = { 4, 3, 2 };
+// die Pins, mit denen die Reihen und Spalten verbunden sind
+byte reihenPins[reihenAnzahl] = {8, 7, 6, 5};
+byte spaltenPins[spaltenAnzahl] = {4, 3, 2};
 
-// Hier wird ein Tastfeld-Objekt erzeugt, das wir im Code benutzen können
-Keypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);
+// das Tastenfeld-Objekt, das wir im Code benutzen
+Keypad tastenfeld =
+    Keypad(makeKeymap(tasten), reihenPins, spaltenPins, reihenAnzahl, spaltenAnzahl);
 
 void setup() {
-  // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(115200);
+    delay(500);
+    Serial.begin(115200);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("tastfeld_minimal.ino");
 }
 
 void loop() {
-  // Lese aus ob eine Taste gedrückt wird
-  char taste = keypad.getKey();
+    // lese, ob eine Taste gedrückt wird (0 wenn keine)
+    char taste = tastenfeld.getKey();
 
-  // Schreibe in den Seriellen Monitor, wenn eine Taste gedrückt wird
-  if (taste) {
-    Serial.print("Taste wurde gedrückt: ");
-    Serial.println(taste);
-  }
+    if (taste) {
+        Serial.print("Taste gedrückt: ");
+        Serial.println(taste);
+    }
 }

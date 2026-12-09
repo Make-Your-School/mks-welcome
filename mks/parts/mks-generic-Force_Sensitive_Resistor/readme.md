@@ -34,6 +34,19 @@ Alle weiteren Hintergrundinformationen sowie ein Beispielaufbau sind im Datenbla
 
 
 
+## Anschließen
+
+Der Sensor wird zusammen mit einem 10 kΩ Widerstand (R1) als Spannungsteiler angeschlossen:
+
+![Schaltplan: Drucksensor als Spannungsteiler am Arduino](./schaltplan.svg)
+
+- ein Anschluss des Sensors an 5V
+- der andere Anschluss des Sensors an Pin A0
+- Pin A0 außerdem über den 10 kΩ Widerstand an GND
+
+Die Richtung des Sensors ist egal. Beim Drücken wird der gemessene Wert größer.
+
+
 ## Beispiele
 
 !!!show-examples:./examples/

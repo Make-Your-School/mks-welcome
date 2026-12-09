@@ -2,46 +2,58 @@
 // für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
-// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
-#define RxD 6
-// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
-#define TxD 7
-// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.
-#define LED_Pin 13
 
-// Bluetoothmodul an D6 auf dem Grove Shield anschließen
-SoftwareSerial Bluetooth(RxD, TxD);
+// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
+const int rxPin = 6;
+// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
+const int txPin = 7;
+// die LED, die auf dem Arduino fest verbaut ist
+const int ledPin = LED_BUILTIN;
 
-char command = '0';
+// Bluetooth Modul an D6 auf dem Grove Shield anschließen
+SoftwareSerial bluetooth(rxPin, txPin);
 
 void setup() {
-    pinMode(RxD, INPUT);
-    pinMode(TxD, OUTPUT);
-    pinMode(LED_Pin, OUTPUT);
+    delay(500);
     Serial.begin(115200);
-    Bluetooth.begin(9600);
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
     Serial.println("Grove_Serial_Bluetooth_v3.0_client_LED.ino");
+
+    pinMode(rxPin, INPUT);
+    pinMode(txPin, OUTPUT);
+    pinMode(ledPin, OUTPUT);
+    // die Geschwindigkeit des Bluetooth-Moduls
+    bluetooth.begin(9600);
 }
 
 void loop() {
-    // wenn neue Daten angekommen sind...
-    if (Bluetooth.available()) {
-        // Daten lesen und in "command" abspeichern
-        command = Bluetooth.read();
-        Serial.print("command: '");
-        Serial.print(command);
-        Serial.println("'");
+    // wenn neue Daten angekommen sind ...
+    if (!bluetooth.available()) {
+        return;
+    }
 
-        if (command == '1') {
-            // wenn eine "1" empfangen wurde: LED anschalten
-            digitalWrite(LED_Pin, HIGH);
-            Serial.println("led an.");
-        } else if (command == '\n' || command == '\r') {
-            // zeilen ende empfangen - dieses ignorieren wir einfach..
-        } else {
-            // bei jedem anderen empfangenen Zeichen: LED ausschalten
-            digitalWrite(LED_Pin, LOW);
-            Serial.println("led aus.");
-        }
+    // lese ein Zeichen
+    char befehl = bluetooth.read();
+    if (befehl == '\n' || befehl == '\r') {
+        // Zeilenende: das ignorieren wir
+        return;
+    }
+    Serial.print("Befehl:");
+    Serial.println(befehl);
+
+    if (befehl == '1') {
+        // bei einer 1: LED anschalten
+        digitalWrite(ledPin, HIGH);
+        Serial.println("LED an");
+    } else {
+        // bei jedem anderen Zeichen: LED ausschalten
+        digitalWrite(ledPin, LOW);
+        Serial.println("LED aus");
     }
 }

@@ -1,15 +1,23 @@
-# Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino
+# Bluetooth - LED mit DroidPad schalten
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit den Bluetooth Modulen getestet.
+Mit der [kostenfreien OpenSource App **DroidPad**](https://github.com/UmerCodez/DroidPad/) schaltest du die
+eingebaute LED des Arduino. Die App zeigt den Zustand der LED an.
 
-DroidPad * Arduino
+- schließe das Bluetooth Modul an Pin D6 auf dem Grove Shield an (nutzt D6 und D7)
+- lade den Beispiel-Code auf den Arduino
+- verbinde dein Smartphone mit dem Modul (siehe Bauteil *Bluetooth-Modul und Smartphone verbinden*)
+- importiere in DroidPad die Datei `droidpad led simple.json` aus diesem Ordner
+- verbinde die App mit dem Modul und tippe auf den Knopf: die LED geht an und aus
 
-Dieses Beispiel zeigt wie man mit der [kostenfreien OpenSource App **DroidPad**](https://github.com/UmerCodez/DroidPad/) befehle auf einem Arduino empfängt und verwertet.
+Der Knopf und die LED in der App heißen `led`. Der Sketch reagiert auf diesen Namen.
 
-für genaue schritte schaue momentan auf der Bauteil-Seite nach.
+## Serieller Monitor
+
+- öffne den Seriellen Monitor
+- stelle die Geschwindigkeit auf 115200 ein
+- dort siehst du jeden empfangenen Befehl (Name, Art, Aktion) und was an die App zurückgeschickt wird
 
 ## weitere Informationen
 
-für ein Code-Beispiel welches all Funktionen der app darstellt schaue in 
-https://github.com/UmerCodez/DroidPad-Arduino-template/blob/main/DroidPad-CSV-Parsing/sketch.ino
-nach.
+Ein Beispiel, das alle Funktionen der App zeigt:
+[DroidPad-Arduino-template](https://github.com/UmerCodez/DroidPad-Arduino-template/blob/main/DroidPad-CSV-Parsing/sketch.ino)

@@ -34,6 +34,7 @@ Der Emitter kann direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-
 Er wird hierbei über einen digitalen Pin angesteuert.
 
 Infrarot-Emitter und Infrarot-Empfänger können kombiniert als Signalübertragung genutzt werden oder auch als Lichtschranke verwendet werden.
+Ein Beispiel dafür (_Infrarot Lichtschranke_) findest du beim [Infrarot-Empfänger](/part/mks-SeeedStudio-Grove_Infrared_Receiver).
 
 ## Beispiele
 

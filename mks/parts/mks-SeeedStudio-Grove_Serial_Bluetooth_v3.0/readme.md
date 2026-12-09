@@ -76,10 +76,10 @@ Grundsätzlich:
 
 Das BT-Modul kann über sogenannte AT-Befehle konfiguriert werden. Diese können händisch in der Arduino IDE über den seriellen Monitor verschickt werden (siehe Screenshot). 
 Dies muss nur einmalig gemacht werden. Das Modul speichert die Konfiguration dauerhaft.
-Damit das BT-Modul AT-Befehle korrekt verarbeitet müssen drei Bedingungen erfüllt sein:
+Damit das BT-Modul AT-Befehle korrekt verarbeitet müssen diese Bedingungen erfüllt sein:
 
 - Der Beispiel-Code (`Grove_Serial_Bluetooth_v3.0_config` oder ein vergleichbarer Sketch) muss auf den Arduino hochgeladen sein.
-- Der serielle Monitor auf dem PC muss auf "No line ending" eingestellt sein (siehe Screenshot).
+- Der Befehl wird gesendet, sobald du Enter drückst oder kurz nichts mehr tippst. Die Zeilenende-Einstellung des seriellen Monitors ist egal (der Screenshot zeigt "No line ending").
 - Es darf keine aktive Bluetoothverbindung bestehen (LED muss blinken).
 
 Wenn alles korrekt funktioniert, antwortet das Bluetooth-Modul auf jeden AT-Befehl mit "OK".

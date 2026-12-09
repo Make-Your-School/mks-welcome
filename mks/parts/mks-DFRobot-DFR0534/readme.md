@@ -65,13 +65,12 @@ Bitte genau auf die Farbzuordnung achten! Wer es genauer anlöten möchte, finde
 - 10K Widerstand
 - Drahtstücke oder _Pin-Header_, die gut in die Buchsen passen.
 
-| Arduino | Grove   | Verbindung     | MP3-Modul |     |
-| ------- | :------ | :------------- | :-------- | --- |
-| VCC     | Rot     | Draht          | Rot       | +   |
-| GND     | Schwarz | Draht          | Schwarz   | -   |
-| A1      | Weiß    | 10K Widerstand | Blau      | R   |
-| A0      | Gelb    | Draht          | Grün      | T   |
-|         |         |                |           |     |
+| Arduino | Grove   | Verbindung     | MP3-Modul | Beschriftung am Modul |
+| ------- | :------ | :------------- | :-------- | :-------------------- |
+| VCC     | Rot     | Draht          | Rot       | `+` (Plus)            |
+| GND     | Schwarz | Draht          | Schwarz   | `-` (Minus)           |
+| A1      | Weiß    | 10K Widerstand | Blau      | `R` (Empfangen)       |
+| A0      | Gelb    | Draht          | Grün      | `T` (Senden)          |
 
 - Grove Rot mit Modul Rot
 - Grove Schwarz mit Modul Schwarz

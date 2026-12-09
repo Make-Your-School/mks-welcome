@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 370" width="580" height="370" role="img" aria-labelledby="t d">
+  <title id="t">Schaltplan: Drucksensor als Spannungsteiler am Arduino</title>
+  <desc id="d">Von 5V führt der Drucksensor zum Pin A0. Vom selben Punkt führt ein 10 kΩ Widerstand nach GND.</desc>
+  <style>
+    :root { color: #000; }
+    @media (prefers-color-scheme: dark) { :root { color: #fff; } }
+    .l { stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+    .a { stroke: currentColor; stroke-width: 6; }
+    .h { stroke: currentColor; stroke-width: 2.5; stroke-dasharray: 9 6; fill: none; }
+    .d { fill: currentColor; }
+    .f { fill: currentColor; fill-opacity: 0.12; stroke: currentColor; stroke-width: 2.5; }
+    text { fill: currentColor; font-family: sans-serif; font-size: 18px; }
+    .s { font-size: 16px; }
+    .b { font-weight: bold; }
+    .p { font-size: 22px; font-weight: bold; }
+  </style>
+  <mask id="pins" maskUnits="userSpaceOnUse" x="0" y="0" width="580" height="370">
+    <rect x="0" y="0" width="580" height="370" fill="#fff"/><circle cx="400" cy="70" r="5" fill="#000"/><circle cx="400" cy="190" r="5" fill="#000"/><circle cx="400" cy="310" r="5" fill="#000"/>
+  </mask>
+  <g mask="url(#pins)">
+    <rect class="f" x="400" y="40" width="140" height="300" rx="8"/>
+    <polyline class="l" points="200,70 400,70"/>
+    <polyline class="l" points="200,70 200,95"/>
+    <rect class="l" x="186" y="95" width="28" height="70" rx="0"/>
+    <polyline class="l" points="200,165 200,215"/>
+    <circle class="d" cx="200" cy="190" r="4.5"/>
+    <polyline class="l" points="200,190 400,190"/>
+    <rect class="l" x="186" y="215" width="28" height="70" rx="0"/>
+    <polyline class="l" points="200,285 200,310 400,310"/>
+    <polyline class="l" points="166,162 236,100"/>
+    <polygon class="d" points="236,100 226,104 231,110"/>
+  </g>
+  <circle class="l" cx="400" cy="70" r="5"/>
+  <circle class="l" cx="400" cy="190" r="5"/>
+  <circle class="l" cx="400" cy="310" r="5"/>
+  <text class="b" x="485" y="255" text-anchor="middle">Arduino</text>
+  <text x="414" y="76">5V</text>
+  <text x="414" y="196">A0</text>
+  <text x="414" y="316">GND</text>
+  <text class="b" x="150" y="136" text-anchor="end">Drucksensor</text>
+  <text x="176" y="246" text-anchor="end">R1</text>
+  <text x="176" y="268" text-anchor="end">10 kΩ</text>
+</svg>

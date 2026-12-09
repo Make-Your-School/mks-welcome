@@ -1,15 +1,19 @@
 // *Hallo Welt* in Hardware: lasse die eingebaute LED blinken.
 // für eine Anleitung schaue in die readme.md Datei.
 
-const int led_pin = LED_BUILTIN;
+// die eingebaute LED
+const int ledPin = LED_BUILTIN;
 
-void setup() { 
-    pinMode(led_pin, OUTPUT);
+void setup() {
+    // der Pin der LED ist ein Ausgang
+    pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-    digitalWrite(led_pin, HIGH);
+    // schalte die LED an
+    digitalWrite(ledPin, HIGH);
     delay(500);
-    digitalWrite(led_pin, LOW);
-    delay(2 * 1000);
+    // schalte die LED aus
+    digitalWrite(ledPin, LOW);
+    delay(2000);
 }

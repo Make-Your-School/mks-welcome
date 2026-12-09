@@ -1,5 +1,7 @@
 # Servo mit Dreh-Regler
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit diesem Servo getestet.
+
 Stelle die Position des Servos mit Hilfe eines Dreh-Reglers ein.
 
 - schließe einen Servo an Pin D5 auf dem Grove Shield an

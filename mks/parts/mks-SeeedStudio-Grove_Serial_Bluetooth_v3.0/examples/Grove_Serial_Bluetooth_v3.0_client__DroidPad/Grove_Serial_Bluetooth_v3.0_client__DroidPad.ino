@@ -1,89 +1,74 @@
-/*
-DroidPad * Arduino
-details siehe readme.md
-*/
+// Beispiel um eine LED mit der App DroidPad über Bluetooth zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include <SoftwareSerial.h>
-// Auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
-#define RxD 6
-// Auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
-#define TxD 7
-// auf dem Arduino ist eine LED fest verbaut. Diese ist an Pin 13 angeschlossen.
-#define LED_Pin 13
 
-// Bluetoothmodul an D6 auf dem Grove Shield anschließen
-SoftwareSerial Bluetooth(RxD, TxD);
+// auf diesem Pin empfängt der Arduino Daten vom Bluetooth-Modul (R = receive)
+const int rxPin = 6;
+// auf diesem Pin sendet der Arduino Daten an das Bluetooth-Modul (T = transmit)
+const int txPin = 7;
+// die LED, die auf dem Arduino fest verbaut ist
+const int ledPin = LED_BUILTIN;
 
-String befehl = "";
+// Bluetooth Modul an D6 auf dem Grove Shield anschließen
+SoftwareSerial bluetooth(rxPin, txPin);
 
 void setup() {
-    pinMode(RxD, INPUT);
-    pinMode(TxD, OUTPUT);
-    pinMode(LED_Pin, OUTPUT);
+    delay(500);
     Serial.begin(115200);
-    Bluetooth.begin(9600);
-    Serial.println("Grove_Serial_Bluetooth_v3.0__DroidPad.ino");
+    unsigned long startZeit = millis();
+    while ((!Serial) && ((millis() - startZeit) < 6000)) {
+        // warte bis der computer sich mit dem Arduino Seriell verbunden hat.
+        // oder mache nach über 6s warten ohne Verbindung weiter.
+        1;
+    }
+    delay(500);
+    Serial.println("Grove_Serial_Bluetooth_v3.0_client__DroidPad.ino");
+
+    pinMode(rxPin, INPUT);
+    pinMode(txPin, OUTPUT);
+    pinMode(ledPin, OUTPUT);
+    // die Geschwindigkeit des Bluetooth-Moduls
+    bluetooth.begin(9600);
 }
 
 void loop() {
-    // wenn neue Daten angekommen sind...
-    if (Bluetooth.available()) {
-        // debugOutput();
-        checkInput();
+    // wenn neue Daten angekommen sind ...
+    if (bluetooth.available()) {
+        leseBefehl();
     }
 }
 
-void checkInput() {
-    // Daten lesen und in "befehl" abspeichern
-    String objID = Bluetooth.readStringUntil(',');
-    String objType = Bluetooth.readStringUntil(',');
-    String objAction = Bluetooth.readStringUntil('\n');
+// DroidPad sendet: Name des Bedien-Elements, Art des Elements, Aktion (mit Komma getrennt)
+void leseBefehl() {
+    String name = bluetooth.readStringUntil(',');
+    String art = bluetooth.readStringUntil(',');
+    String aktion = bluetooth.readStringUntil('\n');
     Serial.println("empfangener Befehl:");
-    Serial.print("    id: '");
-    Serial.print(objID);
-    Serial.println("'");
-    Serial.print("    type: '");
-    Serial.print(objType);
-    Serial.println("'");
-    Serial.print("    action: '");
-    Serial.print(objAction);
-    Serial.println("'");
-    bearbeiteEvent(objID, objType, objAction);
+    Serial.println("    Name:" + name);
+    Serial.println("    Art:" + art);
+    Serial.println("    Aktion:" + aktion);
+    bearbeiteBefehl(name, aktion);
 }
 
-void bearbeiteEvent(String id, String type, String action) {
-    if (id == "led") {
-        if (action == "CLICK") {
-            // wechsele status der led
-            // lese aktuellen zustand
-            bool LEDState = digitalRead(LED_Pin);
-            // invertiere zustand
-            LEDState = !LEDState;
-            // schreibe neuen zustand zur led pin
-            digitalWrite(LED_Pin, LEDState);
-
-            // sende aktuellen zustand an app zurück
-            // dieser wird sehr speziell als JSON codiert..
-            if (LEDState) {
-                const String msg = "{\"id\": \"led\",\"type\": \"LED\",\"state\": \"ON\"}";
-                Serial.println(" → sende 'led on' an app..");
-                Bluetooth.println(msg);
-                Bluetooth.flush();
-            } else {
-                const String msg = "{\"id\": \"led\",\"type\": \"LED\",\"state\": \"OFF\"}";
-                Serial.println(" → sende 'led off' an app..");
-                Bluetooth.println(msg);
-                Bluetooth.flush();
-            }
-        }
+void bearbeiteBefehl(String name, String aktion) {
+    // wir reagieren nur auf einen Klick auf das Element mit dem Namen led
+    if (name != "led" || aktion != "CLICK") {
+        return;
     }
-}
 
-void debugOutput() {
-    // Daten lesen und in "befehl" abspeichern
-    // lese bis zeilenende (newline)
-    befehl = Bluetooth.readStringUntil('\n');
-    Serial.print("empfangener Befehl: '");
-    Serial.print(befehl);
-    Serial.println("'");
+    // wechsle den Zustand der LED
+    // lese den Pin: HIGH oder LOW
+    bool ledAn = !digitalRead(ledPin);
+    digitalWrite(ledPin, ledAn);
+
+    // sende den Zustand an die App zurück. Die App erwartet ihn als JSON
+    if (ledAn) {
+        Serial.println("LED an: sende ON an die App");
+        bluetooth.println("{\"id\": \"led\",\"type\": \"LED\",\"state\": \"ON\"}");
+    } else {
+        Serial.println("LED aus: sende OFF an die App");
+        bluetooth.println("{\"id\": \"led\",\"type\": \"LED\",\"state\": \"OFF\"}");
+    }
+    bluetooth.flush();
 }
