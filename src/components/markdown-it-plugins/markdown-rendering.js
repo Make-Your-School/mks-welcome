@@ -5,10 +5,10 @@
 // import MarkdownIt from "markdown-it-async";
 import MarkdownIt from 'markdown-it'
 
-import hljs from 'highlight.js'
+//import hljs from 'highlight.js'
 // import "highlight.js/styles/night-owl.css";
 // import 'highlight.js/styles/base16/solarized-dark.css';
-// import hljs from 'highlight.js/lib/core';
+import hljs from 'highlight.js/lib/core';
 
 import cpp from 'highlight.js/lib/languages/cpp'
 // Then register the languages you need

@@ -148,7 +148,7 @@ export default defineConfig(() => {
             },
             // rawDefine: {}
             // ignorePublicFolder: true,
-            minify: false,
+            minify: true,
             // polyfillModulePreload: true,
             // distDir
 
