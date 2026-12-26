@@ -1,17 +1,16 @@
 import { defineBoot } from '#q-app/wrappers'
+import { defineAsyncComponent } from 'vue'
 
-import MDCode from 'src/components/MDComponents/MDCode.vue'
-import MDAbbr from 'src/components/MDComponents/MDAbbr.vue'
-import MDExamples from 'src/components/MDComponents/MDExamples.vue'
-import YTEmbed from 'src/components/YTEmbed.vue'
+const MDCode = defineAsyncComponent(() => import('src/components/MDComponents/MDCode.vue'))
+const MDAbbr = defineAsyncComponent(() => import('src/components/MDComponents/MDAbbr.vue'))
+const MDExamples = defineAsyncComponent(() => import('src/components/MDComponents/MDExamples.vue'))
+const YTEmbed = defineAsyncComponent(() => import('src/components/YTEmbed.vue'))
 
-// "async" is optional;
-// more info on params: https://v2.quasar.dev/quasar-cli-vite/boot-files
+// Register custom Markdown components globally, but load their code only when
+// rendered so pages that don't use them don't pay for their dependencies.
 export default defineBoot(async ({ app }) => {
-  // https://quasar.dev/app-extensions/tips-and-tricks/provide-a-ui-component/
-  // register global components
-  app.component('MDCode', MDCode)
-  app.component('MDAbbr', MDAbbr)
-  app.component('MDExamples', MDExamples)
-  app.component('YTEmbed', YTEmbed)
+    app.component('MDCode', MDCode)
+    app.component('MDAbbr', MDAbbr)
+    app.component('MDExamples', MDExamples)
+    app.component('YTEmbed', YTEmbed)
 })

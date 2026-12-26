@@ -4,6 +4,8 @@
             <img
                 :src="mks_item.path_base + `/` + mks_item.meta.coverImage"
                 :alt="mks_item.meta.title"
+                loading="lazy"
+                decoding="async"
             />
         </q-card-section>
         <q-card-section class="info">
